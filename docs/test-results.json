@@ -1,0 +1,11 @@
+{
+  "executed_at": "2026-11-16T19:42:55.892354-06:00",
+  "tests": 86,
+  "passed": 86,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 24.183,
+  "failure_diagnostics": [],
+  "skipped_details": []
+}

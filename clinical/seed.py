@@ -53,7 +53,7 @@ def seed_demo(reset=False,actor=None):
                 path=(root/name).resolve()
                 if path.is_relative_to(root): path.unlink(missing_ok=True)
         transaction.on_commit(remove_files)
-        Conversation.objects.filter(encounter__isnull=True,title__startswith='[Demo] ').delete()
+        Conversation.objects.filter(encounter__isnull=True,is_demo=True).delete()
     units=[Unit.objects.get_or_create(name=n)[0] for n in ['Medical-Surgical','Cardiology','Orthopedics']]
     users={}
     def account(username,name,r,unit):
@@ -122,11 +122,11 @@ def seed_demo(reset=False,actor=None):
             recipient=next(n for n in nurses if n.profile.unit_id==u.pk and n.pk!=assigned.pk)
             Handoff.objects.create(encounter=e,author=assigned,recipient=recipient,situation=scenario[0],background='Admitted for '+scenario[1].lower(),assessment='See latest observations; monitor symptoms.',recommendation='Review pending medications, specimens, and follow-up tasks.')
         if i<5:
-            c=Conversation.objects.create(title=f'{name} · Care team',encounter=e);c.participants.add(assigned,attending,charge)
+            c=Conversation.objects.create(title=f'{name} · Care team',encounter=e,is_demo=True);c.participants.add(assigned,attending,charge)
             for j in range(10):
                 Message.objects.create(conversation=c,sender=assigned if j%2==0 else attending,content=['Please review the latest observations.','Thank you. I will review the chart.'][j%2],at=now-timedelta(minutes=60-j*5))
     # A separate general team conversation is valid for all demo roles.
-    c=Conversation.objects.create(title='[Demo] Unit coordination');c.participants.add(nurse,assistant,charge,phleb,doctor)
+    c=Conversation.objects.create(title='[Demo] Unit coordination',is_demo=True);c.participants.add(nurse,assistant,charge,phleb,doctor)
     BloodOrder.objects.create(encounter=encounters[0],product='Synthetic red blood cells · unit 001',barcode='BLD-SYN-001',compatible=True)
     BloodOrder.objects.create(encounter=encounters[1],product='Synthetic incompatibility scenario',barcode='BLD-SYN-002',compatible=False)
     Notification.objects.create(recipient=nurse,encounter=encounters[0],title='Review overdue medications',kind='Medication',priority='High',route=f'/patients/{encounters[0].pk}/mar',event_key=f'seed-{encounters[0].pk}')

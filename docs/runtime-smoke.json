@@ -1,0 +1,28 @@
+{
+  "server": "Waitress 3.0.2",
+  "checks": [
+    {
+      "path": "/health/",
+      "status": 200,
+      "bytes": 73
+    },
+    {
+      "path": "/login/",
+      "status": 200,
+      "bytes": 2982
+    },
+    {
+      "path": "/static/app.css",
+      "status": 200,
+      "bytes": 25732
+    },
+    {
+      "path": "/static/app.js",
+      "status": 200,
+      "bytes": 65230
+    }
+  ],
+  "browser_login": "passed",
+  "captures": "desktop, mobile, summary, medication safety review",
+  "clinical_administration_performed": false
+}

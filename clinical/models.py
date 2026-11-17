@@ -225,6 +225,7 @@ class ClinicalImage(models.Model):
 
 class Conversation(models.Model):
     title = models.CharField(max_length=120)
+    is_demo = models.BooleanField(default=False)
     encounter = models.ForeignKey(Encounter, null=True, blank=True, on_delete=models.CASCADE)
     participants = models.ManyToManyField(USER)
 
@@ -295,3 +296,12 @@ class LoginAttempt(models.Model):
     key = models.CharField(max_length=64, unique=True)
     failures = models.PositiveIntegerField(default=0)
     updated_at = models.DateTimeField(default=timezone.now)
+
+class MutationReceipt(models.Model):
+    key = models.UUIDField()
+    actor = models.ForeignKey(USER, on_delete=models.CASCADE)
+    fingerprint = models.CharField(max_length=64)
+    response = models.JSONField()
+    created_at = models.DateTimeField(default=timezone.now)
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['key','actor'],name='unique_user_mutation')]

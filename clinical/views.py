@@ -13,7 +13,7 @@ from django.core.exceptions import ObjectDoesNotExist, ValidationError
 from django.core.files.base import ContentFile
 from django.db import IntegrityError, OperationalError, transaction, connection
 from django.db.models import Q
-from django.http import JsonResponse, FileResponse
+from django.http import JsonResponse, FileResponse, HttpResponse
 from django.shortcuts import render, redirect
 from django.utils import timezone
 from django.views.decorators.csrf import ensure_csrf_cookie
@@ -87,7 +87,7 @@ def task_data(t):
 @api
 def bootstrap(request):
     es=visible_encounters(request.user)
-    return JsonResponse({'user':user_data(request.user),'units':rows(Unit.objects.all()),'staff':[user_data(u) for u in User.objects.filter(is_active=True,profile__isnull=False).select_related('profile')],'patients':[patient_data(e) for e in es.order_by('room')],'tasks':[task_data(t) for t in Task.objects.filter(encounter__in=es).select_related('encounter__patient').order_by('due_at')],'catalog':rows(Medication.objects.all()),'notifications':notifications_for(request.user),'demo':settings.DEMO_MODE})
+    return JsonResponse({'user':user_data(request.user),'units':rows(Unit.objects.all()),'staff':[user_data(u) for u in User.objects.filter(is_active=True,profile__isnull=False).select_related('profile')],'patients':[patient_data(e) for e in es.order_by('room')],'tasks':[task_data(t) for t in Task.objects.filter(encounter__in=es).select_related('encounter__patient').order_by('due_at')],'catalog':rows(Medication.objects.all()),'notifications':notifications_for(request.user),'demo':settings.DEMO_MODE,'thresholds':settings.DEMO_WARNING_THRESHOLDS})
 
 def notifications_for(user):
     # Handoff recipients may read the SBAR snapshot before receiving a chart assignment.
@@ -134,6 +134,18 @@ def action(request):
         seed_demo(reset=True,actor=request.user)
         return JsonResponse({'ok':True,'message':'Synthetic records restored. Existing audit history retained.'})
     e=encounter_for(request.user,data.get('encounter'))
+    if name in ['order_med','order_lab']:
+        key=data.get('request_id')
+        if not key: raise WorkflowError('A request identifier is required. Reopen the order form.')
+        fingerprint=hashlib.sha256(json.dumps(data,sort_keys=True).encode()).hexdigest()
+        with transaction.atomic():
+            receipt=MutationReceipt.objects.select_for_update().filter(key=key,actor=request.user).first()
+            if receipt:
+                if receipt.fingerprint!=fingerprint: raise WorkflowError('Request identifier was reused with changed data. Reopen the form.',409)
+                return JsonResponse(receipt.response)
+            result=clinical_action(request.user,e,name,data)
+            MutationReceipt.objects.create(key=key,actor=request.user,fingerprint=fingerprint,response=result)
+            return JsonResponse(result)
     return JsonResponse(clinical_action(request.user,e,name,data))
 
 @api
@@ -203,5 +215,18 @@ def upload_image(request,pk):
 def image_file(request,pk):
     record=ClinicalImage.objects.get(pk=pk);encounter_for(request.user,record.encounter_id)
     response=FileResponse(record.image.open('rb'),content_type='image/jpeg')
+    response['Cache-Control']='private, no-store'
+    return response
+
+@api
+def barcode_image(request,pk,kind,record=0):
+    import qrcode
+    e=encounter_for(request.user,pk)
+    if kind=='patient': value=e.patient.barcode
+    elif kind=='specimen': value=e.labs.get(pk=record).label
+    elif kind=='medication': value=e.medication_orders.get(pk=record).medication.barcode
+    else: raise WorkflowError('Unknown barcode type.',404)
+    output=io.BytesIO();qrcode.make(value).save(output,format='PNG')
+    response=HttpResponse(output.getvalue(),content_type='image/png')
     response['Cache-Control']='private, no-store'
     return response

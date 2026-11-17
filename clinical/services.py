@@ -53,6 +53,12 @@ def numeric(data, key, low, high):
         raise WorkflowError(f'{key} must be between {low} and {high}.')
     return value
 
+def prescribed_dose(data):
+    value=numeric(data,'dose',Decimal('0.01'),100000)
+    if value != value.quantize(Decimal('0.01')):
+        raise WorkflowError('Dose supports up to two decimal places; no silent rounding is allowed.')
+    return value
+
 def identity(encounter, barcode):
     if barcode != encounter.patient.barcode:
         raise WorkflowError('Patient barcode does not match the selected patient. Scan the correct wristband.')
@@ -86,6 +92,9 @@ def get_schedule(encounter, data):
 @transaction.atomic
 def clinical_action(user, encounter, action, data):
     """Every mutation, derived task, and success audit commit or roll back together."""
+    encounter = Encounter.objects.select_for_update().get(pk=encounter.pk)
+    if not visible_encounters(user).filter(pk=encounter.pk).exists():
+        raise WorkflowError('Assignment changed. Refresh your patient list.',403)
     target = None
     result = {}
     if action in ['verify_med','administer','med_status']:
@@ -153,7 +162,8 @@ def clinical_action(user, encounter, action, data):
             if not measured or measured > timezone.now()+timedelta(minutes=5) or measured < encounter.admitted_at: raise WorkflowError('Measurement time must be during the encounter and not in the future.')
         target = VitalObservation.objects.create(encounter=encounter,actor=user,values=values,measured_at=measured,notes=data.get('notes',''),correction_of=correction,correction_reason=data.get('correction_reason',''))
         complete_next(user,encounter,'Vitals')
-        abnormal = values['spo2'] < 92 or values['systolic'] < 90 or values['temperature'] >= 38 or values['heart_rate'] > 110
+        thresholds = settings.DEMO_WARNING_THRESHOLDS
+        abnormal = values['spo2'] < thresholds['spo2_low'] or values['systolic'] < thresholds['systolic_low'] or values['temperature'] >= thresholds['temperature_high'] or values['heart_rate'] > thresholds['heart_rate_high']
         if abnormal and encounter.nurse:
             Notification.objects.create(recipient=encounter.nurse,encounter=encounter,title='Observation outside demo warning thresholds',kind='Observation',priority='High',route=f'/patients/{encounter.pk}/flowsheets',event_key=f'vital-{target.pk}')
         result['warning'] = 'Outside demonstration thresholds. Review the saved observation.' if abnormal else ''
@@ -240,7 +250,7 @@ def clinical_action(user, encounter, action, data):
         require_role(user,'physician')
         if action == 'order_med':
             med=Medication.objects.get(pk=data.get('medication'))
-            target=MedicationOrder.objects.create(encounter=encounter,medication=med,dose=numeric(data,'dose',0.001,100000),route=med.route,frequency=text_required(data,'frequency',60),prn=bool(data.get('prn')),indication=data.get('indication',''),starts_at=timezone.now(),ends_at=timezone.now()+timedelta(days=7),prescriber=user)
+            target=MedicationOrder.objects.create(encounter=encounter,medication=med,dose=prescribed_dose(data),route=med.route,frequency=text_required(data,'frequency',60),prn=bool(data.get('prn')),indication=data.get('indication',''),starts_at=timezone.now(),ends_at=timezone.now()+timedelta(days=7),prescriber=user)
             occurrence=MedicationSchedule.objects.create(order=target,due_at=timezone.now())
             Task.objects.create(encounter=encounter,title=med.name,category='Medication',due_at=occurrence.due_at,schedule=occurrence)
         elif action == 'order_lab':

@@ -4,3 +4,4 @@ whitenoise>=6,<7
 waitress>=3,<4
 Pillow>=12,<13
 psycopg[binary]>=3.2,<4
+qrcode>=8,<9

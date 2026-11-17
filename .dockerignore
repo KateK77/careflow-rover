@@ -1,0 +1,10 @@
+.git
+.venv
+.env
+.local-secret
+*.sqlite3*
+private-media
+staticfiles
+test-results
+__pycache__
+**/__pycache__
