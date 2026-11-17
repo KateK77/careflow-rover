@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-username]').forEach(button=>button.addEventListener('click',()=>{document.querySelector('[name=username]').value=button.dataset.username;document.querySelector('[name=password]').value='CareFlow-Demo!2026';document.querySelector('[type=submit]').focus();}));
