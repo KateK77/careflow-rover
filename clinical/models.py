@@ -216,6 +216,14 @@ class LineDrainAirway(models.Model):
     assessment = models.TextField()
     removed_at = models.DateTimeField(null=True)
 
+class DeviceEvent(models.Model):
+    device = models.ForeignKey(LineDrainAirway, on_delete=models.CASCADE, related_name='events')
+    actor = models.ForeignKey(USER, null=True, on_delete=models.PROTECT)
+    action = models.CharField(max_length=30)
+    assessment = models.TextField()
+    status = models.CharField(max_length=20)
+    at = models.DateTimeField(default=timezone.now)
+
 class ClinicalImage(models.Model):
     encounter = models.ForeignKey(Encounter, on_delete=models.CASCADE, related_name='images')
     author = models.ForeignKey(USER, on_delete=models.PROTECT)

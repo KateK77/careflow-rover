@@ -61,7 +61,10 @@ def sign_in(request):
             if attempt.updated_at<timezone.now()-timedelta(minutes=10): attempt.failures=0
             attempt.failures+=1;attempt.updated_at=timezone.now();attempt.save()
             error='Invalid username or password, or account is inactive.'
-    return render(request,'login.html',{'error':error,'demo':settings.DEMO_MODE,'roles':ROLES})
+    demo_people=[]
+    if settings.DEMO_MODE:
+        demo_people=[{'role':key,'label':label,'people':User.objects.filter(is_active=True,profile__is_demo=True,profile__role=key).order_by('first_name','username')} for key,label in ROLES]
+    return render(request,'login.html',{'error':error,'demo':settings.DEMO_MODE,'roles':ROLES,'demo_people':demo_people})
 
 @require_POST
 def sign_out(request):
@@ -92,7 +95,14 @@ def bootstrap(request):
 def notifications_for(user):
     # Handoff recipients may read the SBAR snapshot before receiving a chart assignment.
     q=Notification.objects.filter(recipient=user).filter(Q(encounter__in=visible_encounters(user))|Q(encounter__isnull=True)|Q(kind='Handoff'))
-    return rows(q.order_by('-at')[:100])
+    result=rows(q.order_by('-at')[:100])
+    for n in result:
+        if n['kind']=='Message' and n['route']=='/chat':
+            # Resolve legacy notification links only using their recorded source event.
+            parts=n['event_key'].split('-')
+            m=Message.objects.filter(pk=int(parts[1])).first() if len(parts)>=3 and parts[0]=='message' and parts[1].isdigit() else None
+            n['route']=f'/chat/{m.conversation_id}' if m else '/chat/unavailable'
+    return result
 
 @api
 def chart(request, pk):
@@ -102,7 +112,7 @@ def chart(request, pk):
     for s in MedicationSchedule.objects.filter(order__encounter=e).select_related('order__medication','order__prescriber').order_by('-due_at'):
         o=s.order
         meds.append({'id':s.pk,'order_id':o.pk,'name':o.medication.name,'generic_name':o.medication.generic_name,'dose':o.dose,'unit':o.medication.unit,'route':o.route,'frequency':o.frequency,'due_at':s.due_at,'status':s.status if s.status!='Scheduled' else 'Overdue' if s.due_at<timezone.now()-timedelta(hours=1) else 'Due' if s.due_at<=timezone.now() else 'Scheduled','order_status':o.status,'barcode':o.medication.barcode,'prn':o.prn,'indication':o.indication,'requires_assessment':o.requires_assessment,'starts_at':o.starts_at,'ends_at':o.ends_at,'prescriber':o.prescriber.get_full_name(),'history':rows(MedicationAdministration.objects.filter(schedule=s))})
-    return JsonResponse({'patient':patient_data(e),'history':e.patient.history,'surgical_history':e.patient.surgical_history,'care_team':[user_data(u) for u in e.care_team.all()],'medications':meds,'vitals':rows(e.vitals.order_by('-measured_at')),'flowsheets':rows(e.flowsheets.order_by('-at')),'io':rows(e.io_entries.order_by('-at')),'labs':[{**r,'collection':rows(SpecimenCollection.objects.filter(order_id=r['id']))} for r in rows(e.labs.order_by('-created_at'))],'notes':[{**r,'revisions':rows(NoteRevision.objects.filter(note_id=r['id']))} for r in rows(e.notes.order_by('-at'))],'handoffs':rows(e.handoffs.order_by('-at')),'ldas':rows(e.ldas.order_by('-placed_at')),'images':rows(e.images.order_by('-at'),['id','description','at','author_id']),'blood':rows(e.blood_orders.all()),'operations':rows(e.operations.order_by('-at')),'timeline':rows(AuditEvent.objects.filter(encounter_id_snapshot=e.pk,outcome='Success').exclude(action='chart_opened').order_by('-at')[:100]),'tasks':[task_data(t) for t in e.tasks.order_by('due_at')]})
+    return JsonResponse({'patient':patient_data(e),'history':e.patient.history,'surgical_history':e.patient.surgical_history,'care_team':[user_data(u) for u in e.care_team.all()],'medications':meds,'vitals':rows(e.vitals.order_by('-measured_at','-created_at','-pk')),'flowsheets':rows(e.flowsheets.order_by('-at')),'io':rows(e.io_entries.order_by('-at')),'labs':[{**r,'collection':rows(SpecimenCollection.objects.filter(order_id=r['id']))} for r in rows(e.labs.order_by('-created_at'))],'notes':[{**r,'revisions':rows(NoteRevision.objects.filter(note_id=r['id']))} for r in rows(e.notes.order_by('-at'))],'handoffs':rows(e.handoffs.order_by('-at')),'ldas':[{**r,'events':rows(DeviceEvent.objects.filter(device_id=r['id']).order_by('-at','-pk'))} for r in rows(e.ldas.order_by('-placed_at'))],'images':rows(e.images.order_by('-at'),['id','description','at','author_id']),'blood':rows(e.blood_orders.all()),'operations':rows(e.operations.order_by('-at')),'timeline':rows(AuditEvent.objects.filter(encounter_id_snapshot=e.pk,outcome='Success').exclude(action='chart_opened').order_by('-at')[:100]),'tasks':[task_data(t) for t in e.tasks.order_by('due_at')]})
 
 @api
 @require_POST
@@ -180,7 +190,7 @@ def chat_write(request):
             return JsonResponse({'ok':True})
         m=Message.objects.create(conversation=c,sender=request.user,content=text_required(data,'content',4000));m.read_by.add(request.user)
         for u in c.participants.exclude(pk=request.user.pk):
-            Notification.objects.create(recipient=u,encounter=c.encounter,title='New secure message',kind='Message',route='/chat',event_key=f'message-{m.pk}-{u.pk}')
+            Notification.objects.create(recipient=u,encounter=c.encounter,title='New secure message',kind='Message',route=f'/chat/{c.pk}',event_key=f'message-{m.pk}-{u.pk}')
         audit(request.user,'message_sent',c.encounter,m)
         return JsonResponse({'ok':True,'message':'Message delivered.'})
 

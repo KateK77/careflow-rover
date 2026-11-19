@@ -219,7 +219,7 @@ class ClinicalWorkflows(TestCase):
         self.s.refresh_from_db();self.assertEqual(self.s.status,'Cancelled');self.assertEqual(Task.objects.get(schedule=self.s).status,'Cancelled')
     def test_nurse_cannot_prescribe(self): self.assertEqual(self.post('order_med').status_code,403)
     def test_lda_removal_audited(self):
-        l=self.e.ldas.first();self.assertEqual(self.post('lda_update',id=l.pk,assessment='Removed intact',remove=True).status_code,200)
+        l=self.e.ldas.first();self.assertEqual(self.post('lda_remove',id=l.pk,assessment='Removed intact',confirm_removal=True).status_code,200)
         l.refresh_from_db();self.assertEqual(l.status,'Removed');self.assertIsNotNone(l.removed_at)
     def test_blood_requires_different_authenticated_verifier(self):
         b=self.e.blood_orders.first();d={'id':b.pk,'patient_barcode':self.e.patient.barcode,'product_barcode':b.barcode}

@@ -1,6 +1,12 @@
 # Testing and verification
 
-## Recorded final execution
+## V2 execution
+
+On November 18, 2026 at 22:01 America/Chicago, the complete V2 suite executed **97 tests: 81 backend/integration and 16 Chromium browser tests**. **97 passed**, with **0 failures, 0 errors, 0 skips**, in **146.451 seconds**. The authoritative V2 result is [test-results-v2.json](test-results-v2.json). Detailed coverage and diagnostic limits are recorded in [v2-validation.md](v2-validation.md).
+
+V2 captures are in `docs/screenshots-v2/`. The V1 report and images below are retained as version history.
+
+## V1 recorded execution
 
 On November 16, 2026 at 19:42 America/Chicago, the combined suite executed **86 tests: 76 backend/integration and 10 Chromium browser tests**. All **86 passed**, with **0 failures, 0 errors, 0 skips**, in **24.183 seconds**. The result is recorded in `test-results.json`.
 
@@ -20,7 +26,7 @@ Install runtime and test dependencies, then install the Playwright Chromium bina
 
 On Unix use `.venv/bin/python` instead. In the original prepared workspace the Python executable is `../../work/.venv/Scripts/python.exe`. When using an existing browser cache, set `PLAYWRIGHT_BROWSERS_PATH` to that directory. Local browser tests need permission to spawn Chromium and listen on loopback.
 
-The reporter writes [test-results.json](test-results.json) with actual counts, duration, timestamp, skipped cases, and failure diagnostics. Its results refer to the most recent suite executed with that runner. Run the entire `tests` package for a combined report.
+The reporter now writes [test-results-v2.json](test-results-v2.json) with actual counts, duration, timestamp, skipped cases, and failure diagnostics. Its results refer to the most recent suite executed with that runner. Run the entire `tests` package for a combined report.
 
 ## Coverage
 

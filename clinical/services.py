@@ -138,7 +138,7 @@ def clinical_action(user, encounter, action, data):
         if status not in ['In Progress','Completed','Deferred','Cancelled']: raise WorkflowError('Invalid task transition.')
         if status == 'Cancelled': require_role(user,'charge')
         if status == 'Completed' and target.category in ['Medication','Specimen','Vitals','Intake / output']: raise WorkflowError('Complete this task through its linked documentation workflow.')
-        reason = text_required(data,'reason') if status in ['Completed','Deferred','Cancelled'] else ''
+        reason = text_required(data,'reason') if status in ['Completed','Deferred','Cancelled'] else str(data.get('reason','')).strip()[:5000]
         target.status=status; target.save()
         TaskHistory.objects.create(task=target,actor=user,status=status,reason=reason)
     elif action == 'vitals':
@@ -152,15 +152,20 @@ def clinical_action(user, encounter, action, data):
         correction = None
         if data.get('correction_of'):
             require_role(user,'nurse','charge')
-            correction = VitalObservation.objects.get(pk=data['correction_of'],encounter=encounter)
+            correction = VitalObservation.objects.select_for_update().get(pk=data['correction_of'],encounter=encounter)
+            if VitalObservation.objects.filter(correction_of=correction).exists():
+                raise WorkflowError('This observation has already been corrected. Refresh and correct the latest revision.',409)
             text_required(data,'correction_reason')
-        measured = timezone.now()
+        measured = correction.measured_at if correction else timezone.now()
         if data.get('measured_at'):
             from django.utils.dateparse import parse_datetime
             measured = parse_datetime(data['measured_at'])
             if measured and timezone.is_naive(measured): measured=timezone.make_aware(measured)
             if not measured or measured > timezone.now()+timedelta(minutes=5) or measured < encounter.admitted_at: raise WorkflowError('Measurement time must be during the encounter and not in the future.')
         target = VitalObservation.objects.create(encounter=encounter,actor=user,values=values,measured_at=measured,notes=data.get('notes',''),correction_of=correction,correction_reason=data.get('correction_reason',''))
+        if correction:
+            result['message'] = f'Correction saved: heart rate {values["heart_rate"]:g} bpm. Original observation retained.'
+        result['observation_id'] = target.pk
         complete_next(user,encounter,'Vitals')
         thresholds = settings.DEMO_WARNING_THRESHOLDS
         abnormal = values['spo2'] < thresholds['spo2_low'] or values['systolic'] < thresholds['systolic_low'] or values['temperature'] >= thresholds['temperature_high'] or values['heart_rate'] > thresholds['heart_rate_high']
@@ -226,16 +231,22 @@ def clinical_action(user, encounter, action, data):
         if recipient.profile.unit_id != encounter.unit_id: raise WorkflowError('Incoming nurse must belong to this unit.')
         target=Handoff.objects.create(encounter=encounter,author=user,recipient=recipient,**{k:text_required(data,k) for k in ['situation','background','assessment','recommendation']})
         Notification.objects.create(recipient=recipient,encounter=encounter,title='Shift handoff awaiting acknowledgment',kind='Handoff',route=f'/handoffs',event_key=f'handoff-{target.pk}')
-    elif action in ['lda','lda_update']:
+    elif action in ['lda','lda_update','lda_assess','lda_remove']:
         require_role(user,'nurse','charge')
         if action == 'lda':
             target=LineDrainAirway.objects.create(encounter=encounter,kind=text_required(data,'kind',60),location=text_required(data,'location',100),assessment=text_required(data,'assessment'))
         else:
-            target=LineDrainAirway.objects.get(pk=data.get('id'),encounter=encounter)
+            target=LineDrainAirway.objects.select_for_update().get(pk=data.get('id'),encounter=encounter)
             if target.status == 'Removed': raise WorkflowError('This device has been removed.',409)
+            # Old clients must not remove devices through the combined assessment endpoint.
+            if action in ['lda_update','lda_assess'] and data.get('remove') not in [None,False]:
+                raise WorkflowError('Use Remove device and explicitly confirm removal.')
+            if action == 'lda_remove' and data.get('confirm_removal') is not True:
+                raise WorkflowError('Explicit device removal confirmation is required.')
             target.assessment=text_required(data,'assessment')
-            if data.get('remove'): target.status='Removed'; target.removed_at=timezone.now()
+            if action == 'lda_remove': target.status='Removed'; target.removed_at=timezone.now()
             target.save()
+        DeviceEvent.objects.create(device=target,actor=user,action='Placed' if action=='lda' else 'Removed' if action=='lda_remove' else 'Assessed',assessment=target.assessment,status=target.status)
     elif action == 'assignment':
         require_role(user,'charge','admin')
         nurse=User.objects.get(pk=data.get('nurse'),is_active=True,profile__role__in=['nurse','charge'],profile__unit=encounter.unit)

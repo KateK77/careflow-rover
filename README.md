@@ -1,10 +1,26 @@
-# CareFlow Rover
+# CareFlow Rover — V2
 
 An independently implemented, mobile-first clinical EHR simulation built with Django 5.2. CareFlow connects patient review, nursing tasks, barcode verification, bedside documentation, and care-team communication through one relational database.
 
 **Educational demonstration — synthetic patient data only. Not for clinical use.** This project is not affiliated with, certified by, or supplied by Epic. No proprietary code, artwork, or clinical-system access is included.
 
-![CareFlow patient workspace](docs/screenshots/patients-desktop.png)
+![CareFlow patient workspace](docs/screenshots-v2/patients-desktop.png)
+
+
+## V2 and version history
+
+Repository: [KateK77/careflow-rover](https://github.com/KateK77/careflow-rover). This mobile bedside application is separate from the earlier `careflow-ehr` application.
+
+- [Original complete specification](description_v1.md) — V1 implementation: `3c0188af53423771cc0a8391dcda7beb1753efff`; V1 with archived specification: `646f62f`.
+- [Complete Description V2](description_v2.md) — authoritative full product specification.
+- [V2 validation, upgrade and diagnostic notes](docs/v2-validation.md).
+- [Version ledger](docs/version-history.md).
+
+V2 adds typed patient filtering in Brain, a discoverable demo clinician selector, persistent full account identity, distinct device assessment/removal with history, deterministic observation correction presentation, task titles/reasons in history, conversation deep links and notification targeting, and a dedicated mobile conversation view. Clinical action buttons use stronger borders and contrasting surfaces. Core chart tabs and a secondary menu keep bedside navigation compact.
+
+The final local V2 run executed **97 tests: 81 backend/integration and 16 Chromium browser tests; all passed**, with no failures, errors, or skips. Existing interactive records and V1 Git history are preserved. Original V1 reports and screenshots remain available in Git and under `docs/`.
+
+For an existing installation, back up the database and private media, run `python manage.py migrate`, and restart the server. **Do not reset or reseed existing records to upgrade.** The local acceptance server uses port **18081**.
 
 ## What works
 
@@ -15,7 +31,7 @@ An independently implemented, mobile-first clinical EHR simulation built with Dj
 - Atomic administration → MAR → Brain → timeline → audit updates. Database uniqueness prevents duplicate scheduled administrations and specimen collections. New order retries use idempotency receipts.
 - Vitals, chronological history, heart-rate trend, append-only corrections, structured nursing assessments, pain follow-up, intake/output totals, and demonstration warning notifications.
 - Specimen identity verification, collection start, printable QR label, label matching, collection documentation, and specimen logistics states.
-- Persistent participant-scoped chat, team conversations, patient context, read receipts, availability, and in-app notifications. Chat refreshes every 10 seconds while open and idle.
+- Persistent participant-scoped chat, team conversations, patient context, read receipts, availability, and in-app notifications. Chat refreshes every 10 seconds while open, preserving unsent text.
 - Draft/signed notes, revision history, addenda, structured SBAR submission and acknowledgment, LDA assessment/removal, and private synthetic image uploads.
 - Optional blood workflow with a synthetic compatibility flag, **two different authenticated users**, baseline/monitoring observations, completion, and simulated reaction reporting.
 - Transport/cleaning requests, nurse reassignment, demo account activation, searchable audit history, and explicitly confirmed scoped reset.
@@ -32,7 +48,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe manage.py migrate
 .\.venv\Scripts\python.exe manage.py seed_demo
-.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000
+.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:18081
 ```
 
 On **macOS/Linux**:
@@ -42,15 +58,15 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python manage.py migrate
 .venv/bin/python manage.py seed_demo
-.venv/bin/python manage.py runserver 127.0.0.1:8000
+.venv/bin/python manage.py runserver 127.0.0.1:18081
 ```
 
-Open **http://127.0.0.1:8000**. The health endpoint is `/health/`. `seed_demo` is idempotent: it does not reset an existing dataset. SQLite, generated development secrets, private media, and collected static files are ignored by Git.
+Open **http://127.0.0.1:18081**. The health endpoint is `/health/`. `seed_demo` is idempotent: it does not reset an existing dataset. SQLite, generated development secrets, private media, and collected static files are ignored by Git.
 
 The build workspace also contains a ready virtual environment at `../../work/.venv`; in this original workspace, the immediate startup command is:
 
 ```powershell
-..\..\work\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000
+..\..\work\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:18081
 ```
 
 `.env.example` documents environment variables; **it is not automatically loaded**. Export values in the shell or configure them in your hosting environment.
@@ -125,14 +141,14 @@ The browser is a presentation layer. Essential state lives in Django models, and
 .\.venv\Scripts\python.exe manage.py test tests --testrunner tests.runner.ReportRunner --verbosity 2
 ```
 
-For backend-only execution use `manage.py test tests.test_workflows`. Browser tests start their own local server and isolated migrated test database. They do not mutate the working demo database. See [testing and reproducibility](docs/testing.md) and the generated [execution result](docs/test-results.json). Tests are counted as passed only when actually executed.
+For backend-only execution use `manage.py test tests.test_workflows`. Browser tests start their own local server and isolated migrated test database. They do not mutate the working demo database. See [testing and reproducibility](docs/testing.md) and the generated [execution result](docs/test-results-v2.json). Tests are counted as passed only when actually executed.
 
 ## Screenshots
 
-- [Desktop patient list](docs/screenshots/patients-desktop.png)
-- [Mobile patient list](docs/screenshots/patients-mobile.png)
-- [Patient summary](docs/screenshots/patient-summary.png)
-- [Medication verification](docs/screenshots/medication-verification.png)
+- [Desktop patient list](docs/screenshots-v2/patients-desktop.png)
+- [Mobile patient list](docs/screenshots-v2/patients-mobile.png)
+- [Patient summary](docs/screenshots-v2/patient-summary.png)
+- [Medication verification](docs/screenshots-v2/medication-verification.png)
 
 These are browser captures of the working application, not design mockups.
 
@@ -152,20 +168,14 @@ As `admin.demo`, use More → Administration → Reset synthetic data, then type
 - Fluid “shift” totals use a rolling 12-hour window, explicitly labeled, rather than a configurable shift calendar. Vital trends currently graph heart rate; all observations remain tabulated.
 - Configurable warning cutoffs are demonstration rules, not patient-specific decision support. Blood compatibility is a supplied synthetic flag.
 - Broad chart review is available to each role's assigned patients; a field-by-field least-privilege clinical information policy is not modeled.
-- Append-only audit is enforced at application/model boundaries, not protected against privileged database administrators. Audit metadata for mutable LDAs is limited to event identity; note/vital corrections have explicit content history.
+- Append-only audit is enforced at application/model boundaries, not protected against privileged database administrators. Device events now retain assessment/removal content, actor, and status; note/vital corrections have explicit content history.
 - SQLite is for local/single-instance demonstrations; PostgreSQL concurrency and multi-browser-engine behavior remain unverified. No formal security, accessibility, clinical, or CUA certification is claimed.
-- GitHub publishing remains outstanding because the available connector does not expose repository creation. The configured GitHub identity was confirmed, but no remote repository was created or pushed. Publishing commands are documented below.
 
-## Publish to GitHub
+## GitHub history
 
-The intended new repository name is `KateK77/careflow-rover`. After installing and authenticating GitHub CLI, run the following **only if that repository does not already exist**:
+The dedicated remote is [KateK77/careflow-rover](https://github.com/KateK77/careflow-rover). V1 source history, the archived original specification, and V2 changes share one continuous history. The older `careflow-ehr` repository is independent.
 
-```powershell
-gh auth login
-gh repo create KateK77/careflow-rover --public --source . --remote origin --push
-```
-
-If it already exists, inspect it first and choose a new name or a non-destructive integration. Do not force-push. Local milestone commits are already present in this workspace.
+For subsequent authorized iterations, inspect `git remote -v`, commit the complete specification and implementation, and run `git push origin main`. Verify the remote SHA with `git ls-remote origin refs/heads/main`. Never force-push or replace the historical versions. Database files, credentials, private media and local backups remain outside Git.
 
 ## Public reference research
 

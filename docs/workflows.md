@@ -51,3 +51,9 @@ Transport/cleaning: `Requested → Assigned → In Progress → Completed`, with
 ## Reset
 
 Administrator + demo mode + exact phrase `RESET SYNTHETIC DATA` are all mandatory. Synthetic patient subgraphs are recreated; original audit events remain, including a reset event. Non-demo records are not targeted. This is a shared-instance reset; visitors should not assume private sessions or durable personal demo edits.
+
+## V2 bedside interactions
+
+Use **Correct** and **Save correction** for append-only vital corrections. Measurement time is retained unless explicitly edited; latest cards and trends exclude superseded records. **Assess device** never removes a device. **Remove device** requires removal documentation and a separate explicit confirmation. **Device history** retains prior maintenance entries.
+
+Brain accepts typed partial patient names. Task history includes the title and category. Chat uses `/chat/<conversation-id>` routes; mobile opens a dedicated conversation with **Back to conversations**, and message notifications target that route. The clinician selector on the login page includes additional dedicated demo people; full authenticated identity is always shown separately from the assigned patient nurse.

@@ -18,6 +18,6 @@ jobs:
         with:
           name: clinical-simulation-test-evidence
           path: |
-            docs/test-results.json
-            docs/screenshots/
+            docs/test-results-v2.json
+            docs/screenshots-v2/
             test-results/

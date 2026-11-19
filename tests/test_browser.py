@@ -8,11 +8,11 @@ from clinical.seed import seed_demo, DEMO_PASSWORD
 from clinical.models import Encounter, MedicationAdministration, Task, Handoff
 
 @override_settings(PASSWORD_HASHERS=['django.contrib.auth.hashers.MD5PasswordHasher'])
-class BrowserWorkflows(StaticLiveServerTestCase):
+class BrowserBase(StaticLiveServerTestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.screens=Path(__file__).resolve().parents[1]/'docs'/'screenshots'
+        cls.screens=Path(__file__).resolve().parents[1]/'docs'/'screenshots-v2'
         cls.screens.mkdir(parents=True,exist_ok=True)
     def setUp(self):
         seed_demo()
@@ -42,6 +42,8 @@ class BrowserWorkflows(StaticLiveServerTestCase):
     def fill_vitals(self):
         for name,value in [('Heart rate · bpm','84'),('Systolic · mmHg','122'),('Diastolic · mmHg','76'),('Respiratory rate · /min','18'),('Temperature · °C','37.2'),('Oxygen saturation · %','97'),('Pain score · 0–10','2')]:
             self.dialog().get_by_label(name,exact=True).fill(value)
+
+class BrowserWorkflows(BrowserBase):
     def test_login_search_navigation_logout(self):
         self.login();self.page.screenshot(path=str(self.screens/'patients-desktop.png'),full_page=True)
         self.page.get_by_label('Search patients',exact=True).fill('SYN-10027')
@@ -107,7 +109,7 @@ class BrowserWorkflows(StaticLiveServerTestCase):
         self.dialog().get_by_label('Note content',exact=True).fill('Synthetic nursing note from browser test.');self.dialog().get_by_role('button',name='Save draft',exact=True).click();expect(self.dialog()).not_to_be_visible()
         self.page.get_by_role('button',name='Sign note',exact=True).click();self.dialog().get_by_role('checkbox').check();self.dialog().get_by_role('button',name='Sign note',exact=True).click();expect(self.dialog()).not_to_be_visible()
         note=self.page.locator('.note-card').filter(has_text='Synthetic nursing note from browser test.');expect(note).to_contain_text('Signed');expect(note.get_by_role('button',name='Edit draft',exact=True)).to_have_count(0)
-        self.tab('LDAs');self.page.get_by_role('button',name='Assess / remove',exact=True).click();self.dialog().get_by_label('Assessment / maintenance activity',exact=True).fill('Dressing changed in simulation.');self.dialog().get_by_role('button',name='Save documentation',exact=True).click();expect(self.dialog()).not_to_be_visible();expect(self.page.locator('#main')).to_contain_text('Dressing changed in simulation.')
+        self.tab('LDAs');self.page.get_by_role('button',name='Assess device',exact=True).click();self.dialog().get_by_label('Assessment / maintenance activity',exact=True).fill('Dressing changed in simulation.');self.dialog().get_by_role('button',name='Save assessment',exact=True).click();expect(self.dialog()).not_to_be_visible();expect(self.page.locator('#main')).to_contain_text('Dressing changed in simulation.')
     def test_responsive_layout_and_accessible_controls(self):
         self.login()
         for width in [375,390,430,768,1280]:

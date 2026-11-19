@@ -51,3 +51,7 @@ Django adds user, group, permission, content-type, migration, and session tables
 ## Deliberate simplifications
 
 Diagnosis/problems/history are structured encounter/patient attributes rather than an external terminology catalog. Observation sets retain units in the UI/service schema; they are not FHIR resources. Lab results are demonstration result text, not an analyzer interface. Blood administration lives with its single synthetic product order. Shift dates and generic transport staff are not separate scheduling systems. These refinements keep the functional workflows cohesive without implying production interoperability.
+
+## V2 device events
+
+Migration 0004 adds `DeviceEvent` with device, nullable legacy actor, action, assessment, status, and timestamp. Existing devices receive explicitly labeled legacy snapshots. New placements, assessments, and removals append events transactionally. Existing records are not rewritten. Vital correction ordering uses measurement time, documentation time, and primary key; original values remain immutable.
