@@ -12,15 +12,19 @@ class BrowserBase(StaticLiveServerTestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.screens=Path(__file__).resolve().parents[1]/'docs'/'screenshots-v2'
+        cls.screens=Path(__file__).resolve().parents[1]/'docs'/'screenshots-v3'
         cls.screens.mkdir(parents=True,exist_ok=True)
     def setUp(self):
         seed_demo()
+        self.prepare_browser_data()
         self.pw=sync_playwright().start()
         self.browser=self.pw.chromium.launch(headless=True,timeout=30000)
         self.context=self.browser.new_context(viewport={'width':1440,'height':1000})
         self.page=self.context.new_page();self.page.set_default_timeout(12000)
         self.errors=[];self.page.on('pageerror',lambda error:self.errors.append(str(error)))
+    def prepare_browser_data(self):
+        """Prepare isolated fixtures before Playwright starts its event loop."""
+        pass
     def tearDown(self):
         if self._outcome.result and (self._outcome.result.failures or self._outcome.result.errors):
             target=Path('test-results');target.mkdir(exist_ok=True)

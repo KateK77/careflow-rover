@@ -77,10 +77,30 @@ class MedicationOrder(models.Model):
     ends_at = models.DateTimeField()
     prescriber = models.ForeignKey(USER, on_delete=models.PROTECT)
 
+    @property
+    def availability(self):
+        """Current order eligibility, without altering the stored order/history."""
+        if self.status != 'Active': return self.status
+        now = timezone.now()
+        if self.ends_at < now: return 'Expired'
+        if self.starts_at > now: return 'Not started'
+        return 'Active'
+
 class MedicationSchedule(models.Model):
     order = models.ForeignKey(MedicationOrder, on_delete=models.CASCADE, related_name='schedules')
     due_at = models.DateTimeField()
     status = models.CharField(max_length=20, default='Scheduled', choices=[(s,s) for s in ['Scheduled','Administered','Held','Refused','Not Given','Cancelled']])
+
+    @property
+    def is_open(self):
+        return self.status == 'Scheduled' and self.order.availability == 'Active'
+
+    @property
+    def display_status(self):
+        if self.status != 'Scheduled': return self.status
+        if self.order.availability != 'Active': return self.order.availability
+        delta = (self.due_at - timezone.now()).total_seconds()
+        return 'Overdue' if delta < -3600 else 'Due' if delta <= 0 else 'Scheduled'
     class Meta:
         constraints = [models.UniqueConstraint(fields=['order','due_at'], name='unique_med_occurrence')]
 
@@ -121,9 +141,16 @@ class Task(models.Model):
         indexes = [models.Index(fields=['encounter','status','due_at'])]
     @property
     def display_status(self):
+        if self.status not in ['Completed','Cancelled'] and self.schedule_id:
+            availability = self.schedule.order.availability
+            if availability != 'Active': return availability
         if self.status != 'Scheduled': return self.status
         delta = (self.due_at-timezone.now()).total_seconds()
         return 'Overdue' if delta < -3600 else 'Due' if delta <= 0 else 'Due Soon' if delta < 3600 else 'Scheduled'
+
+    @property
+    def is_open(self):
+        return self.status not in ['Completed','Cancelled'] and (not self.schedule_id or self.schedule.is_open)
 
 class TaskHistory(models.Model):
     task = models.ForeignKey(Task, on_delete=models.CASCADE, related_name='history')

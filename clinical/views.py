@@ -82,26 +82,32 @@ def user_data(u):
 def rows(q, fields=None): return list(q.values(*fields)) if fields else list(q.values())
 
 def patient_data(e):
-    return {'id':e.pk,'patient_id':e.patient_id,'name':e.patient.name,'mrn':e.patient.mrn,'dob':e.patient.dob,'age':e.patient.age,'sex':e.patient.sex,'barcode':e.patient.barcode,'unit':e.unit.name,'unit_id':e.unit_id,'room':e.room,'bed':e.bed,'diagnosis':e.diagnosis,'complaint':e.complaint,'problems':e.problems,'nurse':e.nurse.get_full_name() if e.nurse else 'Unassigned','nurse_id':e.nurse_id,'attending':e.attending.get_full_name(),'admitted_at':e.admitted_at,'status':e.status,'code_status':e.code_status,'warnings':e.warnings,'allergies':rows(e.patient.allergies.all()),'task_count':e.tasks.exclude(status__in=['Completed','Cancelled']).count()}
+    return {'id':e.pk,'patient_id':e.patient_id,'name':e.patient.name,'mrn':e.patient.mrn,'dob':e.patient.dob,'age':e.patient.age,'sex':e.patient.sex,'barcode':e.patient.barcode,'unit':e.unit.name,'unit_id':e.unit_id,'room':e.room,'bed':e.bed,'diagnosis':e.diagnosis,'complaint':e.complaint,'problems':e.problems,'nurse':e.nurse.get_full_name() if e.nurse else 'Unassigned','nurse_id':e.nurse_id,'attending':e.attending.get_full_name(),'admitted_at':e.admitted_at,'status':e.status,'code_status':e.code_status,'warnings':e.warnings,'allergies':rows(e.patient.allergies.all()),'task_count':sum(t.is_open for t in e.tasks.select_related('schedule__order').exclude(status__in=['Completed','Cancelled']))}
 
 def task_data(t):
-    return {'id':t.pk,'encounter':t.encounter_id,'patient':t.encounter.patient.name,'room':t.encounter.room,'title':t.title,'category':t.category,'due_at':t.due_at,'priority':t.priority,'status':t.display_status,'schedule':t.schedule_id,'history':rows(t.history.order_by('-at'))}
+    return {'id':t.pk,'encounter':t.encounter_id,'patient':t.encounter.patient.name,'room':t.encounter.room,'title':t.title,'category':t.category,'due_at':t.due_at,'priority':t.priority,'status':t.display_status,'stored_status':t.status,'is_open':t.is_open,'schedule':t.schedule_id,'history':[{**h,'actor':user_data(event.actor)} for event in t.history.select_related('actor__profile').order_by('-at','-pk') for h in [{'id':event.pk,'actor_id':event.actor_id,'status':event.status,'reason':event.reason,'at':event.at}]]}
 
 @api
 def bootstrap(request):
     es=visible_encounters(request.user)
-    return JsonResponse({'user':user_data(request.user),'units':rows(Unit.objects.all()),'staff':[user_data(u) for u in User.objects.filter(is_active=True,profile__isnull=False).select_related('profile')],'patients':[patient_data(e) for e in es.order_by('room')],'tasks':[task_data(t) for t in Task.objects.filter(encounter__in=es).select_related('encounter__patient').order_by('due_at')],'catalog':rows(Medication.objects.all()),'notifications':notifications_for(request.user),'demo':settings.DEMO_MODE,'thresholds':settings.DEMO_WARNING_THRESHOLDS})
+    return JsonResponse({'user':user_data(request.user),'units':rows(Unit.objects.all()),'staff':[user_data(u) for u in User.objects.filter(is_active=True,profile__isnull=False).select_related('profile')],'patients':[patient_data(e) for e in es.order_by('room')],'tasks':[task_data(t) for t in Task.objects.filter(encounter__in=es).select_related('encounter__patient','schedule__order').order_by('due_at')],'catalog':rows(Medication.objects.all()),'notifications':notifications_for(request.user),'demo':settings.DEMO_MODE,'thresholds':settings.DEMO_WARNING_THRESHOLDS})
 
 def notifications_for(user):
     # Handoff recipients may read the SBAR snapshot before receiving a chart assignment.
     q=Notification.objects.filter(recipient=user).filter(Q(encounter__in=visible_encounters(user))|Q(encounter__isnull=True)|Q(kind='Handoff'))
     result=rows(q.order_by('-at')[:100])
+    allowed = {c.pk:c.title for c in conversations_for(user)}
     for n in result:
-        if n['kind']=='Message' and n['route']=='/chat':
-            # Resolve legacy notification links only using their recorded source event.
-            parts=n['event_key'].split('-')
-            m=Message.objects.filter(pk=int(parts[1])).first() if len(parts)>=3 and parts[0]=='message' and parts[1].isdigit() else None
-            n['route']=f'/chat/{m.conversation_id}' if m else '/chat/unavailable'
+        if n['kind'] != 'Message': continue
+        parts = n['event_key'].split('-')
+        message_id = int(parts[1]) if len(parts)>=3 and parts[0]=='message' and parts[1].isdigit() else None
+        message = Message.objects.filter(pk=message_id).first() if message_id else None
+        # A recorded source is authoritative. Never fall back to a different route
+        # when that source was deleted or access has been revoked.
+        route_id = n['route'].removeprefix('/chat/').strip('/')
+        conversation_id = message.conversation_id if message else (int(route_id) if not message_id and n['route'].startswith('/chat/') and route_id.isdigit() else None)
+        n['conversation_title'] = allowed.get(conversation_id)
+        n['route'] = f'/chat/{conversation_id}' if n['conversation_title'] is not None else '/chat/unavailable'
     return result
 
 @api
@@ -111,8 +117,8 @@ def chart(request, pk):
     meds=[]
     for s in MedicationSchedule.objects.filter(order__encounter=e).select_related('order__medication','order__prescriber').order_by('-due_at'):
         o=s.order
-        meds.append({'id':s.pk,'order_id':o.pk,'name':o.medication.name,'generic_name':o.medication.generic_name,'dose':o.dose,'unit':o.medication.unit,'route':o.route,'frequency':o.frequency,'due_at':s.due_at,'status':s.status if s.status!='Scheduled' else 'Overdue' if s.due_at<timezone.now()-timedelta(hours=1) else 'Due' if s.due_at<=timezone.now() else 'Scheduled','order_status':o.status,'barcode':o.medication.barcode,'prn':o.prn,'indication':o.indication,'requires_assessment':o.requires_assessment,'starts_at':o.starts_at,'ends_at':o.ends_at,'prescriber':o.prescriber.get_full_name(),'history':rows(MedicationAdministration.objects.filter(schedule=s))})
-    return JsonResponse({'patient':patient_data(e),'history':e.patient.history,'surgical_history':e.patient.surgical_history,'care_team':[user_data(u) for u in e.care_team.all()],'medications':meds,'vitals':rows(e.vitals.order_by('-measured_at','-created_at','-pk')),'flowsheets':rows(e.flowsheets.order_by('-at')),'io':rows(e.io_entries.order_by('-at')),'labs':[{**r,'collection':rows(SpecimenCollection.objects.filter(order_id=r['id']))} for r in rows(e.labs.order_by('-created_at'))],'notes':[{**r,'revisions':rows(NoteRevision.objects.filter(note_id=r['id']))} for r in rows(e.notes.order_by('-at'))],'handoffs':rows(e.handoffs.order_by('-at')),'ldas':[{**r,'events':rows(DeviceEvent.objects.filter(device_id=r['id']).order_by('-at','-pk'))} for r in rows(e.ldas.order_by('-placed_at'))],'images':rows(e.images.order_by('-at'),['id','description','at','author_id']),'blood':rows(e.blood_orders.all()),'operations':rows(e.operations.order_by('-at')),'timeline':rows(AuditEvent.objects.filter(encounter_id_snapshot=e.pk,outcome='Success').exclude(action='chart_opened').order_by('-at')[:100]),'tasks':[task_data(t) for t in e.tasks.order_by('due_at')]})
+        meds.append({'id':s.pk,'order_id':o.pk,'name':o.medication.name,'generic_name':o.medication.generic_name,'dose':o.dose,'unit':o.medication.unit,'route':o.route,'frequency':o.frequency,'due_at':s.due_at,'status':s.display_status,'stored_status':s.status,'is_open':s.is_open,'availability':o.availability,'order_status':o.status,'barcode':o.medication.barcode,'prn':o.prn,'indication':o.indication,'requires_assessment':o.requires_assessment,'starts_at':o.starts_at,'ends_at':o.ends_at,'prescriber':o.prescriber.get_full_name(),'history':rows(MedicationAdministration.objects.filter(schedule=s))})
+    return JsonResponse({'patient':patient_data(e),'history':e.patient.history,'surgical_history':e.patient.surgical_history,'care_team':[user_data(u) for u in e.care_team.all()],'medications':meds,'vitals':rows(e.vitals.order_by('-measured_at','-created_at','-pk')),'flowsheets':rows(e.flowsheets.order_by('-at')),'io':rows(e.io_entries.order_by('-at')),'labs':[{**r,'collection':rows(SpecimenCollection.objects.filter(order_id=r['id']))} for r in rows(e.labs.order_by('-created_at'))],'notes':[{**r,'revisions':rows(NoteRevision.objects.filter(note_id=r['id']))} for r in rows(e.notes.order_by('-at'))],'handoffs':rows(e.handoffs.order_by('-at')),'ldas':[{**r,'events':rows(DeviceEvent.objects.filter(device_id=r['id']).order_by('-at','-pk'))} for r in rows(e.ldas.order_by('-placed_at'))],'images':rows(e.images.order_by('-at'),['id','description','at','author_id']),'blood':rows(e.blood_orders.all()),'operations':rows(e.operations.order_by('-at')),'timeline':rows(AuditEvent.objects.filter(encounter_id_snapshot=e.pk,outcome='Success').exclude(action='chart_opened').order_by('-at')[:100]),'tasks':[task_data(t) for t in e.tasks.select_related('schedule__order').order_by('due_at')]})
 
 @api
 @require_POST

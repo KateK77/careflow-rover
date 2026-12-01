@@ -1,24 +1,28 @@
-# CareFlow Rover — V2
+# CareFlow Rover — V3
 
 An independently implemented, mobile-first clinical EHR simulation built with Django 5.2. CareFlow connects patient review, nursing tasks, barcode verification, bedside documentation, and care-team communication through one relational database.
 
 **Educational demonstration — synthetic patient data only. Not for clinical use.** This project is not affiliated with, certified by, or supplied by Epic. No proprietary code, artwork, or clinical-system access is included.
 
-![CareFlow patient workspace](docs/screenshots-v2/patients-desktop.png)
+![CareFlow patient workspace](docs/screenshots-v3/patients-desktop.png)
 
 
-## V2 and version history
+## V3 and version history
 
 Repository: [KateK77/careflow-rover](https://github.com/KateK77/careflow-rover). This mobile bedside application is separate from the earlier `careflow-ehr` application.
 
 - [Original complete specification](description_v1.md) — V1 implementation: `3c0188af53423771cc0a8391dcda7beb1753efff`; V1 with archived specification: `646f62f`.
-- [Complete Description V2](description_v2.md) — authoritative full product specification.
+- [Complete Description V2](description_v2.md) — preserved second-version specification.
+- [Complete Description V3](description_v3.md) — authoritative full product specification.
+- [V3 validation and upgrade notes](docs/v3-validation.md).
 - [V2 validation, upgrade and diagnostic notes](docs/v2-validation.md).
 - [Version ledger](docs/version-history.md).
 
 V2 adds typed patient filtering in Brain, a discoverable demo clinician selector, persistent full account identity, distinct device assessment/removal with history, deterministic observation correction presentation, task titles/reasons in history, conversation deep links and notification targeting, and a dedicated mobile conversation view. Clinical action buttons use stronger borders and contrasting surfaces. Core chart tabs and a secondary menu keep bedside navigation compact.
 
-The final local V2 run executed **97 tests: 81 backend/integration and 16 Chromium browser tests; all passed**, with no failures, errors, or skips. Existing interactive records and V1 Git history are preserved. Original V1 reports and screenshots remain available in Git and under `docs/`.
+V3 hides zero notification badges, identifies notification conversations with authorization checks, groups chat by date, provides actionable chat empty states, attributes task history to its actor, separates observation correction details from measurement time, dates heart-rate trends, and excludes unavailable medication orders from actionable views while preserving history.
+
+The final local V3 run executed **107 tests: 85 backend/integration and 22 Chromium browser tests; all passed**, with no failures, errors, or skips. All 32 existing clinical data tables compared equal to the pre-upgrade backup; 224 existing audit rows were retained. V1/V2 specifications, implementation history, reports, and screenshots remain available. V3 requires no schema migration or data reset.
 
 For an existing installation, back up the database and private media, run `python manage.py migrate`, and restart the server. **Do not reset or reseed existing records to upgrade.** The local acceptance server uses port **18081**.
 
@@ -141,14 +145,14 @@ The browser is a presentation layer. Essential state lives in Django models, and
 .\.venv\Scripts\python.exe manage.py test tests --testrunner tests.runner.ReportRunner --verbosity 2
 ```
 
-For backend-only execution use `manage.py test tests.test_workflows`. Browser tests start their own local server and isolated migrated test database. They do not mutate the working demo database. See [testing and reproducibility](docs/testing.md) and the generated [execution result](docs/test-results-v2.json). Tests are counted as passed only when actually executed.
+For backend-only execution use `manage.py test tests.test_workflows`. Browser tests start their own local server and isolated migrated test database. They do not mutate the working demo database. See [testing and reproducibility](docs/testing.md) and the generated [execution result](docs/test-results-v3.json). Tests are counted as passed only when actually executed.
 
 ## Screenshots
 
-- [Desktop patient list](docs/screenshots-v2/patients-desktop.png)
-- [Mobile patient list](docs/screenshots-v2/patients-mobile.png)
-- [Patient summary](docs/screenshots-v2/patient-summary.png)
-- [Medication verification](docs/screenshots-v2/medication-verification.png)
+- [Desktop patient list](docs/screenshots-v3/patients-desktop.png)
+- [Mobile patient list](docs/screenshots-v3/patients-mobile.png)
+- [Patient summary](docs/screenshots-v3/patient-summary.png)
+- [Medication verification](docs/screenshots-v3/medication-verification.png)
 
 These are browser captures of the working application, not design mockups.
 

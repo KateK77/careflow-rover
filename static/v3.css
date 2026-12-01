@@ -1,0 +1,28 @@
+/* V3: dates, traceable records, and clear notification states. */
+#notification-count[hidden]{display:none!important}
+.notification-conversation{font-weight:650;color:#174f7e;overflow-wrap:anywhere}
+.task-history-event{padding:18px 0;border-top:1px solid var(--line)}
+.task-history-event time{display:inline-block;color:#526b80;font-size:13px;margin-left:8px}
+.task-history-event p{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.history-actor{font-weight:650}
+.message-date{display:flex;align-items:center;gap:12px;margin:18px 0;color:#435e74;font-size:12px;font-weight:650;clear:both}
+.message-date:before,.message-date:after{content:'';height:1px;background:#c5d4e0;flex:1}
+.message-date time{white-space:nowrap}
+.messages .bubble small time{white-space:normal}
+.empty-action{display:block;margin:0 auto 24px;max-width:calc(100% - 32px)}
+.conversation-list .empty{padding-bottom:24px}
+.observation-record{min-width:180px;vertical-align:top}
+.observation-details{white-space:normal;margin-bottom:8px;max-width:260px}
+.observation-details summary{cursor:pointer;color:#145bb0;background:#edf4fa;border:1px solid #7795b1;border-radius:6px;padding:12px;min-height:44px;font-weight:650}
+.observation-details summary:focus-visible{outline:3px solid #2696c5;outline-offset:2px}
+.observation-details>div{padding:12px;background:#f5f8fb;border:1px solid #c5d4e0;border-top:0;overflow-wrap:anywhere}
+.observation-details p{margin:8px 0;line-height:1.5}
+.observation-details a{text-decoration:underline;text-underline-offset:3px}
+.correction-reason{white-space:pre-wrap}
+.table-wrap{max-width:100%;overflow-x:auto}
+.chart-grid>div{min-width:0}
+.table-wrap tr:target{background:#e8f3ff;outline:2px solid #3674a6;outline-offset:-2px}
+.trend{overflow-x:auto;justify-content:space-between;gap:14px}
+.trend-point{min-width:56px;flex-shrink:0;text-align:center}
+.trend-point time{display:block;font-size:11px;line-height:1.5;color:#435e74;white-space:nowrap}
+.badge.discontinued,.badge.expired,.badge.not-started{background:#edf1f5;color:#526478}
