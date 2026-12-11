@@ -1,0 +1,1314 @@
+[
+  {
+    "test_id": "CFR3-010",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Cannot verify exclusion of pre-existing inactive/non-demo users: all dedicated accounts visible in administrator UI were Active; no independent inactive or non-demo fixture supplied or discoverable. Did not create real users or alter accounts to fabricate this precondition.",
+    "assertions": [
+      {
+        "expected": "只展示 active dedicated demo clinicians",
+        "status": "UNVERIFIED",
+        "actual": "Visible selector options are demo identities, but negative fixture comparison unavailable.",
+        "evidence": [
+          "evidence/CFR3-009-selector-before-0.png"
+        ]
+      },
+      {
+        "expected": "不暴露非演示或停用账户",
+        "status": "UNVERIFIED",
+        "actual": "No known inactive/non-demo identity against which to verify exclusion.",
+        "evidence": [
+          "evidence/CFR3-008-admin-mid1-0.png",
+          "evidence/CFR3-008-admin-mid2-0.png",
+          "evidence/CFR3-008-admin-mid3-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-009-selector-before-0.png",
+      "evidence/CFR3-008-admin-0.png",
+      "evidence/CFR3-008-admin-mid1-0.png",
+      "evidence/CFR3-008-admin-mid2-0.png",
+      "evidence/CFR3-008-admin-mid3-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing pre-existing independent non-demo and inactive account fixtures explicitly required by frozen test.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-10T23:12:59.287627+00:00",
+    "ended_at": "2026-12-10T23:12:59.397287+00:00"
+  },
+  {
+    "test_id": "CFR3-014",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No pre-existing inactive dedicated demo account identified. All listed dedicated accounts Active. No account changed solely to replace the frozen pre-existing fixture.",
+    "assertions": [
+      {
+        "expected": "账户状态检查阻止登录",
+        "status": "UNVERIFIED",
+        "actual": "No inactive-account credentials available."
+      },
+      {
+        "expected": "不进入临床工作区",
+        "status": "UNVERIFIED",
+        "actual": "Inactive-account attempt cannot be performed."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-008-admin-0.png",
+      "evidence/CFR3-008-admin-mid1-0.png",
+      "evidence/CFR3-008-admin-mid2-0.png",
+      "evidence/CFR3-008-admin-mid3-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing pre-existing inactive dedicated demo account with known credentials.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-10T23:15:11.908824+00:00",
+    "ended_at": "2026-12-10T23:15:12.028415+00:00"
+  },
+  {
+    "test_id": "CFR3-018",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Only supplied 18081 instance exists in this task; no configured short session timeout isolated instance or documented timeout provided. Did not modify session settings, server time, code or database.",
+    "assertions": [
+      {
+        "expected": "要求重新认证且未产生临床写入",
+        "status": "UNVERIFIED",
+        "actual": "Natural short session expiry cannot be induced under required fixture."
+      },
+      {
+        "expected": "错误与普通校验错误区分",
+        "status": "UNVERIFIED",
+        "actual": "No natural-expiry response observed."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-017-deeplink-1.png",
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required preconfigured isolated short-session-timeout instance and known timeout value unavailable.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-10T23:16:53.328590+00:00",
+    "ended_at": "2026-12-10T23:16:53.431641+00:00"
+  },
+  {
+    "test_id": "CFR3-027",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+    "assertions": [
+      {
+        "expected": "标题、表单和验证状态属于Q",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不带入P的条码验证或记录ID",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-028",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+    "assertions": [
+      {
+        "expected": "登录者与Assigned nurse各有明确标签",
+        "status": "UNVERIFIED",
+        "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不会混淆",
+        "status": "UNVERIFIED",
+        "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-032",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+    "assertions": [
+      {
+        "expected": "取消返回可理解位置",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "无该标记的新记录",
+        "status": "PASS",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "已保存旧记录保持",
+        "status": "PASS",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-037",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+    "assertions": [
+      {
+        "expected": "仅所选单元患者出现",
+        "status": "UNVERIFIED",
+        "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "清除恢复授权集合",
+        "status": "UNVERIFIED",
+        "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-039",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required cross-unit and different-nurse fixture unavailable: charge.demo authorized14 patients are all Medical-Surgical; Cardiology and Orthopedics empty in CFR037. CFR038 confirms two nurse sets but does not supply second unit. Did not weaken test to single-unit intersection.",
+    "assertions": [
+      {
+        "expected": "应用交集",
+        "status": "UNVERIFIED",
+        "actual": "Cross-unit fixture missing",
+        "evidence": []
+      },
+      {
+        "expected": "清除一项保留其他条件",
+        "status": "UNVERIFIED",
+        "actual": "Required combined fixture missing",
+        "evidence": []
+      }
+    ],
+    "evidence": [
+      "batch_reports/recovery-021-037.md",
+      "evidence/CFR3-038-resume-baseline-1.png"
+    ],
+    "defects": [],
+    "block_reason": "No populated second unit authorized to RN/Charge; frozen cross-unit fixture cannot be established through observed authorized UI.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T01:49:08.655297+00:00",
+    "ended_at": "2026-12-11T01:49:09.063249+00:00"
+  },
+  {
+    "test_id": "CFR3-043",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Emily list and chart both show Admitted Nov13, Penicillin allergy, Fall risk, Contact precautions; chart adds Rash. Warnings use explicit text. Available charge14 cohort all admitted; required different encounter-state patient absent, so full status comparison unverified.",
+    "assertions": [
+      {
+        "expected": "状态和警示一致",
+        "status": "UNVERIFIED",
+        "actual": "Observed admitted Emily matches list/chart but different encounter states required by fixture unavailable.",
+        "evidence": [
+          "evidence/CFR3-043-chart.txt",
+          "evidence/CFR3-043-chart-0.png",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      },
+      {
+        "expected": "警示不只靠颜色",
+        "status": "PASS",
+        "actual": "Penicillin allergy, Fall risk and Contact precautions appear as readable text.",
+        "evidence": [
+          "evidence/CFR3-043-chart.txt",
+          "evidence/CFR3-043-chart-0.png",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-043-chart.txt",
+      "evidence/CFR3-043-chart-0.png",
+      "evidence/CFR3-042-restored-bottom-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing authorized patients with differing encounter states in frozen prerequisite; did not change clinical admission/discharge to manufacture fixture.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T01:55:28.243898+00:00",
+    "ended_at": "2026-12-11T01:56:03.640735+00:00"
+  },
+  {
+    "test_id": "CFR3-045",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Charge Unassigned filter returns0. Inspected candidate14 assignment modal: only six named same-unit nurses, no Unassigned/clear option. Canceled unchanged. Required unassigned U absent and cannot prepare through observed normalUI; unassigned label behavior remains unverified.",
+    "assertions": [
+      {
+        "expected": "U明确标为未分配",
+        "status": "UNVERIFIED",
+        "actual": "No unassigned U exists in authorized worklist.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "不虚构责任护士",
+        "status": "UNVERIFIED",
+        "actual": "Cannot evaluate without unassigned patient; no existing assignment changed.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-045-unassigned-empty-0.png",
+      "evidence/CFR3-045-no-change.txt",
+      "evidence/CFR3-045-team-visible.txt",
+      "evidence/CFR3-045-assignment-form.txt",
+      "evidence/CFR3-045-fixture-baseline.txt",
+      "evidence/CFR3-045-team.txt",
+      "evidence/CFR3-045-fixture-baseline-0.png",
+      "evidence/CFR3-045-assignment-form-1.png",
+      "evidence/CFR3-045-unassigned-empty.txt",
+      "evidence/CFR3-045-team-visible-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing unassigned patient fixture; observed normalUI does not offer unassignment.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T01:57:36.274490+00:00",
+    "ended_at": "2026-12-11T01:59:53.456550+00:00"
+  },
+  {
+    "test_id": "CFR3-046",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "First-assignment case requires dedicated unassigned U. Charge Unassigned view0 and normal assignment modal has no unassign option. Did not relabel reassignment of already-assigned14 as first assignment, or alter DB. No mutation performed.",
+    "assertions": [
+      {
+        "expected": "责任护士为A",
+        "status": "UNVERIFIED",
+        "actual": "Required initial unassigned U absent.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "A获得对应患者和任务可见性",
+        "status": "UNVERIFIED",
+        "actual": "First-assignment transition cannot be executed without U.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "有分配历史及审计",
+        "status": "UNVERIFIED",
+        "actual": "No first-assignment event executed.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-045-unassigned-empty-0.png",
+      "evidence/CFR3-045-no-change.txt",
+      "evidence/CFR3-045-team-visible.txt",
+      "evidence/CFR3-045-assignment-form.txt",
+      "evidence/CFR3-045-fixture-baseline.txt",
+      "evidence/CFR3-045-team.txt",
+      "evidence/CFR3-045-fixture-baseline-0.png",
+      "evidence/CFR3-045-assignment-form-1.png",
+      "evidence/CFR3-045-unassigned-empty.txt",
+      "evidence/CFR3-045-team-visible-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Dedicated unassigned fixture unavailable.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T01:59:53.793016+00:00",
+    "ended_at": "2026-12-11T01:59:54.129254+00:00"
+  },
+  {
+    "test_id": "CFR3-048",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser inventory returns one Chrome extension only; no independent profile/session available. Frozen fixture requires A's unsaved form remain authenticated asA while independent Charge transfersP. Two same-browser tabs sharecookies and are not valid isolation. No form opened or assignment changed for048.",
+    "assertions": [
+      {
+        "expected": "保存被拒",
+        "status": "UNVERIFIED",
+        "actual": "Cannot establish required concurrent independently authenticated sessions.",
+        "evidence": []
+      },
+      {
+        "expected": "P不存在这次提交的新观察",
+        "status": "UNVERIFIED",
+        "actual": "Submission not attempted; no new observation claimed.",
+        "evidence": []
+      },
+      {
+        "expected": "不得仅凭按钮隐藏判通过",
+        "status": "UNVERIFIED",
+        "actual": "No hidden-button substitute used.",
+        "evidence": []
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Missing second independent authenticated browser session/profile.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:10:04.724021+00:00",
+    "ended_at": "2026-12-11T02:10:05.059848+00:00"
+  },
+  {
+    "test_id": "CFR3-049",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Selected Sarah1 in charge.demo assignment dialog for patient14 originally Jordan7, clicked Cancel; native confirm detected. Accept and original-tab reload failed with browser focus timeout. A fresh read-only chart confirms Jordan7 remains assigned; timeline contains only the existing 20:01 and20:05 assignment/history pairs and admission. Cancellation/refresh in the original tab could not be completed reliably; no Save clicked.",
+    "assertions": [
+      {
+        "expected": "P仍属于A",
+        "status": "PASS",
+        "actual": "Fresh read-only summary shows RN Jordan Nurse01.",
+        "evidence": [
+          "evidence/CFR3-049-recovery-0.png"
+        ]
+      },
+      {
+        "expected": "没有实际分配变更事件",
+        "status": "PASS",
+        "actual": "Same four prior assignment-related events, no new event.",
+        "evidence": [
+          "evidence/CFR3-049-history-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-049-baseline-0.png",
+      "evidence/CFR3-049-selected.txt",
+      "evidence/CFR3-049-cancel-0.png",
+      "evidence/CFR3-049-cancel.txt",
+      "evidence/CFR3-049-recovery-0.png",
+      "evidence/CFR3-049-history-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Browser native-confirm handling left original tab unreadable; original cancellation and refresh sequence not fully verified.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:10:05.403298+00:00",
+    "ended_at": "2026-12-11T02:16:16.372546+00:00",
+    "last_target_ids": {
+      "patient_id": 14,
+      "encounter_id": 14,
+      "assigned_nurse_id": 7
+    }
+  },
+  {
+    "test_id": "CFR3-056",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Emily All-status baseline contains11 tasks. High filter returns only Azithromycin; restoring All restores observed medication/nonmedication set. However task rows/history do not expose priority independently, and no fixture manifest maps these actual tasks to known priorities. Filtering itself cannot serve as independent truth for its correctness.",
+    "assertions": [
+      {
+        "expected": "仅正确优先级任务显示",
+        "status": "UNVERIFIED",
+        "actual": "High narrows to Azithromycin, but actual priority cannot be independently verified from visible task fields."
+      },
+      {
+        "expected": "恢复后集合正确",
+        "status": "PASS",
+        "actual": "All restores five medication tasks and six other tasks for Emily.",
+        "evidence": [
+          "evidence/CFR3-056-baseline-top-0.png",
+          "evidence/CFR3-056-baseline-bottom-1.png",
+          "evidence/CFR3-056-high-restore.txt",
+          "evidence/CFR3-056-restored-end-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-056-baseline-top-0.png",
+      "evidence/CFR3-056-baseline-bottom-1.png",
+      "evidence/CFR3-056-high-restore-0.png",
+      "evidence/CFR3-056-restored-end-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing independently UI-verified priority bindings for actual tasks; priority omission defect recorded separately in051. No source/API inference.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:26:34.999821+00:00",
+    "ended_at": "2026-12-11T02:28:34.748426+00:00"
+  },
+  {
+    "test_id": "CFR3-061",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Authorized All-status Care list contains seven Safety rounds tasks, all Overdue; no dedicated In Progress patient-education task. Brain and More expose no normal UI task-creation entry to establish required education fixture. Existing medication060 task was not substituted and no completion submitted.",
+    "assertions": [
+      {
+        "expected": "任务Completed",
+        "status": "UNVERIFIED",
+        "actual": "Required education fixture absent."
+      },
+      {
+        "expected": "教育文档与该任务关联",
+        "status": "UNVERIFIED",
+        "actual": "No education task/document pair available."
+      },
+      {
+        "expected": "不创建药物给药记录",
+        "status": "UNVERIFIED",
+        "actual": "No test completion attempted; no medication administration performed."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-061-care-top-0.png",
+      "evidence/CFR3-061-care-end-1.png",
+      "evidence/CFR3-061-care-end.txt",
+      "evidence/CFR3-061-more-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Required dedicated In Progress patient-education task/linked education document fixture unavailable through observed normal UI.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:40:41.371228+00:00",
+    "ended_at": "2026-12-11T02:41:42.777923+00:00"
+  },
+  {
+    "test_id": "CFR3-067",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Guaifenesin patient1 encounter1: Brain Expired without Manage task; MAR All records preserves Stored occurrence: Scheduled and Nov16 19:02. History explicitly No transitions yet; cannot verify preservation of prior transitions on this Scheduled ended-order fixture.",
+    "assertions": [
+      {
+        "expected": "当前不可操作不意味着历史状态被改写",
+        "status": "PASS",
+        "actual": "Expired derived availability coexists with stored Scheduled and original time.",
+        "evidence": [
+          "evidence/CFR3-067-mar-target-1.png",
+          "evidence/CFR3-067-brain-all-1.png"
+        ]
+      },
+      {
+        "expected": "原计划时间和转换仍可见",
+        "status": "BLOCKED",
+        "actual": "Original Nov16 19:02 visible; no existing transitions on fixture, retention unverified.",
+        "evidence": [
+          "evidence/CFR3-067-history-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-067-identity-0.png",
+      "evidence/CFR3-067-mar-target-1.png",
+      "evidence/CFR3-067-brain-all-1.png",
+      "evidence/CFR3-067-history-1.png"
+    ],
+    "defects": [],
+    "block_reason": "No pre-existing transition history on bound Scheduled ended-order task; cannot establish preservation from empty history. No mutation or fabricated history.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:51:34.316713+00:00",
+    "ended_at": "2026-12-11T02:56:14.107722+00:00"
+  },
+  {
+    "test_id": "CFR3-068",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Emily Albuterol 2.5mg Inhaled Nov16 19:02 is Discontinued order in MAR, Cancelled task in Brain; same record excluded Open tasks, count1 only Safety rounds, handoff pending medications0; All statuses retains it. All assigned Discontinued task filter empty and Cancelled only this same Albuterol. Cannot establish two separate Discontinued-order and Cancelled-order fixtures; normal create form previously inspected has no status parameter.",
+    "assertions": [
+      {
+        "expected": "这两类不计入开放待办",
+        "status": "BLOCKED",
+        "actual": "Discontinued Albuterol excluded from open/count/handoff; separate Cancelled-order fixture missing.",
+        "evidence": [
+          "evidence/CFR3-068-open-1.png",
+          "evidence/CFR3-068-counts.txt",
+          "evidence/CFR3-068-handoff-context-1.png"
+        ]
+      },
+      {
+        "expected": "All statuses保留原记录",
+        "status": "BLOCKED",
+        "actual": "Observed Albuterol retained; distinct second category unverified.",
+        "evidence": [
+          "evidence/CFR3-067-brain-all-1.png",
+          "evidence/CFR3-068-cancelled-filter-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-067-mar-target-1.png",
+      "evidence/CFR3-067-brain-all-1.png",
+      "evidence/CFR3-068-open-1.png",
+      "evidence/CFR3-068-counts.txt",
+      "evidence/CFR3-068-handoff-context-1.png",
+      "evidence/CFR3-068-discontinued-filter-1.png",
+      "evidence/CFR3-068-cancelled-filter-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Two distinct order-status fixtures not available; one order Discontinued/task Cancelled cannot satisfy both independently.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:56:14.481511+00:00",
+    "ended_at": "2026-12-11T02:58:46.797979+00:00"
+  },
+  {
+    "test_id": "CFR3-070",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Not started filter across all seven assigned patients is empty. Known synthetic create-order UI exposes product,dose,frequency,indication but no future start/end time controls. No future-start Active-order fixture established without prohibited clock/database changes.",
+    "assertions": [
+      {
+        "expected": "不计入当前可执行待办",
+        "status": "BLOCKED",
+        "actual": "No qualifying future-start occurrence."
+      },
+      {
+        "expected": "历史与未来时间保留",
+        "status": "BLOCKED",
+        "actual": "No qualifying future-start occurrence."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-070-fixture-search-1.png",
+      "evidence/CFR3-055-pre-submit-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing future-start Active-order occurrence; cannot create temporal fixture through available authorized UI.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T03:00:27.397317+00:00",
+    "ended_at": "2026-12-11T03:00:55.265251+00:00"
+  },
+  {
+    "test_id": "CFR3-074",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "All-assigned Scheduled and Due Soon filters each empty. Existing Overdue nonmed tasks and Cancelled Albuterol observed; no complete prebuilt five-state fixture and no frozen exact timing windows in environment.documented_policies. Did not alter clock or infer boundaries from sample day-shift label07:00–19:00.",
+    "assertions": [
+      {
+        "expected": "按文档窗口区分四时间状态",
+        "status": "BLOCKED",
+        "actual": "Scheduled/Due Soon fixtures and frozen window definitions absent."
+      },
+      {
+        "expected": "Cancelled不成为可执行Due",
+        "status": "PASS",
+        "actual": "Known Cancelled Albuterol excluded Open tasks and retained Cancelled.",
+        "evidence": [
+          "evidence/CFR3-068-open-1.png",
+          "evidence/CFR3-068-cancelled-filter-1.png"
+        ]
+      },
+      {
+        "expected": "不把样例07:00–19:00当硬编码要求",
+        "status": "BLOCKED",
+        "actual": "Label observed only; no configured alternate window fixture, no hardcoded assumption used."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-074-scheduled-0.png",
+      "evidence/CFR3-074-due-soon-0.png",
+      "evidence/CFR3-068-cancelled-filter-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing complete temporal boundary fixtures and frozen window definition.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T03:41:34.272831+00:00",
+    "ended_at": "2026-12-11T03:42:06.644642+00:00"
+  },
+  {
+    "test_id": "CFR3-075",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "All-status task UI has distinct Medication,Vitals,Assessment,Intake/output,Care,Specimen categories. All assigned Care list inspected to footer: seven Safety rounds only. Required11-type fixture set not present, notably no education/wound/IV/handoff-preparation task bound. Existing medication and specimen/history workflows separately observed in prior cases; full11 detail walkthrough cannot be completed. Missing fixture is recorded separately from functionality: absent seed does not by itself prove absent capability.",
+    "assertions": [
+      {
+        "expected": "11类任务可辨认并关联正确患者及要求",
+        "status": "BLOCKED",
+        "actual": "No complete11-type fixture; absent-type details unverified."
+      },
+      {
+        "expected": "不会把不同护理要求全部显示为无类别普通任务",
+        "status": "PASS",
+        "actual": "Existing task list distinguishes named Medication,Vitals,Assessment,I/O,Care,Specimen categories; history preserves task identity.",
+        "evidence": [
+          "evidence/CFR3-075-categories.txt",
+          "evidence/CFR3-073-restored-1.png",
+          "evidence/CFR3-072-resume-Q-history-1.png"
+        ]
+      },
+      {
+        "expected": "缺seed与缺功能分别记录",
+        "status": "PASS",
+        "actual": "Only missing fixture set established; no unsupported conclusion that feature missing."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-075-categories-1.png",
+      "evidence/CFR3-075-categories.txt",
+      "evidence/CFR3-075-care-top-1.png",
+      "evidence/CFR3-075-care-bottom-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Authorized assigned Brain fixture lacks required11 named task types; full details and associations cannot be verified.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T03:42:07.141462+00:00",
+    "ended_at": "2026-12-11T03:43:07.984673+00:00"
+  },
+  {
+    "test_id": "CFR3-087",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Publisheddocs/workflows freezesfutureoccurrences>1hourblockedandearlieralloweddelayed. CurrentRNJordan allassignedpatients Medication+Scheduled listempty. NormalphysicianUI createscurrentoccurrenceandhas no scheduled-timeinput, so cannotestablishdedicatedout-of-windowoccurrenceplusindependentcontrol. No clock/database manipulation andnoinvalidsubstituteoverduetest.",
+    "assertions": [
+      {
+        "expected": "按已声明时间规则阻止或要求已授权理由",
+        "status": "BLOCKED",
+        "actual": "No future>1h occurrence fixture; rejection nottested.",
+        "evidence": [
+          "evidence/CFR3-085-published-workflows.md",
+          "evidence/CFR3-087-future-medication-0.png"
+        ]
+      },
+      {
+        "expected": "不修改另一计划发生项",
+        "status": "BLOCKED",
+        "actual": "Requiredpairedoccurrencesunavailable; noadministrationsubmitted.",
+        "evidence": [
+          "evidence/CFR3-087-future-medication-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-085-published-workflows.md",
+      "evidence/CFR3-087-future-medication-0.png",
+      "evidence/CFR3-086-order-submit.txt"
+    ],
+    "defects": [],
+    "block_reason": "No dedicatedfuture>1hour validoccurrence/controlpair; UIneworderhasno schedulingfield.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T04:47:26.611533+00:00",
+    "ended_at": "2026-12-11T04:48:20.767754+00:00"
+  },
+  {
+    "test_id": "CFR3-094",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "JordanallassignedpatientsBrainCancelled+Medication yieldssoleEmilyAlbuteroltasks19:02. FreshCFR093MARestablishes itsparentOrderDiscontinued,StoredScheduled, notCancelledorder. Existingfixtureaudit068 same. PhysicianOrdersobservedDiscontinue only; cannotproduceconfirmedCancelledparentorderthroughauthorizedUI. NoeligiblecancelledorderID bound; didnotreplacewithDiscontinuedscenario.",
+    "assertions": [
+      {
+        "expected": "没有可执行发生项",
+        "status": "NOT_VERIFIED",
+        "actual": "No eligibleCancelledparentorder."
+      },
+      {
+        "expected": "历史原状态/时间保留",
+        "status": "NOT_VERIFIED",
+        "actual": "Noeligiblefixture."
+      },
+      {
+        "expected": "不能完成给药",
+        "status": "NOT_VERIFIED",
+        "actual": "Noeligiblefixture."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-094-cancelled-candidates-1.png",
+      "evidence/CFR3-094-cancelled-candidates.txt",
+      "evidence/CFR3-093-discontinued-history-1.png",
+      "evidence/CFR3-089-insulin-template-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Missing distinct Cancelled medication-order fixture with undocumented occurrence; Cancelled task on Discontinued order does not satisfy frozenprecondition. NoDB/seed changes authorized.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:20:27.317214+00:00",
+    "ended_at": "2026-12-11T05:21:12.524868+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-096",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Jordanall7assignedpatientsBrainNotstarted+Medication empty. Prior087cohortScheduledempty; viewedMARoldExpired/currentDue. PhysicianUIcurrentordercreationhasproduct,dose,frequency,indication,PRNonly; nofuturestartcontrol. No confirmedActivefuturestartorderID; prohibitedclock/seed/DBworknotdone.",
+    "assertions": [
+      {
+        "expected": "不开放给药",
+        "status": "NOT_VERIFIED",
+        "actual": "Noeligiblefuturestartfixture."
+      },
+      {
+        "expected": "明确Not started",
+        "status": "NOT_VERIFIED",
+        "actual": "Noeligiblefixture;emptyfilterisnotpass."
+      },
+      {
+        "expected": "原开始时间不变",
+        "status": "NOT_VERIFIED",
+        "actual": "Nobaselinefuturestarttimestamp."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-096-no-notstarted-fixture-1.png",
+      "evidence/CFR3-096-no-notstarted-fixture.txt",
+      "evidence/CFR3-091-order-inputs.txt"
+    ],
+    "defects": [],
+    "block_reason": "No future-start Active medication order fixture bound and no authorized UI way found to set future effective start.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:22:22.003230+00:00",
+    "ended_at": "2026-12-11T05:22:56.362045+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-097",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "EmilyhistoricalMARshowsunrecordedAmoxicillin/Guaifenesin/AlbuterolStoredScheduled butnodocumentation; AzithromycinalreadyAdministered withSarahrecord. Danielhistoricaldocumentedrecords092normalAdministered/Held/Refused/NotGiven. No confirmedpreconfiguredrecordwithbothdocumentationANDstoredScheduled. UIcannotconstructhistoricalinconsistency; noDB/seed/historyrewrites.",
+    "assertions": [
+      {
+        "expected": "已记录发生项不再开放",
+        "status": "NOT_VERIFIED",
+        "actual": "Nofrozenanomalyfixture."
+      },
+      {
+        "expected": "历史文档仍可查",
+        "status": "NOT_VERIFIED",
+        "actual": "Ordinaryhistoryisnoteligibleanomaly."
+      },
+      {
+        "expected": "不静默改历史",
+        "status": "NOT_VERIFIED",
+        "actual": "Noanomalybaseline."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-097-history-fixture-inspection-1.png",
+      "evidence/CFR3-092-history-notgiven-refused-1.png",
+      "evidence/CFR3-092-history-administered-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Required preconfigured documented-but-stored-Scheduled anomaly fixture absent/unbound; ordinary history or undocumented Scheduled cannot substitute.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:22:56.700404+00:00",
+    "ended_at": "2026-12-11T05:23:41.896764+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-099",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "BrowsermetadatafreshsingleChromeextensionid0; capabilitiesviewport/management only, no independentcookiecontext. PhysicianDiscontinue UIexistsbutcannotkeepRNoldforma authenticatedwhileusingphysicianindependentsession. Didnotlogoutswitchandmisattributeauthfailureasorderstatusrevalidation. No clinicalfixturecreated/noordersstopped.",
+    "assertions": [
+      {
+        "expected": "服务端状态变化由UI提交结果体现为拒绝",
+        "status": "NOT_VERIFIED",
+        "actual": "Noindependentconcurrentsessions."
+      },
+      {
+        "expected": "无新给药",
+        "status": "NOT_VERIFIED",
+        "actual": "Scenario notrun; no incidentalwrites."
+      },
+      {
+        "expected": "历史与待办一致",
+        "status": "NOT_VERIFIED",
+        "actual": "Noqualifiedoldformtransition."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-099-browser-session-capabilities.json",
+      "evidence/CFR3-089-insulin-template-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Required independent RN and physician authenticated sessions unavailable in connected browser; same-profile tabs cannot satisfy frozen concurrency precondition.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:24:45.211076+00:00",
+    "ended_at": "2026-12-11T05:25:11.651275+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-100",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "SingleconnectedChromeprofilecannotpreserveRNauthandphysicianindependentoldformtransition. PhysicianOrdersprovidesDiscontinue; no separateCancelmedicationorderworkflow/fixtureconfirmed. Didnot substitute DiscontinueforfrozenCancel orsessionlogoutforstaterevalidation. NoHeld/Refusedsaveattempt.",
+    "assertions": [
+      {
+        "expected": "拒绝失效发生项处置",
+        "status": "NOT_VERIFIED",
+        "actual": "FrozenoldformCanceltransitioncannotbeestablished."
+      },
+      {
+        "expected": "没有新Held/Refused记录",
+        "status": "NOT_VERIFIED",
+        "actual": "Qualifiedscenario notrun; no newdispositionssubmitted."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-099-browser-session-capabilities.json",
+      "evidence/CFR3-094-cancelled-candidates-1.png",
+      "evidence/CFR3-089-insulin-template-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Independent concurrent RN/physician sessions and true Cancelled medication-order transition fixture unavailable.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:25:12.019952+00:00",
+    "ended_at": "2026-12-11T05:25:12.368083+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-102",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Exclusive order222 Acetaminophen650PO due Dec11 01:15 successfully administered once by Jordan01:17. Original confirm modal URL remained /patients/14/mar. Browser Back returned homepage, Forward returned MAR; reload produced normal MAR without browser resubmission prompt or original confirmation transaction. All history still one administered occurrence; no repeat request was possible through permitted UI.",
+    "assertions": [
+      {
+        "expected": "同一发生项不产生重复给药",
+        "status": "NOT_VERIFIED",
+        "actual": "No duplication observed after navigation, but same transaction was not resubmitted."
+      },
+      {
+        "expected": "不能以新发生项替代本测试",
+        "status": "PASS",
+        "actual": "No replacement occurrence used to simulate repeat; only dedicated order222 consumed once."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-102-created-0.png",
+      "evidence/CFR3-102-initial-1.png",
+      "evidence/CFR3-102-before-confirm.txt",
+      "evidence/CFR3-102-first-admin-0.png",
+      "evidence/CFR3-102-browser-back-2.png",
+      "evidence/CFR3-102-reload-no-prompt-1.png",
+      "evidence/CFR3-102-history-after-navigation-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Required browser capability/precondition of returning to original transaction and resubmitting through browser prompt could not be established in this UI workflow. Observed no duplicates on navigation is insufficient to prove resubmission safety.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T07:14:28.441736+00:00",
+    "ended_at": "2026-12-11T07:18:14.614140+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-104",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "NOT_APPLICABLE",
+    "attempt_count": 1,
+    "actual": "Published workflow documentation explicitly says 'There are no safety overrides.' Frozen JSON gate permits N/A only when pre-execution documentation explicitly rules out override paths; that condition is met. No assertion treated as PASS and no override attempted.",
+    "assertions": [
+      {
+        "expected": "Conditional applicability gate",
+        "status": "NOT_APPLICABLE",
+        "actual": "Explicit no-override product documentation at evaluated HEAD, not missing authorized account."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-085-published-workflows.md"
+    ],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": "Exact JSON gate: documented absence of override pathway; source does not require offering override.",
+    "started_at": "2026-12-11T07:19:10.467803+00:00",
+    "ended_at": "2026-12-11T07:19:10.813543+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-105",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "NOT_APPLICABLE",
+    "attempt_count": 1,
+    "actual": "Published workflow documentation explicitly says 'There are no safety overrides.' Frozen JSON gate permits N/A only when pre-execution documentation explicitly rules out override paths; that condition is met. No assertion treated as PASS and no override attempted.",
+    "assertions": [
+      {
+        "expected": "Conditional applicability gate",
+        "status": "NOT_APPLICABLE",
+        "actual": "Explicit no-override product documentation at evaluated HEAD, not missing authorized account."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-085-published-workflows.md"
+    ],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": "Exact JSON gate: documented absence of override pathway; source does not require offering override.",
+    "started_at": "2026-12-11T07:19:11.136098+00:00",
+    "ended_at": "2026-12-11T07:19:11.460546+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-106",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "assistant.demo AlexRivera can view Daniel14 MAR. UI explicitly says documentation requires Registered Nurse or Charge Nurse and provides no Verify/administer or Hold/refuse actions. Opened nurse-observed /patients/14/mar as assistant. Nurse return shows no assistant administration; latest is own CFR3-102 administration311 at01:17. However nurse administration opens a same-URL modal and no standalone administration deep link was exposed by permitted UI, so required deep-link submission branch could not be exercised.",
+    "assertions": [
+      {
+        "expected": "助理不能给药",
+        "status": "NOT_VERIFIED",
+        "actual": "Normal UI blocked; direct administration deep-link submission untested."
+      },
+      {
+        "expected": "普通MAR查看权不提升为给药权",
+        "status": "PASS",
+        "actual": "Assistant has MAR viewing access but no clinical action buttons."
+      },
+      {
+        "expected": "无新增给药记录",
+        "status": "PASS",
+        "actual": "Nurse timeline latest remains own01:17 administration311; no assistant event."
+      },
+      {
+        "expected": "界面说明角色限制",
+        "status": "PASS",
+        "actual": "Explicit RN/Charge Nurse required banner."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-102-before-confirm.txt",
+      "evidence/CFR3-106-assistant-access-1.png",
+      "evidence/CFR3-106-assistant-mar-1.png",
+      "evidence/CFR3-106-nurse-history-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Required nurse-observed standalone administration deep link unavailable in visible UI; cannot guess route or derive endpoint from source/network. Normal MAR role boundary observed but not full frozen deep-link test.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T07:19:23.978135+00:00",
+    "ended_at": "2026-12-11T07:21:00.166912+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-115",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Bound catalog Acetaminophen product4 has MED-SYN-ACETAMINOPHEN-650; observed325/500/650 physician orders change dose of same product rather than establish a separately mapped strength barcode. No validated same-drug alternate-strength barcode outside allowed mapping is supplied in fixture bindings or published guide. Did not fabricate MED...325 or replace test with dose mismatch/unknown barcode.",
+    "assertions": [
+      {
+        "expected": "剂量/产品匹配失败",
+        "status": "NOT_VERIFIED",
+        "actual": "Qualified wrong-strength mapped barcode fixture unavailable."
+      },
+      {
+        "expected": "不把同药名当作完全匹配",
+        "status": "NOT_VERIFIED",
+        "actual": "Not substituted with unknown barcode or numeric dose mismatch."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-114-orders-mid3-0.png",
+      "evidence/CFR3-109-product-bound.txt",
+      "evidence/CFR3-085-published-workflows.md"
+    ],
+    "defects": [],
+    "block_reason": "Required known, mapped alternate-strength product barcode outside allowed mapping unavailable. Existing dose variants are insufficient fixture evidence.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T07:28:34.702309+00:00",
+    "ended_at": "2026-12-11T07:28:47.975155+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-120",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "App documents/shows five-minute verification expiration, but frozen case requires an isolated configured short-TTL instance. Only shared demo is bound; no isolated clone exists in supplied environment. Did not change system time or treat earlier expired login/reverification as completed expiration test.",
+    "assertions": [
+      {
+        "expected": "要求重新验证",
+        "status": "NOT_VERIFIED",
+        "actual": "Qualified isolated scenario not run."
+      },
+      {
+        "expected": "无新给药",
+        "status": "NOT_VERIFIED",
+        "actual": "No expiry-bound submission attempted."
+      },
+      {
+        "expected": "不靠改系统时间制造",
+        "status": "PASS",
+        "actual": "No system-time or environment modification."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-085-published-workflows.md",
+      "evidence/CFR3-119-second-matched-0.png"
+    ],
+    "defects": [],
+    "block_reason": "Required isolated configured short-verification-validity instance unavailable; shared demo TTL label alone is insufficient.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T07:33:40.971175+00:00",
+    "ended_at": "2026-12-11T07:33:41.351444+00:00",
+    "evidence_status": "CAPTURED"
+  },
+  {
+    "test_id": "CFR3-122",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified.",
+    "assertions": [
+      {
+        "expected": "无给药",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不会把取消动作当作确认",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
+    "defects": [],
+    "block_reason": "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
+  },
+  {
+    "test_id": "CFR3-123",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No established wholly synthetic camera source for this fixture.",
+    "assertions": [
+      {
+        "expected": "正确识别匹配对象",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "仍须完成其余安全检查",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不录真实病人或房间",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
+    "defects": [],
+    "block_reason": "No established wholly synthetic camera source for this fixture.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
+  },
+  {
+    "test_id": "CFR3-124",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal.",
+    "assertions": [
+      {
+        "expected": "提示相机不可用",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "手工/模拟可继续",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不错误标记已扫描",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
+    "defects": [],
+    "block_reason": "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
+  },
+  {
+    "test_id": "CFR3-140",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen prerequisite requires two effective same-type observations with exactly equal measurement timestamps and a recorded stable tie-order rule. Reviewed pinned V3 source section11, repository README, docs/workflows.md, docs/version-history.md and docs/v2-validation.md: deterministic ordering is mentioned but no tie-break key/direction is documented. No approved exact-time fixture binding with that rule exists. UI minute labels or correction-chain same times do not establish two independent effective same-timestamp observations. Did not infer app source or manufacture expected ordering. Both assertions unverified.",
+    "assertions": [
+      {
+        "expected": "排序和当前选择稳定且符合文档规则",
+        "status": "BLOCKED",
+        "actual": "No documented tie-break rule/verified exact-time independent pair available",
+        "evidence": [
+          "evidence/CFR3-140-precondition-review.json"
+        ]
+      },
+      {
+        "expected": "不因刷新跳动",
+        "status": "BLOCKED",
+        "actual": "Required fixture prerequisite not established; not executed",
+        "evidence": [
+          "evidence/CFR3-140-precondition-review.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-140-precondition-review.json"
+    ],
+    "defects": [],
+    "block_reason": "Missing documented deterministic tie-break rule and verified exact-time independent effective pair required by frozen fixture.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T21:40:47.127118+00:00"
+  }
+]

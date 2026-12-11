@@ -30,12 +30,24 @@
   "remote_observed_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "documented_application_version": "V3",
   "live_application_identity": "CareFlow Rover; verified login page",
-  "synthetic_evidence": "Login footer: Educational demonstration — synthetic patient data only. Not for clinical use.",
+  "synthetic_evidence": "Login footer: Educational demonstration \u2014 synthetic patient data only. Not for clinical use.",
   "live_version_verified": true,
   "reachability_restored_at": "2026-12-10T22:45:55.386912+00:00",
   "live_preflight_evidence": [
     "evidence/preflight_resumed_login.png",
     "evidence/preflight_resumed_roles.png"
   ],
-  "repository_metadata_evidence": "User-provided PowerShell output in this conversation, independently matched to remote main."
+  "repository_metadata_evidence": "User-provided PowerShell output in this conversation, independently matched to remote main.",
+  "resume_events": [
+    {
+      "at": "2026-12-11T21:41:49.860606+00:00",
+      "browser": "connected Chrome extension",
+      "url": "http://127.0.0.1:18081/",
+      "observed_account": "nurse01.demo / Jordan Nurse01",
+      "remote_main": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+      "main_verification": "git ls-remote origin, this turn",
+      "local_application_repo_status": "Windows status not directly accessible; earlier user-supplied metadata retained. Linux recovery checkout contains evaluation artifacts; it is not the running Windows app checkout.",
+      "package_verification": "360 ordered cases, hashes consistent; package check not CUA test."
+    }
+  ]
 }

@@ -1,0 +1,38 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=66 href="/patients">Patients 7</a>
+<a node_id=67 href="/brain">Brain</a>
+<a node_id=68 href="/scan">Scan</a>
+<a node_id=69 href="/chat">Chat</a>
+<a node_id=70 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=46>Mobile Preview</button>
+<a node_id=47 aria-label="Notifications, 22 unread" href="/notifications">22</a>
+<button node_id=48>Sign out</button>
+<a node_id=71 href="/patients">← Patient list</a>
+<button node_id=72 type="button">Print wristband</button>
+<a node_id=73 href="/patients/1/summary">Summary</a>
+<a node_id=74 href="/patients/1/mar">MAR</a>
+<a node_id=75 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=76 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=77 href="/patients/1/notes">Notes</a>
+<a node_id=78 href="/patients/1/handoff">Handoff</a>
+<a node_id=79 href="/patients/1/lda">LDAs</a>
+<a node_id=80 href="/patients/1/images">Images</a>
+<a node_id=81 href="/patients/1/blood">Blood</a>
+<a node_id=82 href="/patients/1/timeline">Timeline</a>
+<a node_id=83 href="/patients/1/operations">Operations</a>
+<button node_id=84 type="button">+ Record vitals</button>
+<button node_id=50 aria-label="Close dialog">×</button>
+<input node_id=95 name="diastolic" type="number" required="true" />
+<input node_id=96 name="respiratory_rate" type="number" required="true" />
+<input node_id=97 name="temperature" type="number" required="true" />
+<input node_id=98 name="spo2" type="number" required="true" />
+<input node_id=99 name="pain" type="number" required="true" />
+<input node_id=100 name="oxygen_flow" type="number" />
+<input node_id=101 name="weight" type="number" />
+<input node_id=102 name="height" type="number" />
+<select node_id=103 aria-label="Oxygen delivery" name="oxygen_method" value="Room air">Room air Nasal cannula Mask</select>
+<input node_id=104 name="measured_at" type="datetime-local" value="2026-12-11T11:00" />
+<textarea node_id=105 name="notes">CFR3_20261210T210102Z-b897_CFR3-138_A01 newer90 T2 Dec11 11:00.</textarea>
+<button node_id=106 type="button">Cancel</button>
+<button node_id=107 type="submit">Save documentation</button>

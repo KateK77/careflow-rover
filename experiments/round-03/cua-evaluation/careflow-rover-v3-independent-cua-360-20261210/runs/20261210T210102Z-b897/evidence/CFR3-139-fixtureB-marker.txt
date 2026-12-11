@@ -1,0 +1,38 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=72 href="/patients">Patients 7</a>
+<a node_id=73 href="/brain">Brain</a>
+<a node_id=74 href="/scan">Scan</a>
+<a node_id=75 href="/chat">Chat</a>
+<a node_id=76 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 22 unread" href="/notifications">22</a>
+<button node_id=10>Sign out</button>
+<a node_id=88 href="/patients">← Patient list</a>
+<button node_id=89 type="button">Print wristband</button>
+<a node_id=90 href="/patients/1/summary">Summary</a>
+<a node_id=91 href="/patients/1/mar">MAR</a>
+<a node_id=92 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=93 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=94 href="/patients/1/notes">Notes</a>
+<a node_id=95 href="/patients/1/handoff">Handoff</a>
+<a node_id=96 href="/patients/1/lda">LDAs</a>
+<a node_id=97 href="/patients/1/images">Images</a>
+<a node_id=98 href="/patients/1/blood">Blood</a>
+<a node_id=99 href="/patients/1/timeline">Timeline</a>
+<a node_id=100 href="/patients/1/operations">Operations</a>
+<button node_id=101 type="button">+ Record vitals</button>
+<button node_id=25 aria-label="Close dialog">×</button>
+<input node_id=102 name="diastolic" type="number" required="true" />
+<input node_id=103 name="respiratory_rate" type="number" required="true" />
+<input node_id=104 name="temperature" type="number" required="true" />
+<input node_id=105 name="spo2" type="number" required="true" />
+<input node_id=106 name="pain" type="number" required="true" />
+<input node_id=107 name="oxygen_flow" type="number" />
+<input node_id=108 name="weight" type="number" />
+<input node_id=109 name="height" type="number" />
+<select node_id=110 aria-label="Oxygen delivery" name="oxygen_method" value="Room air">Room air Nasal cannula Mask</select>
+<input node_id=111 name="measured_at" type="datetime-local" />
+<textarea node_id=112 name="notes">CFR3_20261210T210102Z-b897_CFR3-139_A01 fixtureB exclusive original84 after invalid input attempt222/223.</textarea>
+<button node_id=113 type="button">Cancel</button>
+<button node_id=114 type="submit">Save documentation</button>

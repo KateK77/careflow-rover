@@ -1650,6 +1650,139 @@
       "marker": "CFR3_20261210T210102Z-b897_CFR3-120_A01",
       "target_record_id": null,
       "initial_state": "Only shared local Rover127.0.0.1:18081 available; documentation and UI show actor-bound5min TTL. Frozen fixture explicitly requires isolated short-verification-lifetime instance; no configured clone bound. Do not substitute shared demo or alter clock."
+    },
+    "CFR3-121": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "On Daniel schedule 515 wrong barcode was rejected at 01:37, corrected retry reached step 2 at 01:38. Actor audit showed request_rejected then verify_med success.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-121_A01"
+    },
+    "CFR3-122": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-122_A01"
+    },
+    "CFR3-123": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "No established wholly synthetic camera source for this fixture.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-123_A01"
+    },
+    "CFR3-124": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-124_A01"
+    },
+    "CFR3-125": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Daniel 14 observation 206 HR84 BP120/80 RR16 T37 SpO2 98 at 01:45. Summary, Flowsheets, dated trend, completed Brain 19:27 task with Jordan history, admin vitals audit 206 and refresh agreed.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-125_A01"
+    },
+    "CFR3-126": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 207 after refresh and reopen retained nasal cannula 2 L/min, 72.5 kg, 170 cm with correct labels.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-126_A01"
+    },
+    "CFR3-127": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Blank vital submission showed required field feedback. Refreshed history retained 207 and 206 without an empty observation.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-127_A01"
+    },
+    "CFR3-128": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "HR abc rejected without conversion to zero. Pain 11 rejected with maximum 10 message. Refreshed latest remained 207.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-128_A01"
+    },
+    "CFR3-129": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 208 HR112 was accepted with Review text. Summary and Flowsheets reported 112 and refresh retained it.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-129_A01"
+    },
+    "CFR3-130": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 209 HR81 measured Dec 10 22:10, documented Dec 11 01:57 by Jordan. Both distinct after refresh.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-130_A01"
+    },
+    "CFR3-131": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "History by measured date/time showed 208,207,206,209 then 66. HR112,82,84,81,93 was not numeric order. Fixed history ordering, no alternate sort offered.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-131_A01"
+    },
+    "CFR3-132": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Daniel observation 210 retained full unique 132 note including END132 after refresh/reopening. Control Emily observation 204 remained latest with blank notes.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-132_A01"
+    },
+    "CFR3-133": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 211 HR84 measured Dec 11 02:00. Correct form prefilled numeric values and showed original time in context, required reason displayed. Editable measured_at was blank.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-133_A01"
+    },
+    "CFR3-134": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 212: changing 84 to 86 with blank reason was rejected. Form retained 86 and note. Refreshed original remained effective at 84.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-134_A01"
+    },
+    "CFR3-135": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 213 HR84 corrected to 214 HR86 at 02:05. Both links, reason, Jordan and timestamps visible. Original marked Corrected. Summary and Flowsheets 86 after refresh. Trend at 02:05 only 86.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-135_A01"
+    },
+    "CFR3-136": {
+      "source": "Prior conversation recovery, original binding file unavailable for this case",
+      "observed_context": "Observation 215 HR79 measured Dec 10 20:00 corrected to 216 HR80 without editing time. Measurement remained Dec 10 20:00 after refresh, documentation Dec 11 02:09.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-136_A01"
+    },
+    "CFR3-137": {
+      "patient_id": 1,
+      "encounter_id": 1,
+      "observation_id": 217,
+      "account": "nurse01.demo",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-137_A01",
+      "correction_observation_id": 218
+    },
+    "CFR3-138": {
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "encounter_id": 1,
+      "target_ids": [
+        219,
+        220
+      ],
+      "initial_state": "Emily synthetic patient, latest218 HR83@Dec10 21:30. Preparing two new exclusive observations HR80 Dec11 10:00 andHR90 Dec11 11:00.",
+      "fixture": "UI create independent pair; no previous test object consumed",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-138_A01",
+      "actual_pair": {
+        "old": "219 HR80@Dec11 10:00 doc15:29",
+        "new": "220 HR90@Dec11 11:00 doc15:30"
+      },
+      "correction_observation_id": 221
+    },
+    "CFR3-139": {
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "encounter_id": 1,
+      "target_ids": [
+        224,
+        225,
+        226
+      ],
+      "initial_state": "Emily latest220HR90@Dec11 11:00; create new exclusiveHR84 current time, then86reasonA then88reasonB",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-139_A01",
+      "invalid_attempt_ids": [
+        222,
+        223
+      ],
+      "measured_at": "2026-12-11T15:36",
+      "level1_reason": "fixtureB reasonA: original84 to86.",
+      "level2_reason": "fixtureB reasonB: corrected86 to88."
+    },
+    "CFR3-140": {
+      "account": "nurse01.demo",
+      "patient_id": null,
+      "encounter_id": null,
+      "target_ids": [],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-140_A01",
+      "initial_state": "Required exact-time fixture and documented tie rule unavailable",
+      "fixture": "NOT_ESTABLISHED"
     }
   },
   "consumed_records": [],
@@ -1676,5 +1809,5 @@
   "missing_fixtures": [
     "Live application unavailable; no IDs or accounts bound."
   ],
-  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。"
+  "note": "\u6bcf\u4f8b\u7ed1\u5b9a\u771f\u5b9e\u8d26\u6237/\u60a3\u8005/\u76ee\u6807\u8bb0\u5f55/\u57fa\u7ebf\u622a\u56fe/\u65f6\u95f4/\u72ec\u7acb\u4f1a\u8bdd/\u5141\u8bb8\u52a8\u4f5c/\u6e05\u7406\u8ba1\u5212\uff1b\u7981\u6b62\u628a\u7b26\u53f7\u5f53ID\u3002"
 }

@@ -1,0 +1,17 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=41 href="/patients">Patients 7</a>
+<a node_id=42 href="/brain">Brain</a>
+<a node_id=43 href="/scan">Scan</a>
+<a node_id=44 href="/chat">Chat</a>
+<a node_id=45 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<details node_id=46>Record details Observation #222 Documented Dec 11, 2026 · 15:33 Jordan Nurse01</details>
+<summary node_id=47>Record details</summary>
+<button node_id=48 type="button">Correct</button>
+<details node_id=49>Record details Observation #220 Documented Dec 11, 2026 · 15:30 Jordan Nurse01</details>
+<summary node_id=50>Record details</summary>
+<button node_id=51 type="button">Correct</button>
+<details node_id=52>Record details · Correction Observation #221 Documented Dec 11, 2026 · 15:31 Jordan Nurse01 Correction of #219 CFR3_20261210T210102Z-b897_CFR3-138_A01 correct o</details>
+<summary node_id=53>Record details · Correction</summary>
+<button node_id=54 type="button">Correct</button>
+<button node_id=55 type="button">+ Document I/O</button>

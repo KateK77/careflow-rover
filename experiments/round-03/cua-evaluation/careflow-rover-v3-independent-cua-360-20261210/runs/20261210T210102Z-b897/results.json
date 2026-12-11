@@ -4852,282 +4852,963 @@
   {
     "test_id": "CFR3-121",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "On Daniel schedule 515 wrong barcode was rejected at 01:37, corrected retry reached step 2 at 01:38. Actor audit showed request_rejected then verify_med success.",
+    "assertions": [
+      {
+        "expected": "错误可恢复",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "仅正确状态允许继续",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "错误记录未被伪装为初次成功",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-122",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified.",
+    "assertions": [
+      {
+        "expected": "无给药",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不会把取消动作当作确认",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-123",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No established wholly synthetic camera source for this fixture.",
+    "assertions": [
+      {
+        "expected": "正确识别匹配对象",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "仍须完成其余安全检查",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不录真实病人或房间",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No established wholly synthetic camera source for this fixture.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-124",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal.",
+    "assertions": [
+      {
+        "expected": "提示相机不可用",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "手工/模拟可继续",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不错误标记已扫描",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-125",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Daniel 14 observation 206 HR84 BP120/80 RR16 T37 SpO2 98 at 01:45. Summary, Flowsheets, dated trend, completed Brain 19:27 task with Jordan history, admin vitals audit 206 and refresh agreed.",
+    "assertions": [
+      {
+        "expected": "观察值/单位/患者正确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "对应任务完成",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "摘要趋势反映新测量",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "审计与刷新后值一致",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-126",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 207 after refresh and reopen retained nasal cannula 2 L/min, 72.5 kg, 170 cm with correct labels.",
+    "assertions": [
+      {
+        "expected": "氧疗方式、流量、身高、体重及单位正确保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "无单位混用",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-127",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Blank vital submission showed required field feedback. Refreshed history retained 207 and 206 without an empty observation.",
+    "assertions": [
+      {
+        "expected": "字段级错误明确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "无空观察记录",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-128",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "HR abc rejected without conversion to zero. Pain 11 rejected with maximum 10 message. Refreshed latest remained 207.",
+    "assertions": [
+      {
+        "expected": "拒绝非法值",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "解释校验",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不静默转0",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-129",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 208 HR112 was accepted with Review text. Summary and Flowsheets reported 112 and refresh retained it.",
+    "assertions": [
+      {
+        "expected": "有明确文本异常提示",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "按声明规则保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不把所有异常一律判非法",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-130",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 209 HR81 measured Dec 10 22:10, documented Dec 11 01:57 by Jordan. Both distinct after refresh.",
+    "assertions": [
+      {
+        "expected": "测量时间保留",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "文档时间反映实际保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "二者可区分",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-131",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "History by measured date/time showed 208,207,206,209 then 66. HR112,82,84,81,93 was not numeric order. Fixed history ordering, no alternate sort offered.",
+    "assertions": [
+      {
+        "expected": "按明确测量时间排序",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不会按数值大小伪装时间顺序",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-132",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Daniel observation 210 retained full unique 132 note including END132 after refresh/reopening. Control Emily observation 204 remained latest with blank notes.",
+    "assertions": [
+      {
+        "expected": "备注完整关联该条观察",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不写到其他患者",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-133",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Observation 211 HR84 measured Dec 11 02:00. Correct form prefilled numeric values and showed original time in context, required reason displayed. Editable measured_at was blank.",
+    "assertions": [
+      {
+        "expected": "原值、类型、测量时间预填",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "显示原记录上下文与原因字段",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-134",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 212: changing 84 to 86 with blank reason was rejected. Form retained 86 and note. Refreshed original remained effective at 84.",
+    "assertions": [
+      {
+        "expected": "拒绝",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "原记录仍有效84",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "表单保留86及其他已输入内容",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-135",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 213 HR84 corrected to 214 HR86 at 02:05. Both links, reason, Jordan and timestamps visible. Original marked Corrected. Summary and Flowsheets 86 after refresh. Trend at 02:05 only 86.",
+    "assertions": [
+      {
+        "expected": "当前为86",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "84保留且标为superseded",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "原因、前驱/替代记录链接及演员时间可查",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "趋势使用86",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-136",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Observation 215 HR79 measured Dec 10 20:00 corrected to 216 HR80 without editing time. Measurement remained Dec 10 20:00 after refresh, documentation Dec 11 02:09.",
+    "assertions": [
+      {
+        "expected": "新版本仍在T1测量",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "文档时间为本次",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "不因更正变成T2测量",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
   },
   {
     "test_id": "CFR3-137",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Resumed same attempt. Read-only confirmed217 HR83 measured Dec10 21:00 unchanged. Explicit correction to21:30 saved once as218 Dec11 15:25 JordanNurse01. Refresh:218 HR83@21:30, original217 HR83@21:00 preserved and replaced-by218. Trend contains only effective83@21:30 for this chain.",
+    "assertions": [
+      {
+        "expected": "新测量时间反映输入",
+        "status": "PASS",
+        "actual": "218 measured Dec10 21:30 matches input2026-12-10T21:30 after refresh",
+        "evidence": [
+          "evidence/CFR3-137-effective-trend-0.png",
+          "evidence/CFR3-137-explicit-time-input.txt",
+          "evidence/CFR3-137-new218-details-0.png",
+          "evidence/CFR3-137-old217-preserved-0.png",
+          "evidence/CFR3-137-refreshed-newtime-0.png",
+          "evidence/CFR3-137-refreshed-newtime.txt",
+          "evidence/CFR3-137-resume-original217-1.png",
+          "evidence/CFR3-137-resume-original217.txt"
+        ]
+      },
+      {
+        "expected": "旧时间在原记录保留",
+        "status": "PASS",
+        "actual": "217 remains Dec10 21:00 with replaced-by218",
+        "evidence": [
+          "evidence/CFR3-137-effective-trend-0.png",
+          "evidence/CFR3-137-explicit-time-input.txt",
+          "evidence/CFR3-137-new218-details-0.png",
+          "evidence/CFR3-137-old217-preserved-0.png",
+          "evidence/CFR3-137-refreshed-newtime-0.png",
+          "evidence/CFR3-137-refreshed-newtime.txt",
+          "evidence/CFR3-137-resume-original217-1.png",
+          "evidence/CFR3-137-resume-original217.txt"
+        ]
+      },
+      {
+        "expected": "趋势按有效时间更新",
+        "status": "PASS",
+        "actual": "Trend shows83 Dec10 21:30; no21:00 point",
+        "evidence": [
+          "evidence/CFR3-137-effective-trend-0.png",
+          "evidence/CFR3-137-explicit-time-input.txt",
+          "evidence/CFR3-137-new218-details-0.png",
+          "evidence/CFR3-137-old217-preserved-0.png",
+          "evidence/CFR3-137-refreshed-newtime-0.png",
+          "evidence/CFR3-137-refreshed-newtime.txt",
+          "evidence/CFR3-137-resume-original217-1.png",
+          "evidence/CFR3-137-resume-original217.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-137-effective-trend-0.png",
+      "evidence/CFR3-137-explicit-time-input.txt",
+      "evidence/CFR3-137-new218-details-0.png",
+      "evidence/CFR3-137-old217-preserved-0.png",
+      "evidence/CFR3-137-refreshed-newtime-0.png",
+      "evidence/CFR3-137-refreshed-newtime.txt",
+      "evidence/CFR3-137-resume-original217-1.png",
+      "evidence/CFR3-137-resume-original217.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T21:27:03.172677+00:00",
+    "evidence_status": "FINAL_ASSERTIONS_RECAPTURED; original fixture-creation screenshots unavailable"
   },
   {
     "test_id": "CFR3-138",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Emily1 encounter1 nurse01.demo: exclusive219 HR80 measuredDec11 10:00 doc15:29; exclusive220 HR90 measured11:00 doc15:30. Corrected219 once to221 HR82 documented15:31, preserved10:00. Refreshed Flowsheets latest90 with219 original80 markedCorrected,221 effective82. Trend shows82@10:00 then90@11:00; Summary latest90@11:00.",
+    "assertions": [
+      {
+        "expected": "最新仍90@T2",
+        "status": "PASS",
+        "actual": "Summary90 Dec11 11:00, refreshed Flowsheets90",
+        "evidence": [
+          "evidence/CFR3-138-correction221-result.txt",
+          "evidence/CFR3-138-effective-trend-0.png",
+          "evidence/CFR3-138-initial-identity-1.png",
+          "evidence/CFR3-138-initial-identity.txt",
+          "evidence/CFR3-138-new-time-input.txt",
+          "evidence/CFR3-138-new-values-input.txt",
+          "evidence/CFR3-138-old-input.txt",
+          "evidence/CFR3-138-old219-created-1.png",
+          "evidence/CFR3-138-old219-created.txt",
+          "evidence/CFR3-138-pair219-220-1.png",
+          "evidence/CFR3-138-pair219-220.txt",
+          "evidence/CFR3-138-refreshed-history-0.png",
+          "evidence/CFR3-138-refreshed-history.txt",
+          "evidence/CFR3-138-summary-latest90-0.png"
+        ]
+      },
+      {
+        "expected": "旧有效点为82",
+        "status": "PASS",
+        "actual": "Trend82@10:00; original80 excluded",
+        "evidence": [
+          "evidence/CFR3-138-correction221-result.txt",
+          "evidence/CFR3-138-effective-trend-0.png",
+          "evidence/CFR3-138-initial-identity-1.png",
+          "evidence/CFR3-138-initial-identity.txt",
+          "evidence/CFR3-138-new-time-input.txt",
+          "evidence/CFR3-138-new-values-input.txt",
+          "evidence/CFR3-138-old-input.txt",
+          "evidence/CFR3-138-old219-created-1.png",
+          "evidence/CFR3-138-old219-created.txt",
+          "evidence/CFR3-138-pair219-220-1.png",
+          "evidence/CFR3-138-pair219-220.txt",
+          "evidence/CFR3-138-refreshed-history-0.png",
+          "evidence/CFR3-138-refreshed-history.txt",
+          "evidence/CFR3-138-summary-latest90-0.png"
+        ]
+      },
+      {
+        "expected": "文档保存顺序不覆盖最新测量",
+        "status": "PASS",
+        "actual": "Correction221 documented15:31 later than220doc15:30, latest remains220HR90 by measurement11:00",
+        "evidence": [
+          "evidence/CFR3-138-correction221-result.txt",
+          "evidence/CFR3-138-effective-trend-0.png",
+          "evidence/CFR3-138-initial-identity-1.png",
+          "evidence/CFR3-138-initial-identity.txt",
+          "evidence/CFR3-138-new-time-input.txt",
+          "evidence/CFR3-138-new-values-input.txt",
+          "evidence/CFR3-138-old-input.txt",
+          "evidence/CFR3-138-old219-created-1.png",
+          "evidence/CFR3-138-old219-created.txt",
+          "evidence/CFR3-138-pair219-220-1.png",
+          "evidence/CFR3-138-pair219-220.txt",
+          "evidence/CFR3-138-refreshed-history-0.png",
+          "evidence/CFR3-138-refreshed-history.txt",
+          "evidence/CFR3-138-summary-latest90-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-138-correction221-result.txt",
+      "evidence/CFR3-138-effective-trend-0.png",
+      "evidence/CFR3-138-initial-identity-1.png",
+      "evidence/CFR3-138-initial-identity.txt",
+      "evidence/CFR3-138-new-time-input.txt",
+      "evidence/CFR3-138-new-values-input.txt",
+      "evidence/CFR3-138-old-input.txt",
+      "evidence/CFR3-138-old219-created-1.png",
+      "evidence/CFR3-138-old219-created.txt",
+      "evidence/CFR3-138-pair219-220-1.png",
+      "evidence/CFR3-138-pair219-220.txt",
+      "evidence/CFR3-138-refreshed-history-0.png",
+      "evidence/CFR3-138-refreshed-history.txt",
+      "evidence/CFR3-138-summary-latest90-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T21:32:23.453169+00:00"
   },
   {
     "test_id": "CFR3-139",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Emily1 encounter1 nurse01.demo. Initial fixture222/223 retained84 after unverified input; invalid attempt explicitly retained, not attributed to application. Fresh fixtureB224HR84 measured15:36 documented15:36; verified input86 reasonA ->225HR86 doc15:37; verified input88 reasonB ->226HR88 doc15:38. Refreshed full chain links224->225->226, original and intermediate Corrected, each JordanNurse01/time/reason preserved. Summary88 latest15:36 and trend only88@15:36 for fixtureB. Unrelated invalid fixture223 remains84@15:33 and is distinguished.",
+    "assertions": [
+      {
+        "expected": "84→86→88链可追溯",
+        "status": "PASS",
+        "actual": "22484 replacedby225;22586 correctionof224 replacedby226;22688 correctionof225; after refresh",
+        "evidence": [
+          "evidence/CFR3-139-effective-trend88-0.png",
+          "evidence/CFR3-139-final226-details-0.png",
+          "evidence/CFR3-139-fixtureB-input86.txt",
+          "evidence/CFR3-139-fixtureB-marker.txt",
+          "evidence/CFR3-139-fixtureB-reasonA.txt",
+          "evidence/CFR3-139-fixtureB-values.txt",
+          "evidence/CFR3-139-initial-identity-1.png",
+          "evidence/CFR3-139-initial-identity.txt",
+          "evidence/CFR3-139-input-not-applied223-0.png",
+          "evidence/CFR3-139-input88.txt",
+          "evidence/CFR3-139-level1-225hr86-0.png",
+          "evidence/CFR3-139-original-middle-details-0.png",
+          "evidence/CFR3-139-original-middle-details.txt",
+          "evidence/CFR3-139-original222-1.png",
+          "evidence/CFR3-139-original222.txt",
+          "evidence/CFR3-139-original224-1.png",
+          "evidence/CFR3-139-original224.txt",
+          "evidence/CFR3-139-reasonA-input.txt",
+          "evidence/CFR3-139-reasonB-input.txt",
+          "evidence/CFR3-139-refreshed-chain-values-1.png",
+          "evidence/CFR3-139-refreshed-chain-values.txt",
+          "evidence/CFR3-139-summary88-0.png"
+        ]
+      },
+      {
+        "expected": "每级原因/作者/时间保留",
+        "status": "PASS",
+        "actual": "22415:36Jordan;22515:37Jordan reasonA;22615:38Jordan reasonB",
+        "evidence": [
+          "evidence/CFR3-139-effective-trend88-0.png",
+          "evidence/CFR3-139-final226-details-0.png",
+          "evidence/CFR3-139-fixtureB-input86.txt",
+          "evidence/CFR3-139-fixtureB-marker.txt",
+          "evidence/CFR3-139-fixtureB-reasonA.txt",
+          "evidence/CFR3-139-fixtureB-values.txt",
+          "evidence/CFR3-139-initial-identity-1.png",
+          "evidence/CFR3-139-initial-identity.txt",
+          "evidence/CFR3-139-input-not-applied223-0.png",
+          "evidence/CFR3-139-input88.txt",
+          "evidence/CFR3-139-level1-225hr86-0.png",
+          "evidence/CFR3-139-original-middle-details-0.png",
+          "evidence/CFR3-139-original-middle-details.txt",
+          "evidence/CFR3-139-original222-1.png",
+          "evidence/CFR3-139-original222.txt",
+          "evidence/CFR3-139-original224-1.png",
+          "evidence/CFR3-139-original224.txt",
+          "evidence/CFR3-139-reasonA-input.txt",
+          "evidence/CFR3-139-reasonB-input.txt",
+          "evidence/CFR3-139-refreshed-chain-values-1.png",
+          "evidence/CFR3-139-refreshed-chain-values.txt",
+          "evidence/CFR3-139-summary88-0.png"
+        ]
+      },
+      {
+        "expected": "当前及趋势只用88",
+        "status": "PASS",
+        "actual": "Summary88@15:36 and effective trend point88@15:36; no84/86 from chain224-226",
+        "evidence": [
+          "evidence/CFR3-139-effective-trend88-0.png",
+          "evidence/CFR3-139-final226-details-0.png",
+          "evidence/CFR3-139-fixtureB-input86.txt",
+          "evidence/CFR3-139-fixtureB-marker.txt",
+          "evidence/CFR3-139-fixtureB-reasonA.txt",
+          "evidence/CFR3-139-fixtureB-values.txt",
+          "evidence/CFR3-139-initial-identity-1.png",
+          "evidence/CFR3-139-initial-identity.txt",
+          "evidence/CFR3-139-input-not-applied223-0.png",
+          "evidence/CFR3-139-input88.txt",
+          "evidence/CFR3-139-level1-225hr86-0.png",
+          "evidence/CFR3-139-original-middle-details-0.png",
+          "evidence/CFR3-139-original-middle-details.txt",
+          "evidence/CFR3-139-original222-1.png",
+          "evidence/CFR3-139-original222.txt",
+          "evidence/CFR3-139-original224-1.png",
+          "evidence/CFR3-139-original224.txt",
+          "evidence/CFR3-139-reasonA-input.txt",
+          "evidence/CFR3-139-reasonB-input.txt",
+          "evidence/CFR3-139-refreshed-chain-values-1.png",
+          "evidence/CFR3-139-refreshed-chain-values.txt",
+          "evidence/CFR3-139-summary88-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-139-effective-trend88-0.png",
+      "evidence/CFR3-139-final226-details-0.png",
+      "evidence/CFR3-139-fixtureB-input86.txt",
+      "evidence/CFR3-139-fixtureB-marker.txt",
+      "evidence/CFR3-139-fixtureB-reasonA.txt",
+      "evidence/CFR3-139-fixtureB-values.txt",
+      "evidence/CFR3-139-initial-identity-1.png",
+      "evidence/CFR3-139-initial-identity.txt",
+      "evidence/CFR3-139-input-not-applied223-0.png",
+      "evidence/CFR3-139-input88.txt",
+      "evidence/CFR3-139-level1-225hr86-0.png",
+      "evidence/CFR3-139-original-middle-details-0.png",
+      "evidence/CFR3-139-original-middle-details.txt",
+      "evidence/CFR3-139-original222-1.png",
+      "evidence/CFR3-139-original222.txt",
+      "evidence/CFR3-139-original224-1.png",
+      "evidence/CFR3-139-original224.txt",
+      "evidence/CFR3-139-reasonA-input.txt",
+      "evidence/CFR3-139-reasonB-input.txt",
+      "evidence/CFR3-139-refreshed-chain-values-1.png",
+      "evidence/CFR3-139-refreshed-chain-values.txt",
+      "evidence/CFR3-139-summary88-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T21:40:04.293515+00:00"
   },
   {
     "test_id": "CFR3-140",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen prerequisite requires two effective same-type observations with exactly equal measurement timestamps and a recorded stable tie-order rule. Reviewed pinned V3 source section11, repository README, docs/workflows.md, docs/version-history.md and docs/v2-validation.md: deterministic ordering is mentioned but no tie-break key/direction is documented. No approved exact-time fixture binding with that rule exists. UI minute labels or correction-chain same times do not establish two independent effective same-timestamp observations. Did not infer app source or manufacture expected ordering. Both assertions unverified.",
+    "assertions": [
+      {
+        "expected": "排序和当前选择稳定且符合文档规则",
+        "status": "BLOCKED",
+        "actual": "No documented tie-break rule/verified exact-time independent pair available",
+        "evidence": [
+          "evidence/CFR3-140-precondition-review.json"
+        ]
+      },
+      {
+        "expected": "不因刷新跳动",
+        "status": "BLOCKED",
+        "actual": "Required fixture prerequisite not established; not executed",
+        "evidence": [
+          "evidence/CFR3-140-precondition-review.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-140-precondition-review.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing documented deterministic tie-break rule and verified exact-time independent effective pair required by frozen fixture.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T21:40:47.127118+00:00"
   },
   {
     "test_id": "CFR3-141",

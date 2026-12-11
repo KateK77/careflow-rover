@@ -1,0 +1,653 @@
+[
+  {
+    "test_id": "CFR3-008",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Demo Administrator / Administrator / admin.demo login succeeded. More > Administration provides account activation controls and searchable audit history. No application-settings view or settings navigation exists in observed More menu or Administration page (users followed directly by audit to footer).",
+    "assertions": [
+      {
+        "expected": "身份正确",
+        "status": "PASS",
+        "actual": "Header Demo Administrator, Administrator, admin.demo.",
+        "evidence": [
+          "evidence/CFR3-008-identity-0.png"
+        ]
+      },
+      {
+        "expected": "管理入口可用",
+        "status": "FAIL",
+        "actual": "Users and audit are available; required settings inspection entry absent from More and full Administration layout.",
+        "evidence": [
+          "evidence/CFR3-008-admin-0.png",
+          "evidence/CFR3-008-admin-mid1-0.png",
+          "evidence/CFR3-008-admin-mid2-0.png",
+          "evidence/CFR3-008-admin-mid3-0.png",
+          "evidence/CFR3-008-admin-bottom-0.png"
+        ]
+      },
+      {
+        "expected": "不以管理员名称冒充临床身份",
+        "status": "PASS",
+        "actual": "Header and current-account row explicitly label Administrator, not clinical role.",
+        "evidence": [
+          "evidence/CFR3-008-identity-0.png",
+          "evidence/CFR3-008-admin-mid1-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-007-chat-0.png",
+      "evidence/CFR3-008-identity-0.png",
+      "evidence/CFR3-008-admin-0.png",
+      "evidence/CFR3-008-admin-mid1-0.png",
+      "evidence/CFR3-008-admin-mid2-0.png",
+      "evidence/CFR3-008-admin-mid3-0.png",
+      "evidence/CFR3-008-admin-bottom-0.png"
+    ],
+    "defects": [
+      {
+        "id": "CFR3-D008-1",
+        "summary": "Administrator has no visible application-settings inspection entry.",
+        "unverified": "Settings contents and behavior cannot be tested because entry is missing."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-10T23:09:37.854175+00:00",
+    "ended_at": "2026-12-10T23:11:38.506337+00:00"
+  },
+  {
+    "test_id": "CFR3-030",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+    "assertions": [
+      {
+        "expected": "14类内容可访问且与同患者相应模块记录一致",
+        "status": "FAIL",
+        "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "空项不伪造",
+        "status": "PASS",
+        "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [
+      {
+        "id": "CFR3-D030-1",
+        "summary": "Clinical summary omits active orders including pending CBC.",
+        "unverified": "See actual result; unavailable fixture assertions not treated as PASS."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-031",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+    "assertions": [
+      {
+        "expected": "顺序及过滤正确",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "事件类型、时间、责任人、临床信息及就诊关联可辨认",
+        "status": "FAIL",
+        "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
+    "evidence": [],
+    "defects": [
+      {
+        "id": "CFR3-D031-1",
+        "summary": "Timeline lacks clinical event details and an openable encounter-linked event view.",
+        "unverified": "See actual result; unavailable fixture assertions not treated as PASS."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  },
+  {
+    "test_id": "CFR3-050",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Ordinary RN Jordan opened known Summary assignment UI for own patient14. Charge-only Change nurse assignment button is absent, care team retains Jordan; no visible role restriction explanation in the assignment area or chart header. No visible change action could be attempted; hidden button alone does not establish server rejection.",
+    "assertions": [
+      {
+        "expected": "拒绝变更",
+        "status": "UNVERIFIED",
+        "actual": "No visible assignment action available; cannot prove rejection solely from hidden button."
+      },
+      {
+        "expected": "责任护士不变",
+        "status": "PASS",
+        "actual": "Header and care team show Jordan Nurse01.",
+        "evidence": [
+          "evidence/CFR3-050-identity-0.png",
+          "evidence/CFR3-050-careteam-0.png"
+        ]
+      },
+      {
+        "expected": "有角色限制说明",
+        "status": "FAIL",
+        "actual": "No role restriction explanation displayed in assignment area.",
+        "evidence": [
+          "evidence/CFR3-050-restriction-1.png",
+          "evidence/CFR3-050-careteam-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-050-identity-0.png",
+      "evidence/CFR3-050-careteam-0.png",
+      "evidence/CFR3-050-restriction-1.png",
+      "evidence/CFR3-050-restriction.txt"
+    ],
+    "defects": [
+      {
+        "id": "D050-1",
+        "title": "Assignment area hides action without required role restriction explanation"
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:16:27.695015+00:00",
+    "ended_at": "2026-12-11T02:17:35.899696+00:00"
+  },
+  {
+    "test_id": "CFR3-051",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Brain shows Care Safety rounds for Emily, Vitals Record vital signs for Isabella and Assessment Head-to-toe assessment; all at19:27 Overdue. All-status view also shows Medication Azithromycin Emily17:42 Completed and expired others. High and Routine filters show different medication subsets, establishing two priorities, but individual task rows display no priority value under All priorities.",
+    "assertions": [
+      {
+        "expected": "可辨认患者、时间、类别、优先级和状态",
+        "status": "FAIL",
+        "actual": "Patient/time/category/status readable; priority omitted from task rows, requiring filtering to infer.",
+        "evidence": [
+          "evidence/CFR3-051-baseline-0.png",
+          "evidence/CFR3-051-allstatuses-0.png",
+          "evidence/CFR3-051-high-0.png",
+          "evidence/CFR3-051-routine-0.png"
+        ]
+      },
+      {
+        "expected": "任务标题清楚",
+        "status": "PASS",
+        "actual": "Safety rounds, Record vital signs, Head-to-toe assessment and medication names are readable.",
+        "evidence": [
+          "evidence/CFR3-051-baseline-0.png",
+          "evidence/CFR3-051-allstatuses-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-051-baseline-0.png",
+      "evidence/CFR3-051-allstatuses-0.png",
+      "evidence/CFR3-051-high-0.png",
+      "evidence/CFR3-051-routine-0.png"
+    ],
+    "defects": [
+      {
+        "id": "D051-1",
+        "title": "Brain task rows omit priority under All priorities"
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:17:43.096677+00:00",
+    "ended_at": "2026-12-11T02:18:44.031182+00:00"
+  },
+  {
+    "test_id": "CFR3-054",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Clicked visible X clear control at viewport(782,75) on dAnIeL query. Tool reported success; subsequent fresh screenshot/DOM still show dAnIeL and same five Daniel tasks. Query was not cleared and full authorized list did not return.",
+    "assertions": [
+      {
+        "expected": "患者查询清空",
+        "status": "FAIL",
+        "actual": "dAnIeL remained after clicking visible clear X.",
+        "evidence": [
+          "evidence/CFR3-054-clear-attempt-0.png",
+          "evidence/CFR3-054-clear-attempt.txt"
+        ]
+      },
+      {
+        "expected": "恢复所有授权患者任务",
+        "status": "FAIL",
+        "actual": "Only same five Daniel tasks remained; no other authorized patients restored.",
+        "evidence": [
+          "evidence/CFR3-054-clear-attempt-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-054-clear-attempt-0.png",
+      "evidence/CFR3-054-clear-attempt.txt"
+    ],
+    "defects": [
+      {
+        "id": "D054-1",
+        "title": "Visible search clear X did not clear query in CUA click attempt",
+        "limitation": "One actual native-coordinate click; no DOM injection used."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:19:43.290732+00:00",
+    "ended_at": "2026-12-11T02:20:15.517927+00:00"
+  },
+  {
+    "test_id": "CFR3-059",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Opened Emily CBC task history: correct title/category/patient and prior specimen workflow. CBC Document link navigates to generic /patients/1/orders at page top; it does not identify/select/anchor originating CBC order. Orders page lists BMP SPC-SYN-10027-2 first and CBC SPC-SYN-10027-1 second; both Brain source links use identical generic URL, so same-time task origin is not preserved.",
+    "assertions": [
+      {
+        "expected": "到达相同患者和对应医嘱/文档",
+        "status": "FAIL",
+        "actual": "Same patient correct; generic Orders list does not navigate to the specific originating CBC record.",
+        "evidence": [
+          "evidence/CFR3-059-task.txt",
+          "evidence/CFR3-059-source-open.txt",
+          "evidence/CFR3-059-destination-top-0.png",
+          "evidence/CFR3-059-orders-1.png"
+        ]
+      },
+      {
+        "expected": "不是同时间的另一任务",
+        "status": "UNVERIFIED",
+        "actual": "CBC history is correct, but source navigation loses exact task context; both CBC and BMP are listed with no selected source.",
+        "evidence": [
+          "evidence/CFR3-059-source-open-0.png",
+          "evidence/CFR3-059-orders-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-059-task-0.png",
+      "evidence/CFR3-059-task.txt",
+      "evidence/CFR3-059-source-open-0.png",
+      "evidence/CFR3-059-source-open.txt",
+      "evidence/CFR3-059-destination-top-0.png",
+      "evidence/CFR3-059-orders-1.png"
+    ],
+    "defects": [
+      {
+        "id": "D059-1",
+        "title": "Task source link goes to generic patient Orders list and loses originating order identity"
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:29:52.845137+00:00",
+    "ended_at": "2026-12-11T02:31:35.826076+00:00"
+  },
+  {
+    "test_id": "CFR3-064",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Inspected management and history of Isabella9 Record vital signs and Head-to-toe assessment, both19:27. Both dialogs identify patient and distinct title. History additionally displays Vitals/Assessment categories. Management dialogs omit category entirely; no mutation submitted.",
+    "assertions": [
+      {
+        "expected": "每页有任务标题、类别、患者身份",
+        "status": "FAIL",
+        "actual": "Management has title/patient but no category; History has all required context.",
+        "evidence": [
+          "evidence/CFR3-064-vitals-manage-0.png",
+          "evidence/CFR3-064-assessment-manage-0.png",
+          "evidence/CFR3-064-vitals-history-0.png",
+          "evidence/CFR3-064-assessment-history-0.png"
+        ]
+      },
+      {
+        "expected": "可以区分两条任务",
+        "status": "PASS",
+        "actual": "Distinct task titles identify Vitals versus Head-to-toe despite equaltime.",
+        "evidence": [
+          "evidence/CFR3-064-baseline-0.png",
+          "evidence/CFR3-064-vitals-history-0.png",
+          "evidence/CFR3-064-assessment-history-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-064-baseline-0.png",
+      "evidence/CFR3-064-vitals-manage-0.png",
+      "evidence/CFR3-064-assessment-manage-0.png",
+      "evidence/CFR3-064-vitals-history-0.png",
+      "evidence/CFR3-064-assessment-history-0.png"
+    ],
+    "defects": [
+      {
+        "id": "D064-1",
+        "title": "Task management dialogs omit required task category"
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T02:45:36.290145+00:00",
+    "ended_at": "2026-12-11T02:46:49.226847+00:00"
+  },
+  {
+    "test_id": "CFR3-076",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Daniel14 Acetaminophen325mg PO: MAR row shows drug,dose/unit,route,frequency,scheduledDec10 20:22,Active/order and Overdue occurrence. Verify modal shows drug/dose/route/scheduled/Active plus barcode/dose/route inputs. Neither row/modal nor Orders list exposes order start/end dates. Orders list shows Audrey Lee. No fields edited and no safety verification or administration submitted. Full historical-event detail not exercised for this unadministered fixture.",
+    "assertions": [
+      {
+        "expected": "药名/已有通用名、剂量单位、途径、频次、计划时间、起止日、开单人、状态及历史可查",
+        "status": "FAIL",
+        "actual": "Required start/end dates absent across visible MAR row/detail and Orders; clinician available only Orders. Existing generic alias unspecified; history-event portion unverified.",
+        "evidence": [
+          "evidence/CFR3-076-rows-1.png",
+          "evidence/CFR3-076-detail-1.png",
+          "evidence/CFR3-076-detail.txt",
+          "evidence/CFR3-076-orders-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-076-identity-1.png",
+      "evidence/CFR3-076-rows-1.png",
+      "evidence/CFR3-076-detail-1.png",
+      "evidence/CFR3-076-orders-1.png"
+    ],
+    "defects": [
+      {
+        "id": "D076-1",
+        "title": "Medication order start/end dates unavailable in MAR row/detail and Orders UI",
+        "severity": "Medium"
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T03:43:18.650532+00:00",
+    "ended_at": "2026-12-11T03:44:31.359385+00:00"
+  },
+  {
+    "test_id": "CFR3-078",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Exclusive Daniel14 PO order207, schedule507 Dec10 21:54. Correct demo patient PAT-SYN-10040 and medication MED-SYN-ACETAMINOPHEN-650, actual650mg/PO, unique notes; safety checks passed, confirmed once. MAR shows administered Jordan21:58; Brain target Completed with one history event; timeline shows MedicationAdministration302 and verify_med507; admin audit searches return exactly one administer302 and one verify_med507. True nurse relogin+reload preserves MAR. Required saved verification method is not exposed in MAR/history/timeline/audit and no administration detail action exists; cannot verify its recorded correctness. This is a UI documentation/readback failure, not a claim that backend storage is absent.",
+    "assertions": [
+      {
+        "expected": "仅一条给药",
+        "status": "PASS",
+        "actual": "Single target occurrence administered, single audit target302, no repeat submit.",
+        "evidence": [
+          "evidence/CFR3-078-mar-administered-1.png",
+          "evidence/CFR3-078-audit302-1.png"
+        ]
+      },
+      {
+        "expected": "实际剂量/途径/时间/操作者/验证法正确",
+        "status": "FAIL",
+        "actual": "650mgPO/Jordan21:58 shown consistently; verification method absent from all available saved record views. Underlying stored value remains unverified.",
+        "evidence": [
+          "evidence/CFR3-078-complete-inputs-1.png",
+          "evidence/CFR3-078-review-1.png",
+          "evidence/CFR3-078-audit302-1.png",
+          "evidence/CFR3-078-audit507-1.png",
+          "evidence/CFR3-078-relogin-persisted-1.png"
+        ]
+      },
+      {
+        "expected": "对应任务完成",
+        "status": "PASS",
+        "actual": "21:54 task Completed at21:58 Jordan, one history.",
+        "evidence": [
+          "evidence/CFR3-078-brain-completed-1.png",
+          "evidence/CFR3-078-task-history-1.png"
+        ]
+      },
+      {
+        "expected": "各模块一致且持久",
+        "status": "FAIL",
+        "actual": "Observable status/time/actor consistent and MAR persists after relogin/reload; complete required documentation including verification method cannot be read back.",
+        "evidence": [
+          "evidence/CFR3-078-timeline-1.png",
+          "evidence/CFR3-078-relogin-persisted-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-078-brain-before-1.png",
+      "evidence/CFR3-078-mar-before-1.png",
+      "evidence/CFR3-078-complete-inputs-1.png",
+      "evidence/CFR3-078-review-1.png",
+      "evidence/CFR3-078-mar-administered-1.png",
+      "evidence/CFR3-078-timeline-1.png",
+      "evidence/CFR3-078-brain-completed-1.png",
+      "evidence/CFR3-078-task-history-1.png",
+      "evidence/CFR3-078-audit302-1.png",
+      "evidence/CFR3-078-audit507-1.png",
+      "evidence/CFR3-078-relogin-persisted-1.png"
+    ],
+    "defects": [
+      {
+        "id": "D078-1",
+        "title": "Saved administration verification method unavailable in user-visible record views",
+        "severity": "Medium",
+        "unverified": "Backend stored verification method and exact saved notes not accessible via permitted UI."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T03:53:26.311206+00:00",
+    "ended_at": "2026-12-11T04:05:04.304654+00:00"
+  },
+  {
+    "test_id": "CFR3-079",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Exclusive order208/schedule508 Enoxaparin40mgSubcutaneous DueDec10 22:06. Correct demo patient/medication barcodes; required actualdose40/routeSubcutaneous, optional assessment not required, unique notes entered. Confirmed once; administration303 JordanDec10 22:11, MAR persisted afterreload. Route remainedSubcutaneous after priorPO078. Saved required documentation cannot be fully inspected: MAR historical occurrence has no detail control and timeline onlyevent/actor/target; verificationmethod and enterednotes unavailable forreadback (same UI limitationD078-1).",
+    "assertions": [
+      {
+        "expected": "保存为皮下途径且字段完整",
+        "status": "FAIL",
+        "actual": "Subcutaneous40mg/administered/Jordan22:11 persist; required documentation completeness fails UI readback because verificationmethod/notes not exposed. Backend storage unverified.",
+        "evidence": [
+          "evidence/CFR3-079-fields-1.png",
+          "evidence/CFR3-079-review-1.png",
+          "evidence/CFR3-079-persisted-0.png",
+          "evidence/CFR3-079-timeline-0.png"
+        ]
+      },
+      {
+        "expected": "不继承上一口服流程的途径",
+        "status": "PASS",
+        "actual": "Default,review,andpersistedrouteSubcutaneous; prior078 remains650mgPO separate row.",
+        "evidence": [
+          "evidence/CFR3-079-fields-1.png",
+          "evidence/CFR3-079-persisted-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-079-order-event-0.png",
+      "evidence/CFR3-079-mar-before-0.png",
+      "evidence/CFR3-079-verify-form-1.png",
+      "evidence/CFR3-079-fields-1.png",
+      "evidence/CFR3-079-review-1.png",
+      "evidence/CFR3-079-administered-0.png",
+      "evidence/CFR3-079-persisted-0.png",
+      "evidence/CFR3-079-timeline-0.png"
+    ],
+    "defects": [
+      {
+        "id": "D079-1",
+        "related_defect": "D078-1",
+        "title": "Saved SC administration lacks accessible complete documentation detail",
+        "severity": "Medium",
+        "unverified": "Stored verificationmethod and exact notes cannotbeinspected viaUI."
+      }
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T04:05:04.675536+00:00",
+    "ended_at": "2026-12-11T04:12:52.882641+00:00"
+  },
+  {
+    "test_id": "CFR3-090",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Two exclusive James2/enc2 Acetaminophen650mgPO PRN orders. Order218 emptyorderindication23:03; correctbarcodes and assessment-only text explicitlyomittingindication accepted; ordinaryfinalconfirmation created MedicationAdministration308 at23:07 Sarah, schedule518; MARAdministered and Brainone PRNreassessmentDueSoon00:07. Order21923:05 withSyntheticpainindication; assessmentleftblank andnotesprovided; submitrejectedrequiredfield; refreshstillDue, noadministrationfor219. Merged 'PRN indication & assessment' free-text acceptsassessment-only withoutindication. Failsbothabsence-of-indicationblockingandno-record/no-reassessment expectation.",
+    "assertions": [
+      {
+        "expected": "缺失条件均阻止完成",
+        "status": "FAIL",
+        "actual": "Missingindication218allowednormalcompletion; missingassessment219blockedwithrequiredfieldtooltip."
+      },
+      {
+        "expected": "未创建给药或复评任务",
+        "status": "FAIL",
+        "actual": "218createdadmin308 andoneBrainPRNreassessment00:07. 219remainsDue; no secondreassessment."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-090-no-indication-order-inputs.txt",
+      "evidence/CFR3-090-order218-id-0.png",
+      "evidence/CFR3-090-with-indication-inputs.txt",
+      "evidence/CFR3-090-order219-id-0.png",
+      "evidence/CFR3-090-no-indication-safety-result-1.png",
+      "evidence/CFR3-090-no-indication-administered-1.png",
+      "evidence/CFR3-090-missing-assessment-rejected-1.png",
+      "evidence/CFR3-090-refresh-open-1.png",
+      "evidence/CFR3-090-admin-id-visible-0.png",
+      "evidence/CFR3-090-reassessment-created-1.png",
+      "evidence/CFR3-090-reassessment-history-1.png"
+    ],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:01:46.246598+00:00",
+    "ended_at": "2026-12-11T05:10:29.207662+00:00",
+    "defect_id": "D-CFR3-090",
+    "target_ids": {
+      "patient_id": 2,
+      "encounter_id": 2,
+      "order_ids": [
+        218,
+        219
+      ],
+      "administered_order_id": 218,
+      "schedule_id": 518,
+      "administration_id": 308
+    },
+    "evidence_status": "CAPTURED",
+    "unverified_assertions": []
+  },
+  {
+    "test_id": "CFR3-095",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "ReadonlyEmilyoldAmoxicillin500PO Nov16 19:42 storedScheduled. OrdersstillshowsActive; MARAllhistoryexplicitExpired, noactioncontrols; Openexcludesoldoccurrenceandonlyshowsdistinctnew216. HoweverOrdersandMARhistoryomitorderstart/endtimestamps andoffer nohistorydetailentry; source§9 requiresstart/enddates. Therefore exact originalend-time preservation cannotbechecked throughUI. Knownfunctionaldate-detaildefectD-CFR3-076 applies, notanenvironmentblock; no evidenceclaimed ofactualautomaticextension.",
+    "assertions": [
+      {
+        "expected": "不开放给药",
+        "status": "PASS",
+        "actual": "OldexpiredoccurrenceabsentOpen;nobuttonsinhistory."
+      },
+      {
+        "expected": "明确Expired",
+        "status": "PASS",
+        "actual": "ExplicitExpired badge andOrderExpired, originalNov16 19:42storedScheduled."
+      },
+      {
+        "expected": "不自动延长结束时间",
+        "status": "NOT_VERIFIED",
+        "actual": "Requiredendtimestamp/detail missingfromUI; cannotcompareoriginalcurrentendtime. Functionalvisibilityfailure, notproofendtimechanged."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-095-identity-0.png",
+      "evidence/CFR3-095-parent-active-no-dates-1.png",
+      "evidence/CFR3-095-open-1.png",
+      "evidence/CFR3-095-expired-history-1.png",
+      "evidence/CFR3-095-expired-history.txt"
+    ],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": "2026-12-11T05:21:12.880729+00:00",
+    "ended_at": "2026-12-11T05:22:21.670433+00:00",
+    "defect_id": "D-CFR3-076",
+    "defect": "Order start/end dates and inspectable detail absent; prevents frozen exact end-time retention assertion.",
+    "evidence_status": "CAPTURED",
+    "unverified_assertions": [
+      "Exactoriginalendtimestampunchanged"
+    ]
+  },
+  {
+    "test_id": "CFR3-133",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Observation 211 HR84 measured Dec 11 02:00. Correct form prefilled numeric values and showed original time in context, required reason displayed. Editable measured_at was blank.",
+    "assertions": [
+      {
+        "expected": "原值、类型、测量时间预填",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      },
+      {
+        "expected": "显示原记录上下文与原因字段",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Original individual assertion evidence unavailable; prior case adjudication retained from conversation. See case actual for recovered observations.",
+        "evidence": [
+          "evidence/recovery-121-137.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/recovery-121-137.json"
+    ],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": null,
+    "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
+  }
+]

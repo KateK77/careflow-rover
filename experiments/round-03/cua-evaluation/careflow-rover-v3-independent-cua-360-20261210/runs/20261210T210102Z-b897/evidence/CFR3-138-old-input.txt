@@ -1,0 +1,38 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=46>Mobile Preview</button>
+<a node_id=47 aria-label="Notifications, 22 unread" href="/notifications">22</a>
+<button node_id=48>Sign out</button>
+<a node_id=49 href="/patients">← Patient list</a>
+<button node_id=8 type="button">Print wristband</button>
+<a node_id=9 href="/patients/1/summary">Summary</a>
+<a node_id=10 href="/patients/1/mar">MAR</a>
+<a node_id=11 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=12 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=13 href="/patients/1/notes">Notes</a>
+<a node_id=14 href="/patients/1/handoff">Handoff</a>
+<a node_id=15 href="/patients/1/lda">LDAs</a>
+<a node_id=16 href="/patients/1/images">Images</a>
+<a node_id=17 href="/patients/1/blood">Blood</a>
+<a node_id=18 href="/patients/1/timeline">Timeline</a>
+<a node_id=19 href="/patients/1/operations">Operations</a>
+<button node_id=20 type="button">+ Record vitals</button>
+<button node_id=50 aria-label="Close dialog">×</button>
+<input node_id=53 name="diastolic" type="number" value="80" required="true" />
+<input node_id=54 name="respiratory_rate" type="number" value="16" required="true" />
+<input node_id=55 name="temperature" type="number" value="37" required="true" />
+<input node_id=56 name="spo2" type="number" value="98" required="true" />
+<input node_id=57 name="pain" type="number" value="0" required="true" />
+<input node_id=58 name="oxygen_flow" type="number" />
+<input node_id=59 name="weight" type="number" />
+<input node_id=60 name="height" type="number" />
+<select node_id=63 aria-label="Oxygen delivery" name="oxygen_method" value="Room air">Room air Nasal cannula Mask</select>
+<input node_id=64 name="measured_at" type="datetime-local" value="2026-12-11T10:00" />
+<textarea node_id=65 name="notes">CFR3_20261210T210102Z-b897_CFR3-138_A01 older80 T1 Dec11 10:00.</textarea>
+<button node_id=61 type="button">Cancel</button>
+<button node_id=62 type="submit">Save documentation</button>

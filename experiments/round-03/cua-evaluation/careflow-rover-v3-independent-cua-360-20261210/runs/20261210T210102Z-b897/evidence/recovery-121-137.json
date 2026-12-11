@@ -1,0 +1,70 @@
+{
+  "source": "Recovered from earlier conversation only. Prior screenshot bytes, original attempt timestamps and original per-assertion files for 121 through 137 are unavailable in this workspace.",
+  "prior_cases": [
+    [
+      "PASS",
+      "On Daniel schedule 515 wrong barcode was rejected at 01:37, corrected retry reached step 2 at 01:38. Actor audit showed request_rejected then verify_med success."
+    ],
+    [
+      "BLOCKED",
+      "Native discard confirmation timed out after partial wristband input. Read-only MAR showed order 215 still open. Discard transition unverified."
+    ],
+    [
+      "BLOCKED",
+      "No established wholly synthetic camera source for this fixture."
+    ],
+    [
+      "BLOCKED",
+      "No established safe camera permission refusal fixture. Manual verification did not establish permission refusal."
+    ],
+    [
+      "PASS",
+      "Daniel 14 observation 206 HR84 BP120/80 RR16 T37 SpO2 98 at 01:45. Summary, Flowsheets, dated trend, completed Brain 19:27 task with Jordan history, admin vitals audit 206 and refresh agreed."
+    ],
+    [
+      "PASS",
+      "Observation 207 after refresh and reopen retained nasal cannula 2 L/min, 72.5 kg, 170 cm with correct labels."
+    ],
+    [
+      "PASS",
+      "Blank vital submission showed required field feedback. Refreshed history retained 207 and 206 without an empty observation."
+    ],
+    [
+      "PASS",
+      "HR abc rejected without conversion to zero. Pain 11 rejected with maximum 10 message. Refreshed latest remained 207."
+    ],
+    [
+      "PASS",
+      "Observation 208 HR112 was accepted with Review text. Summary and Flowsheets reported 112 and refresh retained it."
+    ],
+    [
+      "PASS",
+      "Observation 209 HR81 measured Dec 10 22:10, documented Dec 11 01:57 by Jordan. Both distinct after refresh."
+    ],
+    [
+      "PASS",
+      "History by measured date/time showed 208,207,206,209 then 66. HR112,82,84,81,93 was not numeric order. Fixed history ordering, no alternate sort offered."
+    ],
+    [
+      "PASS",
+      "Daniel observation 210 retained full unique 132 note including END132 after refresh/reopening. Control Emily observation 204 remained latest with blank notes."
+    ],
+    [
+      "FAIL",
+      "Observation 211 HR84 measured Dec 11 02:00. Correct form prefilled numeric values and showed original time in context, required reason displayed. Editable measured_at was blank."
+    ],
+    [
+      "PASS",
+      "Observation 212: changing 84 to 86 with blank reason was rejected. Form retained 86 and note. Refreshed original remained effective at 84."
+    ],
+    [
+      "PASS",
+      "Observation 213 HR84 corrected to 214 HR86 at 02:05. Both links, reason, Jordan and timestamps visible. Original marked Corrected. Summary and Flowsheets 86 after refresh. Trend at 02:05 only 86."
+    ],
+    [
+      "PASS",
+      "Observation 215 HR79 measured Dec 10 20:00 corrected to 216 HR80 without editing time. Measurement remained Dec 10 20:00 after refresh, documentation Dec 11 02:09."
+    ]
+  ],
+  "interruption": "Observation 217 saved, Emily 1, HR83 measured Dec 10 21:00. Last action attempted to open Correct. No submission of the planned 21:30 correction observed. On resume inspect history before any write. Both Flowsheets and login returned ERR_CONNECTION_REFUSED in connected Chrome."
+}

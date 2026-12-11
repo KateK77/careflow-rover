@@ -3,24 +3,28 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-120",
+  "last_finalized_test_id": "CFR3-140",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-121",
-  "last_action": "Batch006 finalized101..120. Last clinical administration was102/order222/admin31101:17. Subsequent validation-only attempts left Acet215 and B12order206 unconsumed; B12 Step2 discarded with reload. Next121.",
+  "next_test_id": "CFR3-141",
+  "last_action": "Batch007 finalized and archived. Last clinical write226HR88 correcting225, refreshed chain/history/trend/summary verified.140 blocked;next141.",
   "last_target_ids": {
-    "patient_id": 14,
-    "first_order_id": 215,
-    "second_order_id": 206
+    "patient_id": 1,
+    "encounter_id": 1,
+    "observation_chain": [
+      224,
+      225,
+      226
+    ]
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 75,
-    "FAIL": 13,
-    "BLOCKED": 30,
+    "PASS": 90,
+    "FAIL": 14,
+    "BLOCKED": 34,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 240
+    "NOT_RUN": 220
   },
-  "last_saved_at": "2026-12-11T07:34:10.195396+00:00",
+  "last_saved_at": "2026-12-11T21:41:49.860606+00:00",
   "last_verified_upload": {
     "batch": 6,
     "repository": "KateK77/careflow-rover",
@@ -29,9 +33,12 @@
     "verified_at": "2026-12-11T07:36:34.485Z",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [],
+  "pending_upload_batches": [
+    7
+  ],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
-  "run_status": "EXECUTING",
-  "last_archived_batch": 6,
-  "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 7,
+  "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
+  "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only."
 }

@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-11T21:40:46.993165+00:00",
+  "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+  "documents": [
+    "suite/description_v3_source.txt section11",
+    "README.md",
+    "docs/workflows.md",
+    "docs/version-history.md",
+    "docs/v2-validation.md"
+  ],
+  "finding": "Deterministic ordering required/claimed, concrete tie-break key/direction not documented. No verified independent exactly-equal-time effective pair binding. No app-source inspection used."
+}

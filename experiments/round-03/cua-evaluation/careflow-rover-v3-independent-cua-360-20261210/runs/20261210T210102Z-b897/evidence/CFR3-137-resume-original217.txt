@@ -1,0 +1,26 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<a node_id=8 href="/patients/1/summary">Summary</a>
+<a node_id=9 href="/patients/1/mar">MAR</a>
+<a node_id=10 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=11 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=12 href="/patients/1/notes">Notes</a>
+<a node_id=13 href="/patients/1/handoff">Handoff</a>
+<a node_id=14 href="/patients/1/lda">LDAs</a>
+<a node_id=15 href="/patients/1/images">Images</a>
+<a node_id=16 href="/patients/1/blood">Blood</a>
+<a node_id=17 href="/patients/1/timeline">Timeline</a>
+<a node_id=18 href="/patients/1/operations">Operations</a>
+<button node_id=19 type="button">+ Record vitals</button>
+<details node_id=20>Record details Observation #217 Documented Dec 11, 2026 · 02:11 Jordan Nurse01</details>
+<summary node_id=21>Record details</summary>
+<button node_id=22 type="button">Correct</button>
+<details node_id=23>Record details · Correction Observation #204 Documented Nov 30, 2026 · 21:27 Morgan Taylor Correction of #203 V2 correction test</details>
+<summary node_id=24>Record details · Correction</summary>
+<button node_id=25 type="button">Correct</button>
+<button node_id=26 type="button">+ Document I/O</button>

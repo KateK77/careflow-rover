@@ -1,0 +1,17 @@
+{
+  "total": 360,
+  "counts": {
+    "PASS": 90,
+    "FAIL": 14,
+    "BLOCKED": 34,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 220
+  },
+  "applicable": 358,
+  "pass_plus_fail": 104,
+  "processed_including_blocked_na": 140,
+  "execution_coverage": 0.2905027932960894,
+  "observed_pass_rate": 0.8653846153846154,
+  "applicable_success_fraction": 0.25139664804469275,
+  "evidence_gaps": "021..037 and121..136; prior adjudications retained but not all durable evidence recovered."
+}
