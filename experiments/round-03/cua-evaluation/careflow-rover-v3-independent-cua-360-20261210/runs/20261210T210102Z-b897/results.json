@@ -773,240 +773,558 @@
   {
     "test_id": "CFR3-021",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Sarah Miller / nurse.demo clicked Patients, Brain, Scan, Chat and More sequentially; each page opened and active navigation changed without manual refresh.",
+    "assertions": [
+      {
+        "expected": "每个入口有可用页面",
+        "status": "PASS",
+        "actual": "Sarah Miller / nurse.demo clicked Patients, Brain, Scan, Chat and More sequentially; each page opened and active navigation changed without manual refresh.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "导航状态随点击更新无需刷新",
+        "status": "PASS",
+        "actual": "Sarah Miller / nurse.demo clicked Patients, Brain, Scan, Chat and More sequentially; each page opened and active navigation changed without manual refresh.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-022",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Sarah opened patient 2 Summary, MAR, Flowsheets and Orders from visible chart navigation; James Wilson / SYN-10028 identity stayed consistent.",
+    "assertions": [
+      {
+        "expected": "入口可直接发现",
+        "status": "PASS",
+        "actual": "Sarah opened patient 2 Summary, MAR, Flowsheets and Orders from visible chart navigation; James Wilson / SYN-10028 identity stayed consistent.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "均保持P的身份和当前病历上下文",
+        "status": "PASS",
+        "actual": "Sarah opened patient 2 Summary, MAR, Flowsheets and Orders from visible chart navigation; James Wilson / SYN-10028 identity stayed consistent.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-023",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "At explicitly set 390 CSS px width and 844 height, patient 2 chart More displayed a clearly labeled vertical menu. Notes, LDA and Handoff opened without horizontal label hunting. Viewport override reset afterward.",
+    "assertions": [
+      {
+        "expected": "More标签明确",
+        "status": "PASS",
+        "actual": "At explicitly set 390 CSS px width and 844 height, patient 2 chart More displayed a clearly labeled vertical menu. Notes, LDA and Handoff opened without horizontal label hunting. Viewport override reset afterward.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "次要功能可达",
+        "status": "PASS",
+        "actual": "At explicitly set 390 CSS px width and 844 height, patient 2 chart More displayed a clearly labeled vertical menu. Notes, LDA and Handoff opened without horizontal label hunting. Viewport override reset afterward.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不需要长距离横向寻找标签",
+        "status": "PASS",
+        "actual": "At explicitly set 390 CSS px width and 844 height, patient 2 chart More displayed a clearly labeled vertical menu. Notes, LDA and Handoff opened without horizontal label hunting. Viewport override reset afterward.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-024",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Patient 2 CBC SPC-SYN-10028-1 collection form opened and empty form Cancel returned to Orders for James Wilson; same CBC remained Awaiting Collection. No collection submitted.",
+    "assertions": [
+      {
+        "expected": "返回正确患者及模块",
+        "status": "PASS",
+        "actual": "Patient 2 CBC SPC-SYN-10028-1 collection form opened and empty form Cancel returned to Orders for James Wilson; same CBC remained Awaiting Collection. No collection submitted.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不意外跳到别的患者",
+        "status": "PASS",
+        "actual": "Patient 2 CBC SPC-SYN-10028-1 collection form opened and empty form Cancel returned to Orders for James Wilson; same CBC remained Awaiting Collection. No collection submitted.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-025",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Opened observed patient 2 Flowsheets URL in address navigation and reloaded; same patient/module. After sign-out that URL redirected to /login/?next=/patients/2/flowsheets.",
+    "assertions": [
+      {
+        "expected": "仍为同一患者及病历模块",
+        "status": "PASS",
+        "actual": "Opened observed patient 2 Flowsheets URL in address navigation and reloaded; same patient/module. After sign-out that URL redirected to /login/?next=/patients/2/flowsheets.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "权限仍受检查",
+        "status": "PASS",
+        "actual": "Opened observed patient 2 Flowsheets URL in address navigation and reloaded; same patient/module. After sign-out that URL redirected to /login/?next=/patients/2/flowsheets.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-026",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Patient 2 Summary to MAR, browser Back to Summary and Forward to MAR: URL and selected navigation agreed. Same single Due medication occurrence 201 before/after; no clinical submit. Full-page screenshot attempt timed out; ordinary screenshots recovered.",
+    "assertions": [
+      {
+        "expected": "页面和导航选中项一致",
+        "status": "PASS",
+        "actual": "Patient 2 Summary to MAR, browser Back to Summary and Forward to MAR: URL and selected navigation agreed. Same single Due medication occurrence 201 before/after; no clinical submit. Full-page screenshot attempt timed out; ordinary screenshots recovered.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不重复写入",
+        "status": "PASS",
+        "actual": "Patient 2 Summary to MAR, browser Back to Summary and Forward to MAR: URL and selected navigation agreed. Same single Due medication occurrence 201 before/after; no clinical submit. Full-page screenshot attempt timed out; ordinary screenshots recovered.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-027",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+    "assertions": [
+      {
+        "expected": "标题、表单和验证状态属于Q",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不带入P的条码验证或记录ID",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-028",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+    "assertions": [
+      {
+        "expected": "登录者与Assigned nurse各有明确标签",
+        "status": "UNVERIFIED",
+        "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不会混淆",
+        "status": "UNVERIFIED",
+        "actual": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-029",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Patient 2 Summary and MAR showed James Wilson, SYN-10028, DOB 1959-02-06, age67, male, room413A, Medical-Surgical, admitted Nov13, Full code and no documented allergies.",
+    "assertions": [
+      {
+        "expected": "姓名、MRN、DOB、年龄、房床、就诊状态、入院日、过敏、已有code status可查",
+        "status": "PASS",
+        "actual": "Patient 2 Summary and MAR showed James Wilson, SYN-10028, DOB 1959-02-06, age67, male, room413A, Medical-Surgical, admitted Nov13, Full code and no documented allergies.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-030",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+    "assertions": [
+      {
+        "expected": "14类内容可访问且与同患者相应模块记录一致",
+        "status": "FAIL",
+        "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "空项不伪造",
+        "status": "PASS",
+        "actual": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
-    "defects": [],
+    "defects": [
+      {
+        "id": "CFR3-D030-1",
+        "summary": "Clinical summary omits active orders including pending CBC.",
+        "unverified": "See actual result; unavailable fixture assertions not treated as PASS."
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-031",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+    "assertions": [
+      {
+        "expected": "顺序及过滤正确",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "事件类型、时间、责任人、临床信息及就诊关联可辨认",
+        "status": "FAIL",
+        "actual": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
-    "defects": [],
+    "defects": [
+      {
+        "id": "CFR3-D031-1",
+        "summary": "Timeline lacks clinical event details and an openable encounter-linked event view.",
+        "unverified": "See actual result; unavailable fixture assertions not treated as PASS."
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-032",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+    "assertions": [
+      {
+        "expected": "取消返回可理解位置",
+        "status": "UNVERIFIED",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "无该标记的新记录",
+        "status": "PASS",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "已保存旧记录保持",
+        "status": "PASS",
+        "actual": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-033",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Patient2 row showed James Wilson SYN-10028 age67 male room413A Medical-Surgical, Type2 diabetes management, Dr Audrey Lee, RN Sarah Miller, admitted Nov13, Fall risk,6 pending tasks.",
+    "assertions": [
+      {
+        "expected": "姓名、MRN、年龄、性别、房床、单元、诊断、医生、责任护士、入院日期、警示和任务数可查",
+        "status": "PASS",
+        "actual": "Patient2 row showed James Wilson SYN-10028 age67 male room413A Medical-Surgical, Type2 diabetes management, Dr Audrey Lee, RN Sarah Miller, admitted Nov13, Fall risk,6 pending tasks.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-034",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Searching James Wilson reduced Sarah visible list from7 to1; James remained and Olivia Martinez excluded.",
+    "assertions": [
+      {
+        "expected": "匹配患者出现",
+        "status": "PASS",
+        "actual": "Searching James Wilson reduced Sarah visible list from7 to1; James remained and Olivia Martinez excluded.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不匹配患者不出现",
+        "status": "PASS",
+        "actual": "Searching James Wilson reduced Sarah visible list from7 to1; James remained and Olivia Martinez excluded.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-035",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Searching SYN-10028 returned one James Wilson row; opening it showed matching MRN in chart. Immediate screenshot showed stale prior frame; supplemental stable chart screenshot captured before any next action, not a rerun.",
+    "assertions": [
+      {
+        "expected": "唯一目标患者匹配",
+        "status": "PASS",
+        "actual": "Searching SYN-10028 returned one James Wilson row; opening it showed matching MRN in chart. Immediate screenshot showed stale prior frame; supplemental stable chart screenshot captured before any next action, not a rerun.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "病历MRN一致",
+        "status": "PASS",
+        "actual": "Searching SYN-10028 returned one James Wilson row; opening it showed matching MRN in chart. Immediate screenshot showed stale prior frame; supplemental stable chart screenshot captured before any next action, not a rerun.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-036",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Search 413 returned James Wilson room413A. MRN SYN-10028 does not contain413, establishing room matching rather than only MRN digits.",
+    "assertions": [
+      {
+        "expected": "结果的房间匹配",
+        "status": "PASS",
+        "actual": "Search 413 returned James Wilson room413A. MRN SYN-10028 does not contain413, establishing room matching rather than only MRN digits.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "不把MRN包含相同数字当作唯一依据",
+        "status": "PASS",
+        "actual": "Search 413 returned James Wilson room413A. MRN SYN-10028 does not contain413, establishing room matching rather than only MRN digits.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-037",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+    "assertions": [
+      {
+        "expected": "仅所选单元患者出现",
+        "status": "UNVERIFIED",
+        "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      },
+      {
+        "expected": "清除恢复授权集合",
+        "status": "UNVERIFIED",
+        "actual": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+        "evidence": [],
+        "evidence_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovered_at": "2026-12-11T01:45:00.347737+00:00",
+    "evidence_status": "ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY",
+    "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
   },
   {
     "test_id": "CFR3-038",

@@ -350,6 +350,176 @@
         "encounter_id": null,
         "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
       }
+    },
+    "CFR3-021": {
+      "test_id": "CFR3-021",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "See recovered observation",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Sarah Miller / nurse.demo clicked Patients, Brain, Scan, Chat and More sequentially; each page opened and active navigation changed without manual refresh.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-021_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-022": {
+      "test_id": "CFR3-022",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Sarah opened patient 2 Summary, MAR, Flowsheets and Orders from visible chart navigation; James Wilson / SYN-10028 identity stayed consistent.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-022_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-023": {
+      "test_id": "CFR3-023",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "At explicitly set 390 CSS px width and 844 height, patient 2 chart More displayed a clearly labeled vertical menu. Notes, LDA and Handoff opened without horizontal label hunting. Viewport override reset afterward.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-023_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-024": {
+      "test_id": "CFR3-024",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 CBC SPC-SYN-10028-1 collection form opened and empty form Cancel returned to Orders for James Wilson; same CBC remained Awaiting Collection. No collection submitted.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-024_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-025": {
+      "test_id": "CFR3-025",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Opened observed patient 2 Flowsheets URL in address navigation and reloaded; same patient/module. After sign-out that URL redirected to /login/?next=/patients/2/flowsheets.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-025_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-026": {
+      "test_id": "CFR3-026",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 Summary to MAR, browser Back to Summary and Forward to MAR: URL and selected navigation agreed. Same single Due medication occurrence 201 before/after; no clinical submit. Full-page screenshot attempt timed out; ordinary screenshots recovered.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-026_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-027": {
+      "test_id": "CFR3-027",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 CBC collection form populated PAT-SYN-10028 with Use correct demo control. Cancel opened native confirmation; accepted once. Browser focus timeout then original tab became unreadable. New read-only tab showed CBC still Awaiting Collection. Required same-tab transition to patient Q and removal of P verification context not verified. No Start collection clicked.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-027_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-028": {
+      "test_id": "CFR3-028",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "See recovered observation",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Required RN authorized to patient whose assigned nurse differs was unavailable. Sarah All nurses list=7, Sarah filter=7, Jordan filter=0; patient 1 access denied. Did not substitute Charge Nurse for frozen RN role.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-028_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-029": {
+      "test_id": "CFR3-029",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 Summary and MAR showed James Wilson, SYN-10028, DOB 1959-02-06, age67, male, room413A, Medical-Surgical, admitted Nov13, Full code and no documented allergies.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-029_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-030": {
+      "test_id": "CFR3-030",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Entire patient 2 Summary inspected and compared to MAR, Flowsheets, Orders, Notes and I/O. Active orders / pending CBC omitted. Other observed data: chief complaint elevated glucose/fatigue, Type2 diabetes/hyperglycemia, no major surgery/no allergies, med201; HR93/BP119-73/T37.1/SpO2 96 matched observation6, team and signed Sarah note matched, 24h I/O0 matched old Nov16 oral300/urine250 outside window, BMP resulted within range. Nursing assessments empty; nonempty assessment comparison unverified.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-030_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-031": {
+      "test_id": "CFR3-031",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": 2,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 timeline exposed only admission Nov16 and order_med Dec10 although vitals/notes/labs exist. Newest/oldest reversed these two correctly and order_med filter excluded admission. Clicking MedicationOrder201 row did not open details. Medication name/dose/route and explicit encounter link missing from event; admission separately identified Encounter2. Three-event-type comparison unverified.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-031_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-032": {
+      "test_id": "CFR3-032",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": 2,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient 2 new note typed CFR3_20261210T210102Z-b897_CFR3-032_A01 synthetic unsaved cancellation test. Cancel confirmation accepted once; browser focus error left original tab unreadable, dialog absent. Fresh read-only Notes tab showed only unchanged old signed Sarah note, no marker. Cancel return location unverified. Save Draft never clicked.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-032_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-033": {
+      "test_id": "CFR3-033",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Patient2 row showed James Wilson SYN-10028 age67 male room413A Medical-Surgical, Type2 diabetes management, Dr Audrey Lee, RN Sarah Miller, admitted Nov13, Fall risk,6 pending tasks.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-033_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-034": {
+      "test_id": "CFR3-034",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Searching James Wilson reduced Sarah visible list from7 to1; James remained and Olivia Martinez excluded.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-034_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-035": {
+      "test_id": "CFR3-035",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Searching SYN-10028 returned one James Wilson row; opening it showed matching MRN in chart. Immediate screenshot showed stale prior frame; supplemental stable chart screenshot captured before any next action, not a rerun.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-035_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-036": {
+      "test_id": "CFR3-036",
+      "account": "nurse.demo / Sarah Miller",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Search 413 returned James Wilson room413A. MRN SYN-10028 does not contain413, establishing room matching rather than only MRN digits.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-036_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-037": {
+      "test_id": "CFR3-037",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "See recovered observation",
+      "encounter": null,
+      "initial_state": "Original pre-action binding lost; only facts in recovered observation retained.",
+      "fixture": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-037_A01",
+      "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
     }
   },
   "consumed_records": [],
