@@ -1,0 +1,32 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 14</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<button node_id=7>Mobile Preview</button>
+<a node_id=8 aria-label="Notifications, 1 unread" href="/notifications">1</a>
+<button node_id=9>Sign out</button>
+<a node_id=10 href="/patients">← Patient list</a>
+<button node_id=11 type="button">Print wristband</button>
+<a node_id=12 href="/patients/2/summary">Summary</a>
+<a node_id=13 href="/patients/2/mar">MAR</a>
+<a node_id=14 href="/patients/2/flowsheets">Flowsheets</a>
+<a node_id=15 href="/patients/2/orders">Orders &amp; labs</a>
+<a node_id=16 href="/patients/2/notes">Notes</a>
+<a node_id=17 href="/patients/2/handoff">Handoff</a>
+<a node_id=18 href="/patients/2/lda">LDAs</a>
+<a node_id=19 href="/patients/2/images">Images</a>
+<a node_id=20 href="/patients/2/blood">Blood</a>
+<a node_id=21 href="/patients/2/timeline">Timeline</a>
+<a node_id=22 href="/patients/2/operations">Operations</a>
+<button node_id=23 type="button">+ Medication</button>
+<button node_id=24 type="button">+ Lab order</button>
+<button node_id=25 aria-label="Close dialog">×</button>
+<select node_id=26 aria-label="Medication product" name="medication" value="4">Azithromycin · PO · mg Guaifenesin · PO · mg Albuterol · Inhaled · mg Acetaminophen · PO · mg Enoxaparin · Subcutaneous · mg Insulin lispro · Subcutaneous · uni</select>
+<input node_id=27 name="dose" type="number" value="650" required="true" />
+<input node_id=28 name="frequency" type="text" value="PRN CFR3-090 A01 missing assessment" required="true" />
+<input node_id=29 name="indication" type="text" value="Synthetic pain; CFR3_20261210T210102Z-b897_CFR3-090_A01" />
+<input node_id=32 name="prn" type="checkbox" checked="true" />
+<button node_id=30 type="button">Cancel</button>
+<button node_id=31 type="submit">Create simulated order</button>

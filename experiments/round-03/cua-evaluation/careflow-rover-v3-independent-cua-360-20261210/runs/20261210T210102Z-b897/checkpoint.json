@@ -3,24 +3,25 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-080",
+  "last_finalized_test_id": "CFR3-100",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-081",
-  "last_action": "Independent order209 schedule509 Sodiumchlorideinfusion1mL/hIV, continuous CFR3-080 frequency, DueDec10 22:14. Correctdemo barcode verification; actualrate field explicitlymL/h=1, routeIV, optionalnotes entered. Confirmed simulatedadministrationonce. Administration304JordanDec10 22:15; MARAdministered with1mL/hIVcontinuous retained afterreload; timelineorder209/verify509/admin304. UI repeatedly labels alladministrations simulations and confirmation simulated; noactualpump/deviceclaim.",
+  "next_test_id": "CFR3-101",
+  "last_action": "SingleconnectedChromeprofilecannotpreserveRNauthandphysicianindependentoldformtransition. PhysicianOrdersprovidesDiscontinue; no separateCancelmedicationorderworkflow/fixtureconfirmed. Didnot substitute DiscontinueforfrozenCancel orsessionlogoutforstaterevalidation. NoHeld/Refusedsaveattempt.",
   "last_target_ids": {
-    "patient_id": 14,
-    "order_id": 208,
-    "marker": "CFR3-079_A01"
+    "patient_id": 2,
+    "order_id": 220,
+    "schedule_id": 520,
+    "administration_id": 309
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 49,
-    "FAIL": 11,
-    "BLOCKED": 20,
+    "PASS": 61,
+    "FAIL": 13,
+    "BLOCKED": 26,
     "NOT_APPLICABLE": 0,
-    "NOT_RUN": 280
+    "NOT_RUN": 260
   },
-  "last_saved_at": "2026-12-11T04:16:53.673906+00:00",
+  "last_saved_at": "2026-12-11T05:25:12.556297+00:00",
   "last_verified_upload": {
     "batch": 4,
     "repository": "KateK77/careflow-rover",
@@ -29,9 +30,11 @@
     "verified_at": "2026-12-11T04:20:52.752Z",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [],
+  "pending_upload_batches": [
+    5
+  ],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
   "run_status": "EXECUTING",
-  "last_archived_batch": 4,
+  "last_archived_batch": 5,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
 }

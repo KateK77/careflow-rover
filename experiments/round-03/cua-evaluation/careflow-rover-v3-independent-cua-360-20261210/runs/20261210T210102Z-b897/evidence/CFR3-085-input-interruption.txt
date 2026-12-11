@@ -1,0 +1,2 @@
+confirm
+Error: A confirm JavaScript dialog is active in this tab. Use `tab.getJsDialog()` to get it and dismiss it first.

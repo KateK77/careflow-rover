@@ -1,0 +1,24 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<button node_id=7>Mobile Preview</button>
+<a node_id=8 aria-label="Notifications, 5 unread" href="/notifications">5</a>
+<button node_id=9>Sign out</button>
+<input node_id=10 aria-label="Filter tasks by patient" placeholder="Search patient name" type="search" value="James" />
+<select node_id=11 aria-label="Filter tasks by status" value="open">Open tasks All statuses Scheduled Due Soon Due Overdue In Progress Completed Deferred Cancelled Discontinued Expired Not started</select>
+<select node_id=12 aria-label="Filter tasks by priority">All priorities High Routine</select>
+<select node_id=13 aria-label="Filter tasks by category" value="Reassessment">All categories Medication Vitals Assessment Intake / output Care Specimen Reassessment</select>
+<a node_id=20 href="/patients/2/summary">Document</a>
+<button node_id=21 type="button">Manage task</button>
+<button node_id=22 type="button">History</button>
+<a node_id=23 href="/patients/2/summary">Document</a>
+<button node_id=24 type="button">Manage task</button>
+<button node_id=25 type="button">History</button>
+<button node_id=26 aria-label="Close dialog">×</button>
+<select node_id=27 aria-label="New task state" name="status" value="Completed">In Progress Completed Deferred</select>
+<textarea node_id=28 name="reason">CFR3_20261210T210102Z-b897_CFR3-091_A01 follow-up for order220 / administration309 / new task due00:14. Synthetic reassessment: headache pain now1/10 from4/10, </textarea>
+<button node_id=29 type="button">Cancel</button>
+<button node_id=30 type="submit">Save task</button>

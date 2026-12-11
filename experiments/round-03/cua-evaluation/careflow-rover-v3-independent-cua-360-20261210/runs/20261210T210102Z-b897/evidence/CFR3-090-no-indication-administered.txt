@@ -1,0 +1,11 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=32 href="/patients">Patients 7</a>
+<a node_id=33 href="/brain">Brain</a>
+<a node_id=34 href="/scan">Scan</a>
+<a node_id=35 href="/chat">Chat</a>
+<a node_id=36 href="/more">More</a>
+<select node_id=53 aria-label="Filter medication records" value="all">Open occurrences All records &amp; history PRN medications</select>
+<button node_id=60 type="button">Verify &amp; administer</button>
+<button node_id=61 type="button">Hold / refuse</button>
+<button node_id=62 type="button">Verify &amp; administer</button>
+<button node_id=63 type="button">Hold / refuse</button>

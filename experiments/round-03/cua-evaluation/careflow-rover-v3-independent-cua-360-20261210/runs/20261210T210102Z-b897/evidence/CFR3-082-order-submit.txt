@@ -1,0 +1,33 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 14</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 1 unread" href="/notifications">1</a>
+<button node_id=10>Sign out</button>
+<a node_id=11 href="/patients">← Patient list</a>
+<button node_id=12 type="button">Print wristband</button>
+<a node_id=13 href="/patients/14/summary">Summary</a>
+<a node_id=14 href="/patients/14/mar">MAR</a>
+<a node_id=15 href="/patients/14/flowsheets">Flowsheets</a>
+<a node_id=16 href="/patients/14/orders">Orders &amp; labs</a>
+<a node_id=17 href="/patients/14/notes">Notes</a>
+<a node_id=18 href="/patients/14/handoff">Handoff</a>
+<a node_id=19 href="/patients/14/lda">LDAs</a>
+<a node_id=20 href="/patients/14/images">Images</a>
+<a node_id=21 href="/patients/14/blood">Blood</a>
+<a node_id=22 href="/patients/14/timeline">Timeline</a>
+<a node_id=23 href="/patients/14/operations">Operations</a>
+<button node_id=24 type="button">+ Medication</button>
+<button node_id=25 type="button">+ Lab order</button>
+<button node_id=26 aria-label="Close dialog">×</button>
+<select node_id=27 aria-label="Medication product" name="medication" value="4">Azithromycin · PO · mg Guaifenesin · PO · mg Albuterol · Inhaled · mg Acetaminophen · PO · mg Enoxaparin · Subcutaneous · mg Insulin lispro · Subcutaneous · uni</select>
+<input node_id=28 name="dose" type="number" value="650" required="true" />
+<input node_id=29 name="frequency" type="text" value="once - CFR3-082 exclusive Refused fixture" required="true" />
+<input node_id=30 name="indication" type="text" value="CFR3_20261210T210102Z-b897_CFR3-082_A01 synthetic test only." />
+<input node_id=31 name="prn" type="checkbox" />
+<button node_id=32 type="button">Cancel</button>
+<button node_id=33 type="submit">Create simulated order</button>

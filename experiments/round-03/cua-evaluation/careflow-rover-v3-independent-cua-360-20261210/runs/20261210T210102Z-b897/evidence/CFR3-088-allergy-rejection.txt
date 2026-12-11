@@ -1,0 +1,31 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/patients/1/summary">Summary</a>
+<a node_id=8 href="/patients/1/mar">MAR</a>
+<a node_id=9 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=10 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=11 href="/patients/1/notes">Notes</a>
+<a node_id=12 href="/patients/1/handoff">Handoff</a>
+<a node_id=13 href="/patients/1/lda">LDAs</a>
+<a node_id=14 href="/patients/1/images">Images</a>
+<a node_id=15 href="/patients/1/blood">Blood</a>
+<a node_id=16 href="/patients/1/timeline">Timeline</a>
+<a node_id=17 href="/patients/1/operations">Operations</a>
+<select node_id=18 aria-label="Filter medication records" value="open">Open occurrences All records &amp; history PRN medications</select>
+<button node_id=19 type="button">Verify &amp; administer</button>
+<button node_id=20 type="button">Hold / refuse</button>
+<button node_id=21 aria-label="Close dialog">×</button>
+<input node_id=26 aria-label="Medication barcode" name="medication_barcode" placeholder="Scan or enter barcode" value="MED-SYN-AMOXICILLIN-500" required="true" />
+<button node_id=27 type="button">Use correct demo barcode</button>
+<button node_id=28 type="button">Try wrong barcode</button>
+<button node_id=29 type="button">Camera</button>
+<input node_id=32 name="dose" type="number" value="500" required="true" />
+<input node_id=33 name="route" type="text" value="PO" required="true" />
+<textarea node_id=34 name="assessment" />
+<textarea node_id=35 name="notes" />
+<button node_id=30 type="button">Cancel</button>
+<button node_id=31 type="submit">Verify safety checks</button>
