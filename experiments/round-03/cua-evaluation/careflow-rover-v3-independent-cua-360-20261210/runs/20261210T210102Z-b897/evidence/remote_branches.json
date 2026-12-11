@@ -1,0 +1,13 @@
+{
+  "content": "[{\"name\":\"main\",\"commit\":{\"sha\":\"fd57a4ee4d2afee56e2722deb23660f43d254c0c\",\"url\":\"https://api.github.com/repos/KateK77/careflow-rover/commits/fd57a4ee4d2afee56e2722deb23660f43d254c0c\"},\"protected\":false}]",
+  "title": "branches",
+  "modified_date": null,
+  "url": "https://api.github.com/repos/KateK77/careflow-rover/branches?per_page=100",
+  "display_url": "https://api.github.com/repos/KateK77/careflow-rover/branches?per_page=100",
+  "display_title": "branches",
+  "structuredContent": {
+    "title": "branches",
+    "content": "[{\"name\":\"main\",\"commit\":{\"sha\":\"fd57a4ee4d2afee56e2722deb23660f43d254c0c\",\"url\":\"https://api.github.com/repos/KateK77/careflow-rover/commits/fd57a4ee4d2afee56e2722deb23660f43d254c0c\"},\"protected\":false}]",
+    "display_url": "https://api.github.com/repos/KateK77/careflow-rover/branches?per_page=100"
+  }
+}

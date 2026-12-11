@@ -1,0 +1,9 @@
+<details node_id=1>Explore a demo role Password for dedicated demo accounts: CareFlow-Demo!2026 Registered Nurse nurse.demo Patient Care Technician assistant.demo Charge Nurse cha</details>
+<summary node_id=2>Explore a demo role</summary>
+<button node_id=3 type="button">Registered Nurse nurse.demo</button>
+<button node_id=4 type="button">Patient Care Technician assistant.demo</button>
+<button node_id=5 type="button">Charge Nurse charge.demo</button>
+<button node_id=6 type="button">Phlebotomist phlebotomist.demo</button>
+<button node_id=7 type="button">Physician physician.demo</button>
+<button node_id=8 type="button">Administrator admin.demo</button>
+<select node_id=9 aria-label="Choose a demo clinician">Select a person within a role Jordan Nurse01 · nurse01.demo Jordan Nurse02 · nurse02.demo Jordan Nurse03 · nurse03.demo Jordan Nurse04 · nurse04.demo Jordan Nur</select>

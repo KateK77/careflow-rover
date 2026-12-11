@@ -1,0 +1,27 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": "20261210T210102Z-b897",
+  "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+  "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
+  "last_finalized_test_id": "CFR3-020",
+  "in_progress_test_id": null,
+  "next_test_id": "CFR3-021",
+  "last_action": "Created independent synthetic Acetaminophen 650 mg PO occurrence via physician UI, copying dose/frequency from existing synthetic order. nurse.demo opened Verify medication then cancelled without verification/administration. After real sign-out/sign-in admin.demo accessed the same MAR URL: active Due occurrence remains visible, Verify & administer and Hold/refuse actions absent, explicit Administrator restriction requires RN/Charge Nurse. UI permission verified; no API/backend bypass attempted. Numeric occurrence/order ID not exposed on visible MAR/form; bound by unique marker, patient2, product and Dec10 17:24 time.",
+  "last_target_ids": {
+    "mar_url": "http://127.0.0.1:18081/patients/2/mar"
+  },
+  "side_effect_uncertain": false,
+  "counts": {
+    "PASS": 16,
+    "FAIL": 1,
+    "BLOCKED": 3,
+    "NOT_APPLICABLE": 0,
+    "NOT_RUN": 340
+  },
+  "last_saved_at": "2026-12-10T23:27:47.592458+00:00",
+  "last_verified_upload": null,
+  "pending_upload_batches": [],
+  "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
+  "run_status": "EXECUTING",
+  "last_archived_batch": 1
+}

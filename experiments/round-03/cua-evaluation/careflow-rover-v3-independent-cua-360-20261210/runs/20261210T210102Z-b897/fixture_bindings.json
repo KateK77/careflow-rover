@@ -1,0 +1,361 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": "20261210T210102Z-b897",
+  "accounts": {},
+  "test_bindings": {
+    "CFR3-001": {
+      "test_id": "CFR3-001",
+      "account": "unauthenticated",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/?next=/"
+      },
+      "initial_state": "Logged out, demo role list expanded; no credentials submitted.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-001_A01",
+      "fixture": "Current unauthenticated login page."
+    },
+    "CFR3-002": {
+      "test_id": "CFR3-002",
+      "account": "unauthenticated",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/?next=/"
+      },
+      "initial_state": "Logged out; nurse role card visible; root path / appears as protected destination in login redirect next=/.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-002_A01",
+      "fixture": "nurse.demo role card; protected root / from actual redirect."
+    },
+    "CFR3-003": {
+      "test_id": "CFR3-003",
+      "account": "nurse.demo (not yet signed in)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/?next=/"
+      },
+      "initial_state": "Unauthenticated login form; empty credentials.",
+      "baseline_evidence": [
+        "evidence/CFR3-002-protected-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-003_A01",
+      "fixture": "Public dedicated demo account nurse.demo.",
+      "actual_binding": {
+        "account": "nurse.demo",
+        "patient_id": 2,
+        "encounter_id": null,
+        "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
+      }
+    },
+    "CFR3-004": {
+      "test_id": "CFR3-004",
+      "account": "assistant.demo (switch from nurse.demo)",
+      "patient": "patient 2 / James Wilson / SYN-10028 (if authorized to assistant)",
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients/2/summary"
+      },
+      "initial_state": "Nurse logged in on patient 2. Will sign out and sign in as assistant.",
+      "baseline_evidence": [
+        "evidence/CFR3-003-chart-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-004_A01",
+      "fixture": "Public assistant.demo account.",
+      "actual_binding": {
+        "account": "assistant.demo",
+        "patient_id": 1,
+        "encounter_id": null,
+        "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
+      }
+    },
+    "CFR3-005": {
+      "test_id": "CFR3-005",
+      "account": "charge.demo (switch from assistant.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/brain"
+      },
+      "initial_state": "Assistant on Brain; no open form.",
+      "baseline_evidence": [
+        "evidence/CFR3-004-brain-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-005_A01",
+      "fixture": "Public charge.demo account; unit patients.",
+      "actual_binding": {
+        "account": "charge.demo",
+        "patient_id": 1,
+        "encounter_id": null,
+        "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
+      }
+    },
+    "CFR3-006": {
+      "test_id": "CFR3-006",
+      "account": "phlebotomist.demo (switch from charge.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients/1/summary"
+      },
+      "initial_state": "Charge nurse logged in; no pending form.",
+      "baseline_evidence": [
+        "evidence/CFR3-005-assignment-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-006_A01",
+      "fixture": "Public phlebotomist.demo account; assigned specimen tasks."
+    },
+    "CFR3-007": {
+      "test_id": "CFR3-007",
+      "account": "physician.demo (switch from phlebotomist.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/brain"
+      },
+      "initial_state": "Phlebotomist on Specimen-filtered Brain, no form open.",
+      "baseline_evidence": [
+        "evidence/CFR3-006-specimens-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-007_A01",
+      "fixture": "Public physician.demo account.",
+      "actual_binding": {
+        "account": "physician.demo",
+        "patient_id": 1,
+        "encounter_id": null,
+        "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
+      }
+    },
+    "CFR3-008": {
+      "test_id": "CFR3-008",
+      "account": "admin.demo (switch from physician.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/chat"
+      },
+      "initial_state": "Physician on chat; no draft message or open form.",
+      "baseline_evidence": [
+        "evidence/CFR3-007-chat-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-008_A01",
+      "fixture": "Public admin.demo account."
+    },
+    "CFR3-009": {
+      "test_id": "CFR3-009",
+      "account": "nurse01.demo (switch from admin.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/admin"
+      },
+      "initial_state": "Admin logged in; all displayed dedicated demo accounts Active, no state changed.",
+      "baseline_evidence": [
+        "evidence/CFR3-008-admin-mid1-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-009_A01",
+      "fixture": "Active nurse01.demo confirmed on admin account list."
+    },
+    "CFR3-010": {
+      "test_id": "CFR3-010",
+      "account": "unauthenticated selector / admin account list checked previously",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/"
+      },
+      "initial_state": "Jordan Nurse01 logged in. Preflight/admin inspection found all dedicated demo accounts Active; no supplied non-demo or inactive fixture.",
+      "baseline_evidence": [
+        "evidence/CFR3-008-admin-0.png",
+        "evidence/CFR3-008-admin-mid1-0.png",
+        "evidence/CFR3-008-admin-mid2-0.png",
+        "evidence/CFR3-008-admin-mid3-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-010_A01",
+      "fixture": "Required existing inactive and non-demo accounts unavailable; no new account or deactivation authorized as replacement for this specific precondition."
+    },
+    "CFR3-011": {
+      "test_id": "CFR3-011",
+      "account": "nurse.demo (switch from nurse01.demo)",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/"
+      },
+      "initial_state": "Jordan Nurse01 signed in; next attempt uses valid nurse.demo username and intentionally wrong test password.",
+      "baseline_evidence": [
+        "evidence/CFR3-009-identity-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-011_A01",
+      "fixture": "Public active nurse.demo credentials; invalid password CFR3_wrong_b897."
+    },
+    "CFR3-012": {
+      "test_id": "CFR3-012",
+      "account": "CFR3_nonexistent_20261210_b897",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/"
+      },
+      "initial_state": "Nurse logged in. Will sign out and use unique nonexistent test username.",
+      "baseline_evidence": [
+        "evidence/CFR3-011-recovered-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-012_A01",
+      "fixture": "Unique synthetic username CFR3_nonexistent_20261210_b897."
+    },
+    "CFR3-013": {
+      "test_id": "CFR3-013",
+      "account": "unauthenticated; nurse.demo used only for missing-password variant",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/login/?next=/patients/2/summary"
+      },
+      "initial_state": "Empty login fields, no authenticated session.",
+      "baseline_evidence": [
+        "evidence/CFR3-012-protected-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-013_A01",
+      "fixture": "Unauthenticated empty login form."
+    },
+    "CFR3-014": {
+      "test_id": "CFR3-014",
+      "account": "No pre-existing inactive demo account available",
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "url": "http://127.0.0.1:18081/admin"
+      },
+      "initial_state": "Logged out. Prior admin UI inspection showed all 24 dedicated demo accounts active.",
+      "baseline_evidence": [
+        "evidence/CFR3-008-admin-0.png",
+        "evidence/CFR3-008-admin-mid1-0.png",
+        "evidence/CFR3-008-admin-mid2-0.png",
+        "evidence/CFR3-008-admin-mid3-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-014_A01",
+      "fixture": "Frozen test requires pre-existing inactive account and known demo password; unavailable."
+    },
+    "CFR3-015": {
+      "test_id": "CFR3-015",
+      "account": "nurse.demo",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "targets": {
+        "chart_url": "http://127.0.0.1:18081/patients/2/summary"
+      },
+      "initial_state": "Logged out; will sign in, open assigned chart, then sign out and reload chart.",
+      "baseline_evidence": [
+        "evidence/CFR3-013-empty-password-2.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-015_A01",
+      "fixture": "Active nurse.demo; patient 2 previously UI-confirmed assigned to Sarah Miller."
+    },
+    "CFR3-016": {
+      "test_id": "CFR3-016",
+      "account": "nurse.demo",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "targets": {
+        "chart_url": "http://127.0.0.1:18081/patients/2/summary"
+      },
+      "initial_state": "Logged out; will independently log in and open chart, then sign out and navigate Back.",
+      "baseline_evidence": [
+        "evidence/CFR3-015-after-refresh-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-016_A01",
+      "fixture": "Active nurse.demo and assigned patient 2."
+    },
+    "CFR3-017": {
+      "test_id": "CFR3-017",
+      "account": "unauthenticated after nurse.demo signout",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "targets": {
+        "chart_url": "http://127.0.0.1:18081/patients/2/summary"
+      },
+      "initial_state": "Logged out; exact chart URL obtained from live UI and confirmed during CFR3-015/016.",
+      "baseline_evidence": [
+        "evidence/CFR3-016-after-back-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-017_A01",
+      "fixture": "Known authorized patient deep link while unauthenticated."
+    },
+    "CFR3-018": {
+      "test_id": "CFR3-018",
+      "account": null,
+      "patient": null,
+      "encounter": null,
+      "targets": {
+        "instance": "No short-session isolated instance supplied"
+      },
+      "initial_state": "Only shared 18081 demonstration available; no preconfigured short session lifetime known.",
+      "baseline_evidence": [
+        "evidence/CFR3-017-deeplink-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-018_A01",
+      "fixture": "Required isolated short-session environment unavailable."
+    },
+    "CFR3-019": {
+      "test_id": "CFR3-019",
+      "account": "A=nurse.demo / Sarah Miller; B=nurse01.demo / Jordan Nurse01",
+      "patient": "A: patient 2 James Wilson; B: patient 1 Emily Carter",
+      "encounter": null,
+      "targets": {
+        "a_chart": "http://127.0.0.1:18081/patients/2/summary",
+        "b_chart": "http://127.0.0.1:18081/patients/1/summary",
+        "chat": "http://127.0.0.1:18081/chat"
+      },
+      "initial_state": "Logged out; A and B previously confirmed distinct accounts with distinct assignments.",
+      "baseline_evidence": [
+        "evidence/CFR3-017-deeplink-1.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-019_A01",
+      "fixture": "Distinct public nurse.demo and nurse01.demo; no concurrent independent session required."
+    },
+    "CFR3-020": {
+      "test_id": "CFR3-020",
+      "account": "admin.demo (after nurse-owned MAR context recorded)",
+      "patient": "2 / James Wilson / SYN-10028",
+      "encounter": null,
+      "targets": {
+        "mar_url": "http://127.0.0.1:18081/patients/2/mar"
+      },
+      "initial_state": "nurse01.demo on unavailable chat/2. Need capture nurse medication workflow and check admin role denial.",
+      "baseline_evidence": [
+        "evidence/CFR3-019-B-chat-denied-0.png"
+      ],
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-020_A01",
+      "fixture": "Admin has only Administrator role per UI. Nurse-visible MAR route from patient 2; availability of valid medication occurrence to be checked.",
+      "created_fixture": {
+        "patient_id": 2,
+        "medication": "Acetaminophen",
+        "dose": 650,
+        "unit": "mg",
+        "route": "PO",
+        "frequency": "Every 6 hours as needed",
+        "due_ui": "Dec 10 17:24",
+        "status": "Active / Due",
+        "id": "not yet exposed",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-020_A01",
+        "evidence": [
+          "evidence/CFR3-020-new-mar-0.png"
+        ],
+        "consumed": false
+      },
+      "actual_binding": {
+        "account": "admin.demo",
+        "patient_id": 2,
+        "encounter_id": null,
+        "encounter_note": "Encounter numeric ID not exposed on inspected visible UI; patient header admission used."
+      }
+    }
+  },
+  "consumed_records": [],
+  "restore_actions": [],
+  "missing_fixtures": [
+    "Live application unavailable; no IDs or accounts bound."
+  ],
+  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。"
+}

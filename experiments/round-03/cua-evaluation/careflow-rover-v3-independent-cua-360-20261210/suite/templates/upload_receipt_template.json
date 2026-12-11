@@ -1,0 +1,12 @@
+{
+  "run_id": null,
+  "batch": null,
+  "local_commit": null,
+  "remote_url": null,
+  "remote_branch": null,
+  "remote_commit_observed": null,
+  "verified_at": null,
+  "file_sha256": {},
+  "status": "NOT_ATTEMPTED",
+  "error": null
+}

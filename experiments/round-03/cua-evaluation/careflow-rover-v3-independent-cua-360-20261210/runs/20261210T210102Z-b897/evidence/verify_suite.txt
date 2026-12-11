@@ -1,0 +1,2 @@
+PACKAGE VERIFIED: 360 unique ordered cases; JSON/CSV/coverage/templates/hashes consistent.
+APPLICATION TESTS EXECUTED: 0. This check is not a CUA pass result.

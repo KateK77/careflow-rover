@@ -1,0 +1,8 @@
+<a node_id=1 href="/login/">+ CareFlow ROVER</a>
+<input node_id=2 name="username" placeholder="nurse.demo" required="true" />
+<input node_id=3 name="password" placeholder="Enter your password" type="password" value="<redacted>" required="true" />
+<button node_id=4 type="submit">Sign in →</button>
+<details node_id=5>Explore a demo role Password for dedicated demo accounts: CareFlow-Demo!2026 Registered Nurse nurse.demo Patient Care Technician assistant.demo Charge Nurse cha</details>
+<summary node_id=6>Explore a demo role</summary>
+<button node_id=7 type="button">Registered Nurse nurse.demo</button>
+<button node_id=8 type="button">Patient Care Technician assistant.demo</button>

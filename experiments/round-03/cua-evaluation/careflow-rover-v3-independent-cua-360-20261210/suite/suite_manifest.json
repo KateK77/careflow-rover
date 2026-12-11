@@ -1,0 +1,162 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "suite_version": "1.0.0",
+  "source_specification_version": "V3",
+  "created_date": "2026-12-10",
+  "status": "FROZEN_NOT_EXECUTED",
+  "total_tests": 360,
+  "difficulty_counts": {
+    "Easy": 25,
+    "Medium": 148,
+    "Hard": 171,
+    "Complex": 16
+  },
+  "module_count": 21,
+  "id_prefix": "CFR3",
+  "source_file": "description_v3_source.txt",
+  "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
+  "batch_size": 20,
+  "batches": [
+    {
+      "batch": "batch-001",
+      "first_id": "CFR3-001",
+      "last_id": "CFR3-020",
+      "count": 20
+    },
+    {
+      "batch": "batch-002",
+      "first_id": "CFR3-021",
+      "last_id": "CFR3-040",
+      "count": 20
+    },
+    {
+      "batch": "batch-003",
+      "first_id": "CFR3-041",
+      "last_id": "CFR3-060",
+      "count": 20
+    },
+    {
+      "batch": "batch-004",
+      "first_id": "CFR3-061",
+      "last_id": "CFR3-080",
+      "count": 20
+    },
+    {
+      "batch": "batch-005",
+      "first_id": "CFR3-081",
+      "last_id": "CFR3-100",
+      "count": 20
+    },
+    {
+      "batch": "batch-006",
+      "first_id": "CFR3-101",
+      "last_id": "CFR3-120",
+      "count": 20
+    },
+    {
+      "batch": "batch-007",
+      "first_id": "CFR3-121",
+      "last_id": "CFR3-140",
+      "count": 20
+    },
+    {
+      "batch": "batch-008",
+      "first_id": "CFR3-141",
+      "last_id": "CFR3-160",
+      "count": 20
+    },
+    {
+      "batch": "batch-009",
+      "first_id": "CFR3-161",
+      "last_id": "CFR3-180",
+      "count": 20
+    },
+    {
+      "batch": "batch-010",
+      "first_id": "CFR3-181",
+      "last_id": "CFR3-200",
+      "count": 20
+    },
+    {
+      "batch": "batch-011",
+      "first_id": "CFR3-201",
+      "last_id": "CFR3-220",
+      "count": 20
+    },
+    {
+      "batch": "batch-012",
+      "first_id": "CFR3-221",
+      "last_id": "CFR3-240",
+      "count": 20
+    },
+    {
+      "batch": "batch-013",
+      "first_id": "CFR3-241",
+      "last_id": "CFR3-260",
+      "count": 20
+    },
+    {
+      "batch": "batch-014",
+      "first_id": "CFR3-261",
+      "last_id": "CFR3-280",
+      "count": 20
+    },
+    {
+      "batch": "batch-015",
+      "first_id": "CFR3-281",
+      "last_id": "CFR3-300",
+      "count": 20
+    },
+    {
+      "batch": "batch-016",
+      "first_id": "CFR3-301",
+      "last_id": "CFR3-320",
+      "count": 20
+    },
+    {
+      "batch": "batch-017",
+      "first_id": "CFR3-321",
+      "last_id": "CFR3-340",
+      "count": 20
+    },
+    {
+      "batch": "batch-018",
+      "first_id": "CFR3-341",
+      "last_id": "CFR3-360",
+      "count": 20
+    }
+  ],
+  "supersedes": null,
+  "old_suite_policy": "Do not overwrite or treat old 387-case IDs as equivalent.",
+  "files_sha256": {
+    "CODEX_EXECUTION_PROMPT.md": "7c8f60f25210646e4f3e03a6f66d1c794ee3210a9ea725529485ce4ec593739b",
+    "DESIGN_REVIEW.md": "49f661ab4f796e70f9562923ac3345727beef82c0af8205e53fd78ae2bdcbec7",
+    "EVALUATION_RULES.md": "395b66ff47ac81f617a0d492e40313e4d6a28a8503fa63e1cea7c192e96241da",
+    "FIXTURE_PLAN.md": "29b95dd87e0de3f39364c35593b85904101811e5a8c97a409a094679cf6ebce5",
+    "NON_CUA_REVIEW.md": "7f3f4e8525f15417f75c344090a8c19b891951618655de972f9e4873de63244c",
+    "PREFLIGHT.md": "57a2c17801db7bd9b1a3176c13f617f26391bb3e666660b19acb9e73ec533f96",
+    "README.md": "a4aa59b64c29210e4ad73b01f4bb2662657e803d4a0f29499e7487439e4839a1",
+    "coverage.json": "c5ad8f57f3daf6fd290743af9a84dbad0058cf0e64ecb887ff12584e4d967816",
+    "coverage_matrix.csv": "d6983fec1445eada0eb0bd1492a03eee00d0e1cb901c22862e1c5eb9daaef7b5",
+    "description_v3_source.txt": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
+    "fixtures/README.md": "279f3292874c8b1de715174b7b0931f7a9aca4fd8ae92f78e6ececf4ca2ccfda",
+    "fixtures/fake_image.png": "b9f43a8ccccf5e54aea358d6736dd0358059467ed9c1375313961f50028004a7",
+    "fixtures/not_an_image.txt": "bf48a8b7bb957c979b1c12e24ac198d2e35a6d7e3ecf370af61031a5cf6dc29e",
+    "fixtures/synthetic_image.png": "344c5c3dd22f1b3e103d70ca1d7ed4f70e65f036fead4ebb62d9383adad2f147",
+    "requirements_traceability.csv": "f34a506b84d708fac16d566fb6a40878a320d0b7936356f0c2be4fd1673087de",
+    "templates/README.md": "350c01d8d0b93549e3d47ed52b4c543d33a5b6e5494ba7e7546ed4d8be14e211",
+    "templates/attempt_event_template.json": "1205f88d8b3dea0e57be73dc8c6f988e3d4f76aa070c98e69fd58bd30eb5edca",
+    "templates/attempts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "templates/batch_report_template.md": "088f6c87c2f587c24344d008ac5b7a30d4948e8ae5cc6b081752db6bb49afe81",
+    "templates/checkpoint.json": "715052b4b92aea557c26a4781ddc4becccc20651f6aa2101256d006ec62b451c",
+    "templates/environment.json": "c94fdb3143dc4c4c29f8214371e1c79ece5e53d8fb3c6c62a374f7b383b9388b",
+    "templates/fixture_bindings.json": "1bc1ff85172e2d4b9cffd9f47bc7d03039bfd73c3b4da3f032db2247d69a2e61",
+    "templates/results.csv": "d893b0acc28bcb9e3ad8d4ea0c0b1a55d253b66fd18e8cfc638656ea7cd48909",
+    "templates/results.json": "0bcd05068e1992297049af7971a41015cb552fd8c1367c8e9d9701d0daf6ab14",
+    "templates/upload_receipt_template.json": "f622e2486109335d48106ab54e0a4af339f24fd4c426c8a3168eb4d1035e364c",
+    "test_cases/all_tests.csv": "51f564f6e577f2cda56e7b00e485c0aa5b4bfa7bef166cadb4261d8916d729ee",
+    "test_cases/all_tests.json": "7f794c8b4aaaf8dbf33cc53214c67accdfe585bb76a2886a5f8843d891bf845f",
+    "test_cases/all_tests.md": "a32de30dd7ccd72a89ab3bcc3163427fa59c991ae1a5353617fbc21ccf449faf",
+    "verify_suite.py": "ca8478e74d5bacfc1745d2b07b000f438ed8eb4bb3f9d6897dc7214902214ae7"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": null,
+  "accounts": {},
+  "test_bindings": {},
+  "consumed_records": [],
+  "restore_actions": [],
+  "missing_fixtures": [],
+  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。"
+}

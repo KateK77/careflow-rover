@@ -1,0 +1,16 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=29 href="/patients">Patients 40</a>
+<a node_id=30 href="/brain">Brain</a>
+<a node_id=31 href="/scan">Scan</a>
+<a node_id=32 href="/chat">Chat</a>
+<a node_id=33 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<button node_id=51 type="button">Deactivate</button>
+<button node_id=52 type="button">Deactivate</button>
+<button node_id=53 type="button">Deactivate</button>
+<button node_id=54 type="button">Deactivate</button>
+<button node_id=55 type="button">Deactivate</button>
+<button node_id=56 type="button">Deactivate</button>
+<button node_id=57 type="button">Deactivate</button>
+<input node_id=58 aria-label="Search audit history" placeholder="Action, username, outcome, or target ID" />
+<button node_id=59 type="button">Search</button>

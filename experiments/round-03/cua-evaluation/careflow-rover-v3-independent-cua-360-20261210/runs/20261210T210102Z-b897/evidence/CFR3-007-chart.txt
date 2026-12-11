@@ -1,0 +1,25 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=35 href="/patients">Patients 14</a>
+<a node_id=36 href="/brain">Brain</a>
+<a node_id=37 href="/scan">Scan</a>
+<a node_id=38 href="/chat">Chat</a>
+<a node_id=39 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<button node_id=3>Mobile Preview</button>
+<a node_id=4 aria-label="Notifications, 1 unread" href="/notifications">1</a>
+<button node_id=5>Sign out</button>
+<a node_id=40 href="/patients">← Patient list</a>
+<button node_id=41 type="button">Print wristband</button>
+<a node_id=42 href="/patients/1/summary">Summary</a>
+<a node_id=43 href="/patients/1/mar">MAR</a>
+<a node_id=44 href="/patients/1/flowsheets">Flowsheets</a>
+<a node_id=45 href="/patients/1/orders">Orders &amp; labs</a>
+<a node_id=46 href="/patients/1/notes">Notes</a>
+<a node_id=47 href="/patients/1/handoff">Handoff</a>
+<a node_id=48 href="/patients/1/lda">LDAs</a>
+<a node_id=49 href="/patients/1/images">Images</a>
+<a node_id=50 href="/patients/1/blood">Blood</a>
+<a node_id=51 href="/patients/1/timeline">Timeline</a>
+<a node_id=52 href="/patients/1/operations">Operations</a>
+<button node_id=53 type="button">+ Medication</button>
+<button node_id=54 type="button">+ Lab order</button>

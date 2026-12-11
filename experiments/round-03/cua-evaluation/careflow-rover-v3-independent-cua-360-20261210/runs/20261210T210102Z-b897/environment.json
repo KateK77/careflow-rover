@@ -1,0 +1,41 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": "20261210T210102Z-b897",
+  "base_url": "http://127.0.0.1:18081",
+  "repository_path": "C:\\Users\\jiawe\\Documents\\Codex\\2026-11-16\\files-pasted-by-the-user-project-4\\outputs\\careflow-rover",
+  "remote_url": "https://github.com/KateK77/careflow-rover.git",
+  "branch": "main",
+  "commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+  "git_status": "clean (user-supplied git status --short: empty)",
+  "application_version": "V3 (repository README at matched commit; login confirms Rover)",
+  "browser_tool": "Connected Chrome extension; family verified by runtime documentation",
+  "browser_version": null,
+  "timezone": "America/Chicago (client context; app/viewer timezone unverified)",
+  "server_time": null,
+  "browser_time": null,
+  "viewport_css": null,
+  "data_is_synthetic": true,
+  "isolated_instance": null,
+  "backup_evidence": null,
+  "scope_decisions": [],
+  "documented_policies": {},
+  "preflight_limitations": [
+    "No access to Windows database/media; no backup performed.",
+    "No confirmed disposable reset clone or preconfigured fault instance.",
+    "Browser exact version, timezone and viewport CSS measurement pending. Specialty fixtures will be bound per test."
+  ],
+  "documented_base_url": "http://127.0.0.1:18081",
+  "candidate_repository": "https://github.com/KateK77/careflow-rover",
+  "remote_observed_branch": "main",
+  "remote_observed_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+  "documented_application_version": "V3",
+  "live_application_identity": "CareFlow Rover; verified login page",
+  "synthetic_evidence": "Login footer: Educational demonstration — synthetic patient data only. Not for clinical use.",
+  "live_version_verified": true,
+  "reachability_restored_at": "2026-12-10T22:45:55.386912+00:00",
+  "live_preflight_evidence": [
+    "evidence/preflight_resumed_login.png",
+    "evidence/preflight_resumed_roles.png"
+  ],
+  "repository_metadata_evidence": "User-provided PowerShell output in this conversation, independently matched to remote main."
+}

@@ -1,0 +1,17 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": null,
+  "test_id": null,
+  "attempt_id": null,
+  "event_type": "START|STEP|FINISH|INTERRUPTED|RECOVERED",
+  "timestamp": null,
+  "actor_username": null,
+  "patient_id": null,
+  "encounter_id": null,
+  "target_ids": {},
+  "last_action": null,
+  "side_effect_state": "NONE|POSSIBLE|CONFIRMED",
+  "actual": null,
+  "evidence": [],
+  "next_safe_action": null
+}

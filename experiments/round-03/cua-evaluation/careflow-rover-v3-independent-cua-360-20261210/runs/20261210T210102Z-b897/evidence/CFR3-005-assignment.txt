@@ -1,0 +1,9 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=17 href="/patients">Patients 14</a>
+<a node_id=18 href="/brain">Brain</a>
+<a node_id=19 href="/scan">Scan</a>
+<a node_id=20 href="/chat">Chat</a>
+<a node_id=21 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<a node_id=36 href="/patients/1/mar">Open MAR →</a>
+<button node_id=37 type="button">Change nurse assignment</button>

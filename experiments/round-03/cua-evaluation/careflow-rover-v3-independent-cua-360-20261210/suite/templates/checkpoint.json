@@ -1,0 +1,23 @@
+{
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": null,
+  "application_head": null,
+  "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
+  "last_finalized_test_id": null,
+  "in_progress_test_id": null,
+  "next_test_id": "CFR3-001",
+  "last_action": null,
+  "last_target_ids": {},
+  "side_effect_uncertain": false,
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_APPLICABLE": 0,
+    "NOT_RUN": 360
+  },
+  "last_saved_at": null,
+  "last_verified_upload": null,
+  "pending_upload_batches": [],
+  "notes": "空白模板，尚未执行；恢复前必须读取results、attempts与现场。"
+}
