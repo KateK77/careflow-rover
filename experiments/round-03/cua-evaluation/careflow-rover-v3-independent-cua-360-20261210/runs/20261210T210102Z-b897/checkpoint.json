@@ -21,18 +21,16 @@
     "NOT_APPLICABLE": 0,
     "NOT_RUN": 300
   },
-  "last_saved_at": "2026-12-11T02:36:24.233855+00:00",
+  "last_saved_at": "2026-12-11T02:39:44.181Z",
   "last_verified_upload": {
-    "batch": 2,
+    "batch": 3,
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "commit": "a2483d3ce1d8637e7a2139e859b87f577fadb160",
-    "verified_at": "2026-12-11T01:52:15.256Z",
-    "status": "VERIFIED_WITH_DISCLOSED_EVIDENCE_GAPS"
+    "commit": "691d0e7df597a46e9357ad1be3a750504a34c932",
+    "verified_at": "2026-12-11T02:39:44.181Z",
+    "status": "VERIFIED"
   },
-  "pending_upload_batches": [
-    3
-  ],
+  "pending_upload_batches": [],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
   "run_status": "EXECUTING",
   "last_archived_batch": 3,
