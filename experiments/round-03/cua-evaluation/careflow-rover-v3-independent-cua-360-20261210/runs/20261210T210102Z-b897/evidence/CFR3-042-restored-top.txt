@@ -1,0 +1,14 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 14</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<input node_id=12 aria-label="Search patients" placeholder="Search name, MRN, or room" />
+<select node_id=13 aria-label="Filter by unit">All units Medical-Surgical Cardiology Orthopedics</select>
+<select node_id=14 aria-label="Filter by nurse" value="7">All nurses Unassigned Sarah Miller Morgan Taylor Jordan Nurse01 Jordan Nurse02 Jordan Nurse03 Jordan Nurse04 Jordan Nurse05 Jordan Nurse06 Jordan Nurse07 Jordan</select>
+<select node_id=15 aria-label="Sort patients" value="name">Room ↑ Name A–Z</select>
+<a node_id=46 href="/patients/11/summary">AS Amelia Scott 58 years · Female · SYN-10037 422B Community-acquired pneumonia Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · </a>
+<a node_id=47 href="/patients/12/summary">BH Benjamin Hall 56 years · Male · SYN-10038 423A Type 2 diabetes management Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Adm</a>
+<a node_id=48 href="/patients/13/summary">CY Charlotte Young 56 years · Female · SYN-10039 424B Postoperative recovery Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Med</a>

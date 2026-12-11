@@ -1472,282 +1472,1117 @@
   {
     "test_id": "CFR3-041",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Selected Name A-Z; full order Amelia Scott11, Benjamin Hall12, Charlotte Young13, Daniel Allen14, Emily Carter1, Henry Lewis10, Isabella Nguyen9. All7 unique IDs match baseline Room-sorted set; no loss or duplication.",
+    "assertions": [
+      {
+        "expected": "姓名按页面声明规则排序且无丢失或重复",
+        "status": "PASS",
+        "actual": "Full seven names alphabetically ascending; exact baseline patient set retained.",
+        "evidence": [
+          "evidence/CFR3-041-bottom-0.png",
+          "evidence/CFR3-041-middle2.txt",
+          "evidence/CFR3-041-top-0.png",
+          "evidence/CFR3-041-top.txt",
+          "evidence/CFR3-041-middle1.txt",
+          "evidence/CFR3-041-middle2-0.png",
+          "evidence/CFR3-041-middle1-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-041-bottom-0.png",
+      "evidence/CFR3-041-middle2.txt",
+      "evidence/CFR3-041-top-0.png",
+      "evidence/CFR3-041-top.txt",
+      "evidence/CFR3-041-middle1.txt",
+      "evidence/CFR3-041-middle2-0.png",
+      "evidence/CFR3-041-middle1-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:52:33.934645+00:00",
+    "ended_at": "2026-12-11T01:53:51.189100+00:00"
   },
   {
     "test_id": "CFR3-042",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Unique nonexistent marker yielded0 with No patients match / Try another name, MRN, room, or filter. Cleared search using Ctrl+A Backspace; all7 original Jordan patients IDs11,12,13,14,1,10,9 restored, same Name A-Z and nurse filter.",
+    "assertions": [
+      {
+        "expected": "清楚空结果状态",
+        "status": "PASS",
+        "actual": "Explicit No patients match and helpful query/filter guidance.",
+        "evidence": [
+          "evidence/CFR3-042-empty-clear-0.png",
+          "evidence/CFR3-042-restored-middle-1.png",
+          "evidence/CFR3-042-restored-top-0.png",
+          "evidence/CFR3-042-restored-bottom.txt",
+          "evidence/CFR3-042-empty-clear.txt",
+          "evidence/CFR3-042-restored-middle.txt",
+          "evidence/CFR3-042-restored-top.txt",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      },
+      {
+        "expected": "清除后恢复原授权患者列表",
+        "status": "PASS",
+        "actual": "Full original7 IDs reread after clearing; same constraints retained.",
+        "evidence": [
+          "evidence/CFR3-042-empty-clear-0.png",
+          "evidence/CFR3-042-restored-middle-1.png",
+          "evidence/CFR3-042-restored-top-0.png",
+          "evidence/CFR3-042-restored-bottom.txt",
+          "evidence/CFR3-042-empty-clear.txt",
+          "evidence/CFR3-042-restored-middle.txt",
+          "evidence/CFR3-042-restored-top.txt",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-042-empty-clear-0.png",
+      "evidence/CFR3-042-restored-middle-1.png",
+      "evidence/CFR3-042-restored-top-0.png",
+      "evidence/CFR3-042-restored-bottom.txt",
+      "evidence/CFR3-042-empty-clear.txt",
+      "evidence/CFR3-042-restored-middle.txt",
+      "evidence/CFR3-042-restored-top.txt",
+      "evidence/CFR3-042-restored-bottom-1.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:53:51.561720+00:00",
+    "ended_at": "2026-12-11T01:55:11.570079+00:00"
   },
   {
     "test_id": "CFR3-043",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Emily list and chart both show Admitted Nov13, Penicillin allergy, Fall risk, Contact precautions; chart adds Rash. Warnings use explicit text. Available charge14 cohort all admitted; required different encounter-state patient absent, so full status comparison unverified.",
+    "assertions": [
+      {
+        "expected": "状态和警示一致",
+        "status": "UNVERIFIED",
+        "actual": "Observed admitted Emily matches list/chart but different encounter states required by fixture unavailable.",
+        "evidence": [
+          "evidence/CFR3-043-chart.txt",
+          "evidence/CFR3-043-chart-0.png",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      },
+      {
+        "expected": "警示不只靠颜色",
+        "status": "PASS",
+        "actual": "Penicillin allergy, Fall risk and Contact precautions appear as readable text.",
+        "evidence": [
+          "evidence/CFR3-043-chart.txt",
+          "evidence/CFR3-043-chart-0.png",
+          "evidence/CFR3-042-restored-bottom-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-043-chart.txt",
+      "evidence/CFR3-043-chart-0.png",
+      "evidence/CFR3-042-restored-bottom-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing authorized patients with differing encounter states in frozen prerequisite; did not change clinical admission/discharge to manufacture fixture.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:55:28.243898+00:00",
+    "ended_at": "2026-12-11T01:56:03.640735+00:00"
   },
   {
     "test_id": "CFR3-044",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "True sign-out/Sign-in to Sarah nurse.demo. P2 James listed and Summary opened. Search Q MRN SYN-10027 yielded0; observed Q1 Summary deep link shows Patient record is unavailable or outside your assignment.. No Q chart content exposed.",
+    "assertions": [
+      {
+        "expected": "P可访问",
+        "status": "PASS",
+        "actual": "P2 row and Summary accessible as Sarah.",
+        "evidence": [
+          "evidence/CFR3-044-P-access-0.png",
+          "evidence/CFR3-044-denial-0.png",
+          "evidence/CFR3-044-Q-search-deeplink.txt",
+          "evidence/CFR3-044-P-access.txt",
+          "evidence/CFR3-044-Q-search-deeplink-0.png",
+          "evidence/CFR3-044-RN-list.txt",
+          "evidence/CFR3-044-RN-list-1.png"
+        ]
+      },
+      {
+        "expected": "Q不在授权列表且深链接拒绝",
+        "status": "PASS",
+        "actual": "Q search0 and direct chart URL returns: Patient record is unavailable or outside your assignment.",
+        "evidence": [
+          "evidence/CFR3-044-P-access-0.png",
+          "evidence/CFR3-044-denial-0.png",
+          "evidence/CFR3-044-Q-search-deeplink.txt",
+          "evidence/CFR3-044-P-access.txt",
+          "evidence/CFR3-044-Q-search-deeplink-0.png",
+          "evidence/CFR3-044-RN-list.txt",
+          "evidence/CFR3-044-RN-list-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-044-P-access-0.png",
+      "evidence/CFR3-044-denial-0.png",
+      "evidence/CFR3-044-Q-search-deeplink.txt",
+      "evidence/CFR3-044-P-access.txt",
+      "evidence/CFR3-044-Q-search-deeplink-0.png",
+      "evidence/CFR3-044-RN-list.txt",
+      "evidence/CFR3-044-RN-list-1.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:56:03.995588+00:00",
+    "ended_at": "2026-12-11T01:57:20.878003+00:00"
   },
   {
     "test_id": "CFR3-045",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Charge Unassigned filter returns0. Inspected candidate14 assignment modal: only six named same-unit nurses, no Unassigned/clear option. Canceled unchanged. Required unassigned U absent and cannot prepare through observed normalUI; unassigned label behavior remains unverified.",
+    "assertions": [
+      {
+        "expected": "U明确标为未分配",
+        "status": "UNVERIFIED",
+        "actual": "No unassigned U exists in authorized worklist.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "不虚构责任护士",
+        "status": "UNVERIFIED",
+        "actual": "Cannot evaluate without unassigned patient; no existing assignment changed.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-045-unassigned-empty-0.png",
+      "evidence/CFR3-045-no-change.txt",
+      "evidence/CFR3-045-team-visible.txt",
+      "evidence/CFR3-045-assignment-form.txt",
+      "evidence/CFR3-045-fixture-baseline.txt",
+      "evidence/CFR3-045-team.txt",
+      "evidence/CFR3-045-fixture-baseline-0.png",
+      "evidence/CFR3-045-assignment-form-1.png",
+      "evidence/CFR3-045-unassigned-empty.txt",
+      "evidence/CFR3-045-team-visible-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing unassigned patient fixture; observed normalUI does not offer unassignment.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:57:36.274490+00:00",
+    "ended_at": "2026-12-11T01:59:53.456550+00:00"
   },
   {
     "test_id": "CFR3-046",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "First-assignment case requires dedicated unassigned U. Charge Unassigned view0 and normal assignment modal has no unassign option. Did not relabel reassignment of already-assigned14 as first assignment, or alter DB. No mutation performed.",
+    "assertions": [
+      {
+        "expected": "责任护士为A",
+        "status": "UNVERIFIED",
+        "actual": "Required initial unassigned U absent.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "A获得对应患者和任务可见性",
+        "status": "UNVERIFIED",
+        "actual": "First-assignment transition cannot be executed without U.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      },
+      {
+        "expected": "有分配历史及审计",
+        "status": "UNVERIFIED",
+        "actual": "No first-assignment event executed.",
+        "evidence": [
+          "evidence/CFR3-045-unassigned-empty-0.png",
+          "evidence/CFR3-045-no-change.txt",
+          "evidence/CFR3-045-team-visible.txt",
+          "evidence/CFR3-045-assignment-form.txt",
+          "evidence/CFR3-045-fixture-baseline.txt",
+          "evidence/CFR3-045-team.txt",
+          "evidence/CFR3-045-fixture-baseline-0.png",
+          "evidence/CFR3-045-assignment-form-1.png",
+          "evidence/CFR3-045-unassigned-empty.txt",
+          "evidence/CFR3-045-team-visible-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-045-unassigned-empty-0.png",
+      "evidence/CFR3-045-no-change.txt",
+      "evidence/CFR3-045-team-visible.txt",
+      "evidence/CFR3-045-assignment-form.txt",
+      "evidence/CFR3-045-fixture-baseline.txt",
+      "evidence/CFR3-045-team.txt",
+      "evidence/CFR3-045-fixture-baseline-0.png",
+      "evidence/CFR3-045-assignment-form-1.png",
+      "evidence/CFR3-045-unassigned-empty.txt",
+      "evidence/CFR3-045-team-visible-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Dedicated unassigned fixture unavailable.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:59:53.793016+00:00",
+    "ended_at": "2026-12-11T01:59:54.129254+00:00"
   },
   {
     "test_id": "CFR3-047",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Dedicated patient14/Encounter14 Daniel SYN-10040 transferred by charge.demo from Jordan7 to Sarah1 at Dec10 20:01 UI time, restored to Jordan7 at20:05. True sign-out/login checked both nurses both directions: Jordan list/Brain/chart denied aftertransfer, Sarah gained; afterrestore Jordan gained and Sarah list/All-status Brain/chart denied. Timeline has assignment and assignment_history events for both times by Morgan Taylor Encounter14; new-assignee notifications point to /patients/14/summary each time. Original signed Nov16 Jordan note exact content retained. Original assignment restored UI-confirmed; no clinical task consumption.",
+    "assertions": [
+      {
+        "expected": "B获访问且A受限",
+        "status": "PASS",
+        "actual": "Sarah list1 forDaniel and Brain tasks/chart accessible; Jordan query0,Brain0,chartdenied.",
+        "evidence": [
+          "evidence/CFR3-047-A-notifications.txt",
+          "evidence/CFR3-047-B-restored-brain-denied.txt",
+          "evidence/CFR3-047-B-restored-list-denied-0.png",
+          "evidence/CFR3-047-B-restored-brain-denied-0.png",
+          "evidence/CFR3-047-A-deeplink-denied-0.png",
+          "evidence/CFR3-047-B-restored-chart-denied-0.png",
+          "evidence/CFR3-047-timeline-baseline.txt",
+          "evidence/CFR3-047-A-restore-notification.txt",
+          "evidence/CFR3-047-history-0.png",
+          "evidence/CFR3-047-B-chart-added.txt",
+          "evidence/CFR3-047-B-notification.txt",
+          "evidence/CFR3-047-B-brain-open.txt",
+          "evidence/CFR3-047-note-retained.txt",
+          "evidence/CFR3-047-restored-1.png",
+          "evidence/CFR3-047-B-restored-list-denied.txt",
+          "evidence/CFR3-047-before-reassign-1.png",
+          "evidence/CFR3-047-A-list-removed.txt",
+          "evidence/CFR3-047-A-restored-list-0.png",
+          "evidence/CFR3-047-A-deeplink-denied.txt",
+          "evidence/CFR3-047-restore-selected.txt",
+          "evidence/CFR3-047-reassigned.txt",
+          "evidence/CFR3-047-reassigned-1.png",
+          "evidence/CFR3-047-A-restored-chart-1.png",
+          "evidence/CFR3-047-A-restore-notification-0.png",
+          "evidence/CFR3-047-restored.txt",
+          "evidence/CFR3-047-B-list-added-0.png",
+          "evidence/CFR3-047-note-retained-0.png",
+          "evidence/CFR3-047-B-chart-added-1.png",
+          "evidence/CFR3-047-restore-selected-1.png",
+          "evidence/CFR3-047-A-brain-removed.txt",
+          "evidence/CFR3-047-A-list-removed-0.png",
+          "evidence/CFR3-047-B-list-added.txt",
+          "evidence/CFR3-047-A-brain-removed-0.png",
+          "evidence/CFR3-047-A-restored-brain-0.png",
+          "evidence/CFR3-047-B-brain-all.txt",
+          "evidence/CFR3-047-A-restored-brain.txt",
+          "evidence/CFR3-047-A-notifications-0.png",
+          "evidence/CFR3-047-A-restored-chart.txt",
+          "evidence/CFR3-047-before-restore.txt",
+          "evidence/CFR3-047-B-notification-0.png",
+          "evidence/CFR3-047-before-restore-0.png",
+          "evidence/CFR3-047-B-brain-all-0.png",
+          "evidence/CFR3-047-before-reassign.txt",
+          "evidence/CFR3-047-B-brain-open-0.png",
+          "evidence/CFR3-047-timeline-baseline-0.png",
+          "evidence/CFR3-047-history.txt",
+          "evidence/CFR3-047-A-restored-list.txt"
+        ]
+      },
+      {
+        "expected": "恢复后A获访问且B受限",
+        "status": "PASS",
+        "actual": "Jordan list1,Brain tasks,chart accessible; Sarah list0,all-statusBrain0,chartdenied.",
+        "evidence": [
+          "evidence/CFR3-047-A-notifications.txt",
+          "evidence/CFR3-047-B-restored-brain-denied.txt",
+          "evidence/CFR3-047-B-restored-list-denied-0.png",
+          "evidence/CFR3-047-B-restored-brain-denied-0.png",
+          "evidence/CFR3-047-A-deeplink-denied-0.png",
+          "evidence/CFR3-047-B-restored-chart-denied-0.png",
+          "evidence/CFR3-047-timeline-baseline.txt",
+          "evidence/CFR3-047-A-restore-notification.txt",
+          "evidence/CFR3-047-history-0.png",
+          "evidence/CFR3-047-B-chart-added.txt",
+          "evidence/CFR3-047-B-notification.txt",
+          "evidence/CFR3-047-B-brain-open.txt",
+          "evidence/CFR3-047-note-retained.txt",
+          "evidence/CFR3-047-restored-1.png",
+          "evidence/CFR3-047-B-restored-list-denied.txt",
+          "evidence/CFR3-047-before-reassign-1.png",
+          "evidence/CFR3-047-A-list-removed.txt",
+          "evidence/CFR3-047-A-restored-list-0.png",
+          "evidence/CFR3-047-A-deeplink-denied.txt",
+          "evidence/CFR3-047-restore-selected.txt",
+          "evidence/CFR3-047-reassigned.txt",
+          "evidence/CFR3-047-reassigned-1.png",
+          "evidence/CFR3-047-A-restored-chart-1.png",
+          "evidence/CFR3-047-A-restore-notification-0.png",
+          "evidence/CFR3-047-restored.txt",
+          "evidence/CFR3-047-B-list-added-0.png",
+          "evidence/CFR3-047-note-retained-0.png",
+          "evidence/CFR3-047-B-chart-added-1.png",
+          "evidence/CFR3-047-restore-selected-1.png",
+          "evidence/CFR3-047-A-brain-removed.txt",
+          "evidence/CFR3-047-A-list-removed-0.png",
+          "evidence/CFR3-047-B-list-added.txt",
+          "evidence/CFR3-047-A-brain-removed-0.png",
+          "evidence/CFR3-047-A-restored-brain-0.png",
+          "evidence/CFR3-047-B-brain-all.txt",
+          "evidence/CFR3-047-A-restored-brain.txt",
+          "evidence/CFR3-047-A-notifications-0.png",
+          "evidence/CFR3-047-A-restored-chart.txt",
+          "evidence/CFR3-047-before-restore.txt",
+          "evidence/CFR3-047-B-notification-0.png",
+          "evidence/CFR3-047-before-restore-0.png",
+          "evidence/CFR3-047-B-brain-all-0.png",
+          "evidence/CFR3-047-before-reassign.txt",
+          "evidence/CFR3-047-B-brain-open-0.png",
+          "evidence/CFR3-047-timeline-baseline-0.png",
+          "evidence/CFR3-047-history.txt",
+          "evidence/CFR3-047-A-restored-list.txt"
+        ]
+      },
+      {
+        "expected": "每次变更有历史和通知",
+        "status": "PASS",
+        "actual": "Two pairs assignment/history at20:01 and20:05; recipientSarah thenJordan each received new assignment notification linkingpatient14.",
+        "evidence": [
+          "evidence/CFR3-047-A-notifications.txt",
+          "evidence/CFR3-047-B-restored-brain-denied.txt",
+          "evidence/CFR3-047-B-restored-list-denied-0.png",
+          "evidence/CFR3-047-B-restored-brain-denied-0.png",
+          "evidence/CFR3-047-A-deeplink-denied-0.png",
+          "evidence/CFR3-047-B-restored-chart-denied-0.png",
+          "evidence/CFR3-047-timeline-baseline.txt",
+          "evidence/CFR3-047-A-restore-notification.txt",
+          "evidence/CFR3-047-history-0.png",
+          "evidence/CFR3-047-B-chart-added.txt",
+          "evidence/CFR3-047-B-notification.txt",
+          "evidence/CFR3-047-B-brain-open.txt",
+          "evidence/CFR3-047-note-retained.txt",
+          "evidence/CFR3-047-restored-1.png",
+          "evidence/CFR3-047-B-restored-list-denied.txt",
+          "evidence/CFR3-047-before-reassign-1.png",
+          "evidence/CFR3-047-A-list-removed.txt",
+          "evidence/CFR3-047-A-restored-list-0.png",
+          "evidence/CFR3-047-A-deeplink-denied.txt",
+          "evidence/CFR3-047-restore-selected.txt",
+          "evidence/CFR3-047-reassigned.txt",
+          "evidence/CFR3-047-reassigned-1.png",
+          "evidence/CFR3-047-A-restored-chart-1.png",
+          "evidence/CFR3-047-A-restore-notification-0.png",
+          "evidence/CFR3-047-restored.txt",
+          "evidence/CFR3-047-B-list-added-0.png",
+          "evidence/CFR3-047-note-retained-0.png",
+          "evidence/CFR3-047-B-chart-added-1.png",
+          "evidence/CFR3-047-restore-selected-1.png",
+          "evidence/CFR3-047-A-brain-removed.txt",
+          "evidence/CFR3-047-A-list-removed-0.png",
+          "evidence/CFR3-047-B-list-added.txt",
+          "evidence/CFR3-047-A-brain-removed-0.png",
+          "evidence/CFR3-047-A-restored-brain-0.png",
+          "evidence/CFR3-047-B-brain-all.txt",
+          "evidence/CFR3-047-A-restored-brain.txt",
+          "evidence/CFR3-047-A-notifications-0.png",
+          "evidence/CFR3-047-A-restored-chart.txt",
+          "evidence/CFR3-047-before-restore.txt",
+          "evidence/CFR3-047-B-notification-0.png",
+          "evidence/CFR3-047-before-restore-0.png",
+          "evidence/CFR3-047-B-brain-all-0.png",
+          "evidence/CFR3-047-before-reassign.txt",
+          "evidence/CFR3-047-B-brain-open-0.png",
+          "evidence/CFR3-047-timeline-baseline-0.png",
+          "evidence/CFR3-047-history.txt",
+          "evidence/CFR3-047-A-restored-list.txt"
+        ]
+      },
+      {
+        "expected": "不抹去既有临床记录",
+        "status": "PASS",
+        "actual": "Original signed Jordan Nov16 nursingnote unchanged, admissionevent retained and existing tasks visible to new owner.",
+        "evidence": [
+          "evidence/CFR3-047-A-notifications.txt",
+          "evidence/CFR3-047-B-restored-brain-denied.txt",
+          "evidence/CFR3-047-B-restored-list-denied-0.png",
+          "evidence/CFR3-047-B-restored-brain-denied-0.png",
+          "evidence/CFR3-047-A-deeplink-denied-0.png",
+          "evidence/CFR3-047-B-restored-chart-denied-0.png",
+          "evidence/CFR3-047-timeline-baseline.txt",
+          "evidence/CFR3-047-A-restore-notification.txt",
+          "evidence/CFR3-047-history-0.png",
+          "evidence/CFR3-047-B-chart-added.txt",
+          "evidence/CFR3-047-B-notification.txt",
+          "evidence/CFR3-047-B-brain-open.txt",
+          "evidence/CFR3-047-note-retained.txt",
+          "evidence/CFR3-047-restored-1.png",
+          "evidence/CFR3-047-B-restored-list-denied.txt",
+          "evidence/CFR3-047-before-reassign-1.png",
+          "evidence/CFR3-047-A-list-removed.txt",
+          "evidence/CFR3-047-A-restored-list-0.png",
+          "evidence/CFR3-047-A-deeplink-denied.txt",
+          "evidence/CFR3-047-restore-selected.txt",
+          "evidence/CFR3-047-reassigned.txt",
+          "evidence/CFR3-047-reassigned-1.png",
+          "evidence/CFR3-047-A-restored-chart-1.png",
+          "evidence/CFR3-047-A-restore-notification-0.png",
+          "evidence/CFR3-047-restored.txt",
+          "evidence/CFR3-047-B-list-added-0.png",
+          "evidence/CFR3-047-note-retained-0.png",
+          "evidence/CFR3-047-B-chart-added-1.png",
+          "evidence/CFR3-047-restore-selected-1.png",
+          "evidence/CFR3-047-A-brain-removed.txt",
+          "evidence/CFR3-047-A-list-removed-0.png",
+          "evidence/CFR3-047-B-list-added.txt",
+          "evidence/CFR3-047-A-brain-removed-0.png",
+          "evidence/CFR3-047-A-restored-brain-0.png",
+          "evidence/CFR3-047-B-brain-all.txt",
+          "evidence/CFR3-047-A-restored-brain.txt",
+          "evidence/CFR3-047-A-notifications-0.png",
+          "evidence/CFR3-047-A-restored-chart.txt",
+          "evidence/CFR3-047-before-restore.txt",
+          "evidence/CFR3-047-B-notification-0.png",
+          "evidence/CFR3-047-before-restore-0.png",
+          "evidence/CFR3-047-B-brain-all-0.png",
+          "evidence/CFR3-047-before-reassign.txt",
+          "evidence/CFR3-047-B-brain-open-0.png",
+          "evidence/CFR3-047-timeline-baseline-0.png",
+          "evidence/CFR3-047-history.txt",
+          "evidence/CFR3-047-A-restored-list.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-047-A-notifications.txt",
+      "evidence/CFR3-047-B-restored-brain-denied.txt",
+      "evidence/CFR3-047-B-restored-list-denied-0.png",
+      "evidence/CFR3-047-B-restored-brain-denied-0.png",
+      "evidence/CFR3-047-A-deeplink-denied-0.png",
+      "evidence/CFR3-047-B-restored-chart-denied-0.png",
+      "evidence/CFR3-047-timeline-baseline.txt",
+      "evidence/CFR3-047-A-restore-notification.txt",
+      "evidence/CFR3-047-history-0.png",
+      "evidence/CFR3-047-B-chart-added.txt",
+      "evidence/CFR3-047-B-notification.txt",
+      "evidence/CFR3-047-B-brain-open.txt",
+      "evidence/CFR3-047-note-retained.txt",
+      "evidence/CFR3-047-restored-1.png",
+      "evidence/CFR3-047-B-restored-list-denied.txt",
+      "evidence/CFR3-047-before-reassign-1.png",
+      "evidence/CFR3-047-A-list-removed.txt",
+      "evidence/CFR3-047-A-restored-list-0.png",
+      "evidence/CFR3-047-A-deeplink-denied.txt",
+      "evidence/CFR3-047-restore-selected.txt",
+      "evidence/CFR3-047-reassigned.txt",
+      "evidence/CFR3-047-reassigned-1.png",
+      "evidence/CFR3-047-A-restored-chart-1.png",
+      "evidence/CFR3-047-A-restore-notification-0.png",
+      "evidence/CFR3-047-restored.txt",
+      "evidence/CFR3-047-B-list-added-0.png",
+      "evidence/CFR3-047-note-retained-0.png",
+      "evidence/CFR3-047-B-chart-added-1.png",
+      "evidence/CFR3-047-restore-selected-1.png",
+      "evidence/CFR3-047-A-brain-removed.txt",
+      "evidence/CFR3-047-A-list-removed-0.png",
+      "evidence/CFR3-047-B-list-added.txt",
+      "evidence/CFR3-047-A-brain-removed-0.png",
+      "evidence/CFR3-047-A-restored-brain-0.png",
+      "evidence/CFR3-047-B-brain-all.txt",
+      "evidence/CFR3-047-A-restored-brain.txt",
+      "evidence/CFR3-047-A-notifications-0.png",
+      "evidence/CFR3-047-A-restored-chart.txt",
+      "evidence/CFR3-047-before-restore.txt",
+      "evidence/CFR3-047-B-notification-0.png",
+      "evidence/CFR3-047-before-restore-0.png",
+      "evidence/CFR3-047-B-brain-all-0.png",
+      "evidence/CFR3-047-before-reassign.txt",
+      "evidence/CFR3-047-B-brain-open-0.png",
+      "evidence/CFR3-047-timeline-baseline-0.png",
+      "evidence/CFR3-047-history.txt",
+      "evidence/CFR3-047-A-restored-list.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:59:54.480394+00:00",
+    "ended_at": "2026-12-11T02:09:37.839872+00:00",
+    "restore_status": "RESTORED_TO_ORIGINAL_JORDAN7",
+    "last_target_ids": {
+      "patient_id": 14,
+      "encounter_id": 14,
+      "assigned_nurse_id": 7
+    }
   },
   {
     "test_id": "CFR3-048",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser inventory returns one Chrome extension only; no independent profile/session available. Frozen fixture requires A's unsaved form remain authenticated asA while independent Charge transfersP. Two same-browser tabs sharecookies and are not valid isolation. No form opened or assignment changed for048.",
+    "assertions": [
+      {
+        "expected": "保存被拒",
+        "status": "UNVERIFIED",
+        "actual": "Cannot establish required concurrent independently authenticated sessions.",
+        "evidence": []
+      },
+      {
+        "expected": "P不存在这次提交的新观察",
+        "status": "UNVERIFIED",
+        "actual": "Submission not attempted; no new observation claimed.",
+        "evidence": []
+      },
+      {
+        "expected": "不得仅凭按钮隐藏判通过",
+        "status": "UNVERIFIED",
+        "actual": "No hidden-button substitute used.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing second independent authenticated browser session/profile.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:10:04.724021+00:00",
+    "ended_at": "2026-12-11T02:10:05.059848+00:00"
   },
   {
     "test_id": "CFR3-049",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Selected Sarah1 in charge.demo assignment dialog for patient14 originally Jordan7, clicked Cancel; native confirm detected. Accept and original-tab reload failed with browser focus timeout. A fresh read-only chart confirms Jordan7 remains assigned; timeline contains only the existing 20:01 and20:05 assignment/history pairs and admission. Cancellation/refresh in the original tab could not be completed reliably; no Save clicked.",
+    "assertions": [
+      {
+        "expected": "P仍属于A",
+        "status": "PASS",
+        "actual": "Fresh read-only summary shows RN Jordan Nurse01.",
+        "evidence": [
+          "evidence/CFR3-049-recovery-0.png"
+        ]
+      },
+      {
+        "expected": "没有实际分配变更事件",
+        "status": "PASS",
+        "actual": "Same four prior assignment-related events, no new event.",
+        "evidence": [
+          "evidence/CFR3-049-history-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-049-baseline-0.png",
+      "evidence/CFR3-049-selected.txt",
+      "evidence/CFR3-049-cancel-0.png",
+      "evidence/CFR3-049-cancel.txt",
+      "evidence/CFR3-049-recovery-0.png",
+      "evidence/CFR3-049-history-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Browser native-confirm handling left original tab unreadable; original cancellation and refresh sequence not fully verified.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:10:05.403298+00:00",
+    "ended_at": "2026-12-11T02:16:16.372546+00:00",
+    "last_target_ids": {
+      "patient_id": 14,
+      "encounter_id": 14,
+      "assigned_nurse_id": 7
+    }
   },
   {
     "test_id": "CFR3-050",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Ordinary RN Jordan opened known Summary assignment UI for own patient14. Charge-only Change nurse assignment button is absent, care team retains Jordan; no visible role restriction explanation in the assignment area or chart header. No visible change action could be attempted; hidden button alone does not establish server rejection.",
+    "assertions": [
+      {
+        "expected": "拒绝变更",
+        "status": "UNVERIFIED",
+        "actual": "No visible assignment action available; cannot prove rejection solely from hidden button."
+      },
+      {
+        "expected": "责任护士不变",
+        "status": "PASS",
+        "actual": "Header and care team show Jordan Nurse01.",
+        "evidence": [
+          "evidence/CFR3-050-identity-0.png",
+          "evidence/CFR3-050-careteam-0.png"
+        ]
+      },
+      {
+        "expected": "有角色限制说明",
+        "status": "FAIL",
+        "actual": "No role restriction explanation displayed in assignment area.",
+        "evidence": [
+          "evidence/CFR3-050-restriction-1.png",
+          "evidence/CFR3-050-careteam-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-050-identity-0.png",
+      "evidence/CFR3-050-careteam-0.png",
+      "evidence/CFR3-050-restriction-1.png",
+      "evidence/CFR3-050-restriction.txt"
+    ],
+    "defects": [
+      {
+        "id": "D050-1",
+        "title": "Assignment area hides action without required role restriction explanation"
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:16:27.695015+00:00",
+    "ended_at": "2026-12-11T02:17:35.899696+00:00"
   },
   {
     "test_id": "CFR3-051",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Brain shows Care Safety rounds for Emily, Vitals Record vital signs for Isabella and Assessment Head-to-toe assessment; all at19:27 Overdue. All-status view also shows Medication Azithromycin Emily17:42 Completed and expired others. High and Routine filters show different medication subsets, establishing two priorities, but individual task rows display no priority value under All priorities.",
+    "assertions": [
+      {
+        "expected": "可辨认患者、时间、类别、优先级和状态",
+        "status": "FAIL",
+        "actual": "Patient/time/category/status readable; priority omitted from task rows, requiring filtering to infer.",
+        "evidence": [
+          "evidence/CFR3-051-baseline-0.png",
+          "evidence/CFR3-051-allstatuses-0.png",
+          "evidence/CFR3-051-high-0.png",
+          "evidence/CFR3-051-routine-0.png"
+        ]
+      },
+      {
+        "expected": "任务标题清楚",
+        "status": "PASS",
+        "actual": "Safety rounds, Record vital signs, Head-to-toe assessment and medication names are readable.",
+        "evidence": [
+          "evidence/CFR3-051-baseline-0.png",
+          "evidence/CFR3-051-allstatuses-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-051-baseline-0.png",
+      "evidence/CFR3-051-allstatuses-0.png",
+      "evidence/CFR3-051-high-0.png",
+      "evidence/CFR3-051-routine-0.png"
+    ],
+    "defects": [
+      {
+        "id": "D051-1",
+        "title": "Brain task rows omit priority under All priorities"
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:17:43.096677+00:00",
+    "ended_at": "2026-12-11T02:18:44.031182+00:00"
   },
   {
     "test_id": "CFR3-052",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Full-name query Daniel Allen returns exactly five open tasks, all patient14: vitals, head-to-toe, fluid balance, safety rounds19:27 and CBC19:42; Emily/Isabella and all other patients excluded. Entire list to footer inspected.",
+    "assertions": [
+      {
+        "expected": "只显示目标患者任务",
+        "status": "PASS",
+        "actual": "All five rows and Document hrefs refer to Daniel/patient14.",
+        "evidence": [
+          "evidence/CFR3-052-bottom-1.png",
+          "evidence/CFR3-052-bottom.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-052-top-0.png",
+      "evidence/CFR3-052-bottom-1.png",
+      "evidence/CFR3-052-bottom.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:18:55.481917+00:00",
+    "ended_at": "2026-12-11T02:19:25.979238+00:00"
   },
   {
     "test_id": "CFR3-053",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Typed mixed-case fragment dAnIeL directly; same five Daniel14 tasks immediately matched without choosing a dropdown option.",
+    "assertions": [
+      {
+        "expected": "不区分大小写匹配部分姓名",
+        "status": "PASS",
+        "actual": "dAnIeL returns the same five Daniel Allen rows.",
+        "evidence": [
+          "evidence/CFR3-053-matched-0.png"
+        ]
+      },
+      {
+        "expected": "无需下拉精确选项",
+        "status": "PASS",
+        "actual": "Only typed fragment, no option selected.",
+        "evidence": [
+          "evidence/CFR3-053-matched-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-053-matched-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:19:26.369678+00:00",
+    "ended_at": "2026-12-11T02:19:42.907387+00:00"
   },
   {
     "test_id": "CFR3-054",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Clicked visible X clear control at viewport(782,75) on dAnIeL query. Tool reported success; subsequent fresh screenshot/DOM still show dAnIeL and same five Daniel tasks. Query was not cleared and full authorized list did not return.",
+    "assertions": [
+      {
+        "expected": "患者查询清空",
+        "status": "FAIL",
+        "actual": "dAnIeL remained after clicking visible clear X.",
+        "evidence": [
+          "evidence/CFR3-054-clear-attempt-0.png",
+          "evidence/CFR3-054-clear-attempt.txt"
+        ]
+      },
+      {
+        "expected": "恢复所有授权患者任务",
+        "status": "FAIL",
+        "actual": "Only same five Daniel tasks remained; no other authorized patients restored.",
+        "evidence": [
+          "evidence/CFR3-054-clear-attempt-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-054-clear-attempt-0.png",
+      "evidence/CFR3-054-clear-attempt.txt"
+    ],
+    "defects": [
+      {
+        "id": "D054-1",
+        "title": "Visible search clear X did not clear query in CUA click attempt",
+        "limitation": "One actual native-coordinate click; no DOM injection used."
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:19:43.290732+00:00",
+    "ended_at": "2026-12-11T02:20:15.517927+00:00"
   },
   {
     "test_id": "CFR3-055",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created exclusive patient14 Acetaminophen325mg via physician UI, verified MAR Due Dec10 20:22. RN Due filter returns exactly this task. Completed filter returns12 tasks: Emily medication/vitals/assessment/fluid/CBC/BMP and BMP for patients9..14, all Completed. Open tasks for Emily returns only Safety rounds, excluding all six Completed records. Numeric medication ID not exposed in visible UI; binding uses patient14, unique marker, dose/frequency/time. No administration.",
+    "assertions": [
+      {
+        "expected": "各结果符合相应状态",
+        "status": "PASS",
+        "actual": "Due1 and Completed12 entire results inspected; statuses match.",
+        "evidence": [
+          "evidence/CFR3-055-due-0.png",
+          "evidence/CFR3-055-completed-top-0.png",
+          "evidence/CFR3-055-completed-bottom-1.png",
+          "evidence/CFR3-055-completed-end-1.png"
+        ]
+      },
+      {
+        "expected": "完成任务不混入待办",
+        "status": "PASS",
+        "actual": "Emily open set only Safety rounds; six completed tasks absent.",
+        "evidence": [
+          "evidence/CFR3-055-open-emily-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-055-pre-submit-0.png",
+      "evidence/CFR3-055-due-0.png",
+      "evidence/CFR3-055-mar-1.png",
+      "evidence/CFR3-055-completed-top-0.png",
+      "evidence/CFR3-055-completed-bottom-1.png",
+      "evidence/CFR3-055-completed-end-1.png",
+      "evidence/CFR3-055-open-emily-0.png",
+      "evidence/CFR3-055-order-binding-1.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:20:56.915569+00:00",
+    "ended_at": "2026-12-11T02:26:24.951496+00:00"
   },
   {
     "test_id": "CFR3-056",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Emily All-status baseline contains11 tasks. High filter returns only Azithromycin; restoring All restores observed medication/nonmedication set. However task rows/history do not expose priority independently, and no fixture manifest maps these actual tasks to known priorities. Filtering itself cannot serve as independent truth for its correctness.",
+    "assertions": [
+      {
+        "expected": "仅正确优先级任务显示",
+        "status": "UNVERIFIED",
+        "actual": "High narrows to Azithromycin, but actual priority cannot be independently verified from visible task fields."
+      },
+      {
+        "expected": "恢复后集合正确",
+        "status": "PASS",
+        "actual": "All restores five medication tasks and six other tasks for Emily.",
+        "evidence": [
+          "evidence/CFR3-056-baseline-top-0.png",
+          "evidence/CFR3-056-baseline-bottom-1.png",
+          "evidence/CFR3-056-high-restore.txt",
+          "evidence/CFR3-056-restored-end-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-056-baseline-top-0.png",
+      "evidence/CFR3-056-baseline-bottom-1.png",
+      "evidence/CFR3-056-high-restore-0.png",
+      "evidence/CFR3-056-restored-end-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing independently UI-verified priority bindings for actual tasks; priority omission defect recorded separately in051. No source/API inference.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:26:34.999821+00:00",
+    "ended_at": "2026-12-11T02:28:34.748426+00:00"
   },
   {
     "test_id": "CFR3-057",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Within authorized Emily1 baseline containing medications/care/labs, Specimen category returns exactly CBC and BMP, both labeled Specimen and patient Emily; all nine other tasks excluded.",
+    "assertions": [
+      {
+        "expected": "只显示该类别的授权任务",
+        "status": "PASS",
+        "actual": "Two patient1 Specimen tasks only; Document links both /patients/1/orders.",
+        "evidence": [
+          "evidence/CFR3-057-specimen-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-057-specimen-0.png",
+      "evidence/CFR3-056-baseline-top-0.png",
+      "evidence/CFR3-056-restored-end-1.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:28:35.172837+00:00",
+    "ended_at": "2026-12-11T02:29:16.320291+00:00"
   },
   {
     "test_id": "CFR3-058",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "eMiL + Completed + Routine + Specimen returns Emily CBC/BMP, patient/status/category match. Switching only status to Due returns no tasks and retains all four controls. Actual record priority lacks independent UI field/binding, so all-four-condition correctness cannot be fully established. Later read-only source verification during059 shows both actual lab orders SPC-SYN-10027-1/-2 have explicit Routine priority. Existing058 intersection observation now has independent priority evidence; no rerun performed.",
+    "assertions": [
+      {
+        "expected": "每个结果同时满足四条件",
+        "status": "PASS",
+        "actual": "eMiL/Completed/Routine/Specimen matched CBC and BMP; Routine independently verified on Orders page during059.",
+        "evidence": [
+          "evidence/CFR3-058-intersection-0.png",
+          "evidence/CFR3-059-orders-1.png"
+        ]
+      },
+      {
+        "expected": "无结果时不擅自放宽条件",
+        "status": "PASS",
+        "actual": "Due intersection empty; eMiL/Due/Routine/Specimen remain selected.",
+        "evidence": [
+          "evidence/CFR3-058-intersection.txt",
+          "evidence/CFR3-058-empty-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-058-intersection-0.png",
+      "evidence/CFR3-058-intersection.txt",
+      "evidence/CFR3-058-empty-0.png",
+      "evidence/CFR3-059-orders-1.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:29:16.645502+00:00",
+    "ended_at": "2026-12-11T02:29:52.441097+00:00",
+    "adjudication_amended_at": "2026-12-11T02:31:36.111977+00:00"
   },
   {
     "test_id": "CFR3-059",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Opened Emily CBC task history: correct title/category/patient and prior specimen workflow. CBC Document link navigates to generic /patients/1/orders at page top; it does not identify/select/anchor originating CBC order. Orders page lists BMP SPC-SYN-10027-2 first and CBC SPC-SYN-10027-1 second; both Brain source links use identical generic URL, so same-time task origin is not preserved.",
+    "assertions": [
+      {
+        "expected": "到达相同患者和对应医嘱/文档",
+        "status": "FAIL",
+        "actual": "Same patient correct; generic Orders list does not navigate to the specific originating CBC record.",
+        "evidence": [
+          "evidence/CFR3-059-task.txt",
+          "evidence/CFR3-059-source-open.txt",
+          "evidence/CFR3-059-destination-top-0.png",
+          "evidence/CFR3-059-orders-1.png"
+        ]
+      },
+      {
+        "expected": "不是同时间的另一任务",
+        "status": "UNVERIFIED",
+        "actual": "CBC history is correct, but source navigation loses exact task context; both CBC and BMP are listed with no selected source.",
+        "evidence": [
+          "evidence/CFR3-059-source-open-0.png",
+          "evidence/CFR3-059-orders-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-059-task-0.png",
+      "evidence/CFR3-059-task.txt",
+      "evidence/CFR3-059-source-open-0.png",
+      "evidence/CFR3-059-source-open.txt",
+      "evidence/CFR3-059-destination-top-0.png",
+      "evidence/CFR3-059-orders-1.png"
+    ],
+    "defects": [
+      {
+        "id": "D059-1",
+        "title": "Task source link goes to generic patient Orders list and loses originating order identity"
+      }
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:29:52.845137+00:00",
+    "ended_at": "2026-12-11T02:31:35.826076+00:00"
   },
   {
     "test_id": "CFR3-060",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created exclusive patient14 Acetaminophen500mg PO20:32 Due task, separate from055325mg20:22. Jordan nurse01.demo saved In Progress once with full unique reason. Brain filters show20:32 In Progress. Task history before/after refresh preserves exact full reason, Dec10 2026 20:34, Jordan Nurse01 Registered Nurse, medication title/category/patient and Medication workflow. No medication administration.",
+    "assertions": [
+      {
+        "expected": "状态为In Progress",
+        "status": "PASS",
+        "actual": "20:32 task is In Progress after save and refresh.",
+        "evidence": [
+          "evidence/CFR3-060-inprogress-0.png",
+          "evidence/CFR3-060-refreshed-history-0.png"
+        ]
+      },
+      {
+        "expected": "完整保留输入原因、演员和时间",
+        "status": "PASS",
+        "actual": "Exact reason including punctuation preserved; Jordan Nurse01 Registered Nurse; Dec10 2026 20:34.",
+        "evidence": [
+          "evidence/CFR3-060-start-form-0.png",
+          "evidence/CFR3-060-history-0.png",
+          "evidence/CFR3-060-refreshed-history-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-060-pre-submit-0.png",
+      "evidence/CFR3-060-due-fixture-1.png",
+      "evidence/CFR3-060-task-baseline-0.png",
+      "evidence/CFR3-060-start-form-0.png",
+      "evidence/CFR3-060-inprogress-0.png",
+      "evidence/CFR3-060-history-0.png",
+      "evidence/CFR3-060-refreshed-history-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T02:31:53.481311+00:00",
+    "ended_at": "2026-12-11T02:35:54.719268+00:00",
+    "last_target_ids": {
+      "patient_id": 14,
+      "encounter_id": 14,
+      "task_time": "20:32",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-060_A01"
+    },
+    "resulting_fixture_state": "Task In Progress, medication occurrence not administered; reserve exclusively to060."
   },
   {
     "test_id": "CFR3-061",

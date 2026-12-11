@@ -1,0 +1,13 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 14</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<a node_id=8 href="/patients/14/mar">Open MAR →</a>
+<button node_id=9 type="button">Change nurse assignment</button>
+<button node_id=10 aria-label="Close dialog">×</button>
+<select node_id=11 aria-label="Assigned nurse" name="nurse" value="1">Sarah Miller Morgan Taylor Jordan Nurse01 Jordan Nurse04 Jordan Nurse07 Jordan Nurse10</select>
+<button node_id=12 type="button">Cancel</button>
+<button node_id=13 type="submit">Save assignment</button>

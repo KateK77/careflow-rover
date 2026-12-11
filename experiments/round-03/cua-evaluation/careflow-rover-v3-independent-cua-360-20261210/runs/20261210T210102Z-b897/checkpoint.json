@@ -3,22 +3,25 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-040",
+  "last_finalized_test_id": "CFR3-060",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-041",
-  "last_action": "Changed Name A-Z (Amelia first) to Room ascending (Emily first). Full7 rows read in order412B Emily ID1,420B Isabella ID9,421A Henry ID10,422B Amelia ID11,423A Benjamin ID12,424B Charlotte ID13,425A Daniel ID14. Count7 unchanged; exact same unique patient set, no duplicate or loss.",
+  "next_test_id": "CFR3-061",
+  "last_action": "Created exclusive patient14 Acetaminophen500mg PO20:32 Due task, separate from055325mg20:22. Jordan nurse01.demo saved In Progress once with full unique reason. Brain filters show20:32 In Progress. Task history before/after refresh preserves exact full reason, Dec10 2026 20:34, Jordan Nurse01 Registered Nurse, medication title/category/patient and Medication workflow. No medication administration.",
   "last_target_ids": {
-    "mar_url": "http://127.0.0.1:18081/patients/2/mar"
+    "patient_id": 14,
+    "encounter_id": 14,
+    "task_time": "20:32",
+    "marker": "CFR3_20261210T210102Z-b897_CFR3-060_A01"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 29,
-    "FAIL": 3,
-    "BLOCKED": 8,
+    "PASS": 39,
+    "FAIL": 7,
+    "BLOCKED": 14,
     "NOT_APPLICABLE": 0,
-    "NOT_RUN": 320
+    "NOT_RUN": 300
   },
-  "last_saved_at": "2026-12-11T01:51:11.799133+00:00",
+  "last_saved_at": "2026-12-11T02:36:24.233855+00:00",
   "last_verified_upload": {
     "batch": 2,
     "repository": "KateK77/careflow-rover",
@@ -27,9 +30,11 @@
     "verified_at": "2026-12-11T01:52:15.256Z",
     "status": "VERIFIED_WITH_DISCLOSED_EVIDENCE_GAPS"
   },
-  "pending_upload_batches": [],
+  "pending_upload_batches": [
+    3
+  ],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
   "run_status": "EXECUTING",
-  "last_archived_batch": 2,
+  "last_archived_batch": 3,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
 }

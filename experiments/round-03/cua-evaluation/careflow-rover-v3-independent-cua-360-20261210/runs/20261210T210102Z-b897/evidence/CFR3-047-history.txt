@@ -1,0 +1,20 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=36 href="/patients">Patients 14</a>
+<a node_id=37 href="/brain">Brain</a>
+<a node_id=38 href="/scan">Scan</a>
+<a node_id=39 href="/chat">Chat</a>
+<a node_id=40 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<a node_id=43 href="/patients/14/summary">Summary</a>
+<a node_id=44 href="/patients/14/mar">MAR</a>
+<a node_id=45 href="/patients/14/flowsheets">Flowsheets</a>
+<a node_id=46 href="/patients/14/orders">Orders &amp; labs</a>
+<a node_id=47 href="/patients/14/notes">Notes</a>
+<a node_id=48 href="/patients/14/handoff">Handoff</a>
+<a node_id=49 href="/patients/14/lda">LDAs</a>
+<a node_id=50 href="/patients/14/images">Images</a>
+<a node_id=51 href="/patients/14/blood">Blood</a>
+<a node_id=52 href="/patients/14/timeline">Timeline</a>
+<a node_id=53 href="/patients/14/operations">Operations</a>
+<select node_id=54 aria-label="Filter timeline">All event types assignment assignment_history admission</select>
+<select node_id=55 aria-label="Sort timeline" value="newest">Newest first Oldest first</select>

@@ -1,0 +1,5 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<button node_id=3>Mobile Preview</button>
+<a node_id=4 aria-label="Notifications" href="/notifications" />
+<button node_id=5>Sign out</button>

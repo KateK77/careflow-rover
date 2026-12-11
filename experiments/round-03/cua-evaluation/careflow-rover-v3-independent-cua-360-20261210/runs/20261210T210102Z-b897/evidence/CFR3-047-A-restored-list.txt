@@ -1,0 +1,23 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=18 href="/patients">Patients 7</a>
+<a node_id=19 href="/brain">Brain</a>
+<a node_id=20 href="/scan">Scan</a>
+<a node_id=21 href="/chat">Chat</a>
+<a node_id=22 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<button node_id=3>Mobile Preview</button>
+<a node_id=4 aria-label="Notifications, 4 unread" href="/notifications">4</a>
+<button node_id=5>Sign out</button>
+<input node_id=23 aria-label="Filter tasks by patient" placeholder="Search patient name" type="search" />
+<select node_id=24 aria-label="Filter tasks by status" value="open">Open tasks All statuses Scheduled Due Soon Due Overdue In Progress Completed Deferred Cancelled Discontinued Expired Not started</select>
+<select node_id=25 aria-label="Filter tasks by priority">All priorities High Routine</select>
+<select node_id=26 aria-label="Filter tasks by category">All categories Medication Vitals Assessment Intake / output Care Specimen</select>
+<a node_id=27 href="/patients/1/summary">Document</a>
+<button node_id=28 type="button">Manage task</button>
+<button node_id=29 type="button">History</button>
+<a node_id=30 href="/patients/9/flowsheets">Document</a>
+<button node_id=31 type="button">Manage task</button>
+<button node_id=32 type="button">History</button>
+<a node_id=33 href="/patients/9/summary">Document</a>
+<button node_id=34 type="button">Manage task</button>
+<button node_id=35 type="button">History</button>

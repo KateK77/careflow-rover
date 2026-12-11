@@ -1,0 +1,24 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 7</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<a node_id=28 href="/patients/1/mar">Document</a>
+<button node_id=29 type="button">History</button>
+<a node_id=30 href="/patients/1/flowsheets">Document</a>
+<button node_id=31 type="button">History</button>
+<a node_id=32 href="/patients/1/summary">Document</a>
+<button node_id=33 type="button">History</button>
+<a node_id=34 href="/patients/1/flowsheets">Document</a>
+<button node_id=35 type="button">History</button>
+<a node_id=36 href="/patients/1/summary">Document</a>
+<button node_id=37 type="button">Manage task</button>
+<button node_id=38 type="button">History</button>
+<a node_id=39 href="/patients/1/mar">Document</a>
+<button node_id=40 type="button">History</button>
+<a node_id=41 href="/patients/1/mar">Document</a>
+<button node_id=42 type="button">History</button>
+<a node_id=43 href="/patients/1/orders">Document</a>
+<button node_id=44 type="button">History</button>

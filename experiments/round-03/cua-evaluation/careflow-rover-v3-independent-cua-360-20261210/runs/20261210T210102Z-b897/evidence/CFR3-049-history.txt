@@ -1,0 +1,9 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 14</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<select node_id=11 aria-label="Filter timeline">All event types assignment assignment_history admission</select>
+<select node_id=12 aria-label="Sort timeline" value="newest">Newest first Oldest first</select>

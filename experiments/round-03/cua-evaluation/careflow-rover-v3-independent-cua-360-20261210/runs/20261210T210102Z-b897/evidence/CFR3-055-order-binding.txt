@@ -1,0 +1,7 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=23 href="/patients">Patients 7</a>
+<a node_id=24 href="/brain">Brain</a>
+<a node_id=25 href="/scan">Scan</a>
+<a node_id=26 href="/chat">Chat</a>
+<a node_id=27 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>

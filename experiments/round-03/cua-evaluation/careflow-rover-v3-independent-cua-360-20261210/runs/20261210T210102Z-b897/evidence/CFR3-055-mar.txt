@@ -1,0 +1,19 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=56 href="/patients">Patients 14</a>
+<a node_id=57 href="/brain">Brain</a>
+<a node_id=58 href="/scan">Scan</a>
+<a node_id=59 href="/chat">Chat</a>
+<a node_id=60 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<a node_id=61 href="/patients/14/summary">Summary</a>
+<a node_id=62 href="/patients/14/mar">MAR</a>
+<a node_id=63 href="/patients/14/flowsheets">Flowsheets</a>
+<a node_id=64 href="/patients/14/orders">Orders &amp; labs</a>
+<a node_id=65 href="/patients/14/notes">Notes</a>
+<a node_id=66 href="/patients/14/handoff">Handoff</a>
+<a node_id=67 href="/patients/14/lda">LDAs</a>
+<a node_id=68 href="/patients/14/images">Images</a>
+<a node_id=69 href="/patients/14/blood">Blood</a>
+<a node_id=70 href="/patients/14/timeline">Timeline</a>
+<a node_id=71 href="/patients/14/operations">Operations</a>
+<select node_id=72 aria-label="Filter medication records" value="open">Open occurrences All records &amp; history PRN medications</select>

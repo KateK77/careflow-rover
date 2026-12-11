@@ -1,0 +1,11 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 14</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<a node_id=40 href="/patients/12/summary">BH Benjamin Hall 56 years · Male · SYN-10038 423A Type 2 diabetes management Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Adm</a>
+<a node_id=41 href="/patients/13/summary">CY Charlotte Young 56 years · Female · SYN-10039 424B Postoperative recovery Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Med</a>
+<a node_id=42 href="/patients/14/summary">DA Daniel Allen 55 years · Male · SYN-10040 425A Acute heart failure Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted No</a>
+<a node_id=43 href="/patients/1/summary">EC Emily Carter 68 years · Female · SYN-10027 412B Community-acquired pneumonia Penicillin allergy Fall risk Contact precautions 1 pending tasks → RN Jordan Nur</a>

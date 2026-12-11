@@ -1,0 +1,17 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=13 href="/patients">Patients 6</a>
+<a node_id=14 href="/brain">Brain</a>
+<a node_id=15 href="/scan">Scan</a>
+<a node_id=16 href="/chat">Chat</a>
+<a node_id=17 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 3 unread" href="/notifications">3</a>
+<button node_id=10>Sign out</button>
+<button node_id=18 type="button">Mark all as read</button>
+<a node_id=19 href="/patients/1/flowsheets">Open</a>
+<button node_id=20 type="button">Mark read</button>
+<a node_id=21 href="/patients/1/summary">Open</a>
+<button node_id=22 type="button">Mark read</button>
+<a node_id=23 href="/handoffs">Open</a>
+<button node_id=24 type="button">Mark read</button>

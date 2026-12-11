@@ -1,0 +1,1 @@
+Error: Timed out after 2988ms waiting for CDP command Input.dispatchMouseEvent.

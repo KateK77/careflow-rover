@@ -1,0 +1,21 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 7</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<a node_id=51 href="/patients/1/orders">Document</a>
+<button node_id=52 type="button">History</button>
+<a node_id=53 href="/patients/9/orders">Document</a>
+<button node_id=54 type="button">History</button>
+<a node_id=55 href="/patients/10/orders">Document</a>
+<button node_id=56 type="button">History</button>
+<a node_id=57 href="/patients/11/orders">Document</a>
+<button node_id=58 type="button">History</button>
+<a node_id=59 href="/patients/12/orders">Document</a>
+<button node_id=60 type="button">History</button>
+<a node_id=61 href="/patients/13/orders">Document</a>
+<button node_id=62 type="button">History</button>
+<a node_id=63 href="/patients/14/orders">Document</a>
+<button node_id=64 type="button">History</button>

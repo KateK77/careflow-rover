@@ -1,0 +1,11 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 14</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<a node_id=49 href="/patients/14/summary">DA Daniel Allen 55 years · Male · SYN-10040 425A Acute heart failure Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted No</a>
+<a node_id=50 href="/patients/1/summary">EC Emily Carter 68 years · Female · SYN-10027 412B Community-acquired pneumonia Penicillin allergy Fall risk Contact precautions 1 pending tasks → RN Jordan Nur</a>
+<a node_id=51 href="/patients/10/summary">HL Henry Lewis 59 years · Male · SYN-10036 421A General medical admission Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitt</a>
+<a node_id=52 href="/patients/9/summary">IN Isabella Nguyen 60 years · Female · SYN-10035 420B Sepsis evaluation Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-</a>

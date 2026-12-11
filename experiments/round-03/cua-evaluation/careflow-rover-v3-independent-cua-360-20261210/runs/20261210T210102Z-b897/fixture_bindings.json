@@ -577,10 +577,338 @@
         "evidence/CFR3-038-Jordan-top-0.png",
         "evidence/CFR3-038-Jordan-bottom-0.png"
       ]
+    },
+    "CFR3-041": {
+      "test_id": "CFR3-041",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "Jordan7 IDs1,9,10,11,12,13,14",
+      "encounter": "patient-list scope",
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients"
+      },
+      "initial_state": "Room ascending;7 unique Jordan patients fully verified040. Current viewport lastrows.",
+      "fixture": "Read-only seven unique names:Emily,Isabella,Henry,Amelia,Benjamin,Charlotte,Daniel.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-041_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-040-room-top-0.png",
+        "evidence/CFR3-040-room-bottom-0.png"
+      ]
+    },
+    "CFR3-042": {
+      "test_id": "CFR3-042",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "Jordan7 authorized visible set",
+      "encounter": "patient-list scope",
+      "initial_state": "Name A-Z7 rows verified041; Jordan nurse filter.",
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients"
+      },
+      "fixture": "Known seven-patient list, query unique nonexistent marker",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-042_A01"
+    },
+    "CFR3-043": {
+      "test_id": "CFR3-043",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "Emily Carter ID1 SYN-10027; James Wilson ID2 SYN-10028",
+      "encounter": "Existing admitted synthetic encounters",
+      "targets": {
+        "patient1_url": "http://127.0.0.1:18081/patients/1/summary",
+        "patient2_url": "http://127.0.0.1:18081/patients/2/summary"
+      },
+      "initial_state": "Jordan filtered list Emily shows Penicillin allergy,Fall risk,Contact precautions,Admitted Nov13. Different encounter-state fixture not yet established.",
+      "fixture": "Compare list/chart warnings, inspect status; all14 visible cohort previously markedAdmitted.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-043_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-042-restored-bottom-1.png"
+      ]
+    },
+    "CFR3-044": {
+      "test_id": "CFR3-044",
+      "account": "nurse.demo / Sarah Miller planned true sign-in",
+      "patient": "P2 JamesWilson assignedSarah; Q1 EmilyCarter assignedJordan",
+      "encounter": "P Encounter2;Q numeric encounter not observed",
+      "targets": {
+        "P": "http://127.0.0.1:18081/patients/2/summary",
+        "Q": "http://127.0.0.1:18081/patients/1/summary"
+      },
+      "initial_state": "Charge viewing Q1; Q RNJordan confirmed; PSarah knownfrom38.",
+      "fixture": "Sarah-only P2 and Jordan-only Q1; actual sign-out/sign-in and deep link denial.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-044_A01"
+    },
+    "CFR3-045": {
+      "test_id": "CFR3-045",
+      "account": "charge.demo / Morgan Taylor planned sign-in",
+      "patient": "Dedicated fixture candidate Daniel Allen ID14 SYN-10040, original Jordan Nurse01",
+      "encounter": "Existing synthetic admitted encounter; numeric ID not yet visible",
+      "targets": {
+        "patient_url": "http://127.0.0.1:18081/patients/14/summary"
+      },
+      "initial_state": "No known unassigned patient. Candidate14 assignedJordan per list, untouched by this run; inspect normalUI for reversible unassignment then restore original.",
+      "fixture": "Need unassigned synthetic U; allowed normalUI setup only.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-045_A01"
+    },
+    "CFR3-046": {
+      "test_id": "CFR3-046",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "No dedicated unassigned U available",
+      "encounter": null,
+      "targets": {
+        "candidate_patient": 14,
+        "original_nurse": "Jordan Nurse01"
+      },
+      "initial_state": "CFR045 Unassigned0; assignment modal only named nurses; canceled withoutsave.",
+      "fixture": "Required exclusive unassigned U unavailable, no DB modification allowed.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-046_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-045-unassigned-empty-0.png",
+        "evidence/CFR3-045-no-change.txt",
+        "evidence/CFR3-045-team-visible.txt",
+        "evidence/CFR3-045-assignment-form.txt",
+        "evidence/CFR3-045-fixture-baseline.txt",
+        "evidence/CFR3-045-team.txt",
+        "evidence/CFR3-045-fixture-baseline-0.png",
+        "evidence/CFR3-045-assignment-form-1.png",
+        "evidence/CFR3-045-unassigned-empty.txt",
+        "evidence/CFR3-045-team-visible-1.png"
+      ]
+    },
+    "CFR3-047": {
+      "test_id": "CFR3-047",
+      "account": "charge.demo / Morgan Taylor; A=nurse01.demo Jordan Nurse01; B=nurse.demo Sarah Miller",
+      "patient": "Dedicated reassignment patient14 Daniel Allen SYN-10040",
+      "encounter": "Admitted Nov13;numeric not yet observed",
+      "targets": {
+        "chart": "http://127.0.0.1:18081/patients/14/summary",
+        "brain": "http://127.0.0.1:18081/brain"
+      },
+      "initial_state": "Patient14 assignedJordan,5 pending tasks,old signed note unchanged; modal canceled. No prior run assignment mutation.",
+      "fixture": "Reversible exclusive patient14 assignedA;B Sarah sameMedicalSurgical and offeredinUI. Must restoreJordan and verifybothroles/history/notifications/clinicalrecords.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-047_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-045-fixture-baseline-0.png",
+        "evidence/CFR3-045-team-visible-1.png",
+        "evidence/CFR3-045-assignment-form-1.png"
+      ]
+    },
+    "CFR3-048": {
+      "test_id": "CFR3-048",
+      "account": "A ordinaryRN; independent Charge Nurse session required",
+      "patient": "No mutation fixture bound; patient14 restored from047",
+      "encounter": null,
+      "initial_state": "Only one connected Chrome extension browser available. Normal tabs share login; advertised browser API has no isolated context creation.",
+      "targets": {
+        "available_browser_id": "0",
+        "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3"
+      },
+      "fixture": "Requires A unsaved observation form concurrently with separate Charge Nurse session.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-048_A01"
+    },
+    "CFR3-049": {
+      "test_id": "CFR3-049",
+      "account": "charge.demo planned true login",
+      "patient": "Daniel Allen ID14 / SYN-10040 original Jordan7 restored",
+      "encounter": 14,
+      "targets": {
+        "chart": "http://127.0.0.1:18081/patients/14/summary",
+        "timeline": "http://127.0.0.1:18081/patients/14/timeline"
+      },
+      "initial_state": "OriginalJordan7 restored, timeline has4 assignment-relatedevents twoat20:01 andtwoat20:05 plusadmission. Need selectSarah thenCancel/reload and no newassignmentevent.",
+      "fixture": "Reversible canceled assignment form; use existing original owner and exact history baseline.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-049_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-047-restored-1.png",
+        "evidence/CFR3-047-history-0.png"
+      ]
+    },
+    "CFR3-050": {
+      "test_id": "CFR3-050",
+      "account": "nurse01.demo (Jordan Nurse01) planned true login",
+      "patient": "Daniel Allen ID14 SYN-10040",
+      "encounter": 14,
+      "targets": {
+        "patient_id": 14,
+        "assigned_nurse_id": 7,
+        "assignment_ui": "http://127.0.0.1:18081/patients/14/summary"
+      },
+      "initial_state": "Charge assignment modal is on Summary; no distinct assignment URL observed. Patient14 still Jordan7, prior history unchanged after049. Will inspect same UI as ordinary RN.",
+      "fixture": "Ordinary RN owns patient14 and lacks charge assignment role; Summary assignment section is known visible UI location.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-050_A01"
+    },
+    "CFR3-051": {
+      "test_id": "CFR3-051",
+      "account": "nurse01.demo Jordan Nurse01",
+      "patient": "Authorized patients IDs1,9..14",
+      "encounter": "Corresponding current synthetic encounters",
+      "targets": {
+        "brain": "http://127.0.0.1:18081/brain"
+      },
+      "initial_state": "Jordan owns seven patients; inspecting existing tasks without consumption. Need >=3 categories across patients/time/priority.",
+      "fixture": "Read-only Brain fixture discovery; no task state changes authorized by this case.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-051_A01"
+    },
+    "CFR3-052": {
+      "test_id": "CFR3-052",
+      "account": "nurse01.demo",
+      "patient": "Daniel Allen14 target; Emily1 and Isabella9 distractors",
+      "encounter": 14,
+      "targets": {
+        "brain": "/brain",
+        "patient_id": 14
+      },
+      "initial_state": "Open tasks, All priorities, All categories, empty patient query; visible Emily and Isabella tasks.",
+      "fixture": "Two or more authorized patient task lists, read-only existing records.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-052_A01"
+    },
+    "CFR3-053": {
+      "test_id": "CFR3-053",
+      "account": "nurse01.demo",
+      "patient": "Daniel Allen14",
+      "encounter": 14,
+      "targets": {
+        "patient_id": 14,
+        "query": "dAnIeL"
+      },
+      "initial_state": "Full-name Daniel Allen shows five tasks, all patient14; Open/All priorities/All categories.",
+      "fixture": "Read-only five-task set established by052; will replace query with mixed-case partial fragment.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-053_A01"
+    },
+    "CFR3-054": {
+      "test_id": "CFR3-054",
+      "account": "nurse01.demo",
+      "patient": "Authorized patients1,9..14",
+      "encounter": "1,9..14",
+      "targets": {
+        "query": "dAnIeL",
+        "control": "visible X at input right"
+      },
+      "initial_state": "Mixed-case Daniel query with five results; visible native clear X. Same Open/All priorities/All categories filters.",
+      "fixture": "Existing query and read-only task list.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-054_A01"
+    },
+    "CFR3-055": {
+      "test_id": "CFR3-055",
+      "account": "nurse01.demo; physician.demo for UI fixture setup",
+      "patient": "Daniel Allen14 target Due; Emily Carter1 existing Completed Azithromycin",
+      "encounter": "14 and1",
+      "targets": {
+        "patient_id": 14,
+        "completed_patient_id": 1,
+        "completed_task": "Azithromycin17:42"
+      },
+      "initial_state": "Due filter shows no tasks. Completed medication for Emily observed in051. Will create dedicated synthetic Due medication via authorized physician Orders UI if possible; no administration.",
+      "fixture": "Normal UI creation of dedicated Due record, plus existing read-only Completed record.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-055_A01",
+      "created_record": {
+        "patient_id": 14,
+        "encounter_id": 14,
+        "medication": "Acetaminophen",
+        "dose": "325 mg PO",
+        "scheduled_ui": "Dec10 20:22",
+        "status": "Due",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-055_A01",
+        "numeric_id": null,
+        "consumed": false,
+        "numeric_id_limitation": "Not exposed in visible Orders/MAR/Brain/history UI; no API/source inspection used.",
+        "visible_record_key": "Patient14 / Acetaminophen325mg PO / once - synthetic status-filter fixture / Dec10 20:22"
+      }
+    },
+    "CFR3-056": {
+      "test_id": "CFR3-056",
+      "account": "nurse01.demo",
+      "patient": "Emily Carter1 SYN-10027",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "brain": "/brain"
+      },
+      "initial_state": "Established High Azithromycin and Routine Guaifenesin/Albuterol subsets in051. Scope same patient Emily, All statuses and All categories; establish full baseline then High and restore All.",
+      "fixture": "Read-only existing tasks with >=2 priorities; patient constraint held constant throughout.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-056_A01"
+    },
+    "CFR3-057": {
+      "test_id": "CFR3-057",
+      "account": "nurse01.demo",
+      "patient": "Emily Carter1 authorized",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "category": "Specimen"
+      },
+      "initial_state": "Emily All statuses/All priorities/All categories has medication, care and specimen tasks; CBC and BMP both19:42 Completed.",
+      "fixture": "Read-only baseline11 tasks, including five medications, care, observations and two specimens.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-057_A01"
+    },
+    "CFR3-058": {
+      "test_id": "CFR3-058",
+      "account": "nurse01.demo",
+      "patient": "Emily Carter1 target; other patients and other categories/statuses distractors",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "query": "eMiL",
+        "status": "Completed",
+        "priority": "Routine",
+        "category": "Specimen"
+      },
+      "initial_state": "Emily CBC/BMP Completed Specimen observed. Task priority not independently shown; will test intersection and no-result behavior, retain limitation.",
+      "fixture": "Read-only target and distractors visible, priority truth lacks independent UI field.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-058_A01"
+    },
+    "CFR3-059": {
+      "test_id": "CFR3-059",
+      "account": "nurse01.demo",
+      "patient": "Emily Carter1",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "task": "CBC19:42",
+        "distractor": "BMP19:42"
+      },
+      "initial_state": "Emily has CBC and BMP tasks at same19:42 time; both Completed. Will open CBC Document link and verify exact source identification rather than same-time BMP.",
+      "fixture": "Read-only specimen-origin task with same-time distinct specimen distractor.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-059_A01"
+    },
+    "CFR3-060": {
+      "test_id": "CFR3-060",
+      "account": "physician.demo setup; nurse01.demo Start",
+      "patient": "Daniel Allen14 SYN-10040",
+      "encounter": 14,
+      "targets": {
+        "patient_id": 14,
+        "encounter_id": 14,
+        "new_record": "dedicated Acetaminophen500mg; distinct from055325mg"
+      },
+      "initial_state": "Patient14 assignedJordan7. CFR055 medication325mg must remain untouched. Create separate500mg simulated order through physician UI to establish Due task, then Start with unique reason and inspect history.",
+      "fixture": "Exclusive new Due record via normal UI; no clinical administration/collection/signature.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-060_A01",
+      "created_record": {
+        "patient_id": 14,
+        "encounter_id": 14,
+        "medication": "Acetaminophen500mg PO",
+        "frequency": "once - CFR3-060 task-start fixture",
+        "scheduled_ui": "Dec10 20:32",
+        "initial_status": "Due",
+        "numeric_id": null,
+        "numeric_id_limitation": "No numeric task/order ID exposed by visible UI; source patient,unique indication,frequency,dose,time bound.",
+        "final_task_state": "In Progress",
+        "transition_ui": "Dec10 2026 20:34",
+        "actor": "Jordan Nurse01 / Registered Nurse",
+        "medication_administered": false
+      },
+      "start_reason": "CFR3_20261210T210102Z-b897_CFR3-060_A01: Started dedicated simulated task after identity review; preserve this exact reason, including punctuation. No medication administered."
     }
   },
   "consumed_records": [],
-  "restore_actions": [],
+  "restore_actions": [
+    {
+      "test_id": "CFR3-047",
+      "patient_id": 14,
+      "restore_to": "Jordan Nurse01",
+      "restore_user_id": 7,
+      "status": "RESTORED_UI_CONFIRMED",
+      "evidence": "evidence/CFR3-047-restored-1.png"
+    }
+  ],
   "missing_fixtures": [
     "Live application unavailable; no IDs or accounts bound."
   ],
