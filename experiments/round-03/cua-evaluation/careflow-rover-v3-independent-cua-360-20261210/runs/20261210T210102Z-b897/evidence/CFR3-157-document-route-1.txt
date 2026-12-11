@@ -1,0 +1,144 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Patient overview" [level=2]
+  - paragraph: Connected information for thoughtful bedside care.
+  - button "+ Record vitals"
+  - generic: Heart rate
+  - strong: "79"
+  - text: bpm
+  - generic: Blood pressure
+  - strong: 120/80
+  - text: mmHg
+  - generic: Temperature
+  - strong: "37"
+  - text: °C
+  - generic: Oxygen saturation
+  - strong: "98"
+  - text: "%"
+  - paragraph: Latest observations · Dec 11 · 16:17 · Demonstration thresholds only
+  - heading "Clinical summary" [level=2]
+  - generic: Admission diagnosis
+  - generic: Community-acquired pneumonia
+  - generic: Chief complaint
+  - generic: Cough and shortness of breath
+  - generic: Active problems
+  - generic: Pneumonia, Reduced activity tolerance
+  - generic: Medical history
+  - generic: "Synthetic history: Pneumonia, Reduced activity tolerance"
+  - generic: Surgical history
+  - generic: No major prior surgery in this synthetic record.
+  - heading "Active medications" [level=2]
+  - link "Open MAR →":
+    - /url: /patients/1/mar
+  - heading "Amoxicillin" [level=3]
+  - paragraph: 500 mg · PO · once - CFR3-088 exclusive allergy conflict fixture
+  - generic: Overdue
+  - heading "Recent nursing note" [level=2]
+  - paragraph: 演示测试：补充交班注意事项，原签署记录保持不变
+  - heading "Care team" [level=2]
+  - generic: Attending
+  - generic: Audrey Lee
+  - generic: Assigned nurse
+  - generic: Jordan Nurse01
+  - generic: Patient Care Technician
+  - generic: Alex Rivera
+  - generic: Charge Nurse
+  - generic: Morgan Taylor
+  - generic: Phlebotomist
+  - generic: Jamie Woods
+  - generic: Physician
+  - generic: Audrey Lee
+  - generic: Registered Nurse
+  - generic: Jordan Nurse01
+  - generic: Patient Care Technician
+  - generic: Casey Tech3
+  - heading "Fluid balance · past 24 hours" [level=2]
+  - generic: Intake
+  - generic: 0 mL
+  - generic: Output
+  - generic: 0 mL
+  - generic: Net balance
+  - generic: 0 mL
+  - heading "Recent laboratory results" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: "Synthetic result: within demonstration range"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

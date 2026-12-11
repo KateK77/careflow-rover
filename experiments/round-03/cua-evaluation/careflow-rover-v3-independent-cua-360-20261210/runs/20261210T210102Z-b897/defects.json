@@ -649,5 +649,224 @@
     "started_at": null,
     "ended_at": null,
     "evidence_status": "PARTIAL_RECOVERED_FROM_CONVERSATION"
+  },
+  {
+    "test_id": "CFR3-147",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+    "assertions": [
+      {
+        "expected": "原因及前驱ID明确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      },
+      {
+        "expected": "旧记录标明替代者",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      },
+      {
+        "expected": "链接对应正确观察",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
+  },
+  {
+    "test_id": "CFR3-153",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+    "assertions": [
+      {
+        "expected": "结构化字段完整保留",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+        "evidence": []
+      },
+      {
+        "expected": "记录患者及作者正确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+        "evidence": []
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
+  },
+  {
+    "test_id": "CFR3-155",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+    "assertions": [
+      {
+        "expected": "10作为有效值保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+        "evidence": []
+      },
+      {
+        "expected": "按声明规则提示高痛",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+        "evidence": []
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
+  },
+  {
+    "test_id": "CFR3-157",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Resumed existing pain6 Dec11 16:26, nurse01.demo, Emily1. Saved one reassessment at17:42 score2, improved right shoulder. Original6 and new2 persist after reload. No UI original-assessment link/selector/record ID exists; Document task routes to generic Summary. Saving Reassessment completed creates another future reassessment18:42 and leaves original17:26 task Due. Manually completed17:26 using Manage task and verified Completed. Narrative references manually typed by evaluator do not establish application-level original/reassessment linkage.",
+    "assertions": [
+      {
+        "expected": "复评关联原评估",
+        "status": "FAIL",
+        "actual": "No original assessment relationship/control; generic independent Pain entry; original task unchanged until separately completed.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      },
+      {
+        "expected": "原分数保留",
+        "status": "PASS",
+        "actual": "Original6@16:26 retained beside2@17:42 after reload.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      },
+      {
+        "expected": "任务状态更新",
+        "status": "PASS",
+        "actual": "Target17:26 task manually completed and found under Completed filter; auto-sync did not occur.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-157-final-1.jpg",
+      "evidence/CFR3-157-task-complete-input-1.jpg",
+      "evidence/CFR3-157-resume-bottom-0.txt",
+      "evidence/CFR3-157-reassessment-worklist-0.txt",
+      "evidence/CFR3-157-reassessment-worklist-1.jpg",
+      "evidence/CFR3-157-final-0.txt",
+      "evidence/CFR3-157-save-result-1.jpg",
+      "evidence/CFR3-157-save-result-0.txt",
+      "evidence/CFR3-157-resume-assessment-1.jpg",
+      "evidence/CFR3-157-after-reassessment-task-2.txt",
+      "evidence/CFR3-157-after-reassessment-task-1.jpg",
+      "evidence/CFR3-157-document-route-1.txt",
+      "evidence/CFR3-157-document-route-2.txt",
+      "evidence/CFR3-157-resume-assessment-0.txt",
+      "evidence/CFR3-157-document-route-0.jpg",
+      "evidence/CFR3-157-valid-input-0.jpg",
+      "evidence/CFR3-157-valid-input-1.txt",
+      "evidence/CFR3-157-resume-bottom-1.jpg",
+      "evidence/CFR3-157-task-complete-input-0.txt",
+      "evidence/CFR3-157-final-2.txt",
+      "evidence/CFR3-157-after-reassessment-task-0.txt"
+    ],
+    "defects": [
+      "No visible original-assessment linkage for pain reassessment; completing assessment creates another reassessment task."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:43:26.218081+00:00"
   }
 ]

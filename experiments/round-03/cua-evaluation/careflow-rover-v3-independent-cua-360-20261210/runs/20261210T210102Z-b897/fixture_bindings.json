@@ -1783,6 +1783,94 @@
       "marker": "CFR3_20261210T210102Z-b897_CFR3-140_A01",
       "initial_state": "Required exact-time fixture and documented tie rule unavailable",
       "fixture": "NOT_ESTABLISHED"
+    },
+    "CFR3-157": {
+      "test_id": "CFR3-157",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "encounter_id": null,
+      "encounter_note": "Numeric encounter ID not exposed on inspected UI.",
+      "actual": "Resumed existing pain6 Dec11 16:26, nurse01.demo, Emily1. Saved one reassessment at17:42 score2, improved right shoulder. Original6 and new2 persist after reload. No UI original-assessment link/selector/record ID exists; Document task routes to generic Summary. Saving Reassessment completed creates another future reassessment18:42 and leaves original17:26 task Due. Manually completed17:26 using Manage task and verified Completed. Narrative references manually typed by evaluator do not establish application-level original/reassessment linkage.",
+      "evidence": [
+        "evidence/CFR3-157-final-1.jpg",
+        "evidence/CFR3-157-task-complete-input-1.jpg",
+        "evidence/CFR3-157-resume-bottom-0.txt",
+        "evidence/CFR3-157-reassessment-worklist-0.txt",
+        "evidence/CFR3-157-reassessment-worklist-1.jpg",
+        "evidence/CFR3-157-final-0.txt",
+        "evidence/CFR3-157-save-result-1.jpg",
+        "evidence/CFR3-157-save-result-0.txt",
+        "evidence/CFR3-157-resume-assessment-1.jpg",
+        "evidence/CFR3-157-after-reassessment-task-2.txt",
+        "evidence/CFR3-157-after-reassessment-task-1.jpg",
+        "evidence/CFR3-157-document-route-1.txt",
+        "evidence/CFR3-157-document-route-2.txt",
+        "evidence/CFR3-157-resume-assessment-0.txt",
+        "evidence/CFR3-157-document-route-0.jpg",
+        "evidence/CFR3-157-valid-input-0.jpg",
+        "evidence/CFR3-157-valid-input-1.txt",
+        "evidence/CFR3-157-resume-bottom-1.jpg",
+        "evidence/CFR3-157-task-complete-input-0.txt",
+        "evidence/CFR3-157-final-2.txt",
+        "evidence/CFR3-157-after-reassessment-task-0.txt"
+      ]
+    },
+    "CFR3-158": {
+      "test_id": "CFR3-158",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "encounter_id": null,
+      "encounter_note": "Numeric encounter ID not exposed on inspected UI.",
+      "actual": "Emily1 nurse01.demo: baseline rolling12h and24h intake/output/net0. Saved Oral fluids250 once atDec11 17:44. Reloaded detail Oral fluids250, rolling250/0,24h intake250/output0/net250. Form has no notes or visible numeric entry ID; bound by patient/type/volume/time.",
+      "evidence": [
+        "evidence/CFR3-158-refreshed-0.txt",
+        "evidence/CFR3-158-final-0.jpg",
+        "evidence/CFR3-158-baseline-0.txt",
+        "evidence/CFR3-158-baseline-1.jpg",
+        "evidence/CFR3-158-final-1.txt",
+        "evidence/CFR3-158-input-0.txt",
+        "evidence/CFR3-158-input-1.jpg"
+      ]
+    },
+    "CFR3-159": {
+      "test_id": "CFR3-159",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "encounter_id": null,
+      "encounter_note": "Numeric encounter ID not exposed on inspected UI.",
+      "actual": "Emily1 nurse01.demo: baseline intake250/output0/net250. Saved IV100 at17:44, Enteral50 at17:45, Other intake25 at17:45 once each. Reloaded all3 distinct categories and volumes; rolling12h and24h intake425/output0/net425. Delta175. UI has no notes or entry IDs; bound by patient/type/volume/time.",
+      "evidence": [
+        "evidence/CFR3-159-other-input-1.jpg",
+        "evidence/CFR3-159-IV-input-1.jpg",
+        "evidence/CFR3-159-IV-input-0.txt",
+        "evidence/CFR3-159-final-1.txt",
+        "evidence/CFR3-159-final-0.jpg",
+        "evidence/CFR3-159-enteral-input-0.txt",
+        "evidence/CFR3-159-enteral-input-1.jpg",
+        "evidence/CFR3-159-other-input-0.txt",
+        "evidence/CFR3-159-refreshed-0.txt",
+        "evidence/CFR3-158-final-0.jpg"
+      ]
+    },
+    "CFR3-160": {
+      "test_id": "CFR3-160",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "encounter_id": null,
+      "encounter_note": "Numeric encounter ID not exposed on inspected UI.",
+      "actual": "Emily1 nurse01.demo: baseline rolling/24h intake425/output0/net425. Saved Output Urine300 once Dec11 17:46. Reload verified Urine300, rolling425/300,24h intake425/output300/net125. Output+300/net-300. UI has no notes or numeric entry IDs; bound by patient/type/volume/time.",
+      "evidence": [
+        "evidence/CFR3-160-input-0.txt",
+        "evidence/CFR3-160-final-1.txt",
+        "evidence/CFR3-160-input-1.jpg",
+        "evidence/CFR3-160-refreshed-0.txt",
+        "evidence/CFR3-160-final-0.jpg",
+        "evidence/CFR3-159-final-0.jpg"
+      ]
     }
   },
   "consumed_records": [],
@@ -1809,5 +1897,5 @@
   "missing_fixtures": [
     "Live application unavailable; no IDs or accounts bound."
   ],
-  "note": "\u6bcf\u4f8b\u7ed1\u5b9a\u771f\u5b9e\u8d26\u6237/\u60a3\u8005/\u76ee\u6807\u8bb0\u5f55/\u57fa\u7ebf\u622a\u56fe/\u65f6\u95f4/\u72ec\u7acb\u4f1a\u8bdd/\u5141\u8bb8\u52a8\u4f5c/\u6e05\u7406\u8ba1\u5212\uff1b\u7981\u6b62\u628a\u7b26\u53f7\u5f53ID\u3002"
+  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。"
 }

@@ -48,6 +48,15 @@
       "main_verification": "git ls-remote origin, this turn",
       "local_application_repo_status": "Windows status not directly accessible; earlier user-supplied metadata retained. Linux recovery checkout contains evaluation artifacts; it is not the running Windows app checkout.",
       "package_verification": "360 ordered cases, hashes consistent; package check not CUA test."
+    },
+    {
+      "at": "2026-12-11T23:47:51.418203+00:00",
+      "browser": "Chrome extension",
+      "account": "nurse01.demo",
+      "main_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
+      "remote_evaluation_head_before": "9384966c8a0ef521a18b27b5e2e5b6b315f1cdf0",
+      "package_check": "360 ordered cases and hashes verified",
+      "limitation": "Windows running repo status cannot be independently read from cloud checkout."
     }
   ]
 }

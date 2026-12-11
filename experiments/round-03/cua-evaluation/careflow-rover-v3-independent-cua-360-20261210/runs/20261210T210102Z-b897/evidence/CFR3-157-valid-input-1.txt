@@ -1,0 +1,17 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=98 href="/patients">Patients 7</a>
+<a node_id=99 href="/brain">Brain</a>
+<a node_id=100 href="/scan">Scan</a>
+<a node_id=101 href="/chat">Chat</a>
+<a node_id=102 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=115 type="button">+ Assessment</button>
+<button node_id=74 aria-label="Close dialog">×</button>
+<select node_id=117 aria-label="Finding" name="finding" value="Reassessment completed">Within demonstration limits Requires follow-up Intervention completed Education understood Reassessment completed</select>
+<textarea node_id=118 name="detail" required="true">CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulder improved after synthetic repositioning.</textarea>
+<input node_id=121 name="pain" type="number" value="2" />
+<input node_id=122 name="location" type="text" value="Right shoulder" />
+<input node_id=123 name="quality" type="text" value="Improved aching" />
+<input node_id=124 name="intervention" type="text" value="Synthetic repositioning completed" />
+<button node_id=119 type="button">Cancel</button>
+<button node_id=120 type="submit">Save documentation</button>

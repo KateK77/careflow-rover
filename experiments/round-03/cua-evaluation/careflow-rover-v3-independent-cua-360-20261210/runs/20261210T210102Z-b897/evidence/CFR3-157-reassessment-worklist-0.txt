@@ -1,0 +1,23 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=44 href="/patients">Patients 7</a>
+<a node_id=45 href="/brain">Brain</a>
+<a node_id=46 href="/scan">Scan</a>
+<a node_id=47 href="/chat">Chat</a>
+<a node_id=48 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=49>Mobile Preview</button>
+<a node_id=50 aria-label="Notifications, 23 unread" href="/notifications">23</a>
+<button node_id=51>Sign out</button>
+<input node_id=52 aria-label="Filter tasks by patient" placeholder="Search patient name" type="search" value="Emily Carter" />
+<select node_id=53 aria-label="Filter tasks by status" value="open">Open tasks All statuses Scheduled Due Soon Due Overdue In Progress Completed Deferred Cancelled Discontinued Expired Not started</select>
+<select node_id=54 aria-label="Filter tasks by priority">All priorities High Routine</select>
+<select node_id=55 aria-label="Filter tasks by category" value="Reassessment">All categories Medication Vitals Assessment Intake / output Care Specimen Reassessment</select>
+<a node_id=65 href="/patients/1/summary">Document</a>
+<button node_id=66 type="button">Manage task</button>
+<button node_id=67 type="button">History</button>
+<a node_id=68 href="/patients/1/summary">Document</a>
+<button node_id=69 type="button">Manage task</button>
+<button node_id=70 type="button">History</button>
+<a node_id=71 href="/patients/1/summary">Document</a>
+<button node_id=72 type="button">Manage task</button>
+<button node_id=73 type="button">History</button>

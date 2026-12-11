@@ -3,28 +3,32 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-140",
+  "last_finalized_test_id": "CFR3-160",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-141",
-  "last_action": "Batch007 finalized and archived. Last clinical write226HR88 correcting225, refreshed chain/history/trend/summary verified.140 blocked;next141.",
+  "next_test_id": "CFR3-161",
+  "last_action": "160 Urine300 saved once17:46; totals425/300/net125 persisted. New execution resumes161 only after unresolved148..152 history is reconciled.",
   "last_target_ids": {
     "patient_id": 1,
-    "encounter_id": 1,
-    "observation_chain": [
-      224,
-      225,
-      226
-    ]
+    "account": "nurse01.demo",
+    "pain_original": "Dec11 16:26 score6 marker157",
+    "pain_reassessment": "Dec11 17:42 score2 marker157",
+    "completed_task": "Pain reassessment due17:26",
+    "last_io": "Urine300 Dec11 17:46",
+    "io_totals": {
+      "intake_ml": 425,
+      "output_ml": 300,
+      "net_ml": 125
+    }
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 90,
-    "FAIL": 14,
-    "BLOCKED": 34,
+    "PASS": 99,
+    "FAIL": 18,
+    "BLOCKED": 36,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 220
+    "NOT_RUN": 205
   },
-  "last_saved_at": "2026-12-11T21:44:27.618880+00:00",
+  "last_saved_at": "2026-12-11T23:47:51.418203+00:00",
   "last_verified_upload": {
     "batch": 7,
     "repository": "KateK77/careflow-rover",
@@ -33,10 +37,21 @@
     "verified_at": "2026-12-11T21:44:27.618880+00:00",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [],
-  "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
-  "run_status": "RUNNING",
+  "pending_upload_batches": [
+    8
+  ],
+  "notes": "Do not rerun finalized or recovery-pending cases. 148..152 need prior adjudications; original screenshots for recovered141..156 unavailable. 157..160 have new saved evidence. Partial batch008 uploaded separately; full batches remain7.",
+  "run_status": "PAUSED_RECOVERY_REQUIRED",
   "last_archived_batch": 7,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
-  "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only."
+  "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
+  "recovery_pending_test_ids": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152"
+  ],
+  "last_contiguous_finalized_test_id": "CFR3-147",
+  "batch_008_status": "PARTIAL_RECOVERY_PENDING"
 }

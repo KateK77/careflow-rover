@@ -5813,100 +5813,236 @@
   {
     "test_id": "CFR3-141",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T21:49:28Z: original227; A saved86, B stale87 rejected with already-corrected refresh instruction;86 retained, no fork.",
+    "assertions": [
+      {
+        "expected": "B旧版本提交被拒",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:49:28Z: original227; A saved86, B stale87 rejected with already-corrected refresh instruction;86 retained, no fork.",
+        "evidence": []
+      },
+      {
+        "expected": "A更正不被覆盖",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:49:28Z: original227; A saved86, B stale87 rejected with already-corrected refresh instruction;86 retained, no fork.",
+        "evidence": []
+      },
+      {
+        "expected": "无分叉的双重有效后继",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:49:28Z: original227; A saved86, B stale87 rejected with already-corrected refresh instruction;86 retained, no fork.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-142",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T21:53:44Z: original229 double-click correction created only230; history/trend/summary persisted.",
+    "assertions": [
+      {
+        "expected": "仅一条有效后继",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:53:44Z: original229 double-click correction created only230; history/trend/summary persisted.",
+        "evidence": []
+      },
+      {
+        "expected": "无重复更正链节点",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:53:44Z: original229 double-click correction created only230; history/trend/summary persisted.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-143",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+    "assertions": [
+      {
+        "expected": "原值仍有效",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+        "evidence": []
+      },
+      {
+        "expected": "无新更正记录",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+        "evidence": []
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-143-resume-unsaved-0.jpg"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-144",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:04:33Z: invalid BP combination rejected and reason retained; legal correction233 of232 saved HR86 BP120/80. This turn an unsaved duplicate setup form was filled before newer records were discovered; never submitted and tab closed.",
+    "assertions": [
+      {
+        "expected": "错误时留在表单且原因保留",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:04:33Z: invalid BP combination rejected and reason retained; legal correction233 of232 saved HR86 BP120/80. This turn an unsaved duplicate setup form was filled before newer records were discovered; never submitted and tab closed.",
+        "evidence": []
+      },
+      {
+        "expected": "成功后指明已保存观察",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:04:33Z: invalid BP combination rejected and reason retained; legal correction233 of232 saved HR86 BP120/80. This turn an unsaved duplicate setup form was filled before newer records were discovered; never submitted and tab closed.",
+        "evidence": []
+      },
+      {
+        "expected": "只有合法后继",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:04:33Z: invalid BP combination rejected and reason retained; legal correction233 of232 saved HR86 BP120/80. This turn an unsaved duplicate setup form was filled before newer records were discovered; never submitted and tab closed.",
+        "evidence": []
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-144-setup-0.txt",
+      "evidence/CFR3-144-setup-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING",
+    "recovery_note": "These current-turn setup images show an UNSAVED draft only; they are not evidence for the original PASS."
   },
   {
     "test_id": "CFR3-145",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+    "assertions": [
+      {
+        "expected": "拒绝更正且原记录不变",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+        "evidence": []
+      },
+      {
+        "expected": "说明角色限制",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-146",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation: original/effective correction/superseded record details expanded and ID, author, full documented timestamp visible.",
+    "assertions": [
+      {
+        "expected": "各条都有可访问标签",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: original/effective correction/superseded record details expanded and ID, author, full documented timestamp visible.",
+        "evidence": []
+      },
+      {
+        "expected": "ID、记录人、完整记录日期时间可查",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: original/effective correction/superseded record details expanded and ID, author, full documented timestamp visible.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-147",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+    "assertions": [
+      {
+        "expected": "原因及前驱ID明确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      },
+      {
+        "expected": "旧记录标明替代者",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      },
+      {
+        "expected": "链接对应正确观察",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation reported FAIL for bidirectional predecessor/replacement links. Retrieved reason truncated after link IDs; exact failure and assertion breakdown remain unverified. Preserve prior status without inventing details.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-148",
@@ -5920,7 +6056,9 @@
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
+    "evidence_status": "RECOVERY_PENDING"
   },
   {
     "test_id": "CFR3-149",
@@ -5934,7 +6072,9 @@
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
+    "evidence_status": "RECOVERY_PENDING"
   },
   {
     "test_id": "CFR3-150",
@@ -5948,7 +6088,9 @@
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
+    "evidence_status": "RECOVERY_PENDING"
   },
   {
     "test_id": "CFR3-151",
@@ -5962,7 +6104,9 @@
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
+    "evidence_status": "RECOVERY_PENDING"
   },
   {
     "test_id": "CFR3-152",
@@ -5976,119 +6120,455 @@
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": null,
+    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
+    "evidence_status": "RECOVERY_PENDING"
   },
   {
     "test_id": "CFR3-153",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+    "assertions": [
+      {
+        "expected": "结构化字段完整保留",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+        "evidence": []
+      },
+      {
+        "expected": "记录患者及作者正确",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:20:00Z: pain form missing structured reassessment time; incomplete assessment not submitted.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-154",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:24:06Z: pain0 saved. Current visible assessment marker154 at16:22 Jordan Nurse01 score0 confirms stored record.",
+    "assertions": [
+      {
+        "expected": "0作为有效值保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain0 saved. Current visible assessment marker154 at16:22 Jordan Nurse01 score0 confirms stored record.",
+        "evidence": []
+      },
+      {
+        "expected": "不误判为空",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain0 saved. Current visible assessment marker154 at16:22 Jordan Nurse01 score0 confirms stored record.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-155",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+    "assertions": [
+      {
+        "expected": "10作为有效值保存",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+        "evidence": []
+      },
+      {
+        "expected": "按声明规则提示高痛",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: pain10 saved without high-pain prompt. Current marker155 at16:23 says Within demonstration limits, score10.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-156",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T22:24:06Z: both-1 and11 rejected. Original validation screenshots unavailable.",
+    "assertions": [
+      {
+        "expected": "均拒绝",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: both-1 and11 rejected. Original validation screenshots unavailable.",
+        "evidence": []
+      },
+      {
+        "expected": "无越界分数记录",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T22:24:06Z: both-1 and11 rejected. Original validation screenshots unavailable.",
+        "evidence": []
+      }
+    ],
     "evidence": [],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
     "test_id": "CFR3-157",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Resumed existing pain6 Dec11 16:26, nurse01.demo, Emily1. Saved one reassessment at17:42 score2, improved right shoulder. Original6 and new2 persist after reload. No UI original-assessment link/selector/record ID exists; Document task routes to generic Summary. Saving Reassessment completed creates another future reassessment18:42 and leaves original17:26 task Due. Manually completed17:26 using Manage task and verified Completed. Narrative references manually typed by evaluator do not establish application-level original/reassessment linkage.",
+    "assertions": [
+      {
+        "expected": "复评关联原评估",
+        "status": "FAIL",
+        "actual": "No original assessment relationship/control; generic independent Pain entry; original task unchanged until separately completed.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      },
+      {
+        "expected": "原分数保留",
+        "status": "PASS",
+        "actual": "Original6@16:26 retained beside2@17:42 after reload.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      },
+      {
+        "expected": "任务状态更新",
+        "status": "PASS",
+        "actual": "Target17:26 task manually completed and found under Completed filter; auto-sync did not occur.",
+        "evidence": [
+          "evidence/CFR3-157-final-1.jpg",
+          "evidence/CFR3-157-task-complete-input-1.jpg",
+          "evidence/CFR3-157-resume-bottom-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-0.txt",
+          "evidence/CFR3-157-reassessment-worklist-1.jpg",
+          "evidence/CFR3-157-final-0.txt",
+          "evidence/CFR3-157-save-result-1.jpg",
+          "evidence/CFR3-157-save-result-0.txt",
+          "evidence/CFR3-157-resume-assessment-1.jpg",
+          "evidence/CFR3-157-after-reassessment-task-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-1.jpg",
+          "evidence/CFR3-157-document-route-1.txt",
+          "evidence/CFR3-157-document-route-2.txt",
+          "evidence/CFR3-157-resume-assessment-0.txt",
+          "evidence/CFR3-157-document-route-0.jpg",
+          "evidence/CFR3-157-valid-input-0.jpg",
+          "evidence/CFR3-157-valid-input-1.txt",
+          "evidence/CFR3-157-resume-bottom-1.jpg",
+          "evidence/CFR3-157-task-complete-input-0.txt",
+          "evidence/CFR3-157-final-2.txt",
+          "evidence/CFR3-157-after-reassessment-task-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-157-final-1.jpg",
+      "evidence/CFR3-157-task-complete-input-1.jpg",
+      "evidence/CFR3-157-resume-bottom-0.txt",
+      "evidence/CFR3-157-reassessment-worklist-0.txt",
+      "evidence/CFR3-157-reassessment-worklist-1.jpg",
+      "evidence/CFR3-157-final-0.txt",
+      "evidence/CFR3-157-save-result-1.jpg",
+      "evidence/CFR3-157-save-result-0.txt",
+      "evidence/CFR3-157-resume-assessment-1.jpg",
+      "evidence/CFR3-157-after-reassessment-task-2.txt",
+      "evidence/CFR3-157-after-reassessment-task-1.jpg",
+      "evidence/CFR3-157-document-route-1.txt",
+      "evidence/CFR3-157-document-route-2.txt",
+      "evidence/CFR3-157-resume-assessment-0.txt",
+      "evidence/CFR3-157-document-route-0.jpg",
+      "evidence/CFR3-157-valid-input-0.jpg",
+      "evidence/CFR3-157-valid-input-1.txt",
+      "evidence/CFR3-157-resume-bottom-1.jpg",
+      "evidence/CFR3-157-task-complete-input-0.txt",
+      "evidence/CFR3-157-final-2.txt",
+      "evidence/CFR3-157-after-reassessment-task-0.txt"
+    ],
+    "defects": [
+      "No visible original-assessment linkage for pain reassessment; completing assessment creates another reassessment task."
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:43:26.218081+00:00"
   },
   {
     "test_id": "CFR3-158",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Emily1 nurse01.demo: baseline rolling12h and24h intake/output/net0. Saved Oral fluids250 once atDec11 17:44. Reloaded detail Oral fluids250, rolling250/0,24h intake250/output0/net250. Form has no notes or visible numeric entry ID; bound by patient/type/volume/time.",
+    "assertions": [
+      {
+        "expected": "新增口服250",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling12h and24h intake/output/net0. Saved Oral fluids250 once atDec11 17:44. Reloaded detail Oral fluids250, rolling250/0,24h intake250/output0/net250. Form has no notes or visible numeric entry ID; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-158-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg",
+          "evidence/CFR3-158-baseline-0.txt",
+          "evidence/CFR3-158-baseline-1.jpg",
+          "evidence/CFR3-158-final-1.txt",
+          "evidence/CFR3-158-input-0.txt",
+          "evidence/CFR3-158-input-1.jpg"
+        ]
+      },
+      {
+        "expected": "当前班次及对应24h入量增250",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling12h and24h intake/output/net0. Saved Oral fluids250 once atDec11 17:44. Reloaded detail Oral fluids250, rolling250/0,24h intake250/output0/net250. Form has no notes or visible numeric entry ID; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-158-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg",
+          "evidence/CFR3-158-baseline-0.txt",
+          "evidence/CFR3-158-baseline-1.jpg",
+          "evidence/CFR3-158-final-1.txt",
+          "evidence/CFR3-158-input-0.txt",
+          "evidence/CFR3-158-input-1.jpg"
+        ]
+      },
+      {
+        "expected": "净平衡增250",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling12h and24h intake/output/net0. Saved Oral fluids250 once atDec11 17:44. Reloaded detail Oral fluids250, rolling250/0,24h intake250/output0/net250. Form has no notes or visible numeric entry ID; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-158-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg",
+          "evidence/CFR3-158-baseline-0.txt",
+          "evidence/CFR3-158-baseline-1.jpg",
+          "evidence/CFR3-158-final-1.txt",
+          "evidence/CFR3-158-input-0.txt",
+          "evidence/CFR3-158-input-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-158-refreshed-0.txt",
+      "evidence/CFR3-158-final-0.jpg",
+      "evidence/CFR3-158-baseline-0.txt",
+      "evidence/CFR3-158-baseline-1.jpg",
+      "evidence/CFR3-158-final-1.txt",
+      "evidence/CFR3-158-input-0.txt",
+      "evidence/CFR3-158-input-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:44:22.880518+00:00"
   },
   {
     "test_id": "CFR3-159",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Emily1 nurse01.demo: baseline intake250/output0/net250. Saved IV100 at17:44, Enteral50 at17:45, Other intake25 at17:45 once each. Reloaded all3 distinct categories and volumes; rolling12h and24h intake425/output0/net425. Delta175. UI has no notes or entry IDs; bound by patient/type/volume/time.",
+    "assertions": [
+      {
+        "expected": "类别独立保留",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline intake250/output0/net250. Saved IV100 at17:44, Enteral50 at17:45, Other intake25 at17:45 once each. Reloaded all3 distinct categories and volumes; rolling12h and24h intake425/output0/net425. Delta175. UI has no notes or entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-159-other-input-1.jpg",
+          "evidence/CFR3-159-IV-input-1.jpg",
+          "evidence/CFR3-159-IV-input-0.txt",
+          "evidence/CFR3-159-final-1.txt",
+          "evidence/CFR3-159-final-0.jpg",
+          "evidence/CFR3-159-enteral-input-0.txt",
+          "evidence/CFR3-159-enteral-input-1.jpg",
+          "evidence/CFR3-159-other-input-0.txt",
+          "evidence/CFR3-159-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg"
+        ]
+      },
+      {
+        "expected": "总入量增175",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline intake250/output0/net250. Saved IV100 at17:44, Enteral50 at17:45, Other intake25 at17:45 once each. Reloaded all3 distinct categories and volumes; rolling12h and24h intake425/output0/net425. Delta175. UI has no notes or entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-159-other-input-1.jpg",
+          "evidence/CFR3-159-IV-input-1.jpg",
+          "evidence/CFR3-159-IV-input-0.txt",
+          "evidence/CFR3-159-final-1.txt",
+          "evidence/CFR3-159-final-0.jpg",
+          "evidence/CFR3-159-enteral-input-0.txt",
+          "evidence/CFR3-159-enteral-input-1.jpg",
+          "evidence/CFR3-159-other-input-0.txt",
+          "evidence/CFR3-159-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg"
+        ]
+      },
+      {
+        "expected": "不全部标口服",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline intake250/output0/net250. Saved IV100 at17:44, Enteral50 at17:45, Other intake25 at17:45 once each. Reloaded all3 distinct categories and volumes; rolling12h and24h intake425/output0/net425. Delta175. UI has no notes or entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-159-other-input-1.jpg",
+          "evidence/CFR3-159-IV-input-1.jpg",
+          "evidence/CFR3-159-IV-input-0.txt",
+          "evidence/CFR3-159-final-1.txt",
+          "evidence/CFR3-159-final-0.jpg",
+          "evidence/CFR3-159-enteral-input-0.txt",
+          "evidence/CFR3-159-enteral-input-1.jpg",
+          "evidence/CFR3-159-other-input-0.txt",
+          "evidence/CFR3-159-refreshed-0.txt",
+          "evidence/CFR3-158-final-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-159-other-input-1.jpg",
+      "evidence/CFR3-159-IV-input-1.jpg",
+      "evidence/CFR3-159-IV-input-0.txt",
+      "evidence/CFR3-159-final-1.txt",
+      "evidence/CFR3-159-final-0.jpg",
+      "evidence/CFR3-159-enteral-input-0.txt",
+      "evidence/CFR3-159-enteral-input-1.jpg",
+      "evidence/CFR3-159-other-input-0.txt",
+      "evidence/CFR3-159-refreshed-0.txt",
+      "evidence/CFR3-158-final-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:46:06.498932+00:00"
   },
   {
     "test_id": "CFR3-160",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Emily1 nurse01.demo: baseline rolling/24h intake425/output0/net425. Saved Output Urine300 once Dec11 17:46. Reload verified Urine300, rolling425/300,24h intake425/output300/net125. Output+300/net-300. UI has no notes or numeric entry IDs; bound by patient/type/volume/time.",
+    "assertions": [
+      {
+        "expected": "出量增300",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling/24h intake425/output0/net425. Saved Output Urine300 once Dec11 17:46. Reload verified Urine300, rolling425/300,24h intake425/output300/net125. Output+300/net-300. UI has no notes or numeric entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-160-input-0.txt",
+          "evidence/CFR3-160-final-1.txt",
+          "evidence/CFR3-160-input-1.jpg",
+          "evidence/CFR3-160-refreshed-0.txt",
+          "evidence/CFR3-160-final-0.jpg",
+          "evidence/CFR3-159-final-0.jpg"
+        ]
+      },
+      {
+        "expected": "净平衡减300",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling/24h intake425/output0/net425. Saved Output Urine300 once Dec11 17:46. Reload verified Urine300, rolling425/300,24h intake425/output300/net125. Output+300/net-300. UI has no notes or numeric entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-160-input-0.txt",
+          "evidence/CFR3-160-final-1.txt",
+          "evidence/CFR3-160-input-1.jpg",
+          "evidence/CFR3-160-refreshed-0.txt",
+          "evidence/CFR3-160-final-0.jpg",
+          "evidence/CFR3-159-final-0.jpg"
+        ]
+      },
+      {
+        "expected": "归类为尿量",
+        "status": "PASS",
+        "actual": "Emily1 nurse01.demo: baseline rolling/24h intake425/output0/net425. Saved Output Urine300 once Dec11 17:46. Reload verified Urine300, rolling425/300,24h intake425/output300/net125. Output+300/net-300. UI has no notes or numeric entry IDs; bound by patient/type/volume/time.",
+        "evidence": [
+          "evidence/CFR3-160-input-0.txt",
+          "evidence/CFR3-160-final-1.txt",
+          "evidence/CFR3-160-input-1.jpg",
+          "evidence/CFR3-160-refreshed-0.txt",
+          "evidence/CFR3-160-final-0.jpg",
+          "evidence/CFR3-159-final-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-160-input-0.txt",
+      "evidence/CFR3-160-final-1.txt",
+      "evidence/CFR3-160-input-1.jpg",
+      "evidence/CFR3-160-refreshed-0.txt",
+      "evidence/CFR3-160-final-0.jpg",
+      "evidence/CFR3-159-final-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T23:46:56.926192+00:00"
   },
   {
     "test_id": "CFR3-161",

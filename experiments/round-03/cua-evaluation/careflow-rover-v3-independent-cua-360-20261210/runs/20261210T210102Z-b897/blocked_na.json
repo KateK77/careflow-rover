@@ -1310,5 +1310,67 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-11T21:40:47.127118+00:00"
+  },
+  {
+    "test_id": "CFR3-143",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+    "assertions": [
+      {
+        "expected": "原值仍有效",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+        "evidence": []
+      },
+      {
+        "expected": "无新更正记录",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+        "evidence": []
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-143-resume-unsaved-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Prior conversation 2026-12-11T21:55:09Z: original231HR84; Cancel triggered native dialog and accept timed out. Separate tab retained84/no successor; cancel flow unverified. Current cached unsaved form preserved. Not rerun.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
+  },
+  {
+    "test_id": "CFR3-145",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+    "assertions": [
+      {
+        "expected": "拒绝更正且原记录不变",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+        "evidence": []
+      },
+      {
+        "expected": "说明角色限制",
+        "status": "UNVERIFIED_AFTER_EVIDENCE_LOSS",
+        "actual": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+        "evidence": []
+      }
+    ],
+    "evidence": [],
+    "defects": [],
+    "block_reason": "Prior conversation: assistant lacked Correct entry; no known Correct deep link to verify denial explanation.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-11T23:39:45.470929+00:00",
+    "recovered": true,
+    "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
+    "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   }
 ]

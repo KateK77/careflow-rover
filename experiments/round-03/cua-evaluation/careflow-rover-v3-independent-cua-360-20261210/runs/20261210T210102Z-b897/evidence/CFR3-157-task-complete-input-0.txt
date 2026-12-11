@@ -1,0 +1,129 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My Brain" [level=1]
+  - paragraph: One worklist. Every patient. Your next best step.
+  - strong: Friday, Dec 11
+  - text: Day shift · 07:00 – 19:00
+  - heading "Shift worklist" [level=2]
+  - combobox "Filter tasks by patient": Emily Carter
+  - combobox "Filter tasks by status":
+    - option "Open tasks" [selected]
+    - option "All statuses"
+    - option "Scheduled"
+    - option "Due Soon"
+    - option "Due"
+    - option "Overdue"
+    - option "In Progress"
+    - option "Completed"
+    - option "Deferred"
+    - option "Cancelled"
+    - option "Discontinued"
+    - option "Expired"
+    - option "Not started"
+  - combobox "Filter tasks by priority":
+    - option "All priorities" [selected]
+    - option "High"
+    - option "Routine"
+  - combobox "Filter tasks by category":
+    - option "All categories"
+    - option "Medication"
+    - option "Vitals"
+    - option "Assessment"
+    - option "Intake / output"
+    - option "Care"
+    - option "Specimen"
+    - option "Reassessment" [selected]
+  - generic: 17:22
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Due
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 17:23
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Due
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 17:26
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Due
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 18:42
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Due Soon
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Manage task":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Manage task" [level=2]
+  - button "Close dialog": ×
+  - strong: Emily Carter
+  - text: · SYN-10027 · 412B
+  - text: "Allergy: Penicillin"
+  - paragraph: Pain reassessment · Emily Carter
+  - text: New task state
+  - combobox "New task state":
+    - option "In Progress"
+    - option "Completed" [selected]
+    - option "Deferred"
+  - text: Documentation / reason
+  - textbox "Documentation / reason" [active]: CFR3_20261210T210102Z-b897_CFR3-157_A01 original pain6 at16:26; reassessed pain2 at17:42 with improved right shoulder aching after synthetic repositioning. Completing17:26 task.
+  - alert
+  - button "Cancel"
+  - button "Save task"
