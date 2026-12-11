@@ -6,7 +6,7 @@
   "last_finalized_test_id": "CFR3-100",
   "in_progress_test_id": null,
   "next_test_id": "CFR3-101",
-  "last_action": "SingleconnectedChromeprofilecannotpreserveRNauthandphysicianindependentoldformtransition. PhysicianOrdersprovidesDiscontinue; no separateCancelmedicationorderworkflow/fixtureconfirmed. Didnot substitute DiscontinueforfrozenCancel orsessionlogoutforstaterevalidation. NoHeld/Refusedsaveattempt.",
+  "last_action": "Batch005 archived and all197 changed remote files hash-verified; nextCFR3-101. No unfinished clinical submission.",
   "last_target_ids": {
     "patient_id": 2,
     "order_id": 220,
@@ -21,18 +21,16 @@
     "NOT_APPLICABLE": 0,
     "NOT_RUN": 260
   },
-  "last_saved_at": "2026-12-11T05:25:12.556297+00:00",
+  "last_saved_at": "2026-12-11T05:29:13.236Z",
   "last_verified_upload": {
-    "batch": 4,
+    "batch": 5,
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "commit": "1cf1a7de548fe06cd9fbd9a24ebf8d6f6efc9bc3",
-    "verified_at": "2026-12-11T04:20:52.752Z",
+    "commit": "6c271dd498dd076012070d8fe273d041cca3f01f",
+    "verified_at": "2026-12-11T05:29:13.236Z",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [
-    5
-  ],
+  "pending_upload_batches": [],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
   "run_status": "EXECUTING",
   "last_archived_batch": 5,

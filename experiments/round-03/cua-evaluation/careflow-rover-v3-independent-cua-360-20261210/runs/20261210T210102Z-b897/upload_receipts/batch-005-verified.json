@@ -1,0 +1,1394 @@
+{
+  "batch": 5,
+  "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+  "run_id": "20261210T210102Z-b897",
+  "repository": "KateK77/careflow-rover",
+  "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
+  "commit": "6c271dd498dd076012070d8fe273d041cca3f01f",
+  "tree": "c18edd110999e09bd5bd270c4634e63c9d05e63b",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-11T05:29:13.236Z",
+  "verified_file_count": 197,
+  "verification": "Remote branch head equals commit; recursive tree not truncated; every changed file remote Git blob SHA-1 matches local exact bytes. Local SHA-256 recorded per file.",
+  "files": [
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/attempts.jsonl",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/attempts.jsonl",
+      "sha": "105db474c42d791fb81a260b4cc5f5f935d24a5d",
+      "sha256": "6c058d518a84793ec8cab377da8106774e5693871285174c5d9a37e4641ae010",
+      "bytes": 196456
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/batch_reports/batch-005.json",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/batch_reports/batch-005.json",
+      "sha": "ea49aeac8ed50ae685b3796b6de20c38daf57a9a",
+      "sha256": "a8bd88477c3319155fdbd35ad272b671da2cdae083e0a8dda4f030df4dcd6136",
+      "bytes": 37292
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/batch_reports/batch-005.md",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/batch_reports/batch-005.md",
+      "sha": "a75501f096c20a8dead4a7b758f5012acb52215f",
+      "sha256": "683ca617eb2c0955675e29e68015838e1a31026e55157be63bb9c75df0d366fd",
+      "bytes": 8923
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/batch_reports/batch-005.sha256",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/batch_reports/batch-005.sha256",
+      "sha": "ab2b8e8ba5cd425e727b37e37b972bb162e6bec3",
+      "sha256": "bfd40b71266cdad91d4792c473a33d627e7b5ba535e19b4d2e067c89171babcc",
+      "bytes": 98369
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/checkpoint.json",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/checkpoint.json",
+      "sha": "b31157a259732e2f01abbe6a5d111fc394c51e5f",
+      "sha256": "77160a7d4d0b2f1e0b80d32b4e8464ebdbfc8dd6d54af5e6b884b93de4cb7192",
+      "bytes": 1964
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-before-1.png",
+      "sha": "1318df976d3b71482974153c3124edf039ec8fee",
+      "sha256": "82167c645a47c69c61497902459e260a285504f70ff3d670ae901f7bfa5f1f99",
+      "bytes": 58680
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-before.txt",
+      "sha": "5ba7f89e306bfb111cde8e9930f3d41c3dc03fa0",
+      "sha256": "9e7e8739e8570fdd539e676cba60810789c63f3ee2ae630712985d59e704209c",
+      "bytes": 908
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-history-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-history-0.png",
+      "sha": "354249fd845451909fadb351a1be763be6115ca7",
+      "sha256": "c4452614674734c604550e9476f9fee1235b01f8c8b776ed6363e93f92d2db05",
+      "bytes": 54377
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-history.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-history.txt",
+      "sha": "dd1c609fe9503c7aeee4159e615dd3d86a159940",
+      "sha256": "5cf5d7eed8040b1aad34ce2bc42472917e8aae2816eb9422bea1bb8a6d832ab8",
+      "bytes": 426
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-order-id-0.png",
+      "sha": "69579539664b7f184b55eaf68a90cbef06b648f2",
+      "sha256": "4430a48fbe5633c332448bfca046a55bcc3fc50efd27792a4c1b19fdb565dd2a",
+      "bytes": 43521
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-order-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-order-inputs-1.png",
+      "sha": "556f02a3e26ce33220c5e71b7f8916ec69f5a0fb",
+      "sha256": "8e53af9bc0db2ac21aa626ed47b9ada07bf4eac5fa063929099f88c59e49bc67",
+      "bytes": 50835
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-order-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-order-inputs.txt",
+      "sha": "81956fc715bc45d3f548b7139de0d08c0514b1d7",
+      "sha256": "94e72fe74014d7f871f4bb3c714bd7e97a0e28b467eb9cd058e0edd129b029fe",
+      "bytes": 2040
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-submit-1.png",
+      "sha": "20ce57768a92561a649f836dc6fff9fa2e3d11e6",
+      "sha256": "70ed234786d35796460f6fa09df4202c1e464d2a61b4250546dbd1c1d85641e2",
+      "bytes": 52068
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-081-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-081-submit.txt",
+      "sha": "185725af013066333338172bc530c08cc393a4fb",
+      "sha256": "923cbc3c880cc732aa656252049e505d85c67dfda76b836633513be8fa01376d",
+      "bytes": 1371
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-before-1.png",
+      "sha": "37812e4b1e69a4ba8900e09799c89ff082fa8bd7",
+      "sha256": "cf0fc0d14f093015e8668663abeee0faba6611aa20b495d2da0b85a28d051299",
+      "bytes": 58798
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-before.txt",
+      "sha": "5ba7f89e306bfb111cde8e9930f3d41c3dc03fa0",
+      "sha256": "9e7e8739e8570fdd539e676cba60810789c63f3ee2ae630712985d59e704209c",
+      "bytes": 908
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-history-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-history-0.png",
+      "sha": "cca43482f3091f0a37c846e863cfeecedf5e40be",
+      "sha256": "b2fcb9a616e7f8cb442d776e5bc7c46cefbd34390929443f028149934d4bfb58",
+      "bytes": 58153
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-order-id-0.png",
+      "sha": "8733d0bcc90fdfa723c710ff825f515781d44eb1",
+      "sha256": "839b11193a4af291b871ccd55edcf8d85b4776535709e858f66618ce81531d28",
+      "bytes": 43109
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-order-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-order-submit-1.png",
+      "sha": "2616c9ba2562b057d9ad99ef4cabd8e1edf93e3f",
+      "sha256": "696cdff478e64906171f821e06549f12ca0c7fd9794db9a0a4c6d647a9511931",
+      "bytes": 51014
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-order-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-order-submit.txt",
+      "sha": "59890ca38622271cd65c2b21c7bfef31f79bcbf8",
+      "sha256": "53446421cd98fca9fe61071fb4e4a3e1ceff2dc453a5f5f3244d5519a9882acc",
+      "bytes": 2043
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-submit-1.png",
+      "sha": "cf347759bc57e6c34f9bee1878b5954e87c007cd",
+      "sha256": "6826e1257044fe6306566fdb968b092fec75fa7b4efdc75a94feff56296a63af",
+      "bytes": 50768
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-082-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-082-submit.txt",
+      "sha": "87708a982495dd9ad4110bf5f60345b25e99956b",
+      "sha256": "477f24bb1b8716110246542fb2439a37fe0389aeb227fc447d81a500da3342f2",
+      "bytes": 1348
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-before-1.png",
+      "sha": "52ec036243109d45093cbd7dce5034938b512e98",
+      "sha256": "fe22ed0b43db884bed0aad5c9941ba739e375857d266c76b94b9169ead20c832",
+      "bytes": 58856
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-before.txt",
+      "sha": "5ba7f89e306bfb111cde8e9930f3d41c3dc03fa0",
+      "sha256": "9e7e8739e8570fdd539e676cba60810789c63f3ee2ae630712985d59e704209c",
+      "bytes": 908
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-history-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-history-0.png",
+      "sha": "ee7c1c019569b4c7b8f3ab1d3b9a32ce4bc6f2fb",
+      "sha256": "f0c9bf785b1c1e4033bb74640191bfcad5a89869792a7dd1ea7312639392e8c7",
+      "bytes": 60468
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-order-id-0.png",
+      "sha": "034d876afdd2ff3a2775b66e55395af8cc9fd7da",
+      "sha256": "d862a3a5f749030921c6de39f4bc3bee8ab680d6a2faeaab656dc036c143b5f7",
+      "bytes": 42980
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-order-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-order-submit-1.png",
+      "sha": "f8dab9a82ebe4132ef86faf81765759d97709dc4",
+      "sha256": "08961fb0d724da0e8105f5d68cad75026bb6824534ece874629b159d706e3bf0",
+      "bytes": 51134
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-order-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-order-submit.txt",
+      "sha": "4bfd0a46f3ccfe03221900f5f60bfbdd51f8ca1b",
+      "sha256": "fb1b3b6cbeadd88b972be91ea5d419d070ca4c51416402c17818f5ae09c2a47d",
+      "bytes": 2045
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-submit-1.png",
+      "sha": "9d8f8d9997617373dc62ee58fe1b8d04437de82b",
+      "sha256": "5b74c22e29cb025bcb72244fb9d2567c0b5b9d6dc67551e9f8f97456141badb2",
+      "bytes": 52743
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-083-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-083-submit.txt",
+      "sha": "9aa63b67a5b2c6eba9512de88f9ad7c37ece665f",
+      "sha256": "32367efaa5b724d623b45bd4799adec58138be51fffcb57697c024a8c785e67a",
+      "bytes": 1380
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-after-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-after-0.png",
+      "sha": "5ee695f6e5eaf2a2047ae3ecfd22973f738627ea",
+      "sha256": "0eb143397a6a7d1f8ad760428e3fd144969cdea1fff94ff567c23c5618cd8aa4",
+      "bytes": 55464
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-after.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-after.txt",
+      "sha": "a068d2cb899b9783f0320aa093883732f0ce573b",
+      "sha256": "65a4154bd295cb48f70dfc65fa11d9387462545054a5c393920551593c225dd6",
+      "bytes": 742
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-before-1.png",
+      "sha": "98fd52cdfa2a4e612848dd8e605ad656d18c8f4d",
+      "sha256": "bb781a06028f3ae4f44dbe06ad23e1b41403deb245c2bc5326d46841dc281477",
+      "bytes": 58991
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-before.txt",
+      "sha": "5ba7f89e306bfb111cde8e9930f3d41c3dc03fa0",
+      "sha256": "9e7e8739e8570fdd539e676cba60810789c63f3ee2ae630712985d59e704209c",
+      "bytes": 908
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-held-empty-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-held-empty-0.png",
+      "sha": "5b7897c2d793e7622ddec450c9a605e3568cafbe",
+      "sha256": "1aa1d06ed170b3d0fa406e7c1401101c92f15761daadff81935362d77a242d11",
+      "bytes": 46262
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-held-empty.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-held-empty.txt",
+      "sha": "da508c41450e2712c482cced975635f22ff48b79",
+      "sha256": "ea9ba0edbaee2af1d0c29ed2ebf8b0cbde41e3a852b729a512455fba7987a0ad",
+      "bytes": 1232
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-order-id-0.png",
+      "sha": "03d4fb09326a428519d805fcbe53da176d16828d",
+      "sha256": "710e8fedc01d77bcd91b9919b659f3a5997e150d71da3ea6e764681568ae468b",
+      "bytes": 42810
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-order-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-order-submit-1.png",
+      "sha": "10bceddd2d79eadca5368d73d650792dd43fc39c",
+      "sha256": "47917dcf7352c62830a90a2031bdbe78f390a51269d443056833c2800b77972c",
+      "bytes": 51367
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-order-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-order-submit.txt",
+      "sha": "151ed8ba3202704c2b10dc01514f305467e56420",
+      "sha256": "fbdd48cea0ac98448eca6ea9dc35e1d15a2a9e7a524ef750349328ae3f2a744e",
+      "bytes": 2050
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-refused-empty-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-refused-empty-0.png",
+      "sha": "bf2697280d0ef57c5562f96ad0ba9f54e6555401",
+      "sha256": "ac37f1674e2ffdfa711a0e07af5d41d5f9c615344fe91d47ec987d34b89dddc4",
+      "bytes": 46497
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-084-refused-empty.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-084-refused-empty.txt",
+      "sha": "bf2498dddab5f046007a1c2ff338ca9fa717c87d",
+      "sha256": "d869ff504e131010f92cceed8a6fea80946b9f21e4d0b3f424c8a45926711478",
+      "bytes": 1235
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-after-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-after-1.png",
+      "sha": "29bb4522df2e2583bbfd7b51055505564173818b",
+      "sha256": "1959bd7f7865c6e533bd73401daeb29494cbc11737154d46daf98a2ed867e0b7",
+      "bytes": 55334
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-after.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-after.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-before-1.png",
+      "sha": "84bcb862ebb9170e66e0f2c448b6a56955d3176e",
+      "sha256": "6b1fdc090d976ed0558a3667c80b8511f4d47841bff794687dd3e71d62afdeab",
+      "bytes": 54977
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-before.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-dose-rejected-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-dose-rejected-0.png",
+      "sha": "a538dd2a4bba90632b7ff896e9eb6a9bd8ebef14",
+      "sha256": "e2e8c53680f3025a2c809e66f628278c8cd5c77b8c5c24adb1474d75b65f128d",
+      "bytes": 39774
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-dose-rejected.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-dose-rejected.txt",
+      "sha": "da6af9224b037a51d64818d7b10853b25c19ea00",
+      "sha256": "32fbe4f8cefc0cc679422f37e0655962ea29fd06a1eb39231945f5fe6085d9fd",
+      "bytes": 1479
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-bottom-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-bottom-0.png",
+      "sha": "1ea9d575538af61eca7419821b3558911df8c499",
+      "sha256": "513ae44647021454e300bc4d354ee20a9120775c3f8093332936a1ad87bb02cf",
+      "bytes": 70821
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-rules-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-rules-0.png",
+      "sha": "05d6d28d006794f7ef2a5e03cc7193df03694c9e",
+      "sha256": "862be4596f641159a9d4c05857ba1022056ad1426f5e07fff407f555ce2723b7",
+      "bytes": 66549
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-rules.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-rules.txt",
+      "sha": "77bbb21317cddc98b51d2a408caccdc6beff33ee",
+      "sha256": "a78606fa4e36ecbb7e590d8a05a705949b4e8ca28ba78d3a96ff6b469927b9e6",
+      "bytes": 237
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-safety-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-safety-0.png",
+      "sha": "2b2d4b5a9aec8d8aa24bc0a0c544b2a95778c459",
+      "sha256": "3e0463591b33c758cf8c2d812b1da642fc82dccc6f4530bacbf9305916ff537e",
+      "bytes": 77896
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-top-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-top-0.png",
+      "sha": "7cb4df17d040c91823fd3ddc5f3db75bbb09d10e",
+      "sha256": "569bb11674143f3d1161bf917d927f7a22daceb4f4edd14270c3aca8aa9b3ac3",
+      "bytes": 56904
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-top.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-guide-top.txt",
+      "sha": "4da2fb98ea4c55cc6646991a5ba7540a01df793d",
+      "sha256": "951bf4c240071529cc4250b259fc71b090c5a38b90ab8b435954a02d025ec994",
+      "bytes": 395
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-input-interruption.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-input-interruption.txt",
+      "sha": "56b96e8cbf5d55f7354761e575af60352a092ca9",
+      "sha256": "8cf00d74553df6e7157965f206fa237e6297c58435ea163cb69f305356a4ba50",
+      "bytes": 121
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-order-id-0.png",
+      "sha": "7db4fe5415e256a8b58edebd896c6d0bc6fe36a5",
+      "sha256": "0b47ec30c2597f64c389c50967543230356edb2f4436a014d954831d45be91cd",
+      "bytes": 38659
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-order-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-order-submit-1.png",
+      "sha": "7f873f3e2c950dd1313deba50ff787b4180ac36f",
+      "sha256": "f55578fdeb046821a9017d2c34ce68613598c9fc34b5de0480051ffb564bcfb7",
+      "bytes": 45736
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-order-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-order-submit.txt",
+      "sha": "a23b374c48c4364713598cdf264a93f3166b9f9e",
+      "sha256": "5fd9790fec84dc0dd44239263e7c073a719f119f2aebfb3327b6752286db361f",
+      "bytes": 2077
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-published-workflows.md",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-published-workflows.md",
+      "sha": "01bfd57ce97f840d93cc9614b9810853b6b97686",
+      "sha256": "b9994ff5d6f1f10583c55db50ac9e312d4d7dea97e52c0aa9dcad417efd06c18",
+      "bytes": 7162
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-recovery-state-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-recovery-state-1.png",
+      "sha": "84bcb862ebb9170e66e0f2c448b6a56955d3176e",
+      "sha256": "6b1fdc090d976ed0558a3667c80b8511f4d47841bff794687dd3e71d62afdeab",
+      "bytes": 54977
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-recovery-state.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-recovery-state.txt",
+      "sha": "a068d2cb899b9783f0320aa093883732f0ce573b",
+      "sha256": "65a4154bd295cb48f70dfc65fa11d9387462545054a5c393920551593c225dd6",
+      "bytes": 742
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-wrong-dose-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-wrong-dose-submit-1.png",
+      "sha": "61daad7ce0acd663a232b18b4b883cb30347d63c",
+      "sha256": "1cf37ca11c192b92995b419b3d9aaf88d302aa21b90c1d0e5f5724c329074391",
+      "bytes": 46319
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-085-wrong-dose-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-085-wrong-dose-submit.txt",
+      "sha": "f8f707eff6de13a853c561407a8aff15bf39e673",
+      "sha256": "82771e11caaf05d2473c32a4a2ad3d09f2e5bf8be3a3cca6ab4b622da8da0d31",
+      "bytes": 1804
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-after-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-after-0.png",
+      "sha": "0356f4e20ff307f69a27ab332234506da6ba232d",
+      "sha256": "4ddc0efe846d0cb6ce207f45d373b67b9a4a6321207fbb687d98b9d322f4a04c",
+      "bytes": 55563
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-after.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-after.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-before-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-before-1.png",
+      "sha": "b3a45b1a044eb8640aa6af7170c2e95092bb18e4",
+      "sha256": "4291f6143ff1ecd28c1c38a2a4e0e0947eafe5cff30844aef1aca75a9aa46275",
+      "bytes": 55393
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-before.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-before.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-order-id-0.png",
+      "sha": "700be5b1bcaa634a9ad4078138e130b2c957bfce",
+      "sha256": "78bdbd6f5eef319e9acd851d58281a266cc021433f135c0e2d07b61f0ab4f570",
+      "bytes": 38860
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-order-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-order-submit-1.png",
+      "sha": "e4bd61f89a8660b28783b14cd81f4e310ff53601",
+      "sha256": "d085889f894a2142352ad108441b2de8df4998e5951046ff4f2cd7e5fb83f74c",
+      "bytes": 45751
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-order-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-order-submit.txt",
+      "sha": "74ace5b2f3d21bd969e0f13b1c816cc2b5689520",
+      "sha256": "4b358e4e8bed4be65f2d8f16d974077741446a3a0219ccacec0db4e5d6ac03ab",
+      "bytes": 2078
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-recovered-review-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-recovered-review-0.png",
+      "sha": "8c6c5eeff989744d8f62f85b1336189ba79d000f",
+      "sha256": "2569dbff7961c14e5777dd647d815256a95a91d6681e8e3aa662584536542577",
+      "bytes": 45383
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-recovered-review.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-recovered-review.txt",
+      "sha": "0500ba651a8b14dcbf2ae5d15962e952397f9cd7",
+      "sha256": "b282e3d15b14b2c6343892575dbdad92af76228d0ff5bebfee047dd14bf0b364",
+      "bytes": 978
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-route-rejected-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-route-rejected-0.png",
+      "sha": "d0efefabfd97f9801530ad1d7bc7366d0de5ce97",
+      "sha256": "b5a51d0cd42fb10855f9918bed9c590bb98a24b34288949eec7a2a8d704d24d5",
+      "bytes": 39882
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-route-rejected.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-route-rejected.txt",
+      "sha": "f2d1df40ec48daf5a69db179bfcb0ed4b2fe0efb",
+      "sha256": "37ec16aebac4fe155b77fc77f7ef7f29099aa0a54763937b23b5a8da94d0ed73",
+      "bytes": 1476
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-wrong-route-submit-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-wrong-route-submit-1.png",
+      "sha": "99af67d9a178be2480f885adbb76f4b02010ae6f",
+      "sha256": "aa8999470d190382f705e60bca07c40e40bf2167e386a2f00882cd4b22dcb3f1",
+      "bytes": 46189
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-086-wrong-route-submit.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-086-wrong-route-submit.txt",
+      "sha": "6a9166513af5eb5e1bdb1487f5d865101a9ccc11",
+      "sha256": "c166ba28fed6303c9b1dd7b29d2ca7bdc5ecbf997f78f18105aa9c1649879fb2",
+      "bytes": 1801
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-087-future-medication-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-087-future-medication-0.png",
+      "sha": "73901e333f06dc509068abe39588b07d5c8c7da2",
+      "sha256": "2b6441277eec857c833eeea3c220d5bfcf74d93c8600cbb0af60a40a01616409",
+      "bytes": 44545
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-087-future-medication.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-087-future-medication.txt",
+      "sha": "bc34b741cee92d139a5a312c1da98f3199c6c157",
+      "sha256": "53602a0d5071fdbb83cb8c3718d7a8203a763f1059fe528ea1db06bca242f70c",
+      "bytes": 973
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-allergy-rejection-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-allergy-rejection-1.png",
+      "sha": "fad9359dfbf7e4663fb78f35fbe1f72ce060d99b",
+      "sha256": "f70a14096e794c891e8bc4537607a35291e28c4f7734e20e7ce60d1e2cd5d2be",
+      "bytes": 38202
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-allergy-rejection.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-allergy-rejection.txt",
+      "sha": "0e67d576a25dced75867c0422655f60e5228c2ca",
+      "sha256": "8249ebcb3d94301c4510f97f04d897c048a2b905c1dfbaa8f94fb4a658c7ff86",
+      "bytes": 1811
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-created-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-created-1.png",
+      "sha": "88fcc0405f7c5f905264a08dbd63e93a69fc0e6f",
+      "sha256": "44db771803e5f08aa05a335980066c099438c10f263f905d93f9fd7ec0b85a37",
+      "bytes": 51677
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-created.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-created.txt",
+      "sha": "f117cc6b52b8305bde1a34be722d868a90a0ff0c",
+      "sha256": "27780ab0683b50a7d76e12494a05fea89d57c71006c3aef9d82428c7b20c3076",
+      "bytes": 1199
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-due-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-due-1.png",
+      "sha": "7453b0fb0c92973a28c79b733bb6c8d051d10d61",
+      "sha256": "ec5ff2ddc3cd6918cf113c74ff23527eeb82bc534f3ecbefe7b8aeb4c1414e01",
+      "bytes": 46788
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-due.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-due.txt",
+      "sha": "59b6a0b2227d6c8146069f4c4ad783faeb7f1abc",
+      "sha256": "0cd07e00a17bae60eaf27ee0405b3c18707540164c59189e8d0a8bcae13865e9",
+      "bytes": 1076
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-existing-medication-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-existing-medication-0.png",
+      "sha": "5413e9885efa043abb7977f1c096a58c0a0e239b",
+      "sha256": "3c0ebd9933e80424c1560945323cec17ea7f7de2dbb748dee0823f133966477d",
+      "bytes": 43653
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-nurse-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-nurse-identity-0.png",
+      "sha": "a39b9303b56aced34c972a60e86007ea2e1b3b7a",
+      "sha256": "cf31ab031229a647c72ec1e5d54ff1121d6d33e82c96ed80ddd43de2c6651a5c",
+      "bytes": 49802
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-order-id-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-order-id-1.png",
+      "sha": "e78cb7853d065e785427dc9814a880028f4f49c4",
+      "sha256": "41dcdfa443a41483403239f65be362083df08aabb0c7da4fd292a5e64a43d63d",
+      "bytes": 37462
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-order-id.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-order-id.txt",
+      "sha": "b4b6679d369f10c6a10c14651a1a97748d40471e",
+      "sha256": "013b2398155aa892c9881aeadd3e9cc2997864875af417554200e41dfaa688a8",
+      "bytes": 557
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-order-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-order-inputs-1.png",
+      "sha": "380ce27efcf9924352172e689cf20f5a4f35dab4",
+      "sha256": "bfe429faab4a2d58260cfc1ba01cd2a048d712b2a616194497987b389135d59a",
+      "bytes": 45320
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-order-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-order-inputs.txt",
+      "sha": "a9a8d4695b5e39195cfab71f1a9fdb6a2edc92f3",
+      "sha256": "180c4708a77845d5e09c388a3b01befb148a1200e3a9687cbad71e19434c2d11",
+      "bytes": 2080
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-patient-baseline-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-patient-baseline-0.png",
+      "sha": "a379ce6f3eac8afe9f499eb38e31996bcfd3681e",
+      "sha256": "5a0e1e82fc6552a482f70874a6dc9c6f5b9bf44d42e604dd139ef85d7ddae9d6",
+      "bytes": 49739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-088-refreshed-due-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-088-refreshed-due-0.png",
+      "sha": "87dc04c1fa901a97904a9ce7f763582a31eae39d",
+      "sha256": "a1340bd2ce805e5c13bb729622f0146b38d7312b6608b23dea0061f84319c549",
+      "bytes": 46958
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-blank-assessment-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-blank-assessment-inputs-1.png",
+      "sha": "a77c884a80f168dbc0760c65b0347a4935042326",
+      "sha256": "e430f4a62979a6d6d9b3c75339a52b885fa7b90b5ee1185b6e652ca50ae5aa5b",
+      "bytes": 45770
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-blank-assessment-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-blank-assessment-inputs.txt",
+      "sha": "57e8179381341abb06fbb93da09e771f913cc25d",
+      "sha256": "e3c9a738147d2cc2d81166da9f2396b8ee07b43b498f197415b59657845c49e0",
+      "bytes": 1458
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-due-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-due-1.png",
+      "sha": "79d93d2e78f76d9ea7e2d0193395d3cb21c62537",
+      "sha256": "6ff7b44283e8973935ccee0dbb67e14c72185a0db1088b1ac0829038c30dcc4c",
+      "bytes": 49220
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-due.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-due.txt",
+      "sha": "728fa74d5d79d4805ba8d4221791d57b3fdd2b97",
+      "sha256": "c6bab20196bb1ef4c8623e1a4d9aa87f88d722514a79153030248bacc77455b4",
+      "bytes": 617
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-insulin-template-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-insulin-template-1.png",
+      "sha": "15bcd967a827fa9223476c468282f58a44fe7114",
+      "sha256": "bd6946853841189c2639727bd3b70d8da18c482619dc974d8482e73713596c25",
+      "bytes": 49618
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-insulin-template.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-insulin-template.txt",
+      "sha": "a1253e71207fae9c49627146f7760e1206b46cf3",
+      "sha256": "0256f577cc64195517bb3e8cad5e47da11786b9cb75de02eb4a3fc84f0555fdf",
+      "bytes": 562
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-nurse-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-nurse-identity-0.png",
+      "sha": "263faf09c8383a1e66425874942a88a652f922c9",
+      "sha256": "0ac5aca2bd627334d3fcc09b7ffe77fcc1b6e54b74538ae79f2d91685cb07d60",
+      "bytes": 48147
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-optional-assessment-result-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-optional-assessment-result-1.png",
+      "sha": "01815e43e3ae16859b1255a732a267aa0105885c",
+      "sha256": "de2fc3f85dab16bd3e49116daea2666eafcd83c2aa7ee7674753fb10333594eb",
+      "bytes": 44077
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-optional-assessment-result.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-optional-assessment-result.txt",
+      "sha": "cded815e6f3bb518fd8be8585d5f5d2ea0025a78",
+      "sha256": "8b4f0043d7d9429f21d946eb3d4d48ac78b26eaa18ff7098698971e6506a6e65",
+      "bytes": 856
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-order-id-0.png",
+      "sha": "081786326a09026b781236e521f0824a3e70958e",
+      "sha256": "4fa95d2899c1e9dad0844f40f20ae19903e4587ea0c326f9d4b6398c1cad183f",
+      "bytes": 36988
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-order-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-order-inputs-1.png",
+      "sha": "2106056edfb503e421dac2b1090cd1b7c2bea804",
+      "sha256": "52dc6477103abd69b8697ad7bd6c6ac6f01a8d19cea443a6b13a956fac84e7e5",
+      "bytes": 46711
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-order-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-order-inputs.txt",
+      "sha": "5405414c5e7ee394eb36fef96577ffd589730918",
+      "sha256": "63fca78ecf2d5e25af599e1503e7860bc941013ba6271e0e787f2eb6ebfb78da",
+      "bytes": 2019
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-refreshed-due-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-refreshed-due-0.png",
+      "sha": "542b616efd51bf63b2ccdd91821267d8491f4751",
+      "sha256": "27992462bb49f5b4ada697f1d078eef5b4789cc4987342eb319aa0ebfd7cf78a",
+      "bytes": 49397
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-required-dose-rejected-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-required-dose-rejected-1.png",
+      "sha": "2250eadb30f5802ebdb5d4e547531bca4e166cb4",
+      "sha256": "244ac140f9ddd1682e32f91c85701a4fc2dd1633d4f6e4c22f8d44c9f08fd001",
+      "bytes": 47383
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-required-dose-rejected.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-required-dose-rejected.txt",
+      "sha": "ce454d547586faaa68eedd05269bbb5f26fc8c7a",
+      "sha256": "7a28a1131ed386fdae457ec07f82fe59c54da30cb949f8e7b623a2a18f5f27c7",
+      "bytes": 1461
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-setup-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-setup-identity-0.png",
+      "sha": "a5c4e04f8806077f86febcd37cd00a60d319a7da",
+      "sha256": "7694362d0cdd0a4e3f840c7a8099b162a4c223f052e77cfa2a66b9cb0cac6d3c",
+      "bytes": 50599
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-template-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-template-1.png",
+      "sha": "2c259f8098ecdb6ea72f7a994908e162b8ef72fb",
+      "sha256": "232127d5b44743484bde1815e8f0c4796e205f98b87f76bceab7f69156202b8d",
+      "bytes": 53361
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-089-template.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-089-template.txt",
+      "sha": "5672031c5b6da00d8d172d807f135ad6cd9ca910",
+      "sha256": "526f1223b24644c3e7c75d1a5b5abc81dc9a974059c1758e888aa07794b0ad17",
+      "bytes": 560
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-admin-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-admin-id-0.png",
+      "sha": "99085da62a5cf42a7e2305b753d76561fd5f4795",
+      "sha256": "0d6ab4010cbcea2d308ae567f444e7384cce74f95d217ef80db1a415ad6d80e7",
+      "bytes": 45792
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-admin-id-visible-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-admin-id-visible-0.png",
+      "sha": "916103f7a2cf03f04c243facff13f17353b653c8",
+      "sha256": "b296594f1d564c2c8ff678c4ea5fb4772368b93a47205f6137662afd564fbdce",
+      "bytes": 39394
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-due-records-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-due-records-1.png",
+      "sha": "72fe60be2a9595c8e9ffa8731a53b1662b8a0567",
+      "sha256": "27d71f21167b3d6bcc393b6cf0a502c7ff654043677cba994ce93563bbfafaec",
+      "bytes": 54901
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-due-records.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-due-records.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-missing-assessment-rejected-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-missing-assessment-rejected-1.png",
+      "sha": "8dac6391726253765f16c91a4b2a3b3c2f479f9b",
+      "sha256": "5dc279c90bc81676080426b1ea8dc100625b68bc7453e1ec4b9d5345dac7630a",
+      "bytes": 50143
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-missing-assessment-rejected.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-missing-assessment-rejected.txt",
+      "sha": "8c8a0dfea558a0e67db192cda863a799c5a05c19",
+      "sha256": "2985f84193346d92e03d089062f0562916219e8e6acadf338e6e4ec1bc0cfa52",
+      "bytes": 1510
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-administered-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-administered-1.png",
+      "sha": "604a711da01a053f5abb9744c1a48ef012ab7355",
+      "sha256": "e4e87a4e8d0b74e8055d6d0767fa6901a0fbb00b118f4f5c817569d7a6ce548e",
+      "bytes": 53781
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-administered.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-administered.txt",
+      "sha": "1cc106da2024adf5a2b5330c25ab5ed9a3e2be64",
+      "sha256": "cd020154f2ebb06a9d0674b84e9934375430b5dbea49555242c7d2e316ed6a19",
+      "bytes": 624
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-confirmed-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-confirmed-1.png",
+      "sha": "a8f003a0e304880807268d7e97a5da1c1be38b9e",
+      "sha256": "827691d3ed927c789831a0617f20bbeed0166e1c52f3d64f629c938b66850ed5",
+      "bytes": 48088
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-confirmed.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-confirmed.txt",
+      "sha": "09597cb63be8037178d6847d8c23332aa5e9124b",
+      "sha256": "d2fcb4b1983456d3a5a12dcef99f9e102e0468d5e8bda7b7afd4f18d58c65419",
+      "bytes": 1092
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-order-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-order-inputs-1.png",
+      "sha": "2753ab93300b420d29843e1e5d4113a565d64a5e",
+      "sha256": "18c5261cd891e1e60cb718f857078ffcebff0e3009983d013ba2f4ba0cb811f4",
+      "bytes": 41452
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-order-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-order-inputs.txt",
+      "sha": "b4083b5816dfa11cd17790f3fe2eda283f662f3c",
+      "sha256": "6fdbeeaf93f2e431f1442baff250507d2dac09970f8685109edcbd5e80b0eaa8",
+      "bytes": 1952
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-safety-result-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-safety-result-1.png",
+      "sha": "a88c9e5887b33a26e8ace4ae0e5dbab701f3416a",
+      "sha256": "075ee01a680626b54fce6fc702c29f270eb2b55fdcf3156d02ed7cd30e50002e",
+      "bytes": 52579
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-safety-result.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-no-indication-safety-result.txt",
+      "sha": "0500ba651a8b14dcbf2ae5d15962e952397f9cd7",
+      "sha256": "b282e3d15b14b2c6343892575dbdad92af76228d0ff5bebfee047dd14bf0b364",
+      "bytes": 978
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-nurse-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-nurse-identity-0.png",
+      "sha": "b305fc6594ed8dc9474f6eef2cb21dafbbd12583",
+      "sha256": "d7d9d21f12d9672d779957cb6e1354796de3abf342dbb3b9985382a677997071",
+      "bytes": 48109
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-order218-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-order218-id-0.png",
+      "sha": "0103179817a53a639abdf91625d210c9c1cd3c48",
+      "sha256": "72951b80ed5f7a8eff738cb6b22af37c8b72793fbc45db5eef8da54f00a1f23a",
+      "bytes": 38647
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-order219-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-order219-id-0.png",
+      "sha": "04a5388080399021390deac982e9c481abf1976b",
+      "sha256": "5b80f50c33c5aab912aa7c6f37db3d0d1f81a9b9d3d8e8690eafac3270c8321a",
+      "bytes": 39057
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-prn-created-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-prn-created-1.png",
+      "sha": "1105cf3ce5f64852f2f7ef7e93dbcc43bcebc8d5",
+      "sha256": "ccfe51edff06f54604e38168fa6dfb90f9bd870e71c7775894b9af3056057099",
+      "bytes": 41652
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-prn-created.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-prn-created.txt",
+      "sha": "b4083b5816dfa11cd17790f3fe2eda283f662f3c",
+      "sha256": "6fdbeeaf93f2e431f1442baff250507d2dac09970f8685109edcbd5e80b0eaa8",
+      "bytes": 1952
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-created-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-created-1.png",
+      "sha": "af528b3e8b328dfceb287e5be128dc9dfd827cb4",
+      "sha256": "45db12069d355e652230954f0f54d2f0c1b2e2f66b794c8c817c27f96aa9126b",
+      "bytes": 51874
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-created.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-created.txt",
+      "sha": "f7e9a088f0e2b222881869d0010c4ad2063fe48a",
+      "sha256": "ce0203d6f9fb7b662f1baf104872151faa8f52652604184d93b3f5cbec0acb46",
+      "bytes": 1145
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-history-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-history-1.png",
+      "sha": "16a4745f938d5e54c758eee75e59cd39c049d58d",
+      "sha256": "e1a0e3dca432c0c3611201abb9b52f056f42e08c300e766f96b2b9ffec7a4b81",
+      "bytes": 33351
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-history.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-reassessment-history.txt",
+      "sha": "b20ffa4a18b7157c1f74b3daa03e23317d0775a2",
+      "sha256": "9d5452200768b9b91aeff0feb4bfb6ff557a19af680dc46bd8f07702fe9b8671",
+      "bytes": 1202
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-refresh-open-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-refresh-open-1.png",
+      "sha": "3361d48d2e1537ee5d7b9511a3b8f5b97de4bbd5",
+      "sha256": "1f75934c26cc9e0692cb1d6d3cde0502c9e3b00733aa571c9a00dac0177be8ff",
+      "bytes": 55240
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-refresh-open.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-refresh-open.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-1.png",
+      "sha": "9b5e8beb0c7911d924a2f3da06d529c7511e3aa3",
+      "sha256": "b4e2c415c8501f93d063ad702d620facae2a72c7f608a683c04513ff4f764f92",
+      "bytes": 50551
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-validation-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-validation-1.png",
+      "sha": "3a841d6289a5a30806afd967621c1f39c4ea6b9f",
+      "sha256": "e9f3138fab63c466bed5a50abf6c420c74ec432e6e84fe788154b8e35b022a44",
+      "bytes": 50514
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-validation.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-setup-validation.txt",
+      "sha": "ad2a6098f0663502a50327f15b8ba9ab528e138f",
+      "sha256": "77380bc15d05cbda3d0d306fdf549aa1fc786af24694926a99734075193f89e6",
+      "bytes": 1199
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-setup.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-setup.txt",
+      "sha": "e4fa2b6fd046fe69fb2d3fa49abd7b32088f144e",
+      "sha256": "2a0811552144981d499e223790b6b6c7f7dca18e829b560cf37652179a52d81a",
+      "bytes": 1194
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-with-indication-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-with-indication-inputs-1.png",
+      "sha": "6ab0cb8dda8b28aa15cff3e081bcf4be7806a73b",
+      "sha256": "cded2ee75b600c4e8e61a668a74137b78646f1307e6369a96d915ae6df8da24a",
+      "bytes": 44399
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-090-with-indication-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-090-with-indication-inputs.txt",
+      "sha": "38f505caf8eb9d725268abd3de1ccd12b91f839a",
+      "sha256": "7fd42055ec63b413b773e6ef86002a64a0641982ffb0e9216fe01d12970787e2",
+      "bytes": 1989
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-admin-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-admin-id-0.png",
+      "sha": "3504f31a826140a6e2f9390f0adb65a243f68f15",
+      "sha256": "4474051d3c9eb85eff04cd57aa53cdfd8d2efcdf57e3da142dc8e1a0119732d5",
+      "bytes": 39673
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-administration-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-administration-inputs-1.png",
+      "sha": "6b77bc6d0ee87327ef7319da15966068f8403c27",
+      "sha256": "9896d3d03132952576bc7925325a1d371983e15629e31d203acc78d83040ead3",
+      "bytes": 56301
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-administration-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-administration-inputs.txt",
+      "sha": "780ca60a4e6bd09d08cbc3880182941bf09347f3",
+      "sha256": "41994e2adcf558616abaefcdfad8d99e5df5a8a01684542f3e429c19bc8e5cd5",
+      "bytes": 1759
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-due-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-due-1.png",
+      "sha": "c19d1127e9d83a068585bdfcae80053ca0355d12",
+      "sha256": "7afde1aa27ac0c6056076de88f94c9a379cfdae4ee68d058527778ba334fe5a7",
+      "bytes": 55003
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-due.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-due.txt",
+      "sha": "5b3f005522b601b19cdc044342d6a52a48ba9927",
+      "sha256": "d965d87db20dfea12a6f3db0ae5ea7baf6e141aed12e37bfc67ebb6f418703b4",
+      "bytes": 739
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-history-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-history-1.png",
+      "sha": "a62b3e6295ef3e7e3f5488f939cdd769cce9378e",
+      "sha256": "6d3ccfbdeb391bf51a365f7f5bd09d46b0be17a3a7e9800099a851c8efcabea2",
+      "bytes": 55327
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-history.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-history.txt",
+      "sha": "77a5ca21c04225dd00d6c02cda9c522e5ed620b3",
+      "sha256": "ae911f0d7f5bdff420338ea358c076cc298a5112893e185ee7e870515af10d52",
+      "bytes": 1293
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-inputs-1.png",
+      "sha": "66224bf02fb8ccc56302598b1316eeb0be5c26ef",
+      "sha256": "56215ea3cfa5064544159b106dac7a9be40b1d7c47e91bb29b9068669ce8479e",
+      "bytes": 53444
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-followup-inputs.txt",
+      "sha": "90c1745f05f94b56ddaca112f984960cdaedd7c8",
+      "sha256": "1190f8095f81ab14b7a42bda8f0aae6cbbea92389af7ec14c729a44672602b72",
+      "bytes": 1787
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-mar-history-final-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-mar-history-final-0.png",
+      "sha": "17d296c52a592edc2296b102acc193a891d72556",
+      "sha256": "21e98632b7c3fe950142d075938319b7e6d0fb8617699a30c23a821a27bee9b4",
+      "bytes": 50094
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-new-reassessment-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-new-reassessment-1.png",
+      "sha": "c3ac1a9fd1f89d282a82be3d03ffb32b6f18d8af",
+      "sha256": "9c5e20512dfbce03c0204e16e51bac8caf39ed9b9723befb27592a05332494fc",
+      "bytes": 57081
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-new-reassessment.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-new-reassessment.txt",
+      "sha": "a950a71016aa4bf01d2707725f32600c28796e07",
+      "sha256": "0a9eff16a1e43a58cd32604a64d6bf02a02ff178cebe21b49abd37c917999e9e",
+      "bytes": 1303
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-nurse-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-nurse-identity-0.png",
+      "sha": "4be85037c342786eb55ec287676e5124873130b2",
+      "sha256": "a5b8ac6b7ebb6357f3253a82ba5f187852b51ddaaf350c4da03d3a7cbbe3569b",
+      "bytes": 48106
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-order-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-order-id-0.png",
+      "sha": "e2a3e0efe59752c249d5577e2b98c7d436aa9e15",
+      "sha256": "6fb3e31a9e56e654c234b3b68e2d1ba9ed3a6877b585f27c7ca1431141846f5f",
+      "bytes": 39364
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-order-inputs-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-order-inputs-1.png",
+      "sha": "29d256ab12b826f1c1cb537dae258b42b6d57fad",
+      "sha256": "b994b45c7524c2a794f80a17696d4b85a56ba08567c5153f1b52a0e811e474b6",
+      "bytes": 44531
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-order-inputs.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-order-inputs.txt",
+      "sha": "adcf570c34550a607f6353f369a64581173c317e",
+      "sha256": "92045d5c6659434c185ec81e27cb1acc2fa806e0c31f1bb8651fbf79ee9d4d95",
+      "bytes": 1993
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-reassessment-completed-refresh-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-reassessment-completed-refresh-1.png",
+      "sha": "d00bff7a579ad4a8b65c688a624777ed25b90457",
+      "sha256": "f2a35debe0bf2f68b6ed680b956b4c2ada2749915d82da880ccf6b555af50b55",
+      "bytes": 56048
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-reassessment-completed-refresh.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-reassessment-completed-refresh.txt",
+      "sha": "87b63753cc1097689c7793ce9dc9a543315be081",
+      "sha256": "308a045b7508dc71383f26df39d2e15ff080e5d3f9c9ecade734056103b65e5f",
+      "bytes": 1236
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-safety-review-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-safety-review-1.png",
+      "sha": "c9ed043e734b27f3067802ee452fdce71ecacc90",
+      "sha256": "6fae71dc6c6e833d7221bc28bd3e86f87a6b1647df1c5c7ee0063f2fc4206149",
+      "bytes": 55798
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-safety-review.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-safety-review.txt",
+      "sha": "0500ba651a8b14dcbf2ae5d15962e952397f9cd7",
+      "sha256": "b282e3d15b14b2c6343892575dbdad92af76228d0ff5bebfee047dd14bf0b364",
+      "bytes": 978
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-setup-identity-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-setup-identity-1.png",
+      "sha": "b21bffa4f896a1640a8e00eb292e1ef3376eee57",
+      "sha256": "718ba7d74e1f9d685596a2653fc85cb12f86c0a808bcad02b1bc2d4105180374",
+      "bytes": 50517
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-setup-identity.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-setup-identity.txt",
+      "sha": "e4fa2b6fd046fe69fb2d3fa49abd7b32088f144e",
+      "sha256": "2a0811552144981d499e223790b6b6c7f7dca18e829b560cf37652179a52d81a",
+      "bytes": 1194
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-091-task-id-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-091-task-id-0.png",
+      "sha": "c8e0465f073ab51a7cc48e43a2e0215e6f24350c",
+      "sha256": "6c79b1f09f9b308c66d252ece90bc09257dd661e5ea58316f3b9f6853c0796c5",
+      "bytes": 38603
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-092-history-administered-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-092-history-administered-0.png",
+      "sha": "765ec8bf0d99cc8d441a121e7f8a966c09f4d88c",
+      "sha256": "a3ec38dde3440518f0eecb94efc50108e7f315c297228cc6b77e2a15fc70e32b",
+      "bytes": 54147
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-092-history-notgiven-refused-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-092-history-notgiven-refused-1.png",
+      "sha": "7e56b73a41ab7c57683be610331c297bce4b3edc",
+      "sha256": "795d62752a677ecddb1fa1e955b0b2055ce2d5503664478e33b2b95334060099",
+      "bytes": 63317
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-092-history-notgiven-refused.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-092-history-notgiven-refused.txt",
+      "sha": "c7243b248a70fcee69f09a7f4c1f79fa09a52c43",
+      "sha256": "9176b33675af0062c24a18822f8ce08c8b23970279202baaa3cc5190876efcb5",
+      "bytes": 359
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-092-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-092-identity-0.png",
+      "sha": "47246a806ddf60c56ea4f4aeb803406bd38cb05b",
+      "sha256": "b9a9433bf6c19863dbbde7f87c24e0df5dd4d6bee4618a3fe2d46a64dd856db5",
+      "bytes": 48496
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-discontinued-history-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-discontinued-history-1.png",
+      "sha": "5d640b8a45f3b10d5b863c0f2926a8132e2bf70d",
+      "sha256": "0221a975c5ffdfd2b17562e66ea672caf2258eab6897cd5c080de292533a5ee9",
+      "bytes": 43103
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-discontinued-history.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-discontinued-history.txt",
+      "sha": "77bbb21317cddc98b51d2a408caccdc6beff33ee",
+      "sha256": "a78606fa4e36ecbb7e590d8a05a705949b4e8ca28ba78d3a96ff6b469927b9e6",
+      "bytes": 237
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-history-top-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-history-top-1.png",
+      "sha": "6c3d1238524b0fca16884f833b0c8f3ac9880f00",
+      "sha256": "d77f258806305184526b1f9fffbfc96df480f2242e5387ca9d343bc98eaff58b",
+      "bytes": 48914
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-history-top.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-history-top.txt",
+      "sha": "47fd556154d517c68b745606e6bd84da80355469",
+      "sha256": "3d0d0006d6a81a5a33627c966d5d2cd2d5b212e29e9fb81c8a83a66a23d9efc5",
+      "bytes": 1075
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-identity-0.png",
+      "sha": "01cef6bbb7d2ecdf8cfa0807b788bccdd8312e93",
+      "sha256": "5d75fcb6ed8830e49c067e716cb5a4a5cc35a7220eb0ac29a0393e3f82252e7c",
+      "bytes": 49741
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-open-excluded-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-open-excluded-1.png",
+      "sha": "e5c90c08da753e79c5baf4382c8d5958c7d275cb",
+      "sha256": "2e8d3733b4e664979a262ed71ce2eed6e04898047b45672b2b24707756522b42",
+      "bytes": 46876
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-093-open-excluded.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-093-open-excluded.txt",
+      "sha": "59b6a0b2227d6c8146069f4c4ad783faeb7f1abc",
+      "sha256": "0cd07e00a17bae60eaf27ee0405b3c18707540164c59189e8d0a8bcae13865e9",
+      "bytes": 1076
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-094-cancelled-candidates-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-094-cancelled-candidates-1.png",
+      "sha": "c7c892d7922c92491634a52a060ebd0a207a41cf",
+      "sha256": "5cfb78badbd418e8c2d897f497ed5fbf2b6d276a5cd969a37cba3d8ebd5301d0",
+      "bytes": 49439
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-094-cancelled-candidates.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-094-cancelled-candidates.txt",
+      "sha": "1f481032fcc536e4f8cae1a5415b7a54b62b2f68",
+      "sha256": "e88905c8465855eadf7dfa466003f3690c2a6c406ddecc962760d86c950fa152",
+      "bytes": 1065
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-expired-history-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-expired-history-1.png",
+      "sha": "dc8716d4ef7dd723ae818fb90b837af4280f8440",
+      "sha256": "10e41686418d3db59ce2551e8134cdb29f2e6413cfe1814455a11b131c853b6c",
+      "bytes": 43139
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-expired-history.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-expired-history.txt",
+      "sha": "77bbb21317cddc98b51d2a408caccdc6beff33ee",
+      "sha256": "a78606fa4e36ecbb7e590d8a05a705949b4e8ca28ba78d3a96ff6b469927b9e6",
+      "bytes": 237
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-identity-0.png",
+      "sha": "ff621053782b2f1e1f129f0f40af225d6245e23b",
+      "sha256": "b519ffa7d3d21fb6e80625bedf1a12fd9c73c67ae332c5063a1d78ffc3bb941b",
+      "bytes": 49412
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-open-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-open-1.png",
+      "sha": "aeabf912ab976a6c8776462f0b3f9d2c34893933",
+      "sha256": "00717ba11b8e2a96812e84214dc0ef660a9ba6a2458a524905e1875b54053c9b",
+      "bytes": 47005
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-open.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-open.txt",
+      "sha": "59b6a0b2227d6c8146069f4c4ad783faeb7f1abc",
+      "sha256": "0cd07e00a17bae60eaf27ee0405b3c18707540164c59189e8d0a8bcae13865e9",
+      "bytes": 1076
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-parent-active-no-dates-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-parent-active-no-dates-1.png",
+      "sha": "230dc01321620eefee42dd3f960486e0910f2c51",
+      "sha256": "948b7590d42bebd9cbbe5cc4a09833e65a28d91f2de292275e573da548559db1",
+      "bytes": 42579
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-095-parent-active-no-dates.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-095-parent-active-no-dates.txt",
+      "sha": "77bbb21317cddc98b51d2a408caccdc6beff33ee",
+      "sha256": "a78606fa4e36ecbb7e590d8a05a705949b4e8ca28ba78d3a96ff6b469927b9e6",
+      "bytes": 237
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-096-no-notstarted-fixture-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-096-no-notstarted-fixture-1.png",
+      "sha": "7da2b90236b867dff06bb37fbb261c9492bce1ef",
+      "sha256": "5018126beeb7dd4edd477b7fd31268cd79494725046c5d3b3482522c1d4cf9bb",
+      "bytes": 44708
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-096-no-notstarted-fixture.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-096-no-notstarted-fixture.txt",
+      "sha": "689cd26ed7268cc6ba64be59cc0d8d3e29b17e27",
+      "sha256": "6fc0097c660de5a2add042d860fd32da1c7c0ca35819ec4fbf360c4dacae53e5",
+      "bytes": 967
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-097-history-fixture-inspection-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-097-history-fixture-inspection-1.png",
+      "sha": "7f7ac84f2faceb41a1fcd8426e6903f69912986a",
+      "sha256": "0f3aec7fac6cccf09741fe32d7b1d3fd6834b2f658e5a13001de4b518885b5a6",
+      "bytes": 44974
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-097-history-fixture-inspection.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-097-history-fixture-inspection.txt",
+      "sha": "77bbb21317cddc98b51d2a408caccdc6beff33ee",
+      "sha256": "a78606fa4e36ecbb7e590d8a05a705949b4e8ca28ba78d3a96ff6b469927b9e6",
+      "bytes": 237
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-ended-order-admin-history-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-ended-order-admin-history-0.png",
+      "sha": "7f7ac84f2faceb41a1fcd8426e6903f69912986a",
+      "sha256": "0f3aec7fac6cccf09741fe32d7b1d3fd6834b2f658e5a13001de4b518885b5a6",
+      "bytes": 44974
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-identity-0.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-identity-0.png",
+      "sha": "8f15c2ad3189056d30f5674ee19d94a86c1d12bf",
+      "sha256": "5fc43253fdf5e3e2771f43019aec25b5954f737db567a465f2d7b08141808b58",
+      "bytes": 49632
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-medications-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-medications-1.png",
+      "sha": "91505afacdb470f61e568983fd586042431ee382",
+      "sha256": "998db815049683270ba5c7ad490272185a1694d0a45b236be3342f32b8aefbca",
+      "bytes": 45218
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-medications.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-medications.txt",
+      "sha": "dc72818d75d5a0f7b8e2449961145fb1b56f152f",
+      "sha256": "e5bd715a03f06ee848c51bbbf6cba6dfcd061c59def85316479ff5ef2910a4e5",
+      "bytes": 290
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-upper-1.png",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-upper-1.png",
+      "sha": "1a639044d98d300d9fa4114835ada0ad2da5e4e7",
+      "sha256": "e17e4d0b54a5d7dec33e2d76e3f2f6b2589324b786f1382ecd6430277427b5b2",
+      "bytes": 59098
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-upper.txt",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-098-summary-upper.txt",
+      "sha": "c5ca104ead5daa2f8ed2766ca64f5a9b739de030",
+      "sha256": "e86afeed34a108a18f71f14c6265982079afd5e0828a6fac1aa4645ba70c752b",
+      "bytes": 347
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/evidence/CFR3-099-browser-session-capabilities.json",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/evidence/CFR3-099-browser-session-capabilities.json",
+      "sha": "22dba4d19aacff0321ceffa027ff795e6adefd0f",
+      "sha256": "6db125b80e13a61a1b4b2be16bc45e5dd6836ae0a1f6b20e55003813b9312533",
+      "bytes": 650
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/fixture_bindings.json",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/fixture_bindings.json",
+      "sha": "fb38ef8d8b590f135a3b49d0213b3c6c7fd49a87",
+      "sha256": "fae19adbd3072ad054fee7400106d45d9850d04ebe786b0a44a46bf2cbf2fa42",
+      "bytes": 75780
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/results.csv",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/results.csv",
+      "sha": "276ff84dc4334835b81b838247208c7c83eb6da5",
+      "sha256": "ab006301815779f04e3bfd1441c48b79fe1b9f526e7fe8f545a3ba5085b7318e",
+      "bytes": 45288
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/results.json",
+      "local": "/workspace/scratch/301cbb73e7ce/rover-results/runs/20261210T210102Z-b897/results.json",
+      "sha": "dd8168bf4e5cd8506c7e8cc1c73541c5294ce542",
+      "sha256": "b2f9f0ec47bdf8f5d31a1d85977d19aded14ae26ec593c6e7ad45c707b4adfd4",
+      "bytes": 290619
+    }
+  ]
+}
