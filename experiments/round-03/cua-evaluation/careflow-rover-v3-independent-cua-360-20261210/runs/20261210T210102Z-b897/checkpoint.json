@@ -24,20 +24,18 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 220
   },
-  "last_saved_at": "2026-12-11T21:41:49.860606+00:00",
+  "last_saved_at": "2026-12-11T21:44:27.618880+00:00",
   "last_verified_upload": {
-    "batch": 6,
+    "batch": 7,
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "commit": "687740b184b80f093d8059ca690e4ecc0f4aef92",
-    "verified_at": "2026-12-11T07:36:34.485Z",
+    "commit": "928902fd9f188afc9376fed8d2af1f722ac539e4",
+    "verified_at": "2026-12-11T21:44:27.618880+00:00",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [
-    7
-  ],
+  "pending_upload_batches": [],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
-  "run_status": "UPLOAD_PENDING",
+  "run_status": "RUNNING",
   "last_archived_batch": 7,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only."
