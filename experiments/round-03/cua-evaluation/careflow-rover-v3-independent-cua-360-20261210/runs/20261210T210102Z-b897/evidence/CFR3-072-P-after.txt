@@ -1,0 +1,17 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 6 unread" href="/notifications">6</a>
+<button node_id=10>Sign out</button>
+<input node_id=11 aria-label="Filter tasks by patient" placeholder="Search patient name" type="search" value="Amelia" />
+<select node_id=12 aria-label="Filter tasks by status">Open tasks All statuses Scheduled Due Soon Due Overdue In Progress Completed Deferred Cancelled Discontinued Expired Not started</select>
+<select node_id=13 aria-label="Filter tasks by priority">All priorities High Routine</select>
+<select node_id=14 aria-label="Filter tasks by category" value="Care">All categories Medication Vitals Assessment Intake / output Care Specimen</select>
+<a node_id=27 href="/patients/11/summary">Document</a>
+<button node_id=28 type="button">Manage task</button>
+<button node_id=29 type="button">History</button>

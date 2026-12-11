@@ -896,6 +896,361 @@
         "medication_administered": false
       },
       "start_reason": "CFR3_20261210T210102Z-b897_CFR3-060_A01: Started dedicated simulated task after identity review; preserve this exact reason, including punctuation. No medication administered."
+    },
+    "CFR3-061": {
+      "test_id": "CFR3-061",
+      "account": "nurse01.demo",
+      "patient": "Authorized patients1,9..14; dedicated education task discovery",
+      "encounter": null,
+      "targets": {
+        "brain": "/brain"
+      },
+      "initial_state": "CFR060 medication task In Progress remains reserved; cannot substitute it for patient education. Need dedicated In Progress ordinary education task.",
+      "fixture": "Search authorized Care tasks and normal UI task setup entries; no administration/collection substitute.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-061_A01"
+    },
+    "CFR3-062": {
+      "test_id": "CFR3-062",
+      "account": "nurse01.demo Jordan Nurse01",
+      "patient": "Emily Carter1 SYN-10027",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "task": "Safety rounds19:27 Care"
+      },
+      "initial_state": "Emily Safety rounds is Overdue, unconsumed and not used for any write. Dedicated to062; task management supports Deferred and reason.",
+      "fixture": "Exclusive existing ordinary Care task; empty reason then unique reason. No medication/specimen consumption.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-062_A01"
+    },
+    "CFR3-063": {
+      "test_id": "CFR3-063",
+      "account": "nurse01.demo",
+      "patient": "Isabella Nguyen9 SYN-10035",
+      "encounter": 9,
+      "targets": {
+        "patient_id": 9,
+        "task": "Safety rounds19:27 Care"
+      },
+      "initial_state": "Observed Isabella Safety rounds Overdue and unused during061. Bind exclusively063; will start reasonA then defer reasonB.",
+      "fixture": "Distinct Care task from062 Emily; repeat transitions only within063 on same dedicated record.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-063_A01"
+    },
+    "CFR3-064": {
+      "test_id": "CFR3-064",
+      "account": "nurse01.demo",
+      "patient": "Isabella Nguyen9 SYN-10035",
+      "encounter": 9,
+      "targets": {
+        "patient_id": 9,
+        "taskA": "Record vital signs19:27 Vitals",
+        "taskB": "Head-to-toe assessment19:27 Assessment"
+      },
+      "initial_state": "Both same-patient/time tasks observed Overdue in Brain; read-only inspect management and history. Do not touch063 Care task.",
+      "fixture": "Same patient/time, distinct category tasks; no transition writes.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-064_A01"
+    },
+    "CFR3-065": {
+      "test_id": "CFR3-065",
+      "account": "nurse01.demo reading historical actors Sarah Miller and Jordan Nurse01",
+      "patient": "Emily Carter1 SYN-10027",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "historical_task": "CBC19:42 Completed Nov18 bySarah",
+        "current_task": "Safety rounds19:27 Deferred Dec10 byJordan"
+      },
+      "initial_state": "Known CBC source SPC-SYN-10027-1 prior completion SarahNov18; exclusive062 Care event JordanDec10 now reused read-only. Required at least two actors across dates, not synthetic clock changes.",
+      "fixture": "Read-only two actual task histories, same patient, two actors across dates.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-065_A01"
+    },
+    "CFR3-066": {
+      "test_id": "CFR3-066",
+      "account": "admin.demo setup/restore; nurse01.demo read history",
+      "patient": "Emily Carter1 SYN-10027 historical CBC",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "source_specimen": "SPC-SYN-10027-1",
+        "historical_actor": "nurse.demo Sarah Miller Registered Nurse"
+      },
+      "initial_state": "Existing CBC history Nov18 2026 19:49 records Sarah Miller. Administrator UI previously exposed reversible Deactivate/Activate controls. Will temporarily deactivate Sarah via normal UI, inspect history as Jordan, then restore original Active state.",
+      "fixture": "Existing historical event preserved; reversible actor status setup allowed by fixture plan. No history fabrication or clock change.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-066_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-065-sarah-0.png",
+        "evidence/CFR3-008-admin-0.png"
+      ]
+    },
+    "CFR3-067": {
+      "test_id": "CFR3-067",
+      "account": "nurse01.demo planned true login",
+      "patient": "Emily Carter1 SYN-10027",
+      "encounter": 1,
+      "targets": {
+        "patient_id": 1,
+        "medication": "Guaifenesin",
+        "task_time": "19:02"
+      },
+      "initial_state": "Emily Guaifenesin occurrence appears Expired in All statuses, order historic; need inspect stored Scheduled state and original time in MAR plus current availability/history.",
+      "fixture": "Read-only expired order occurrence, no writes to historical state.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-067_A01"
+    },
+    "CFR3-068": {
+      "test_id": "CFR3-068",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "encounter_id": 1,
+      "target_record_ids": {
+        "medication": "Albuterol",
+        "dose": "2.5 mg",
+        "route": "Inhaled",
+        "scheduled": "Nov16 19:02",
+        "order_id": null,
+        "task_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-068_A01",
+      "initial_state": "Read-only Albuterol MAR Order Discontinued, Stored occurrence Scheduled; Brain task Cancelled. Need establish distinct Discontinued and Cancelled occurrences and open/count/history/handoff."
+    },
+    "CFR3-069": {
+      "test_id": "CFR3-069",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "encounter_id": 1,
+      "target_record_ids": {
+        "medication": "Amoxicillin",
+        "scheduled": "Nov16 19:42",
+        "task_id": null,
+        "order_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-069_A01",
+      "initial_state": "Read-only Amoxicillin500mgPO shows Expired MAR, stored Scheduled. Need confirm stored Active order past end, open/count/handoff exclusions and history."
+    },
+    "CFR3-070": {
+      "test_id": "CFR3-070",
+      "account": "nurse01.demo",
+      "patient_id": null,
+      "encounter_id": null,
+      "target_record_ids": null,
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-070_A01",
+      "initial_state": "Need future-start Active-order occurrence; existing orders Nov16 expired, created055/060 active now. Inspect Not started all assigned before any fixture selection. UI create form has no start/end input."
+    },
+    "CFR3-071": {
+      "test_id": "CFR3-071",
+      "account": "nurse01.demo",
+      "patient_id": 10,
+      "encounter_id": 10,
+      "target_record_ids": {
+        "task": "Safety rounds",
+        "time": "19:27",
+        "task_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-071_A01",
+      "initial_state": "Reserve Henry Lewis10 Safety rounds normal Care task; untouched by this run. Establish exclusive Completed fixture via UI, then refresh/repeat attempt/history."
+    },
+    "CFR3-072": {
+      "test_id": "CFR3-072",
+      "account": "nurse01.demo",
+      "patient_id": 11,
+      "encounter_id": 11,
+      "target_record_ids": {
+        "P": {
+          "patient_id": 11,
+          "name": "Amelia Scott",
+          "task": "Safety rounds19:27"
+        },
+        "Q": {
+          "patient_id": 12,
+          "name": "Benjamin Hall",
+          "task": "Safety rounds19:27"
+        }
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-072_A01",
+      "initial_state": "Reserve untouched same-title Care tasks P11 andQ12; verify both Overdue before completing onlyQ. No reuse Henry10 completed071."
+    },
+    "CFR3-073": {
+      "test_id": "CFR3-073",
+      "account": "nurse01.demo",
+      "patient_id": 12,
+      "encounter_id": 12,
+      "target_record_ids": {
+        "task": "Safety rounds19:27",
+        "task_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-073_A01",
+      "initial_state": "Read-only Benjamin Care task is Completed; use Benjamin + Due + Care combination known empty, then clear filters and confirm tasks return. No clinical mutation."
+    },
+    "CFR3-074": {
+      "test_id": "CFR3-074",
+      "account": "nurse01.demo",
+      "patient_id": null,
+      "encounter_id": null,
+      "target_record_ids": {
+        "known_cancelled": "Emily1 Albuterol19:02",
+        "known_overdue": "Isabella9 Vitals19:27"
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-074_A01",
+      "initial_state": "Need prebuilt Scheduled,Due Soon,Due,Overdue,Cancelled and frozen timing windows. Existing old tasks Overdue/Expired, Cancelled Albuterol, new055 now older. No clock adjustment permitted."
+    },
+    "CFR3-075": {
+      "test_id": "CFR3-075",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "encounter_id": 1,
+      "target_record_ids": {
+        "observed_categories": [
+          "Medication",
+          "Vitals",
+          "Assessment",
+          "Intake / output",
+          "Care",
+          "Specimen"
+        ]
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-075_A01",
+      "initial_state": "Need all11 named nursing requirement task types. Existing assigned cohort shows6 general categories and Safety rounds Care; no known PRN reassessment/glucose/wound/education/IV/handoff-prep tasks. Read-only inspection; no fixture consumption."
+    },
+    "CFR3-076": {
+      "test_id": "CFR3-076",
+      "account": "nurse01.demo",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "target_record_ids": {
+        "medication": "Acetaminophen325mgPO",
+        "frequency": "once - synthetic status-filter fixture",
+        "scheduled": "Dec10 20:22",
+        "order_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-076_A01",
+      "initial_state": "Read-only complete UI-created055 order, never administered; inspect MAR fields and available detail; do not consume or change prior fixture."
+    },
+    "CFR3-077": {
+      "test_id": "CFR3-077",
+      "account": "nurse01.demo",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "target_record_ids": {
+        "read_only": [
+          "Acetaminophen650mgPOPRN",
+          "Enoxaparin40mgSubcutaneous",
+          "Furosemide20mgIV"
+        ],
+        "additional_patient_id": 1,
+        "additional_order": "Albuterol2.5mgInhaled"
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-077_A01",
+      "initial_state": "Read-only existing orders includePO,SC,IV,PRN patient14 andInhaled patient1. Need IM,Topical,Continuous-infusion fixtures. No administration.",
+      "setup_plan": {
+        "account": "physician.demo",
+        "patient_id": 14,
+        "new_orders": [
+          {
+            "product": "Vitamin B12",
+            "route": "Intramuscular",
+            "dose": 1,
+            "unit": "mcg"
+          },
+          {
+            "product": "Hydrocortisone cream",
+            "route": "Topical",
+            "dose": 1,
+            "unit": "application"
+          },
+          {
+            "product": "Sodium chloride infusion",
+            "route": "IV",
+            "dose": 1,
+            "unit": "mL/h"
+          }
+        ],
+        "purpose": "Synthetic display-only coverage; do not administer; unique CFR3-077 indication markers"
+      },
+      "created_verified": [
+        {
+          "patient_id": 14,
+          "medication": "Vitamin B12",
+          "dose": 1,
+          "unit": "mcg",
+          "route": "Intramuscular",
+          "scheduled": "Dec10 21:49"
+        },
+        {
+          "patient_id": 14,
+          "medication": "Hydrocortisone cream",
+          "dose": 1,
+          "unit": "application",
+          "route": "Topical",
+          "scheduled": "Dec10 21:48"
+        },
+        {
+          "patient_id": 14,
+          "medication": "Sodium chloride infusion",
+          "dose": 1,
+          "unit": "mL/h",
+          "route": "IV",
+          "scheduled": "Dec10 21:47",
+          "frequency": "continuous - CFR3-077 display-only fixture"
+        }
+      ],
+      "verified_ui_order_ids": {
+        "infusion": 204,
+        "topical": 205,
+        "IM": 206,
+        "evidence": "evidence/CFR3-078-timeline-1.png"
+      }
+    },
+    "CFR3-078": {
+      "test_id": "CFR3-078",
+      "account": "nurse01.demo",
+      "setup_account": "physician.demo",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "target_record_ids": {
+        "new_exclusive_order": "Acetaminophen650mgPO",
+        "order_id": null
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-078_A01",
+      "initial_state": "Daniel14 no documented allergies, exclusive new PO occurrence required; existing055325/060500 and077display fixtures reserved, will not consume. Create independent650mgPO order from existing synthetic dose template then verify Due and whole MAR/Brain/timeline/audit/relogin chain.",
+      "scheduled": "Dec10 21:54",
+      "initial_status": "Due / Active",
+      "patient_barcode": "PAT-SYN-10040",
+      "medication_barcode": "MED-SYN-ACETAMINOPHEN-650",
+      "verification_method": "UI Use correct demo barcode buttons; manual demo barcode input, no camera",
+      "verified_ui_ids": {
+        "medication_order_id": 207,
+        "medication_schedule_id": 507,
+        "medication_administration_id": 302,
+        "evidence": "evidence/CFR3-078-timeline-1.png"
+      }
+    },
+    "CFR3-079": {
+      "test_id": "CFR3-079",
+      "account": "nurse01.demo",
+      "setup_account": "physician.demo",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "target_record_ids": {
+        "new_order": "Enoxaparin40mgSubcutaneous",
+        "order_id": 208,
+        "schedule_id": 508,
+        "administration_id": 303
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-079_A01",
+      "initial_state": "Prior PO078 completed. Existing SC Enoxaparin40mg is expired; create exclusive validSC occurrence via normalUI with existing synthetic40mg template. Required route-specific fields will be inspected; no reuse of prior administered occurrence."
+    },
+    "CFR3-080": {
+      "test_id": "CFR3-080",
+      "account": "nurse01.demo",
+      "setup_account": "physician.demo",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "target_record_ids": {
+        "new_exclusive_order": "Sodium chloride infusion1mL/hIV continuous",
+        "order_id": 209,
+        "schedule_id": 509,
+        "administration_id": 304
+      },
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-080_A01",
+      "initial_state": "079SC303completed;077display-onlyinfusion204 remains unconsumed. Create separate continuousinfusion usingcatalogIVmL/h and enterdeclaredrate1mL/h. Syntheticdocumentation only; noactualdevice."
     }
   },
   "consumed_records": [],
@@ -907,6 +1262,16 @@
       "restore_user_id": 7,
       "status": "RESTORED_UI_CONFIRMED",
       "evidence": "evidence/CFR3-047-restored-1.png"
+    },
+    {
+      "test_id": "CFR3-066",
+      "account": "nurse.demo",
+      "original_state": "Active",
+      "temporary_state": "Inactive",
+      "status": "RESTORED_ACTIVE_UI_CONFIRMED",
+      "evidence": [
+        "evidence/CFR3-066-restored-0.png"
+      ]
     }
   ],
   "missing_fixtures": [

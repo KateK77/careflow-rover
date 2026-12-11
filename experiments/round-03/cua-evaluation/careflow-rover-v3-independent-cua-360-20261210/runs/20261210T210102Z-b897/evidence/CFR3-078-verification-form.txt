@@ -1,0 +1,29 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=42 href="/patients">Patients 7</a>
+<a node_id=43 href="/brain">Brain</a>
+<a node_id=44 href="/scan">Scan</a>
+<a node_id=45 href="/chat">Chat</a>
+<a node_id=46 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<select node_id=47 aria-label="Filter medication records" value="open">Open occurrences All records &amp; history PRN medications</select>
+<button node_id=48 type="button">Verify &amp; administer</button>
+<button node_id=49 type="button">Hold / refuse</button>
+<button node_id=50 type="button">Verify &amp; administer</button>
+<button node_id=51 type="button">Hold / refuse</button>
+<button node_id=52 type="button">Verify &amp; administer</button>
+<button node_id=53 type="button">Hold / refuse</button>
+<button node_id=54 type="button">Verify &amp; administer</button>
+<button node_id=55 type="button">Hold / refuse</button>
+<button node_id=56 aria-label="Close dialog">×</button>
+<input node_id=57 aria-label="Patient wristband" name="patient_barcode" placeholder="Scan or enter barcode" required="true" />
+<button node_id=58 type="button">Use correct demo barcode</button>
+<button node_id=59 type="button">Try wrong barcode</button>
+<button node_id=60 type="button">Camera</button>
+<input node_id=61 aria-label="Medication barcode" name="medication_barcode" placeholder="Scan or enter barcode" required="true" />
+<button node_id=62 type="button">Use correct demo barcode</button>
+<button node_id=63 type="button">Try wrong barcode</button>
+<button node_id=64 type="button">Camera</button>
+<input node_id=65 name="dose" type="number" value="650" required="true" />
+<input node_id=66 name="route" type="text" value="PO" required="true" />
+<button node_id=67 type="button">Cancel</button>
+<button node_id=68 type="submit">Verify safety checks</button>

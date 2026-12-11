@@ -1,0 +1,18 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=51 href="/patients">Patients 7</a>
+<a node_id=52 href="/brain">Brain</a>
+<a node_id=53 href="/scan">Scan</a>
+<a node_id=54 href="/chat">Chat</a>
+<a node_id=55 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=15>Mobile Preview</button>
+<a node_id=16 aria-label="Notifications, 10 unread" href="/notifications">10</a>
+<button node_id=17>Sign out</button>
+<a node_id=56 href="/handoffs">Shift handoff Review and acknowledge incoming SBAR.</a>
+<a node_id=57 href="/notifications">Notifications Changes that need your attention.</a>
+<a node_id=58 href="/guide">Demo guide Workflows, roles, and safety scenarios.</a>
+<a node_id=59 href="/brain">My worklist Organize the next steps in your shift.</a>
+<a node_id=60 href="/scan">Bedside verification Synthetic barcode identification.</a>
+<a node_id=61 href="/chat">Care team Connect with your clinical colleagues.</a>
+<button node_id=62 type="button">Change availability</button>
+<button node_id=63 type="button">Mobile Preview</button>

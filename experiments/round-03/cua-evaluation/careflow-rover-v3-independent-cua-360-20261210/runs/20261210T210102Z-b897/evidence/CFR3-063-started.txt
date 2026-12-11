@@ -1,0 +1,22 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=35 href="/patients">Patients 7</a>
+<a node_id=36 href="/brain">Brain</a>
+<a node_id=37 href="/scan">Scan</a>
+<a node_id=38 href="/chat">Chat</a>
+<a node_id=39 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 6 unread" href="/notifications">6</a>
+<button node_id=10>Sign out</button>
+<input node_id=40 aria-label="Filter tasks by patient" placeholder="Search patient name" type="search" value="Isabella Nguyen" />
+<select node_id=41 aria-label="Filter tasks by status" value="open">Open tasks All statuses Scheduled Due Soon Due Overdue In Progress Completed Deferred Cancelled Discontinued Expired Not started</select>
+<select node_id=42 aria-label="Filter tasks by priority">All priorities High Routine</select>
+<select node_id=43 aria-label="Filter tasks by category" value="Care">All categories Medication Vitals Assessment Intake / output Care Specimen</select>
+<a node_id=53 href="/patients/9/summary">Document</a>
+<button node_id=54 type="button">Manage task</button>
+<button node_id=55 type="button">History</button>
+<button node_id=27 aria-label="Close dialog">×</button>
+<select node_id=56 aria-label="New task state" name="status" value="In Progress">In Progress Completed Deferred</select>
+<textarea node_id=57 name="reason" />
+<button node_id=58 type="button">Cancel</button>
+<button node_id=59 type="submit">Save task</button>
