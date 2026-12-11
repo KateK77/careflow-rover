@@ -1,0 +1,21 @@
+http://127.0.0.1:18081/patients/14/mar
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<select node_id=8 aria-label="Filter medication records" value="open">Open occurrences All records &amp; history PRN medications</select>
+<button node_id=9 type="button">Verify &amp; administer</button>
+<button node_id=10 type="button">Hold / refuse</button>
+<button node_id=11 type="button">Verify &amp; administer</button>
+<button node_id=12 type="button">Hold / refuse</button>
+<button node_id=13 type="button">Verify &amp; administer</button>
+<button node_id=14 type="button">Hold / refuse</button>
+<button node_id=15 type="button">Verify &amp; administer</button>
+<button node_id=16 type="button">Hold / refuse</button>
+<button node_id=17 aria-label="Close dialog">×</button>
+<input node_id=30 name="confirm" type="checkbox" required="true" />
+<button node_id=31 type="button">Cancel</button>
+<button node_id=32 type="submit">Confirm administration</button>

@@ -1,0 +1,28 @@
+http://127.0.0.1:18081/patients/14/mar
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<select node_id=8 aria-label="Filter medication records" value="open">Open occurrences All records &amp; history PRN medications</select>
+<button node_id=9 type="button">Verify &amp; administer</button>
+<button node_id=10 type="button">Hold / refuse</button>
+<button node_id=11 type="button">Verify &amp; administer</button>
+<button node_id=12 type="button">Hold / refuse</button>
+<button node_id=13 type="button">Verify &amp; administer</button>
+<button node_id=14 type="button">Hold / refuse</button>
+<button node_id=15 type="button">Verify &amp; administer</button>
+<button node_id=16 type="button">Hold / refuse</button>
+<button node_id=17 aria-label="Close dialog">×</button>
+<input node_id=22 aria-label="Medication barcode" name="medication_barcode" placeholder="Scan or enter barcode" value="MED-SYN-ACETAMINOPHEN-650" required="true" />
+<button node_id=23 type="button">Use correct demo barcode</button>
+<button node_id=24 type="button">Try wrong barcode</button>
+<button node_id=25 type="button">Camera</button>
+<input node_id=26 name="dose" type="number" value="650" required="true" />
+<input node_id=27 name="route" type="text" value="PO" required="true" />
+<textarea node_id=30 name="assessment" />
+<textarea node_id=31 name="notes" />
+<button node_id=28 type="button">Cancel</button>
+<button node_id=29 type="submit">Verify safety checks</button>

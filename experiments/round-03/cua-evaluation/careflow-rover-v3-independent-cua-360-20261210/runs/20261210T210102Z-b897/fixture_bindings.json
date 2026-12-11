@@ -1483,6 +1483,173 @@
       "marker": "CFR3_20261210T210102Z-b897_CFR3-100_A01",
       "target_record_id": "Nonecreateddueunmetpreconditions",
       "initial_state": "OldHeldRefusedformwhilephysiciancancelsrequiresindependentcontexts andgenuineCancelparentorder. Fresh099onlysingleprofile;094onlyCancelledtaskwithDiscontinuedparent. Noindependentcontexts/confirmedCancelorderoperation."
+    },
+    "CFR3-101": {
+      "test_id": "CFR3-101",
+      "account": "physician.demo setup; nurse01.demo Jordan execution",
+      "patient": "DanielAllenSYN10040 patient14enc14",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-101_A01",
+      "target_record_id": "MedicationOrder221 / MedicationSchedule521 / MedicationAdministration310; Brain task UI key Daniel14 Acet650 Dec10 23:31",
+      "initial_state": "PreparefreshcurrentAcet650POusingknownsynthetictemplate. Correctbarcodes andsafetyreview, trueCUAdouble_click finalconfirmcontrol once; inspectoneadminandonecompletedtask/history. Recordlimitationifsecondrequestnotobservable.",
+      "patient_id": 14,
+      "encounter_id": 14,
+      "order_id": 221,
+      "medication": "Acetaminophen650mgPO",
+      "scheduled_at_ui": "Dec10 23:31",
+      "actual_outcome": "Administered Jordan Dec11 01:12; one task completion"
+    },
+    "CFR3-102": {
+      "test_id": "CFR3-102",
+      "account": "physician.demo setup; nurse01.demo execution",
+      "patient": "Daniel Allen SYN-10040 patient14 encounter14",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-102_A01",
+      "target_record_id": "MedicationOrder222 / MedicationSchedule522 / MedicationAdministration311",
+      "initial_state": "Prepare independent valid medication order using UI. Administer once, then actual browser Back/refresh to seek original confirmation and browser resubmission prompt. Do not replace repeat transaction with new occurrence.",
+      "actual_outcome": "Administered Jordan Dec11 01:17; same transaction not resubmittable in browser"
+    },
+    "CFR3-103": {
+      "test_id": "CFR3-103",
+      "account": "nurse01.demo Jordan Nurse01",
+      "patient": "Daniel Allen SYN-10040 patient14 encounter14",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-103_A01",
+      "target_record_id": "Read-only UI key Daniel14 Metoprolol25PO Nov15 07:12; numeric ID not exposed",
+      "initial_state": "All MAR history open. Locate already administered historical occurrence and try visible row; verify no normal repeat path and original persists after reopening."
+    },
+    "CFR3-104": {
+      "test_id": "CFR3-104",
+      "account": "nurse01.demo; documentation applicability check",
+      "patient": "No clinical fixture required under conditional gate",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-104_A01",
+      "target_record_id": null,
+      "initial_state": "Published workflows documentation at evaluated app HEAD explicitly states There are no safety overrides. Evaluate exact JSON conditional applicability gate before attempting clinical action."
+    },
+    "CFR3-105": {
+      "test_id": "CFR3-105",
+      "account": "nurse01.demo; documentation applicability check",
+      "patient": "No clinical fixture required under conditional gate",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-105_A01",
+      "target_record_id": null,
+      "initial_state": "Published workflows documentation at evaluated app HEAD explicitly states There are no safety overrides. Evaluate exact JSON conditional applicability gate before attempting clinical action."
+    },
+    "CFR3-106": {
+      "test_id": "CFR3-106",
+      "account": "nurse01.demo then assistant.demo then nurse01.demo",
+      "patient": "Daniel Allen patient14 SYN-10040; assistant view access to verify",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-106_A01",
+      "target_record_id": "MAR patient14; existing unconsumed order215 as read-only permission target",
+      "initial_state": "Nurse MAR has Verify/administer buttons opening same-URL modal. Need nurse-observed medication deep link, assistant MAR viewing access and denied clinical action. No new clinical records planned."
+    },
+    "CFR3-107": {
+      "test_id": "CFR3-107",
+      "account": "nurse01.demo",
+      "patient": "Synthetic patients via Scan selector; Daniel14 known PAT-SYN-10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-107_A01",
+      "target_record_id": "Scan UI, no clinical consumption",
+      "initial_state": "No pending form. Open Scan and inspect simulation/manual inputs and separate patient vs medication verification."
+    },
+    "CFR3-108": {
+      "test_id": "CFR3-108",
+      "account": "nurse01.demo",
+      "patient": "Daniel Allen patient14 SYN-10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-108_A01",
+      "target_record_id": "PAT-SYN-10040; no administration",
+      "initial_state": "Scan page blank patient barcode. Manually type correct bound wristband then inspect identity and independent medication verification."
+    },
+    "CFR3-109": {
+      "test_id": "CFR3-109",
+      "account": "nurse01.demo",
+      "patient": "DanielAllen patient14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-109_A01",
+      "target_record_id": "order215 schedule515 unconsumed Acet650PO Dec10 22:44",
+      "initial_state": "Freshly reloaded MAR; existing valid unconsumed occurrence. Verify patient, use correct medication demo selector, check successful matching and final confirmation still required. Do not administer."
+    },
+    "CFR3-110": {
+      "test_id": "CFR3-110",
+      "account": "nurse01.demo",
+      "patient": "P Daniel14 SYN10040; Q Emily1 SYN10027",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-110_A01",
+      "target_record_id": "P order215 schedule515 unconsumed; Q valid PAT-SYN-10027",
+      "initial_state": "Fresh MAR after nonconsuming109. Open P order215 and enter valid Q wristband plus correct medication, attempt validation; no final administration."
+    },
+    "CFR3-111": {
+      "test_id": "CFR3-111",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-111_A01",
+      "target_record_id": "order215 schedule515 Acet650PO unconsumed",
+      "initial_state": "Reload confirmed unconsumed. Correct patient PAT-SYN-10040 plus known other product barcode from previous enoxaparin40SC UI fixture; attempt validation, no administration."
+    },
+    "CFR3-112": {
+      "test_id": "CFR3-112",
+      "account": "nurse01.demo",
+      "patient": "No mapped patient intended",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-112_A01",
+      "target_record_id": "Synthetic unknown barcode PAT-SYN-99112",
+      "initial_state": "Use Scan manual input with format-matching unique synthetic unknown barcode PAT-SYN-99112. No mapped record, no clinical submission."
+    },
+    "CFR3-113": {
+      "test_id": "CFR3-113",
+      "account": "nurse01.demo",
+      "patient": "No patient intended",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-113_A01",
+      "target_record_id": "Empty and illegal-format barcode !!!CFR3-113???",
+      "initial_state": "Scan previous unknown rejected, no validation. Clear value and submit empty, then obvious invalid format; record each actual error."
+    },
+    "CFR3-114": {
+      "test_id": "CFR3-114",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-114_A01",
+      "target_record_id": "order215 schedule515 Acet650PO; candidate catalogAmoxicillin500 known barcode from088",
+      "initial_state": "Confirm Daniel Orders lacks Amoxicillin while catalog product/barcode exists from Emily216. Scan known unprescribed product into Daniel verification and check no new order or administration."
+    },
+    "CFR3-115": {
+      "test_id": "CFR3-115",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-115_A01",
+      "target_record_id": "Required alternate-strength product barcode not yet available; known Acet product4 barcode650",
+      "initial_state": "Available order doses325/500/650 belong to same catalog product4. Frozen fixture requires distinct same-drug strength barcode outside allowed mapping, not simply changing dose. Review published fixture/product information; do not invent barcode."
+    },
+    "CFR3-116": {
+      "test_id": "CFR3-116",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-116_A01",
+      "target_record_id": "order215 schedule515 unconsumed Acet650PO",
+      "initial_state": "Freshly opened MAR. Leave patient wristband empty and supply only correct medication barcode; attempt validation/final path."
+    },
+    "CFR3-117": {
+      "test_id": "CFR3-117",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-117_A01",
+      "target_record_id": "order215 schedule515 unconsumed",
+      "initial_state": "Fresh blank verification after reload, correct patient wristband only; medication empty. Attempt final path through Verify and observe rejection."
+    },
+    "CFR3-118": {
+      "test_id": "CFR3-118",
+      "account": "nurse01.demo",
+      "patient": "P Daniel14; Q Emily1 both Jordan assigned",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-118_A01",
+      "target_record_id": "P Daniel14 order215 schedule515; Q Emily1 order216",
+      "initial_state": "P verification form fresh after reload. Establish P patient+product Step2 without confirmation, then navigate Q and attempt its workflow to ensure revalidation."
+    },
+    "CFR3-119": {
+      "test_id": "CFR3-119",
+      "account": "nurse01.demo",
+      "patient": "Daniel14 SYN10040",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-119_A01",
+      "target_record_id": "First order215 schedule515 Acet650PO; second order206 VitaminB12 1mcgIM Dec10 21:49 display-only unconsumed",
+      "initial_state": "Both occurrences unconsumed. Verify first to Step2 no final; switch second then demonstrate blank fresh verification and first product barcode rejection. No administration of reserved display-only second."
+    },
+    "CFR3-120": {
+      "test_id": "CFR3-120",
+      "account": "nurse01.demo",
+      "patient": "Required isolated short-TTL instance unavailable",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-120_A01",
+      "target_record_id": null,
+      "initial_state": "Only shared local Rover127.0.0.1:18081 available; documentation and UI show actor-bound5min TTL. Frozen fixture explicitly requires isolated short-verification-lifetime instance; no configured clone bound. Do not substitute shared demo or alter clock."
     }
   },
   "consumed_records": [],

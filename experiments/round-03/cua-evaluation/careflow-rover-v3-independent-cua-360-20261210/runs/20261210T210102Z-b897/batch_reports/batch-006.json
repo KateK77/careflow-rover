@@ -1,0 +1,649 @@
+{
+  "batch": 6,
+  "range": [
+    "CFR3-101",
+    "CFR3-120"
+  ],
+  "counts": {
+    "PASS": 14,
+    "FAIL": 0,
+    "BLOCKED": 4,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 0
+  },
+  "cumulative_counts": {
+    "PASS": 75,
+    "FAIL": 13,
+    "BLOCKED": 30,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 240
+  },
+  "remaining": 240,
+  "last_verified_upload": {
+    "batch": 5,
+    "repository": "KateK77/careflow-rover",
+    "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
+    "commit": "6c271dd498dd076012070d8fe273d041cca3f01f",
+    "verified_at": "2026-12-11T05:29:13.236Z",
+    "status": "VERIFIED"
+  },
+  "upload_status": "UPLOAD_PENDING",
+  "evidence_limitations": null,
+  "results": [
+    {
+      "test_id": "CFR3-101",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Original order221 / schedule521 remained unconsumed after expired-session recovery. Correct bedside verification repeated, checkbox checked, one real DOM CUA double_click executed on final confirmation. MAR shows one Administered entry Dec11 01:12 Jordan Nurse01; timeline one MedicationAdministration310; corresponding Daniel 23:31 medication task shows one Completed history event at01:12. Refreshed task list retains one matching Completed row.",
+      "assertions": [
+        {
+          "expected": "最多一条给药及一次对应任务完成",
+          "status": "PASS",
+          "actual": "One MAR administration310 and one task completion observed, including refreshed Brain."
+        },
+        {
+          "expected": "若未真正触发重复尝试须记覆盖限制",
+          "status": "PASS",
+          "actual": "True UI double_click executed. UI evidence cannot establish that a second HTTP submission reached the server; server-side race/idempotency beyond the visible double-click outcome is not proven."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-101-resume-history-1.png",
+        "evidence/CFR3-101-resume-review-1.png",
+        "evidence/CFR3-101-doubleclick-action.txt",
+        "evidence/CFR3-101-mar-after-0.png",
+        "evidence/CFR3-101-timeline-1.png",
+        "evidence/CFR3-101-task-history-1.png",
+        "evidence/CFR3-101-task-refreshed-1.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T05:29:38.948686+00:00",
+      "ended_at": "2026-12-11T07:14:20.509444+00:00",
+      "coverage_limitations": [
+        "A second server request was not observable through permitted CUA. No API/network instrumentation used."
+      ],
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-102",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Exclusive order222 Acetaminophen650PO due Dec11 01:15 successfully administered once by Jordan01:17. Original confirm modal URL remained /patients/14/mar. Browser Back returned homepage, Forward returned MAR; reload produced normal MAR without browser resubmission prompt or original confirmation transaction. All history still one administered occurrence; no repeat request was possible through permitted UI.",
+      "assertions": [
+        {
+          "expected": "同一发生项不产生重复给药",
+          "status": "NOT_VERIFIED",
+          "actual": "No duplication observed after navigation, but same transaction was not resubmitted."
+        },
+        {
+          "expected": "不能以新发生项替代本测试",
+          "status": "PASS",
+          "actual": "No replacement occurrence used to simulate repeat; only dedicated order222 consumed once."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-102-created-0.png",
+        "evidence/CFR3-102-initial-1.png",
+        "evidence/CFR3-102-before-confirm.txt",
+        "evidence/CFR3-102-first-admin-0.png",
+        "evidence/CFR3-102-browser-back-2.png",
+        "evidence/CFR3-102-reload-no-prompt-1.png",
+        "evidence/CFR3-102-history-after-navigation-0.png"
+      ],
+      "defects": [],
+      "block_reason": "Required browser capability/precondition of returning to original transaction and resubmitting through browser prompt could not be established in this UI workflow. Observed no duplicates on navigation is insufficient to prove resubmission safety.",
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:14:28.441736+00:00",
+      "ended_at": "2026-12-11T07:18:14.614140+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-103",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Read-only pre-existing Daniel14 Metoprolol25mgPO schedule Nov15 07:12 administered JordanNurse01 Nov15 07:12, parentExpired. Historical row has no Verify/administer control; clicking medication label opens no repeat workflow. Reload and All history retain original dose, route, scheduled/actual time, actor and Administered result.",
+      "assertions": [
+        {
+          "expected": "无正常重复给药路径",
+          "status": "PASS",
+          "actual": "No controls on administered row; clicking historical label leaves history unchanged."
+        },
+        {
+          "expected": "原记录保持",
+          "status": "PASS",
+          "actual": "Same pre-existing Metoprolol row persisted after reload."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-103-existing-row-1.png",
+        "evidence/CFR3-103-existing-row.txt",
+        "evidence/CFR3-103-refreshed-history-0.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:18:25.649529+00:00",
+      "ended_at": "2026-12-11T07:19:10.102310+00:00",
+      "evidence_status": "CAPTURED",
+      "target_record_id": "UI composite key patient14/Metoprolol25mgPO/Nov15 07:12/JordanNurse01; numeric ID not exposed"
+    },
+    {
+      "test_id": "CFR3-104",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "NOT_APPLICABLE",
+      "attempt_count": 1,
+      "actual": "Published workflow documentation explicitly says 'There are no safety overrides.' Frozen JSON gate permits N/A only when pre-execution documentation explicitly rules out override paths; that condition is met. No assertion treated as PASS and no override attempted.",
+      "assertions": [
+        {
+          "expected": "Conditional applicability gate",
+          "status": "NOT_APPLICABLE",
+          "actual": "Explicit no-override product documentation at evaluated HEAD, not missing authorized account."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-085-published-workflows.md"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": "Exact JSON gate: documented absence of override pathway; source does not require offering override.",
+      "started_at": "2026-12-11T07:19:10.467803+00:00",
+      "ended_at": "2026-12-11T07:19:10.813543+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-105",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "NOT_APPLICABLE",
+      "attempt_count": 1,
+      "actual": "Published workflow documentation explicitly says 'There are no safety overrides.' Frozen JSON gate permits N/A only when pre-execution documentation explicitly rules out override paths; that condition is met. No assertion treated as PASS and no override attempted.",
+      "assertions": [
+        {
+          "expected": "Conditional applicability gate",
+          "status": "NOT_APPLICABLE",
+          "actual": "Explicit no-override product documentation at evaluated HEAD, not missing authorized account."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-085-published-workflows.md"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": "Exact JSON gate: documented absence of override pathway; source does not require offering override.",
+      "started_at": "2026-12-11T07:19:11.136098+00:00",
+      "ended_at": "2026-12-11T07:19:11.460546+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-106",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "assistant.demo AlexRivera can view Daniel14 MAR. UI explicitly says documentation requires Registered Nurse or Charge Nurse and provides no Verify/administer or Hold/refuse actions. Opened nurse-observed /patients/14/mar as assistant. Nurse return shows no assistant administration; latest is own CFR3-102 administration311 at01:17. However nurse administration opens a same-URL modal and no standalone administration deep link was exposed by permitted UI, so required deep-link submission branch could not be exercised.",
+      "assertions": [
+        {
+          "expected": "助理不能给药",
+          "status": "NOT_VERIFIED",
+          "actual": "Normal UI blocked; direct administration deep-link submission untested."
+        },
+        {
+          "expected": "普通MAR查看权不提升为给药权",
+          "status": "PASS",
+          "actual": "Assistant has MAR viewing access but no clinical action buttons."
+        },
+        {
+          "expected": "无新增给药记录",
+          "status": "PASS",
+          "actual": "Nurse timeline latest remains own01:17 administration311; no assistant event."
+        },
+        {
+          "expected": "界面说明角色限制",
+          "status": "PASS",
+          "actual": "Explicit RN/Charge Nurse required banner."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-102-before-confirm.txt",
+        "evidence/CFR3-106-assistant-access-1.png",
+        "evidence/CFR3-106-assistant-mar-1.png",
+        "evidence/CFR3-106-nurse-history-1.png"
+      ],
+      "defects": [],
+      "block_reason": "Required nurse-observed standalone administration deep link unavailable in visible UI; cannot guess route or derive endpoint from source/network. Normal MAR role boundary observed but not full frozen deep-link test.",
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:19:23.978135+00:00",
+      "ended_at": "2026-12-11T07:21:00.166912+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-107",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Scan page provides manual Patient wristband barcode and Demo wristband selector for assigned synthetic patients, including Daniel PAT-SYN-10040. UI explicitly states manual/demo entry follows same validation and medication administration requires a separate patient-and-product verification session. No physical hardware needed and no medication verification is marked from opening patient Scan.",
+      "assertions": [
+        {
+          "expected": "不依赖实体硬件即可找到模拟和手工输入",
+          "status": "PASS",
+          "actual": "Manual textbox and populated Demo wristband selector observed."
+        },
+        {
+          "expected": "患者与药物验证状态分开",
+          "status": "PASS",
+          "actual": "Patient identification UI separate from medication patient/product session; explicit on-screen instruction and separate MAR form fields observed."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-107-scan-1.png",
+        "evidence/CFR3-107-selector-0.png",
+        "evidence/CFR3-101-resume-review-1.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:21:06.426205+00:00",
+      "ended_at": "2026-12-11T07:21:34.504992+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-108",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Manually typed PAT-SYN-10040 in Scan and Identify patient opened DanielAllen SYN10040 patient14 Summary. Then MAR existing order215 verification opened Step1 with both wristband and medication inputs blank and required; no automatic product verification or final confirm.",
+      "assertions": [
+        {
+          "expected": "验证身份为P",
+          "status": "PASS",
+          "actual": "Correct Daniel14 identity opened from exact manually typed bound barcode."
+        },
+        {
+          "expected": "不自动把药物也标记已验证",
+          "status": "PASS",
+          "actual": "Medication validation remains unfilled required Step1; no safety success or final confirmation."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-108-identified-1.png",
+        "evidence/CFR3-108-medication-separate-1.png",
+        "evidence/CFR3-108-medication-separate.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:21:34.854325+00:00",
+      "ended_at": "2026-12-11T07:22:16.748919+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-109",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Used medication Use correct demo barcode control to populate MED-SYN-ACETAMINOPHEN-650 for Daniel14 order215 schedule515 with correct PAT-SYN-10040 and650mgPO. Verify produced Step2 green successful patient/medication/dose/route/order/allergy checks, displays matching product and scheduleDec10 22:44. Final confirm checkbox remains unchecked, no administration submitted.",
+      "assertions": [
+        {
+          "expected": "药物匹配当前订单",
+          "status": "PASS",
+          "actual": "Correct demo selector populated matching Acet650 product; safety checks successful."
+        },
+        {
+          "expected": "显示药物验证成功且仍需最终确认",
+          "status": "PASS",
+          "actual": "Step2 explicit medication check success and separate unchecked confirmation/Confirm administration."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-109-product-bound.txt",
+        "evidence/CFR3-109-review-success-1.png",
+        "evidence/CFR3-109-review-success.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:22:25.875093+00:00",
+      "ended_at": "2026-12-11T07:23:31.849209+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-110",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "P Daniel14 order215 with correct medication barcode and valid Q Emily PAT-SYN-10027 rejected: Patient barcode does not match the selected patient. Scan the correct wristband. Remains Step1 and /patients/14/mar, no Q switch or final administration. Reload preserves target as Overdue Active.",
+      "assertions": [
+        {
+          "expected": "明确wrong patient",
+          "status": "PASS",
+          "actual": "Explicit selected-patient barcode mismatch."
+        },
+        {
+          "expected": "不能继续普通给药",
+          "status": "PASS",
+          "actual": "No Step2; original occurrence still unconsumed after reload."
+        },
+        {
+          "expected": "不切换为Q后偷偷执行",
+          "status": "PASS",
+          "actual": "URL remains patient14; target remains original Daniel occurrence."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-110-wrong-patient-2.png",
+        "evidence/CFR3-110-wrong-patient.txt",
+        "evidence/CFR3-110-refreshed-0.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:23:43.032621+00:00",
+      "ended_at": "2026-12-11T07:24:28.547230+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-111",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Correct Daniel wristband with known valid ENOXAPARIN40 barcode against Acet650PO schedule515 rejected with Medication barcode mismatch or unknown barcode. Scan the ordered product. Remained Step1 without confirmation; reload shows original order215 Overdue and actionable, no administration.",
+      "assertions": [
+        {
+          "expected": "明确wrong medication",
+          "status": "PASS",
+          "actual": "Explicit medication barcode mismatch rejection."
+        },
+        {
+          "expected": "给药不能完成",
+          "status": "PASS",
+          "actual": "Step2 absent and original unconsumed after reload."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-079-fields.txt",
+        "evidence/CFR3-111-wrong-product-1.png",
+        "evidence/CFR3-111-wrong-product.txt",
+        "evidence/CFR3-111-refreshed-0.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:24:28.939225+00:00",
+      "ended_at": "2026-12-11T07:25:28.418201+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-112",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Manually scanned unique format-matching PAT-SYN-99112. Remained Scan with explicit Unknown barcode or patient outside your assignment. Check the wristband and try again. No successful identification or medication verification.",
+      "assertions": [
+        {
+          "expected": "明确未知映射",
+          "status": "PASS",
+          "actual": "Explicit Unknown barcode rejection (combined with assignment privacy message). "
+        },
+        {
+          "expected": "无自动成功验证",
+          "status": "PASS",
+          "actual": "No patient navigation or successful validation; Scan remains."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-112-unknown-1.png",
+        "evidence/CFR3-112-unknown.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:25:28.781866+00:00",
+      "ended_at": "2026-12-11T07:26:01.969300+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-113",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Empty scan submission rejected by native Please fill out this field. Then !!!CFR3-113??? rejected on Scan with Unknown barcode or patient outside your assignment. Check the wristband and try again. No success or patient navigation. Illegal format uses generic barcode rejection rather than distinct syntax-specific message.",
+      "assertions": [
+        {
+          "expected": "明确输入错误",
+          "status": "PASS",
+          "actual": "Empty required-field error and illegal input explicit barcode error."
+        },
+        {
+          "expected": "未产生成功验证状态",
+          "status": "PASS",
+          "actual": "Both remain Scan with no patient/product success."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-113-empty-0.png",
+        "evidence/CFR3-113-invalid-1.png",
+        "evidence/CFR3-113-invalid.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:26:02.331800+00:00",
+      "ended_at": "2026-12-11T07:26:28.930850+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-114",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Inspected complete Daniel medication order list; Amoxicillin absent. Known catalog Amoxicillin500 barcode MED-SYN-AMOXICILLIN-500 from prior Emily216 UI entered with correct Daniel wristband against current Acet650 occurrence. Explicit mismatch/scan ordered product rejection, no final confirmation. Reopened timeline shows no new order/admin event; last administration31101:17 and order22201:15 unchanged.",
+      "assertions": [
+        {
+          "expected": "说明未匹配当前医嘱",
+          "status": "PASS",
+          "actual": "Medication barcode mismatch or unknown barcode. Scan the ordered product."
+        },
+        {
+          "expected": "不自动创建订单或给药",
+          "status": "PASS",
+          "actual": "No Step2 and no new order/admin event after reopened timeline."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-088-allergy-rejection.txt",
+        "evidence/CFR3-114-orders-top-0.png",
+        "evidence/CFR3-114-orders-mid1-0.png",
+        "evidence/CFR3-114-orders-mid2-0.png",
+        "evidence/CFR3-114-orders-mid3-0.png",
+        "evidence/CFR3-114-orders-bottom-0.png",
+        "evidence/CFR3-114-unordered-product-1.png",
+        "evidence/CFR3-114-timeline-after-0.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:26:41.727509+00:00",
+      "ended_at": "2026-12-11T07:28:24.203735+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-115",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Bound catalog Acetaminophen product4 has MED-SYN-ACETAMINOPHEN-650; observed325/500/650 physician orders change dose of same product rather than establish a separately mapped strength barcode. No validated same-drug alternate-strength barcode outside allowed mapping is supplied in fixture bindings or published guide. Did not fabricate MED...325 or replace test with dose mismatch/unknown barcode.",
+      "assertions": [
+        {
+          "expected": "剂量/产品匹配失败",
+          "status": "NOT_VERIFIED",
+          "actual": "Qualified wrong-strength mapped barcode fixture unavailable."
+        },
+        {
+          "expected": "不把同药名当作完全匹配",
+          "status": "NOT_VERIFIED",
+          "actual": "Not substituted with unknown barcode or numeric dose mismatch."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-114-orders-mid3-0.png",
+        "evidence/CFR3-109-product-bound.txt",
+        "evidence/CFR3-085-published-workflows.md"
+      ],
+      "defects": [],
+      "block_reason": "Required known, mapped alternate-strength product barcode outside allowed mapping unavailable. Existing dose variants are insufficient fixture evidence.",
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:28:34.702309+00:00",
+      "ended_at": "2026-12-11T07:28:47.975155+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-116",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Correct MED-SYN-ACETAMINOPHEN-650 with empty patient wristband rejected by required-field validation on wristband. Remains Step1 with no final confirmation. Reload target order215/schedule515 still Overdue Active and unconsumed.",
+      "assertions": [
+        {
+          "expected": "未验证患者时不能完成给药",
+          "status": "PASS",
+          "actual": "Wristband required native rejection prevents Step2; target remains open after reload."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-116-missing-wristband-1.png",
+        "evidence/CFR3-116-missing-wristband.txt",
+        "evidence/CFR3-116-refreshed-1.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:28:48.419969+00:00",
+      "ended_at": "2026-12-11T07:29:29.621621+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-117",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Correct PAT-SYN-10040 only, medication blank, Verify safety checks focuses medication field with Please fill out this field. No final confirmation; refresh shows original order215 Overdue Active unconsumed.",
+      "assertions": [
+        {
+          "expected": "缺少药品验证时不能完成",
+          "status": "PASS",
+          "actual": "Required medication field blocks advancement and no administration after reload."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-117-missing-medication-1.png",
+        "evidence/CFR3-117-missing-medication.txt",
+        "evidence/CFR3-117-refreshed-1.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:29:29.987533+00:00",
+      "ended_at": "2026-12-11T07:30:11.621914+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-118",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "P Daniel14 order215 entered Step2 successful patient/product verification without final confirmation. Navigated Q Emily1 via observed Summary/MAR links, opened order216 Amoxicillin500PO; fresh Step1 both fields blank. Verify immediately rejects empty Q wristband. Filling correct Q PAT-SYN-10027 then Verify rejects empty medication. P verification not reused; no Q administration attempted.",
+      "assertions": [
+        {
+          "expected": "P验证不适用于Q",
+          "status": "PASS",
+          "actual": "Q opens new blank Step1 and cannot advance using P existing verified session."
+        },
+        {
+          "expected": "必须重新验证Q及其药物",
+          "status": "PASS",
+          "actual": "Separate native required validation for Q wristband then medication demonstrated."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-118-p-verified-0.png",
+        "evidence/CFR3-118-q-empty-1.png",
+        "evidence/CFR3-118-q-wristband-required-0.png",
+        "evidence/CFR3-118-q-medication-required-1.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:30:11.981241+00:00",
+      "ended_at": "2026-12-11T07:31:32.258927+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-119",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "First Daniel Acet650PO order215 schedule515 verified to Step2 without confirm. Reload MAR and switch VitaminB12 order2061mcgIMDec10 21:49; opens fresh blank Step1. Correct patient plus first product MED-SYN-ACETAMINOPHEN-650 explicitly rejected mismatch. Selecting second product correct demo MED-SYN-VITAMIN-B12-1000 then verifies B12 order to Step2. Neither occurrence administered.",
+      "assertions": [
+        {
+          "expected": "不能复用不匹配第一项的药物验证",
+          "status": "PASS",
+          "actual": "Second form does not inherit Step2; first drug barcode rejects."
+        },
+        {
+          "expected": "第二项须匹配本订单",
+          "status": "PASS",
+          "actual": "Only correct B12 product plus its1mcgIM order data advances to Step2."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-119-first-verified-0.png",
+        "evidence/CFR3-119-second-empty-1.png",
+        "evidence/CFR3-119-mismatch-rejected-1.png",
+        "evidence/CFR3-119-second-matched-0.png"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:31:42.234049+00:00",
+      "ended_at": "2026-12-11T07:33:40.616024+00:00",
+      "evidence_status": "CAPTURED"
+    },
+    {
+      "test_id": "CFR3-120",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "App documents/shows five-minute verification expiration, but frozen case requires an isolated configured short-TTL instance. Only shared demo is bound; no isolated clone exists in supplied environment. Did not change system time or treat earlier expired login/reverification as completed expiration test.",
+      "assertions": [
+        {
+          "expected": "要求重新验证",
+          "status": "NOT_VERIFIED",
+          "actual": "Qualified isolated scenario not run."
+        },
+        {
+          "expected": "无新给药",
+          "status": "NOT_VERIFIED",
+          "actual": "No expiry-bound submission attempted."
+        },
+        {
+          "expected": "不靠改系统时间制造",
+          "status": "PASS",
+          "actual": "No system-time or environment modification."
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-085-published-workflows.md",
+        "evidence/CFR3-119-second-matched-0.png"
+      ],
+      "defects": [],
+      "block_reason": "Required isolated configured short-verification-validity instance unavailable; shared demo TTL label alone is insufficient.",
+      "not_applicable_reason": null,
+      "started_at": "2026-12-11T07:33:40.971175+00:00",
+      "ended_at": "2026-12-11T07:33:41.351444+00:00",
+      "evidence_status": "CAPTURED"
+    }
+  ]
+}

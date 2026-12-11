@@ -1,0 +1,12 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=10 href="/patients">Patients 7</a>
+<a node_id=11 href="/brain">Brain</a>
+<a node_id=12 href="/scan">Scan</a>
+<a node_id=13 href="/chat">Chat</a>
+<a node_id=14 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=15>Mobile Preview</button>
+<a node_id=16 aria-label="Notifications, 21 unread" href="/notifications">21</a>
+<button node_id=17>Sign out</button>
+<input node_id=18 name="barcode" placeholder="PAT-SYN-10027" required="true" />
+<select node_id=19>Choose a test patient Emily Carter · PAT-SYN-10027 Isabella Nguyen · PAT-SYN-10035 Henry Lewis · PAT-SYN-10036 Amelia Scott · PAT-SYN-10037 Benjamin Hall · PAT-</select>
