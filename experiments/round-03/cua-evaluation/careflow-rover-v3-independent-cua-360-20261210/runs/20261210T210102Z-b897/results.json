@@ -1329,44 +1329,145 @@
   {
     "test_id": "CFR3-038",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Resumed A01 with fresh read-only full comparison: Sarah7 IDs2..8 (James,Olivia,Robert,Margaret,David,Sophia,William); Jordan7 IDs1,9..14 (Emily,Isabella,Henry,Amelia,Benjamin,Charlotte,Daniel). Every row RN matches selected nurse; sets disjoint and union14. No clinical mutation. Browser scroll timeout recovered with documented CUA scrolling.",
+    "assertions": [
+      {
+        "expected": "患者集合随责任护士正确切换",
+        "status": "PASS",
+        "actual": "Sarah7 and Jordan7 fully enumerated; all responsible-nurse labels matched filter.",
+        "evidence": [
+          "evidence/CFR3-038-Jordan-mid2-0.png",
+          "evidence/CFR3-038-Sarah-4.txt",
+          "evidence/CFR3-038-Jordan-mid1.txt",
+          "evidence/CFR3-038-Jordan-mid3.txt",
+          "evidence/CFR3-038-Sarah-bottom-0.png",
+          "evidence/CFR3-038-nurse-switch.txt",
+          "evidence/CFR3-038-resume-baseline.txt",
+          "evidence/CFR3-038-Sarah-5.txt",
+          "evidence/CFR3-038-Sarah-1.txt",
+          "evidence/CFR3-038-Jordan-mid1-0.png",
+          "evidence/CFR3-038-Jordan-top-0.png",
+          "evidence/CFR3-038-nurse-switch-0.png",
+          "evidence/CFR3-038-Sarah-3-1.png",
+          "evidence/CFR3-038-Sarah-3.txt",
+          "evidence/CFR3-038-resume-baseline-1.png",
+          "evidence/CFR3-038-Jordan-bottom-0.png",
+          "evidence/CFR3-038-Jordan-mid3-0.png",
+          "evidence/CFR3-038-Sarah-2-0.png",
+          "evidence/CFR3-038-Sarah-4-1.png",
+          "evidence/CFR3-038-Sarah-5-1.png",
+          "evidence/CFR3-038-Jordan-top.txt",
+          "evidence/CFR3-038-Jordan-mid2.txt",
+          "evidence/CFR3-038-Sarah-middle-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-038-Jordan-mid2-0.png",
+      "evidence/CFR3-038-Sarah-4.txt",
+      "evidence/CFR3-038-Jordan-mid1.txt",
+      "evidence/CFR3-038-Jordan-mid3.txt",
+      "evidence/CFR3-038-Sarah-bottom-0.png",
+      "evidence/CFR3-038-nurse-switch.txt",
+      "evidence/CFR3-038-resume-baseline.txt",
+      "evidence/CFR3-038-Sarah-5.txt",
+      "evidence/CFR3-038-Sarah-1.txt",
+      "evidence/CFR3-038-Jordan-mid1-0.png",
+      "evidence/CFR3-038-Jordan-top-0.png",
+      "evidence/CFR3-038-nurse-switch-0.png",
+      "evidence/CFR3-038-Sarah-3-1.png",
+      "evidence/CFR3-038-Sarah-3.txt",
+      "evidence/CFR3-038-resume-baseline-1.png",
+      "evidence/CFR3-038-Jordan-bottom-0.png",
+      "evidence/CFR3-038-Jordan-mid3-0.png",
+      "evidence/CFR3-038-Sarah-2-0.png",
+      "evidence/CFR3-038-Sarah-4-1.png",
+      "evidence/CFR3-038-Sarah-5-1.png",
+      "evidence/CFR3-038-Jordan-top.txt",
+      "evidence/CFR3-038-Jordan-mid2.txt",
+      "evidence/CFR3-038-Sarah-middle-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-11T01:48:51.879842+00:00",
+    "evidence_status": "COMPLETE_RESUMED_ATTEMPT"
   },
   {
     "test_id": "CFR3-039",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required cross-unit and different-nurse fixture unavailable: charge.demo authorized14 patients are all Medical-Surgical; Cardiology and Orthopedics empty in CFR037. CFR038 confirms two nurse sets but does not supply second unit. Did not weaken test to single-unit intersection.",
+    "assertions": [
+      {
+        "expected": "应用交集",
+        "status": "UNVERIFIED",
+        "actual": "Cross-unit fixture missing",
+        "evidence": []
+      },
+      {
+        "expected": "清除一项保留其他条件",
+        "status": "UNVERIFIED",
+        "actual": "Required combined fixture missing",
+        "evidence": []
+      }
+    ],
+    "evidence": [
+      "batch_reports/recovery-021-037.md",
+      "evidence/CFR3-038-resume-baseline-1.png"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No populated second unit authorized to RN/Charge; frozen cross-unit fixture cannot be established through observed authorized UI.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:49:08.655297+00:00",
+    "ended_at": "2026-12-11T01:49:09.063249+00:00"
   },
   {
     "test_id": "CFR3-040",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Changed Name A-Z (Amelia first) to Room ascending (Emily first). Full7 rows read in order412B Emily ID1,420B Isabella ID9,421A Henry ID10,422B Amelia ID11,423A Benjamin ID12,424B Charlotte ID13,425A Daniel ID14. Count7 unchanged; exact same unique patient set, no duplicate or loss.",
+    "assertions": [
+      {
+        "expected": "房间按页面声明规则排序且无丢失或重复",
+        "status": "PASS",
+        "actual": "All7 rooms strictly ascend; before/after set identical.",
+        "evidence": [
+          "evidence/CFR3-040-room-middle1-0.png",
+          "evidence/CFR3-040-sort-switch-0.png",
+          "evidence/CFR3-040-room-top.txt",
+          "evidence/CFR3-040-room-top-0.png",
+          "evidence/CFR3-040-sort-switch.txt",
+          "evidence/CFR3-040-name-baseline.txt",
+          "evidence/CFR3-040-room-middle2.txt",
+          "evidence/CFR3-040-room-middle1.txt",
+          "evidence/CFR3-040-room-bottom-0.png",
+          "evidence/CFR3-040-room-middle2-0.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-040-room-middle1-0.png",
+      "evidence/CFR3-040-sort-switch-0.png",
+      "evidence/CFR3-040-room-top.txt",
+      "evidence/CFR3-040-room-top-0.png",
+      "evidence/CFR3-040-sort-switch.txt",
+      "evidence/CFR3-040-name-baseline.txt",
+      "evidence/CFR3-040-room-middle2.txt",
+      "evidence/CFR3-040-room-middle1.txt",
+      "evidence/CFR3-040-room-bottom-0.png",
+      "evidence/CFR3-040-room-middle2-0.png"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-11T01:49:09.403095+00:00",
+    "ended_at": "2026-12-11T01:50:42.997863+00:00"
   },
   {
     "test_id": "CFR3-041",

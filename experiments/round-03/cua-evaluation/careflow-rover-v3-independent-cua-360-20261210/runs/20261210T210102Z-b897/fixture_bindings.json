@@ -520,6 +520,63 @@
       "fixture": "Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",
       "marker": "CFR3_20261210T210102Z-b897_CFR3-037_A01",
       "recovery_note": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
+    },
+    "CFR3-038": {
+      "test_id": "CFR3-038",
+      "account": "charge.demo / Morgan Taylor / Charge Nurse",
+      "patient": "Authorized Medical-Surgical patients",
+      "encounter": "multiple; read-only patient-list case",
+      "targets": {
+        "patient_url": "http://127.0.0.1:18081/patients",
+        "nurses": [
+          "Sarah Miller",
+          "Jordan Nurse01"
+        ]
+      },
+      "initial_state": "Restored session shows All units, All nurses,14 patients,Room ascending. Previous interrupted attempt had Sarah7 then Jordan7; no clinical mutations.",
+      "fixture": "Two responsible nurses each have7 authorized patients. Resume same A01 with read-only filter restoration.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-038_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-038-resume-baseline-1.png",
+        "evidence/CFR3-038-resume-baseline.txt"
+      ]
+    },
+    "CFR3-039": {
+      "test_id": "CFR3-039",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "Authorized14 Medical-Surgical patients",
+      "encounter": "patient-list scope",
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients"
+      },
+      "initial_state": "CFR038 completed, Jordan filter7. CFR037 established only one populated authorized unit; all14 rows belong to Medical-Surgical.",
+      "fixture": "Frozen prerequisite requires patients across units and nurses; cross-unit authorized fixture absent.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-039_A01"
+    },
+    "CFR3-040": {
+      "test_id": "CFR3-040",
+      "account": "charge.demo / Morgan Taylor",
+      "patient": "Jordan7: IDs1,9,10,11,12,13,14",
+      "encounter": "patient-list scope",
+      "targets": {
+        "url": "http://127.0.0.1:18081/patients",
+        "rooms": [
+          "412B",
+          "420B",
+          "421A",
+          "422B",
+          "423A",
+          "424B",
+          "425A"
+        ]
+      },
+      "initial_state": "All units, Jordan Nurse01,7 unique patients,Room ascending. Establish Name A-Z order then choose Room ascending.",
+      "fixture": "Seven read-only patients in seven distinct rooms, observed CFR038.",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-040_A01",
+      "baseline_evidence": [
+        "evidence/CFR3-038-Jordan-top-0.png",
+        "evidence/CFR3-038-Jordan-bottom-0.png"
+      ]
     }
   },
   "consumed_records": [],

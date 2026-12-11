@@ -36,9 +36,9 @@ CFR3-034,PASS,1,Searching James Wilson reduced Sarah visible list from7 to1; Jam
 CFR3-035,PASS,1,"Searching SYN-10028 returned one James Wilson row; opening it showed matching MRN in chart. Immediate screenshot showed stale prior frame; supplemental stable chart screenshot captured before any next action, not a rerun.",,,ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY
 CFR3-036,PASS,1,"Search 413 returned James Wilson room413A. MRN SYN-10028 does not contain413, establishing room matching rather than only MRN digits.",,,ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY
 CFR3-037,BLOCKED,1,"Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.","Charge Morgan Taylor / charge.demo had All units14, Medical-Surgical14, Cardiology0, Orthopedics0, clear14. Required at least two populated authorized units absent. Did not substitute Administrator.",,ORIGINAL_FILES_LOST_CONVERSATION_OBSERVATIONS_ONLY
-CFR3-038,NOT_RUN,0,,,,
-CFR3-039,NOT_RUN,0,,,,
-CFR3-040,NOT_RUN,0,,,,
+CFR3-038,PASS,1,"Resumed A01 with fresh read-only full comparison: Sarah7 IDs2..8 (James,Olivia,Robert,Margaret,David,Sophia,William); Jordan7 IDs1,9..14 (Emily,Isabella,Henry,Amelia,Benjamin,Charlotte,Daniel). Every row RN matches selected nurse; sets disjoint and union14. No clinical mutation. Browser scroll timeout recovered with documented CUA scrolling.",,,COMPLETE_RESUMED_ATTEMPT
+CFR3-039,BLOCKED,1,Required cross-unit and different-nurse fixture unavailable: charge.demo authorized14 patients are all Medical-Surgical; Cardiology and Orthopedics empty in CFR037. CFR038 confirms two nurse sets but does not supply second unit. Did not weaken test to single-unit intersection.,No populated second unit authorized to RN/Charge; frozen cross-unit fixture cannot be established through observed authorized UI.,,
+CFR3-040,PASS,1,"Changed Name A-Z (Amelia first) to Room ascending (Emily first). Full7 rows read in order412B Emily ID1,420B Isabella ID9,421A Henry ID10,422B Amelia ID11,423A Benjamin ID12,424B Charlotte ID13,425A Daniel ID14. Count7 unchanged; exact same unique patient set, no duplicate or loss.",,,
 CFR3-041,NOT_RUN,0,,,,
 CFR3-042,NOT_RUN,0,,,,
 CFR3-043,NOT_RUN,0,,,,

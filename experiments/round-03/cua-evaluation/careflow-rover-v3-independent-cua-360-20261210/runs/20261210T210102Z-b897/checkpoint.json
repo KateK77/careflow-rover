@@ -3,22 +3,22 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-037",
-  "in_progress_test_id": "CFR3-038",
-  "next_test_id": "CFR3-038",
-  "last_action": "Recovered prior adjudications021..037. CFR038 interrupted after Sarah7 to Jordan7 nurse-filter switch and PageDown; no clinical submission. On resume work tab missing and session expired; new tab signed in charge.demo and read All units14 list.",
+  "last_finalized_test_id": "CFR3-040",
+  "in_progress_test_id": null,
+  "next_test_id": "CFR3-041",
+  "last_action": "Changed Name A-Z (Amelia first) to Room ascending (Emily first). Full7 rows read in order412B Emily ID1,420B Isabella ID9,421A Henry ID10,422B Amelia ID11,423A Benjamin ID12,424B Charlotte ID13,425A Daniel ID14. Count7 unchanged; exact same unique patient set, no duplicate or loss.",
   "last_target_ids": {
     "mar_url": "http://127.0.0.1:18081/patients/2/mar"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 27,
+    "PASS": 29,
     "FAIL": 3,
-    "BLOCKED": 7,
+    "BLOCKED": 8,
     "NOT_APPLICABLE": 0,
-    "NOT_RUN": 323
+    "NOT_RUN": 320
   },
-  "last_saved_at": "2026-12-11T01:45:00.347737+00:00",
+  "last_saved_at": "2026-12-11T01:51:11.799133+00:00",
   "last_verified_upload": {
     "batch": 1,
     "repository": "KateK77/careflow-rover",
@@ -26,9 +26,11 @@
     "commit": "c82c22b4e2505c04fbf1755db8d086839b444e1b",
     "verified_at": "2026-12-11T01:43:25.406Z"
   },
-  "pending_upload_batches": [],
+  "pending_upload_batches": [
+    2
+  ],
   "notes": "Windows repository metadata supplied by user and remote main matched. Live synthetic Rover V3 verified. Resume earliest NOT_RUN without rerunning finalized cases.",
   "run_status": "EXECUTING",
-  "last_archived_batch": 1,
+  "last_archived_batch": 2,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results."
 }

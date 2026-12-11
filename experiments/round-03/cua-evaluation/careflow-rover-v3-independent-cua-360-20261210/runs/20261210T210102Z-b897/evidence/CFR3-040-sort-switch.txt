@@ -1,0 +1,16 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=6 href="/patients">Patients 14</a>
+<a node_id=7 href="/brain">Brain</a>
+<a node_id=8 href="/scan">Scan</a>
+<a node_id=9 href="/chat">Chat</a>
+<a node_id=10 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<button node_id=3>Mobile Preview</button>
+<a node_id=4 aria-label="Notifications" href="/notifications" />
+<button node_id=5>Sign out</button>
+<button node_id=11 type="button">Refresh</button>
+<input node_id=12 aria-label="Search patients" placeholder="Search name, MRN, or room" />
+<select node_id=13 aria-label="Filter by unit">All units Medical-Surgical Cardiology Orthopedics</select>
+<select node_id=14 aria-label="Filter by nurse" value="7">All nurses Unassigned Sarah Miller Morgan Taylor Jordan Nurse01 Jordan Nurse02 Jordan Nurse03 Jordan Nurse04 Jordan Nurse05 Jordan Nurse06 Jordan Nurse07 Jordan</select>
+<select node_id=15 aria-label="Sort patients" value="room">Room ↑ Name A–Z</select>
+<a node_id=32 href="/patients/1/summary">EC Emily Carter 68 years · Female · SYN-10027 412B Community-acquired pneumonia Penicillin allergy Fall risk Contact precautions 1 pending tasks → RN Jordan Nur</a>
