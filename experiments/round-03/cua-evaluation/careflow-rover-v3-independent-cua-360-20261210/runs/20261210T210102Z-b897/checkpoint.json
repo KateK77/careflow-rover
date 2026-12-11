@@ -37,9 +37,7 @@
     "verified_at": "2026-12-11T21:44:27.618880+00:00",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [
-    8
-  ],
+  "pending_upload_batches": [],
   "notes": "Do not rerun finalized or recovery-pending cases. 148..152 need prior adjudications; original screenshots for recovered141..156 unavailable. 157..160 have new saved evidence. Partial batch008 uploaded separately; full batches remain7.",
   "run_status": "PAUSED_RECOVERY_REQUIRED",
   "last_archived_batch": 7,
@@ -53,5 +51,18 @@
     "CFR3-152"
   ],
   "last_contiguous_finalized_test_id": "CFR3-147",
-  "batch_008_status": "PARTIAL_RECOVERY_PENDING"
+  "batch_008_status": "PARTIAL_RECOVERY_PENDING",
+  "last_verified_partial_upload": {
+    "batch": 8,
+    "status": "VERIFIED_PARTIAL_BATCH",
+    "commit": "09766835372374edd9c0b0377ba73853195c4446",
+    "tree": "8188619fef09d661aaffc359080ce45e643e2fa2",
+    "repository": "KateK77/careflow-rover",
+    "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
+    "verified_at": "2026-12-11T23:50:39.910071+00:00",
+    "verification": "Remote branch matched; fetched commit; all58changed files compared byte-for-byte and SHA256. Remote tree matches local full tree. Batch still incomplete:148..152 recovery pending."
+  },
+  "incomplete_batches": [
+    8
+  ]
 }
