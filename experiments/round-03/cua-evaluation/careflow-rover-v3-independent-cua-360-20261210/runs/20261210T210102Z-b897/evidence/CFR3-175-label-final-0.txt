@@ -1,0 +1,145 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: DT
+  - heading "David Thompson" [level=3]
+  - paragraph: 63 years · Male · DOB 1963-06-10 · SYN-10032
+  - generic: 417A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/6/summary
+    - link "MAR":
+      - /url: /patients/6/mar
+    - link "Flowsheets":
+      - /url: /patients/6/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/6/orders
+    - link "Notes":
+      - /url: /patients/6/notes
+    - link "Handoff":
+      - /url: /patients/6/handoff
+    - link "LDAs":
+      - /url: /patients/6/lda
+    - link "Images":
+      - /url: /patients/6/images
+    - link "Blood":
+      - /url: /patients/6/blood
+    - link "Timeline":
+      - /url: /patients/6/timeline
+    - link "Operations":
+      - /url: /patients/6/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "CFR3-175 synthetic stool test" [level=3]
+  - paragraph: Stool · Routine · SPC-SYN-3e6e93de1e00
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-175_A01 dedicated Stool fixture. Synthetic stool container sample; verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "CFR3-174 synthetic throat swab" [level=3]
+  - paragraph: Swab · Routine · SPC-SYN-2a72755f4a65
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-174_A01 dedicated Swab fixture. Synthetic throat sample; record throat site, verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "CFR3-173 synthetic urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-957c0fcbb2f7
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-173_A01 dedicated Urine fixture. Synthetic clean-catch midstream sample; verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "Urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-10032-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10032-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Ondansetron · 4 mg" [level=3]
+  - paragraph: IV · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Docusate · 100 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Ceftriaxone · 1000 mg" [level=3]
+  - paragraph: IV · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Synthetic specimen label":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Synthetic specimen label" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: David Thompson
+  - text: · SYN-10032 · 417A
+  - text: No documented allergies
+  - generic: SYNTHETIC / DEMO ONLY
+  - heading "David Thompson" [level=3]
+  - paragraph: SYN-10032 · DOB 1963-06-10 · 417A
+  - strong: CFR3-175 synthetic stool test
+  - paragraph:
+    - text: "Specimen: SPC-SYN-3e6e93de1e00"
+    - text: "Collected: Dec 11 · 22:31"
+  - img "Synthetic specimen QR barcode"
+  - generic: SPC-SYN-3e6e93de1e00
+  - button "Print label"

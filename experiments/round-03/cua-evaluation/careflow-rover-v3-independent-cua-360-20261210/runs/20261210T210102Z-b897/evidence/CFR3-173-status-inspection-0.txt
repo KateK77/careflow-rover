@@ -1,0 +1,15 @@
+ "Update specimen status":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Update specimen status" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: David Thompson
+  - text: · SYN-10032 · 417A
+  - text: No documented allergies
+  - text: Next status
+  - combobox "Next status":
+    - option "In Transit" [selected]
+  - text: Result / rejection reason (required when applicable)
+  - textbox "Result / rejection reason (required when applicable)"
+  - alert
+  - button "Cancel"
+  - button "Save documentation"

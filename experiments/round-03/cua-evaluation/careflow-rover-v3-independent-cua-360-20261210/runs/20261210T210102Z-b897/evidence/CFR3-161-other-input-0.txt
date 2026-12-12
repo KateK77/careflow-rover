@@ -1,0 +1,23 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=91 href="/patients">Patients 7</a>
+<a node_id=92 href="/brain">Brain</a>
+<a node_id=93 href="/scan">Scan</a>
+<a node_id=94 href="/chat">Chat</a>
+<a node_id=95 href="/more">More</a>
+<a node_id=2 href="/guide">Demo guide ↗</a>
+<details node_id=96>Record details Observation #237 Documented Dec 11, 2026 · 16:17 Jordan Nurse01</details>
+<summary node_id=97>Record details</summary>
+<button node_id=98 type="button">Correct</button>
+<details node_id=99>Record details Observation #236 Documented Dec 11, 2026 · 16:15 Alex Rivera</details>
+<summary node_id=100>Record details</summary>
+<button node_id=101 type="button">Correct</button>
+<details node_id=102>Record details · Correction Observation #235 Documented Dec 11, 2026 · 16:10 Jordan Nurse01 Correction of #234 CFR3_20261210T210102Z-b897_CFR3-149_A01 correct11</details>
+<summary node_id=103>Record details · Correction</summary>
+<button node_id=104 type="button">Correct</button>
+<button node_id=105 type="button">+ Document I/O</button>
+<button node_id=51 aria-label="Close dialog">×</button>
+<select node_id=106 aria-label="Direction" name="direction" value="Output">Intake Output</select>
+<select node_id=107 aria-label="Type" name="kind" value="Other output">Urine Emesis Drain output Other output</select>
+<input node_id=108 name="volume_ml" type="number" value="10" required="true" />
+<button node_id=109 type="button">Cancel</button>
+<button node_id=110 type="submit">Save documentation</button>

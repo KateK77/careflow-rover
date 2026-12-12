@@ -1,0 +1,23 @@
+ [level=2]
+  - button "+ Assessment"
+  - generic: Wound
+  - text: Dec 11 · 22:10 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-168_A01 Wound synthetic assessment. Location: left forearm. Feature: superficial dry abrasion, no drainage. Location/feature available only in free-text notes."
+  - generic: Skin
+  - text: Dec 11 · 22:09 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-168_A01 Skin synthetic assessment; intact warm dry skin."
+  - generic: Genitourinary
+  - text: Dec 11 · 22:07 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-167_A01 Genitourinary synthetic assessment; follow-up demonstration urinary comfort check."
+  - generic: Gastrointestinal
+  - text: Dec 11 · 22:06 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-167_A01 Gastrointestinal synthetic assessment; abdomen comfortable."
+  - generic: Respiratory
+  - text: Dec 11 · 22:05 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Respiratory synthetic assessment; follow-up demonstration breathing observation."
+  - generic: Cardiovascular
+  - text: Dec 11 · 22:04 · Jordan Nurse01
+  - paragraph: "status: Intervention completed detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Cardiovascular synthetic assessment; routine circulation check completed."
+  - generic: Neurological
+  - text: Dec 11 · 22:03 · Jordan Nurse01
+  - paragraph: "status:

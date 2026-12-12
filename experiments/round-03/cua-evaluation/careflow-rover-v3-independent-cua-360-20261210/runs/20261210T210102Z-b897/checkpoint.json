@@ -3,32 +3,23 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-160",
+  "last_finalized_test_id": "CFR3-180",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-161",
-  "last_action": "160 Urine300 saved once17:46; totals425/300/net125 persisted. New execution resumes161 only after unresolved148..152 history is reconciled.",
+  "next_test_id": "CFR3-181",
+  "last_action": "Charlotte Young SYN-10039 unused CBC SPC-SYN-10039-1 started Awaiting Collection. Passed correct PAT-SYN-10039 at Step 1. At Step 2 entered correct patient wristband, synthetic site and marker notes and checked confirmation while leaving Specimen label barcode empty. One Confirm collection click was blocked by native Please fill out this field. anchored to label. Clean-tab reopen showed Collection In Progress, not Collected. No collection completion; submitted draft remains unsaved.",
   "last_target_ids": {
-    "patient_id": 1,
-    "account": "nurse01.demo",
-    "pain_original": "Dec11 16:26 score6 marker157",
-    "pain_reassessment": "Dec11 17:42 score2 marker157",
-    "completed_task": "Pain reassessment due17:26",
-    "last_io": "Urine300 Dec11 17:46",
-    "io_totals": {
-      "intake_ml": 425,
-      "output_ml": 300,
-      "net_ml": 125
-    }
+    "patient_id": 13,
+    "specimen_id": "SPC-SYN-10039-1"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 99,
-    "FAIL": 18,
-    "BLOCKED": 36,
+    "PASS": 112,
+    "FAIL": 20,
+    "BLOCKED": 41,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 205
+    "NOT_RUN": 185
   },
-  "last_saved_at": "2026-12-11T23:47:51.418203+00:00",
+  "last_saved_at": "2026-12-12T04:41:15.379198+00:00",
   "last_verified_upload": {
     "batch": 7,
     "repository": "KateK77/careflow-rover",
@@ -37,10 +28,12 @@
     "verified_at": "2026-12-11T21:44:27.618880+00:00",
     "status": "VERIFIED"
   },
-  "pending_upload_batches": [],
-  "notes": "Do not rerun finalized or recovery-pending cases. 148..152 need prior adjudications; original screenshots for recovered141..156 unavailable. 157..160 have new saved evidence. Partial batch008 uploaded separately; full batches remain7.",
-  "run_status": "PAUSED_RECOVERY_REQUIRED",
-  "last_archived_batch": 7,
+  "pending_upload_batches": [
+    9
+  ],
+  "notes": "Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending. Original recovered evidence limitations remain unchanged. Batch009 161..180 finalized, pending upload. Full contiguous finalized sequence remains147. Resume181 after batch009 remote verification.",
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 9,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [

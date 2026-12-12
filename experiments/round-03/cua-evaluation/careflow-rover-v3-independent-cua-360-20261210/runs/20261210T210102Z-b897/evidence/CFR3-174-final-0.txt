@@ -1,0 +1,31 @@
+ [level=2]
+  - heading "CFR3-175 synthetic stool test" [level=3]
+  - paragraph: Stool · Routine · SPC-SYN-3e6e93de1e00
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-175_A01 dedicated Stool fixture. Synthetic stool container sample; verify patient and label.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "CFR3-174 synthetic throat swab" [level=3]
+  - paragraph: Swab · Routine · SPC-SYN-2a72755f4a65
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-174_A01 dedicated Swab fixture. Synthetic throat sample; record throat site, verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "CFR3-173 synthetic urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-957c0fcbb2f7
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-173_A01 dedicated Urine fixture. Synthetic clean-catch midstream sample; verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "Urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-10032-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10032-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - 

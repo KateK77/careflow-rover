@@ -1,0 +1,152 @@
+   - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 11:12 90 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 11:12":
+          - time: Nov 16, 2026 · 11:12
+        - cell "90"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 07:12 89 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 07:12":
+          - time: Nov 16, 2026 · 07:12
+        - cell "89"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 03:12 88 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 03:12":
+          - time: Nov 16, 2026 · 03:12
+        - cell "88"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+  - heading "Heart rate trend" [level=2]
+  - generic "88 bpm, Dec 11, 2026 · 15:36":
+    - text: "88"
+    - time:
+      - text: Dec 11
+      - text: 15:36
+  - generic "86 bpm, Dec 11, 2026 · 15:46":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:46
+  - generic "86 bpm, Dec 11, 2026 · 15:51":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:51
+  - generic "84 bpm, Dec 11, 2026 · 15:54":
+    - text: "84"
+    - time:
+      - text: Dec 11
+      - text: 15:54
+  - generic "86 bpm, Dec 11, 2026 · 15:59":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:59
+  - generic "82 bpm, Dec 11, 2026 · 16:09":
+    - text: "82"
+    - time:
+      - text: Dec 11
+      - text: 16:09
+  - generic "77 bpm, Dec 11, 2026 · 16:15":
+    - text: "77"
+    - time:
+      - text: Dec 11
+      - text: 16:15
+  - generic "79 bpm, Dec 11, 2026 · 16:17":
+    - text: "79"
+    - time:
+      - text: Dec 11
+      - text: 16:17
+  - heading "Nursing assessments" [level=2]
+  - button "+ Assessment"
+  - generic: Pain
+  - text: Dec 11 · 17:42 · Jordan Nurse01
+  - paragraph: "status: Reassessment completed detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulder improved after synthetic repositioning. score: 2 location: Right shoulder quality: Improved aching intervention: Synthetic repositioning completed"
+  - generic: Pain
+  - text: Dec 11 · 16:26 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 independent pain6 requires reassessment. Synthetic comfort intervention; reassess pain and findings. score: 6 location: Right shoulder quality: Aching intervention: Synthetic repositioning; reassess"
+  - generic: Pain
+  - text: Dec 11 · 16:23 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-155_A01 independent pain10 upper boundary. score: 10 location: Left knee quality: Severe aching intervention: Synthetic comfort repositioning"
+  - generic: Pain
+  - text: Dec 11 · 16:22 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-154_A01 independent pain0 lower boundary. score: 0 location: No painful site quality: No pain intervention: Routine comfort assessment"
+  - generic: Respiratory
+  - text: Nov 18 · 19:45 · Sarah Miller
+  - paragraph: "status: Requires follow-up detail: 演示测试：记录呼吸评估，下一班复核。"
+  - heading "Intake & output" [level=2]
+  - generic: 12-hour rolling shift intake / output
+  - generic: 825 / 510 mL
+  - generic: 24-hour intake
+  - generic: 825 mL
+  - generic: 24-hour output
+  - generic: 510 mL
+  - generic: 24-hour net balance
+  - generic: 315 mL
+  - button "+ Document I/O"
+  - heading "Urine · 150 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:55
+  - heading "Oral fluids · 400 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 21:54
+  - heading "Other output · 10 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:53
+  - heading "Drain output · 30 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:52
+  - heading "Emesis · 20 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:52
+  - heading "Urine · 300 mL" [level=3]
+  - paragraph: Output · Dec 11 · 17:46
+  - heading "Other intake · 25 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "Enteral feeding · 50 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "IV fluids · 100 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+  - heading "Oral fluids · 250 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Document intake / output":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Document intake / output" [level=2]
+  - button "Close dialog": ×
+  - strong: Emily Carter
+  - text: · SYN-10027 · 412B
+  - text: "Allergy: Penicillin"
+  - text: Direction
+  - combobox "Direction":
+    - option "Intake" [selected]
+    - option "Output"
+  - text: Type
+  - combobox "Type":
+    - option "Oral fluids" [selected]
+    - option "IV fluids"
+    - option "Enteral feeding"
+    - option "Other intake"
+  - text: Volume · mL
+  - spinbutton "Volume · mL" [active]: "-1"
+  - alert
+  - button "Cancel"
+  - button "Save documentation"

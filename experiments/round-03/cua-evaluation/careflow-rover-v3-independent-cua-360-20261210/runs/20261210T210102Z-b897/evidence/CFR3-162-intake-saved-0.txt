@@ -1,0 +1,33 @@
+ [level=2]
+  - generic: 12-hour rolling shift intake / output
+  - generic: 825 / 360 mL
+  - generic: 24-hour intake
+  - generic: 825 mL
+  - generic: 24-hour output
+  - generic: 360 mL
+  - generic: 24-hour net balance
+  - generic: 465 mL
+  - button "+ Document I/O"
+  - heading "Oral fluids · 400 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 21:54
+  - heading "Other output · 10 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:53
+  - heading "Drain output · 30 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:52
+  - heading "Emesis · 20 mL" [level=3]
+  - paragraph: Output · Dec 11 · 21:52
+  - heading "Urine · 300 mL" [level=3]
+  - paragraph: Output · Dec 11 · 17:46
+  - heading "Other intake · 25 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "Enteral feeding · 50 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "IV fluids · 100 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+  - heading "Oral fluids · 250 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+  - heading "Urine · 200 mL" [level=3]
+  - paragraph: Output · Nov 18 · 19:42
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

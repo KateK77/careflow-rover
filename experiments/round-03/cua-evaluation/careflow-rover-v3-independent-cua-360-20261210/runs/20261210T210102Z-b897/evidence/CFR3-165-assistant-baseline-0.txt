@@ -1,0 +1,87 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: AR
+  - strong: Alex Rivera
+  - generic: Patient Care Technician
+  - generic: assistant.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Flowsheets & observations" [level=2]
+  - paragraph: Structured documentation, connected to the patient’s story.
+  - button "+ Record vitals"
+  - generic: Heart rate
+  - strong: "79"
+  - text: bpm
+  - generic: Blood pressure
+  - strong: 120/80
+  - text: 

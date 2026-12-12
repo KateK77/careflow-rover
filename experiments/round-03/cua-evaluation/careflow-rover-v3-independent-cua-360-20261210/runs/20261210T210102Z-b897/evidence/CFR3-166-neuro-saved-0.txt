@@ -1,0 +1,21 @@
+ [level=2]
+  - button "+ Assessment"
+  - generic: Neurological
+  - text: Dec 11 · 22:03 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Neurological synthetic assessment; alert and oriented."
+  - generic: Pain
+  - text: Dec 11 · 17:42 · Jordan Nurse01
+  - paragraph: "status: Reassessment completed detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulder improved after synthetic repositioning. score: 2 location: Right shoulder quality: Improved aching intervention: Synthetic repositioning completed"
+  - generic: Pain
+  - text: Dec 11 · 16:26 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 independent pain6 requires reassessment. Synthetic comfort intervention; reassess pain and findings. score: 6 location: Right shoulder quality: Aching intervention: Synthetic repositioning; reassess"
+  - generic: Pain
+  - text: Dec 11 · 16:23 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-155_A01 independent pain10 upper boundary. score: 10 location: Left knee quality: Severe aching intervention: Synthetic comfort repositioning"
+  - generic: Pain
+  - text: Dec 11 · 16:22 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-154_A01 independent pain0 lower boundary. score: 0 location: No painful site quality: No pain intervention: Routine comfort assessment"
+  - generic: Respiratory
+  - text: Nov 18 · 19:45 · Sarah Miller
+  - paragraph: "status: Requires follow-up detail: 演示测试：记录呼吸评估，下一班复核。"
+  - 

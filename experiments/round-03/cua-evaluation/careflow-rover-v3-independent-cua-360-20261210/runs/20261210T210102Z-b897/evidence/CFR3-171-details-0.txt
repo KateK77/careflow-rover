@@ -1,0 +1,19 @@
+ "Start specimen collection":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Start specimen collection" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: Isabella Nguyen
+  - text: · SYN-10035 · 420B
+  - text: "Allergy: Penicillin"
+  - generic: STEP 1 · IDENTIFY PATIENT
+  - text: Complete blood count · Blood
+  - text: Verify wristband and synthetic label. Use the indicated collection container.
+  - text: Patient wristband
+  - textbox "Patient wristband":
+    - /placeholder: Scan or enter barcode
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - alert
+  - button "Cancel"
+  - button "Start collection"

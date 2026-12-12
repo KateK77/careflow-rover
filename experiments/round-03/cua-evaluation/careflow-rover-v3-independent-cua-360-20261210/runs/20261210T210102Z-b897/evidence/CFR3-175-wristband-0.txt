@@ -1,0 +1,20 @@
+ "Start specimen collection":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Start specimen collection" [level=2]
+  - button "Close dialog": ×
+  - strong: David Thompson
+  - text: · SYN-10032 · 417A
+  - text: No documented allergies
+  - generic: STEP 1 · IDENTIFY PATIENT
+  - text: CFR3-175 synthetic stool test · Stool
+  - text: CFR3_20261210T210102Z-b897_CFR3-175_A01 dedicated Stool fixture. Synthetic stool container sample; verify patient and label.
+  - text: Patient wristband
+  - textbox "Patient wristband" [active]:
+    - /placeholder: Scan or enter barcode
+    - text: PAT-SYN-10032
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - alert
+  - button "Cancel"
+  - button "Start collection"

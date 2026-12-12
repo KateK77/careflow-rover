@@ -1,0 +1,568 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Flowsheets & observations" [level=2]
+  - paragraph: Structured documentation, connected to the patient’s story.
+  - button "+ Record vitals"
+  - generic: Heart rate
+  - strong: "79"
+  - text: bpm
+  - generic: Blood pressure
+  - strong: 120/80
+  - text: mmHg
+  - generic: Temperature
+  - strong: "37"
+  - text: °C
+  - generic: Oxygen saturation
+  - strong: "98"
+  - text: "%"
+  - heading "Vital sign history" [level=2]
+  - table:
+    - rowgroup:
+      - row "Measured HR BP RR °C SpO₂ Pain Record":
+        - columnheader "Measured"
+        - columnheader "HR"
+        - columnheader "BP"
+        - columnheader "RR"
+        - columnheader "°C"
+        - columnheader "SpO₂"
+        - columnheader "Pain"
+        - columnheader "Record"
+    - rowgroup:
+      - row "Dec 11, 2026 · 16:17 79 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 16:17":
+          - time: Dec 11, 2026 · 16:17
+        - cell "79"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Dec 11, 2026 · 16:15 77 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 16:15":
+          - time: Dec 11, 2026 · 16:15
+        - cell "77"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Dec 11, 2026 · 16:09 82 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 16:09":
+          - time: Dec 11, 2026 · 16:09
+        - cell "82"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 16:09 112 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 16:09":
+          - time: Dec 11, 2026 · 16:09
+        - cell "112"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:59 86 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:59":
+          - time: Dec 11, 2026 · 15:59
+        - cell "86"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:59 84 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:59":
+          - time: Dec 11, 2026 · 15:59
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:54 84 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:54":
+          - time: Dec 11, 2026 · 15:54
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:51 86 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:51":
+          - time: Dec 11, 2026 · 15:51
+        - cell "86"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:51 84 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:51":
+          - time: Dec 11, 2026 · 15:51
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:46 86 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:46":
+          - time: Dec 11, 2026 · 15:46
+        - cell "86"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:46 84 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:46":
+          - time: Dec 11, 2026 · 15:46
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:36 88 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:36":
+          - time: Dec 11, 2026 · 15:36
+        - cell "88"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:36 86 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:36":
+          - time: Dec 11, 2026 · 15:36
+        - cell "86"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details · Correction"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:36 84 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:36":
+          - time: Dec 11, 2026 · 15:36
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 15:33 84 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 15:33":
+          - time: Dec 11, 2026 · 15:33
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 15:33 84 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 15:33":
+          - time: Dec 11, 2026 · 15:33
+        - cell "84"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 11, 2026 · 11:00 90 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 11:00":
+          - time: Dec 11, 2026 · 11:00
+        - cell "90"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Dec 11, 2026 · 10:00 82 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 11, 2026 · 10:00":
+          - time: Dec 11, 2026 · 10:00
+        - cell "82"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 11, 2026 · 10:00 80 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 11, 2026 · 10:00":
+          - time: Dec 11, 2026 · 10:00
+        - cell "80"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Dec 10, 2026 · 21:30 83 120/80 16 37 98% 0/10 Correct":
+        - cell "Dec 10, 2026 · 21:30":
+          - time: Dec 10, 2026 · 21:30
+        - cell "83"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Dec 10, 2026 · 21:00 83 120/80 16 37 98% 0/10 Corrected":
+        - cell "Dec 10, 2026 · 21:00":
+          - time: Dec 10, 2026 · 21:00
+        - cell "83"
+        - cell "120/80"
+        - cell "16"
+        - cell "37"
+        - cell "98%"
+        - cell "0/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Nov 18, 2026 · 20:45 86 122/76 18 37.2 97% 2/10 Correct":
+        - cell "Nov 18, 2026 · 20:45":
+          - time: Nov 18, 2026 · 20:45
+        - cell "86"
+        - cell "122/76"
+        - cell "18"
+        - cell "37.2"
+        - cell "97%"
+        - cell "2/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Nov 18, 2026 · 20:45 84 122/76 18 37.2 97% 2/10 Corrected":
+        - cell "Nov 18, 2026 · 20:45":
+          - time: Nov 18, 2026 · 20:45
+        - cell "84"
+        - cell "122/76"
+        - cell "18"
+        - cell "37.2"
+        - cell "97%"
+        - cell "2/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Nov 18, 2026 · 20:28 84 122/76 18 37.2 94% 2/10 Correct":
+        - cell "Nov 18, 2026 · 20:28":
+          - time: Nov 18, 2026 · 20:28
+        - cell "84"
+        - cell "122/76"
+        - cell "18"
+        - cell "37.2"
+        - cell "94%"
+        - cell "2/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 18, 2026 · 19:38 84 122/76 18 37.2 97% 2/10 Correct":
+        - cell "Nov 18, 2026 · 19:38":
+          - time: Nov 18, 2026 · 19:38
+        - cell "84"
+        - cell "122/76"
+        - cell "18"
+        - cell "37.2"
+        - cell "97%"
+        - cell "2/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 19:12 80 118/72 20 38.2 91% 3/10 Correct":
+        - cell "Nov 16, 2026 · 19:12":
+          - time: Nov 16, 2026 · 19:12
+        - cell "80"
+        - cell "118/72"
+        - cell "20"
+        - cell "38.2"
+        - cell "91%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details · Correction"
+          - button "Correct"
+      - row "Nov 16, 2026 · 19:12 92 118/72 20 38.2 91% 3/10 Corrected":
+        - cell "Nov 16, 2026 · 19:12":
+          - time: Nov 16, 2026 · 19:12
+        - cell "92"
+        - cell "118/72"
+        - cell "20"
+        - cell "38.2"
+        - cell "91%"
+        - cell "3/10"
+        - cell "Corrected":
+          - generic "Record details"
+          - generic: Corrected
+      - row "Nov 16, 2026 · 15:12 91 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 15:12":
+          - time: Nov 16, 2026 · 15:12
+        - cell "91"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 11:12 90 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 11:12":
+          - time: Nov 16, 2026 · 11:12
+        - cell "90"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 07:12 89 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 07:12":
+          - time: Nov 16, 2026 · 07:12
+        - cell "89"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+      - row "Nov 16, 2026 · 03:12 88 118/72 20 37.1 96% 3/10 Correct":
+        - cell "Nov 16, 2026 · 03:12":
+          - time: Nov 16, 2026 · 03:12
+        - cell "88"
+        - cell "118/72"
+        - cell "20"
+        - cell "37.1"
+        - cell "96%"
+        - cell "3/10"
+        - cell "Correct":
+          - generic "Record details"
+          - button "Correct"
+  - heading "Heart rate trend" [level=2]
+  - generic "88 bpm, Dec 11, 2026 · 15:36":
+    - text: "88"
+    - time:
+      - text: Dec 11
+      - text: 15:36
+  - generic "86 bpm, Dec 11, 2026 · 15:46":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:46
+  - generic "86 bpm, Dec 11, 2026 · 15:51":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:51
+  - generic "84 bpm, Dec 11, 2026 · 15:54":
+    - text: "84"
+    - time:
+      - text: Dec 11
+      - text: 15:54
+  - generic "86 bpm, Dec 11, 2026 · 15:59":
+    - text: "86"
+    - time:
+      - text: Dec 11
+      - text: 15:59
+  - generic "82 bpm, Dec 11, 2026 · 16:09":
+    - text: "82"
+    - time:
+      - text: Dec 11
+      - text: 16:09
+  - generic "77 bpm, Dec 11, 2026 · 16:15":
+    - text: "77"
+    - time:
+      - text: Dec 11
+      - text: 16:15
+  - generic "79 bpm, Dec 11, 2026 · 16:17":
+    - text: "79"
+    - time:
+      - text: Dec 11
+      - text: 16:17
+  - heading "Nursing assessments" [level=2]
+  - button "+ Assessment"
+  - generic: Pain
+  - text: Dec 11 · 17:42 · Jordan Nurse01
+  - paragraph: "status: Reassessment completed detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulder improved after synthetic repositioning. score: 2 location: Right shoulder quality: Improved aching intervention: Synthetic repositioning completed"
+  - generic: Pain
+  - text: Dec 11 · 16:26 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 independent pain6 requires reassessment. Synthetic comfort intervention; reassess pain and findings. score: 6 location: Right shoulder quality: Aching intervention: Synthetic repositioning; reassess"
+  - generic: Pain
+  - text: Dec 11 · 16:23 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-155_A01 independent pain10 upper boundary. score: 10 location: Left knee quality: Severe aching intervention: Synthetic comfort repositioning"
+  - generic: Pain
+  - text: Dec 11 · 16:22 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-154_A01 independent pain0 lower boundary. score: 0 location: No painful site quality: No pain intervention: Routine comfort assessment"
+  - generic: Respiratory
+  - text: Nov 18 · 19:45 · Sarah Miller
+  - paragraph: "status: Requires follow-up detail: 演示测试：记录呼吸评估，下一班复核。"
+  - heading "Intake & output" [level=2]
+  - generic: 12-hour rolling shift intake / output
+  - generic: 425 / 300 mL
+  - generic: 24-hour intake
+  - generic: 425 mL
+  - generic: 24-hour output
+  - generic: 300 mL
+  - generic: 24-hour net balance
+  - generic: 125 mL
+  - button "+ Document I/O"
+  - heading "Urine · 300 mL" [level=3]
+  - paragraph: Output · Dec 11 · 17:46
+  - heading "Other intake · 25 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "Enteral feeding · 50 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:45
+  - heading "IV fluids · 100 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+  - heading "Oral fluids · 250 mL" [level=3]
+  - paragraph: Intake · Dec 11 · 17:44
+  - heading "Urine · 200 mL" [level=3]
+  - paragraph: Output · Nov 18 · 19:42
+  - heading "Oral fluids · 300 mL" [level=3]
+  - paragraph: Intake · Nov 18 · 19:41
+  - heading "Urine · 250 mL" [level=3]
+  - paragraph: Output · Nov 16 · 19:12
+  - heading "Oral fluids · 300 mL" [level=3]
+  - paragraph: Intake · Nov 16 · 19:12
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

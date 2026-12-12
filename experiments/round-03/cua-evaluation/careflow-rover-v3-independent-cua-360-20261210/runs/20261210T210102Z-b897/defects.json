@@ -868,5 +868,120 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-11T23:43:26.218081+00:00"
+  },
+  {
+    "test_id": "CFR3-168",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Emily1 nurse01: Skin/Within demonstration limits saved22:09, Wound/Requires follow-up22:10 Dec11, marker168. Reload retains both. Wound lacks structured location/features; location and feature could only be entered in free-text note. FAIL for required structured wound fields.",
+    "assertions": [
+      {
+        "expected": "结构化评估保存",
+        "status": "FAIL",
+        "actual": "Skin category/status saved. Wound category exposes only generic Finding dropdown and required free-text detail; no structured wound location/characteristic controls, so required structured wound assessment cannot be entered.",
+        "evidence": [
+          "evidence/CFR3-168-before-refresh-0.txt",
+          "evidence/CFR3-168-final-0.txt",
+          "evidence/CFR3-168-final-1.jpg",
+          "evidence/CFR3-168-final-2.txt",
+          "evidence/CFR3-168-skin-input-0.txt",
+          "evidence/CFR3-168-skin-input-1.jpg",
+          "evidence/CFR3-168-skin-saved-0.txt",
+          "evidence/CFR3-168-wound-fields-0.txt",
+          "evidence/CFR3-168-wound-fields-1.txt",
+          "evidence/CFR3-168-wound-fields-2.jpg",
+          "evidence/CFR3-168-wound-input-0.txt",
+          "evidence/CFR3-168-wound-input-1.jpg",
+          "evidence/CFR3-167-final-0.txt",
+          "evidence/CFR3-165-nurse-review-0.txt"
+        ]
+      },
+      {
+        "expected": "伤口位置和备注可追溯",
+        "status": "PASS",
+        "actual": "Supplementary wound note left forearm/superficial dry abrasion saved and persisted, together with author/time. This traceability does not satisfy absent structured fields.",
+        "evidence": [
+          "evidence/CFR3-168-before-refresh-0.txt",
+          "evidence/CFR3-168-final-0.txt",
+          "evidence/CFR3-168-final-1.jpg",
+          "evidence/CFR3-168-final-2.txt",
+          "evidence/CFR3-168-skin-input-0.txt",
+          "evidence/CFR3-168-skin-input-1.jpg",
+          "evidence/CFR3-168-skin-saved-0.txt",
+          "evidence/CFR3-168-wound-fields-0.txt",
+          "evidence/CFR3-168-wound-fields-1.txt",
+          "evidence/CFR3-168-wound-fields-2.jpg",
+          "evidence/CFR3-168-wound-input-0.txt",
+          "evidence/CFR3-168-wound-input-1.jpg",
+          "evidence/CFR3-167-final-0.txt",
+          "evidence/CFR3-165-nurse-review-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-168-before-refresh-0.txt",
+      "evidence/CFR3-168-final-0.txt",
+      "evidence/CFR3-168-final-1.jpg",
+      "evidence/CFR3-168-final-2.txt",
+      "evidence/CFR3-168-skin-input-0.txt",
+      "evidence/CFR3-168-skin-input-1.jpg",
+      "evidence/CFR3-168-skin-saved-0.txt",
+      "evidence/CFR3-168-wound-fields-0.txt",
+      "evidence/CFR3-168-wound-fields-1.txt",
+      "evidence/CFR3-168-wound-fields-2.jpg",
+      "evidence/CFR3-168-wound-input-0.txt",
+      "evidence/CFR3-168-wound-input-1.jpg",
+      "evidence/CFR3-167-final-0.txt",
+      "evidence/CFR3-165-nurse-review-0.txt"
+    ],
+    "defects": [
+      "CFR3-168: Wound assessment lacks structured location and characteristic fields."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T04:10:52.936027+00:00"
+  },
+  {
+    "test_id": "CFR3-171",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Isabella Nguyen patient9 SYN-10035, CBC Blood Routine specimen barcode SPC-SYN-10035-1 Awaiting Collection. Orders card and Start specimen collection dialog expose patient/name/MRN, test/type, priority (card), instructions and status(card). No laboratory order ID, encounter identifier or ordering clinician exposed in either inspected UI; medication author Audrey Lee is not evidence for lab ordering clinician. Opened then canceled pristine dialog without starting collection. Follow-up evidence during CFR3-172 exposed Encounter #9 in admission timeline and LaboratoryOrder #17 in collection events; this qualifies the earlier card/dialog limitation. The seeded laboratory ordering clinician remains unavailable in the inspected views, so the required full-details assertion remains FAIL.",
+    "assertions": [
+      {
+        "expected": "患者/就诊、医嘱ID、项目、类型、优先级、指导、状态和开单人可查",
+        "status": "FAIL",
+        "actual": "Isabella Nguyen patient9 SYN-10035, CBC Blood Routine specimen barcode SPC-SYN-10035-1 Awaiting Collection. Orders card and Start specimen collection dialog expose patient/name/MRN, test/type, priority (card), instructions and status(card). No laboratory order ID, encounter identifier or ordering clinician exposed in either inspected UI; medication author Audrey Lee is not evidence for lab ordering clinician. Opened then canceled pristine dialog without starting collection. Follow-up evidence during CFR3-172 exposed Encounter #9 in admission timeline and LaboratoryOrder #17 in collection events; this qualifies the earlier card/dialog limitation. The seeded laboratory ordering clinician remains unavailable in the inspected views, so the required full-details assertion remains FAIL.",
+        "evidence": [
+          "evidence/CFR3-171-details-0.txt",
+          "evidence/CFR3-171-details-1.txt",
+          "evidence/CFR3-171-details-2.jpg",
+          "evidence/CFR3-171-orders-baseline-0.txt",
+          "evidence/CFR3-171-orders-baseline-1.jpg",
+          "evidence/CFR3-171-orders-baseline-2.txt",
+          "evidence/CFR3-172-timeline-0.txt",
+          "evidence/CFR3-172-timeline-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-171-details-0.txt",
+      "evidence/CFR3-171-details-1.txt",
+      "evidence/CFR3-171-details-2.jpg",
+      "evidence/CFR3-171-orders-baseline-0.txt",
+      "evidence/CFR3-171-orders-baseline-1.jpg",
+      "evidence/CFR3-171-orders-baseline-2.txt",
+      "evidence/CFR3-172-timeline-0.txt",
+      "evidence/CFR3-172-timeline-1.jpg"
+    ],
+    "defects": [
+      "CFR3-171: Laboratory task card/dialog omit ordering clinician and identifiers; identifiers are subsequently visible in timeline events, but ordering clinician remains unavailable."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T04:14:40.798611+00:00"
   }
 ]

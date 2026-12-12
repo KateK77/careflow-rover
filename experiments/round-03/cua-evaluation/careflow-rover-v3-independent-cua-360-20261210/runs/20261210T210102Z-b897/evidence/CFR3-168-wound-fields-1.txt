@@ -1,0 +1,33 @@
+ "Document nursing assessment":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Document nursing assessment" [level=2]
+  - button "Close dialog": ×
+  - strong: Emily Carter
+  - text: · SYN-10027 · 412B
+  - text: "Allergy: Penicillin"
+  - text: Category
+  - combobox "Category" [active]:
+    - option "Neurological"
+    - option "Cardiovascular"
+    - option "Respiratory"
+    - option "Gastrointestinal"
+    - option "Genitourinary"
+    - option "Skin"
+    - option "Mobility"
+    - option "Fall risk"
+    - option "Wound" [selected]
+    - option "Pain"
+    - option "Education"
+    - option "IV assessment"
+  - text: Finding
+  - combobox "Finding":
+    - option "Within demonstration limits" [selected]
+    - option "Requires follow-up"
+    - option "Intervention completed"
+    - option "Education understood"
+    - option "Reassessment completed"
+  - text: Findings / follow-up
+  - textbox "Findings / follow-up"
+  - alert
+  - button "Cancel"
+  - button "Save documentation"

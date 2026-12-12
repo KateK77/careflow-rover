@@ -1,0 +1,13 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<button node_id=7 type="button">+ Assessment</button>
+<button node_id=8 aria-label="Close dialog">×</button>
+<select node_id=9 aria-label="Category" name="category" value="Neurological">Neurological Cardiovascular Respiratory Gastrointestinal Genitourinary Skin Mobility Fall risk Wound Pain Education IV assessment</select>
+<select node_id=10 aria-label="Finding" name="finding" value="Within demonstration limits">Within demonstration limits Requires follow-up Intervention completed Education understood Reassessment completed</select>
+<textarea node_id=11 name="detail" required="true">CFR3_20261210T210102Z-b897_CFR3-166_A01 Neurological synthetic assessment; alert and oriented.</textarea>
+<button node_id=12 type="button">Cancel</button>
+<button node_id=13 type="submit">Save documentation</button>

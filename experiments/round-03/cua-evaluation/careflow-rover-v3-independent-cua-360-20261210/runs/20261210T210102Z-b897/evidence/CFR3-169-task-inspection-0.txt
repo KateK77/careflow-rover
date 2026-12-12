@@ -1,0 +1,196 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My Brain" [level=1]
+  - paragraph: One worklist. Every patient. Your next best step.
+  - strong: Friday, Dec 11
+  - text: Day shift · 07:00 – 19:00
+  - heading "Shift worklist" [level=2]
+  - combobox "Filter tasks by patient": Emily
+  - combobox "Filter tasks by status" [active]:
+    - option "Open tasks"
+    - option "All statuses" [selected]
+    - option "Scheduled"
+    - option "Due Soon"
+    - option "Due"
+    - option "Overdue"
+    - option "In Progress"
+    - option "Completed"
+    - option "Deferred"
+    - option "Cancelled"
+    - option "Discontinued"
+    - option "Expired"
+    - option "Not started"
+  - combobox "Filter tasks by priority":
+    - option "All priorities" [selected]
+    - option "High"
+    - option "Routine"
+  - combobox "Filter tasks by category":
+    - option "All categories" [selected]
+    - option "Medication"
+    - option "Vitals"
+    - option "Assessment"
+    - option "Intake / output"
+    - option "Care"
+    - option "Specimen"
+    - option "Reassessment"
+  - generic: 17:42
+  - heading "Azithromycin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "History"
+  - generic: 19:02
+  - heading "Guaifenesin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Expired
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "History"
+  - generic: 19:02
+  - heading "Albuterol" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Cancelled
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Emily Carter · 412 · Vitals
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/flowsheets
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Emily Carter · 412 · Assessment
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Emily Carter · 412 · Intake / output
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/flowsheets
+  - button "History"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Emily Carter · 412 · Care
+  - generic: Deferred
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Expired
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "History"
+  - generic: 19:42
+  - heading "Amoxicillin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Expired
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "History"
+  - generic: 19:42
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "History"
+  - generic: 22:53
+  - heading "Amoxicillin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 17:22
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 17:23
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 17:26
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "History"
+  - generic: 18:42
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

@@ -1,0 +1,17 @@
+ [level=2]
+  - button "+ Assessment"
+  - generic: Gastrointestinal
+  - text: Dec 11 · 22:06 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-167_A01 Gastrointestinal synthetic assessment; abdomen comfortable."
+  - generic: Respiratory
+  - text: Dec 11 · 22:05 · Jordan Nurse01
+  - paragraph: "status: Requires follow-up detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Respiratory synthetic assessment; follow-up demonstration breathing observation."
+  - generic: Cardiovascular
+  - text: Dec 11 · 22:04 · Jordan Nurse01
+  - paragraph: "status: Intervention completed detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Cardiovascular synthetic assessment; routine circulation check completed."
+  - generic: Neurological
+  - text: Dec 11 · 22:03 · Jordan Nurse01
+  - paragraph: "status: Within demonstration limits detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Neurological synthetic assessment; alert and oriented."
+  - generic: Pain
+  - text: Dec 11 · 17:42 · Jordan Nurse01
+  - paragraph: "status: Reassessment completed detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulde

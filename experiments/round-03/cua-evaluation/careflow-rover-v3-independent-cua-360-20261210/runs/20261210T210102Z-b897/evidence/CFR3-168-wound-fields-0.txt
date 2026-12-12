@@ -1,0 +1,13 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=15 href="/patients">Patients 7</a>
+<a node_id=16 href="/brain">Brain</a>
+<a node_id=17 href="/scan">Scan</a>
+<a node_id=18 href="/chat">Chat</a>
+<a node_id=19 href="/more">More</a>
+<button node_id=20 type="button">+ Assessment</button>
+<button node_id=9 aria-label="Close dialog">×</button>
+<select node_id=21 aria-label="Category" name="category" value="Wound">Neurological Cardiovascular Respiratory Gastrointestinal Genitourinary Skin Mobility Fall risk Wound Pain Education IV assessment</select>
+<select node_id=22 aria-label="Finding" name="finding" value="Within demonstration limits">Within demonstration limits Requires follow-up Intervention completed Education understood Reassessment completed</select>
+<textarea node_id=23 name="detail" required="true" />
+<button node_id=24 type="button">Cancel</button>
+<button node_id=25 type="submit">Save documentation</button>

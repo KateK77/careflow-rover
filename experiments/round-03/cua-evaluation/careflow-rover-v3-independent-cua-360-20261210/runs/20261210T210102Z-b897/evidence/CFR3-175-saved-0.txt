@@ -1,0 +1,13 @@
+ [level=2]
+  - heading "CFR3-175 synthetic stool test" [level=3]
+  - paragraph: Stool · Routine · SPC-SYN-3e6e93de1e00
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-175_A01 dedicated Stool fixture. Synthetic stool container sample; verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button "Update status"
+  - heading "CFR3-174 synthetic throat swab" [level=3]
+  - paragraph: Swab · Routine · SPC-SYN-2a72755f4a65
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-174_A01 dedicated Swab fixture. Synthetic throat sample; record throat site, verify patient and label.
+  - generic: Collected
+  - button "Print label"
+  - button

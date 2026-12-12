@@ -1,0 +1,131 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: HL
+  - heading "Henry Lewis" [level=3]
+  - paragraph: 59 years · Male · DOB 1967-10-14 · SYN-10036
+  - generic: 421A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/10/summary
+    - link "MAR":
+      - /url: /patients/10/mar
+    - link "Flowsheets":
+      - /url: /patients/10/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/10/orders
+    - link "Notes":
+      - /url: /patients/10/notes
+    - link "Handoff":
+      - /url: /patients/10/handoff
+    - link "LDAs":
+      - /url: /patients/10/lda
+    - link "Images":
+      - /url: /patients/10/images
+    - link "Blood":
+      - /url: /patients/10/blood
+    - link "Timeline":
+      - /url: /patients/10/timeline
+    - link "Operations":
+      - /url: /patients/10/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10036-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10036-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Docusate · 100 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Pantoprazole · 40 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Multivitamin · 1 tablet" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Start specimen collection":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Start specimen collection" [level=2]
+  - button "Close dialog": ×
+  - strong: Henry Lewis
+  - text: · SYN-10036 · 421A
+  - text: No documented allergies
+  - generic: STEP 1 · IDENTIFY PATIENT
+  - text: Complete blood count · Blood
+  - text: Verify wristband and synthetic label. Use the indicated collection container.
+  - text: Patient wristband
+  - textbox "Patient wristband":
+    - /placeholder: Scan or enter barcode
+    - text: PAT-SYN-10032
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - alert:
+    - generic: Patient barcode does not match the selected patient. Scan the correct wristband.
+  - button "Cancel"
+  - button "Start collection"

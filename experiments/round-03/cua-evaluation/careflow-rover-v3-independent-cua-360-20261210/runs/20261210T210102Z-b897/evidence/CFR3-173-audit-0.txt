@@ -1,0 +1,35 @@
+ [level=2]
+  - textbox "Search audit history":
+    - /placeholder: Action, username, outcome, or target ID
+    - text: <redacted>
+  - button "Search" [active]
+  - table:
+    - rowgroup:
+      - row "Timestamp Actor / role Action Target Outcome":
+        - columnheader "Timestamp"
+        - columnheader "Actor / role"
+        - columnheader "Action"
+        - columnheader "Target"
+        - columnheader "Outcome"
+    - rowgroup:
+      - 'row "Dec 11 · 22:24 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #81 Success"':
+        - cell "Dec 11 · 22:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #81"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:17 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #17 Success"':
+        - cell "Dec 11 · 22:17"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #17"'
+        - cell "Success"
+      - 'row "Nov 18 · 19:49 Sarah Miller / nurse lab_collect LaboratoryOrder #1 Success"':
+        - cell "Nov 18 · 19:49"
+        - cell "Sarah Miller / nurse"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #1"'
+        - cell "Success"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

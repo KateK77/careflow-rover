@@ -1,0 +1,107 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My Brain" [level=1]
+  - paragraph: One worklist. Every patient. Your next best step.
+  - strong: Friday, Dec 11
+  - text: Day shift · 07:00 – 19:00
+  - heading "Shift worklist" [level=2]
+  - combobox "Filter tasks by patient": Isabella
+  - combobox "Filter tasks by status":
+    - option "Open tasks"
+    - option "All statuses" [selected]
+    - option "Scheduled"
+    - option "Due Soon"
+    - option "Due"
+    - option "Overdue"
+    - option "In Progress"
+    - option "Completed"
+    - option "Deferred"
+    - option "Cancelled"
+    - option "Discontinued"
+    - option "Expired"
+    - option "Not started"
+  - combobox "Filter tasks by priority":
+    - option "All priorities" [selected]
+    - option "High"
+    - option "Routine"
+  - combobox "Filter tasks by category":
+    - option "All categories"
+    - option "Medication"
+    - option "Vitals"
+    - option "Assessment"
+    - option "Intake / output"
+    - option "Care"
+    - option "Specimen" [selected]
+    - option "Reassessment"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Specimen
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/9/orders
+  - button "History"
+  - generic: 19:42
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Specimen
+  - generic: Completed
+  - link "Document":
+    - /url: /patients/9/orders
+  - button "History"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Task history":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Task history" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: Isabella Nguyen
+  - text: · SYN-10035 · 420B
+  - text: "Allergy: Penicillin"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Specimen · Isabella Nguyen
+  - article:
+    - generic: Completed
+    - time: Dec 11, 2026 · 22:17
+    - paragraph: Jamie Woods · Phlebotomist
+    - paragraph: Documentation saved
+    - text: Specimen workflow · Complete blood count

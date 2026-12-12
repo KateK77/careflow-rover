@@ -1372,5 +1372,354 @@
     "recovered": true,
     "evidence_limitation": "Original screenshots/DOM and detailed assertion records not recovered. Prior conversation adjudication preserved; not a new execution.",
     "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
+  },
+  {
+    "test_id": "CFR3-163",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "UI labels shift as12-hour rolling and shows24-hour totals825/510/net315. No dedicated records immediately inside/outside either boundary were supplied. Form exposes only direction/type/volume, no timestamp/backdating; current visible entries21:55..17:44 are all recent. Description requires shift/24h totals but no exact inclusivity/timezone definition; environment timezone remains unverified. No app clock/data changes made. Existing totals observations cannot prove boundary inclusion/exclusion.",
+    "assertions": [
+      {
+        "expected": "按文档窗口计入",
+        "status": "BLOCKED",
+        "actual": "UI labels shift as12-hour rolling and shows24-hour totals825/510/net315. No dedicated records immediately inside/outside either boundary were supplied. Form exposes only direction/type/volume, no timestamp/backdating; current visible entries21:55..17:44 are all recent. Description requires shift/24h totals but no exact inclusivity/timezone definition; environment timezone remains unverified. No app clock/data changes made. Existing totals observations cannot prove boundary inclusion/exclusion.",
+        "evidence": [
+          "evidence/CFR3-163-fixture-inspection-0.txt",
+          "evidence/CFR3-163-fixture-inspection-1.jpg",
+          "evidence/CFR3-162-final-0.txt",
+          "evidence/CFR3-162-final-1.jpg"
+        ]
+      },
+      {
+        "expected": "边界记录无重复或漏算",
+        "status": "BLOCKED",
+        "actual": "UI labels shift as12-hour rolling and shows24-hour totals825/510/net315. No dedicated records immediately inside/outside either boundary were supplied. Form exposes only direction/type/volume, no timestamp/backdating; current visible entries21:55..17:44 are all recent. Description requires shift/24h totals but no exact inclusivity/timezone definition; environment timezone remains unverified. No app clock/data changes made. Existing totals observations cannot prove boundary inclusion/exclusion.",
+        "evidence": [
+          "evidence/CFR3-163-fixture-inspection-0.txt",
+          "evidence/CFR3-163-fixture-inspection-1.jpg",
+          "evidence/CFR3-162-final-0.txt",
+          "evidence/CFR3-162-final-1.jpg"
+        ]
+      },
+      {
+        "expected": "不自行假设24h=自然日",
+        "status": "BLOCKED",
+        "actual": "UI labels shift as12-hour rolling and shows24-hour totals825/510/net315. No dedicated records immediately inside/outside either boundary were supplied. Form exposes only direction/type/volume, no timestamp/backdating; current visible entries21:55..17:44 are all recent. Description requires shift/24h totals but no exact inclusivity/timezone definition; environment timezone remains unverified. No app clock/data changes made. Existing totals observations cannot prove boundary inclusion/exclusion.",
+        "evidence": [
+          "evidence/CFR3-163-fixture-inspection-0.txt",
+          "evidence/CFR3-163-fixture-inspection-1.jpg",
+          "evidence/CFR3-162-final-0.txt",
+          "evidence/CFR3-162-final-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-163-fixture-inspection-0.txt",
+      "evidence/CFR3-163-fixture-inspection-1.jpg",
+      "evidence/CFR3-162-final-0.txt",
+      "evidence/CFR3-162-final-1.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Missing preconfigured boundary I/O fixture and frozen precise window/timezone definitions; cannot safely construct through available UI.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T03:56:47.376958+00:00"
+  },
+  {
+    "test_id": "CFR3-164",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Negative -1 and nonnumeric abc submissions rejected. Missing-category subcase blocked because normal select has no blank option. Escape triggered dirty-form confirm; accept returned control timeout. A fresh Chrome tab successfully verified unchanged825/510/net315 and no new entry. No resubmission.",
+    "assertions": [
+      {
+        "expected": "按已声明必填/范围规则拒绝",
+        "status": "BLOCKED",
+        "actual": "-1 rejected with native min1 message; typing abc leaves numeric field empty and submit shows required-field message. Type is preselected with only four nonempty choices, so missing-category submission cannot be constructed through authorized UI; that subcase unverified.",
+        "evidence": [
+          "evidence/CFR3-164-final-0.txt",
+          "evidence/CFR3-164-final-1.jpg",
+          "evidence/CFR3-164-negative-0.txt",
+          "evidence/CFR3-164-negative-1.jpg",
+          "evidence/CFR3-164-negative-2.txt",
+          "evidence/CFR3-164-nonnumeric-0.txt",
+          "evidence/CFR3-164-nonnumeric-1.jpg",
+          "evidence/CFR3-164-type-options-0.jpg",
+          "evidence/CFR3-164-type-options-1.txt",
+          "evidence/CFR3-162-final-0.txt",
+          "evidence/CFR3-162-final-1.jpg"
+        ]
+      },
+      {
+        "expected": "汇总不改变",
+        "status": "PASS",
+        "actual": "New tab reload of same patient retains825 intake/510 output/net315 and same last Urine150 at21:55. No invalid entry saved.",
+        "evidence": [
+          "evidence/CFR3-164-final-0.txt",
+          "evidence/CFR3-164-final-1.jpg",
+          "evidence/CFR3-164-negative-0.txt",
+          "evidence/CFR3-164-negative-1.jpg",
+          "evidence/CFR3-164-negative-2.txt",
+          "evidence/CFR3-164-nonnumeric-0.txt",
+          "evidence/CFR3-164-nonnumeric-1.jpg",
+          "evidence/CFR3-164-type-options-0.jpg",
+          "evidence/CFR3-164-type-options-1.txt",
+          "evidence/CFR3-162-final-0.txt",
+          "evidence/CFR3-162-final-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-164-final-0.txt",
+      "evidence/CFR3-164-final-1.jpg",
+      "evidence/CFR3-164-negative-0.txt",
+      "evidence/CFR3-164-negative-1.jpg",
+      "evidence/CFR3-164-negative-2.txt",
+      "evidence/CFR3-164-nonnumeric-0.txt",
+      "evidence/CFR3-164-nonnumeric-1.jpg",
+      "evidence/CFR3-164-type-options-0.jpg",
+      "evidence/CFR3-164-type-options-1.txt",
+      "evidence/CFR3-162-final-0.txt",
+      "evidence/CFR3-162-final-1.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Missing-category submit not constructible through UI; no DOM tampering allowed.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T03:59:26.693897+00:00"
+  },
+  {
+    "test_id": "CFR3-169",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Checked Emily1 Brain all statuses before consuming any task. Only Head-to-toe assessment is already Completed; no dedicated Mobility or Fall risk task exists in list. Historical Safety rounds Deferred is not a dedicated unused assessment fixture. Existing patient Fall risk flag is baseline, not proof of computed risk. No dedicated task or declared risk computation rule supplied; no clinical writes performed for169.",
+    "assertions": [
+      {
+        "expected": "字段正确保存",
+        "status": "BLOCKED",
+        "actual": "Checked Emily1 Brain all statuses before consuming any task. Only Head-to-toe assessment is already Completed; no dedicated Mobility or Fall risk task exists in list. Historical Safety rounds Deferred is not a dedicated unused assessment fixture. Existing patient Fall risk flag is baseline, not proof of computed risk. No dedicated task or declared risk computation rule supplied; no clinical writes performed for169.",
+        "evidence": [
+          "evidence/CFR3-169-task-inspection-0.txt",
+          "evidence/CFR3-169-task-inspection-1.jpg",
+          "evidence/CFR3-165-nurse-review-0.txt"
+        ]
+      },
+      {
+        "expected": "风险按已声明演示规则显示",
+        "status": "BLOCKED",
+        "actual": "Checked Emily1 Brain all statuses before consuming any task. Only Head-to-toe assessment is already Completed; no dedicated Mobility or Fall risk task exists in list. Historical Safety rounds Deferred is not a dedicated unused assessment fixture. Existing patient Fall risk flag is baseline, not proof of computed risk. No dedicated task or declared risk computation rule supplied; no clinical writes performed for169.",
+        "evidence": [
+          "evidence/CFR3-169-task-inspection-0.txt",
+          "evidence/CFR3-169-task-inspection-1.jpg",
+          "evidence/CFR3-165-nurse-review-0.txt"
+        ]
+      },
+      {
+        "expected": "完成对应任务",
+        "status": "BLOCKED",
+        "actual": "Checked Emily1 Brain all statuses before consuming any task. Only Head-to-toe assessment is already Completed; no dedicated Mobility or Fall risk task exists in list. Historical Safety rounds Deferred is not a dedicated unused assessment fixture. Existing patient Fall risk flag is baseline, not proof of computed risk. No dedicated task or declared risk computation rule supplied; no clinical writes performed for169.",
+        "evidence": [
+          "evidence/CFR3-169-task-inspection-0.txt",
+          "evidence/CFR3-169-task-inspection-1.jpg",
+          "evidence/CFR3-165-nurse-review-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-169-task-inspection-0.txt",
+      "evidence/CFR3-169-task-inspection-1.jpg",
+      "evidence/CFR3-165-nurse-review-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing dedicated unconsumed mobility/fall-risk assessment task and frozen demonstration risk rule; cannot verify linked completion.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T04:11:32.099581+00:00"
+  },
+  {
+    "test_id": "CFR3-170",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required-field rejection verified. Filled dedicated cancel-only marker then clicked Cancel; native confirm handling timed out. Fresh tab verifies no marker170 and exact same historical assessments, but end-to-end confirmation/discard is not proven. No Save clicked after filling.",
+    "assertions": [
+      {
+        "expected": "缺失有提示",
+        "status": "PASS",
+        "actual": "Empty required detail submit shows Please fill out this field; no save.",
+        "evidence": [
+          "evidence/CFR3-170-baseline-0.txt",
+          "evidence/CFR3-170-baseline-1.jpg",
+          "evidence/CFR3-170-baseline-2.txt",
+          "evidence/CFR3-170-cancel-input-0.txt",
+          "evidence/CFR3-170-cancel-input-1.jpg",
+          "evidence/CFR3-170-final-0.jpg",
+          "evidence/CFR3-170-refreshed-history-0.txt",
+          "evidence/CFR3-170-required-0.txt",
+          "evidence/CFR3-170-required-1.jpg"
+        ]
+      },
+      {
+        "expected": "取消未生成记录",
+        "status": "BLOCKED",
+        "actual": "Filled marker170 CANCEL-ONLY, clicked Cancel. Native confirm exists; documented accept timed out. New tab shows no marker170 persisted, but actual modal discard completion could not be observed; cancellation path remains unverified.",
+        "evidence": [
+          "evidence/CFR3-170-baseline-0.txt",
+          "evidence/CFR3-170-baseline-1.jpg",
+          "evidence/CFR3-170-baseline-2.txt",
+          "evidence/CFR3-170-cancel-input-0.txt",
+          "evidence/CFR3-170-cancel-input-1.jpg",
+          "evidence/CFR3-170-final-0.jpg",
+          "evidence/CFR3-170-refreshed-history-0.txt",
+          "evidence/CFR3-170-required-0.txt",
+          "evidence/CFR3-170-required-1.jpg"
+        ]
+      },
+      {
+        "expected": "旧评估保留",
+        "status": "PASS",
+        "actual": "Entire Nursing assessments DOM segment is byte-identical to saved baseline, preserving every old assessment.",
+        "evidence": [
+          "evidence/CFR3-170-baseline-0.txt",
+          "evidence/CFR3-170-baseline-1.jpg",
+          "evidence/CFR3-170-baseline-2.txt",
+          "evidence/CFR3-170-cancel-input-0.txt",
+          "evidence/CFR3-170-cancel-input-1.jpg",
+          "evidence/CFR3-170-final-0.jpg",
+          "evidence/CFR3-170-refreshed-history-0.txt",
+          "evidence/CFR3-170-required-0.txt",
+          "evidence/CFR3-170-required-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-170-baseline-0.txt",
+      "evidence/CFR3-170-baseline-1.jpg",
+      "evidence/CFR3-170-baseline-2.txt",
+      "evidence/CFR3-170-cancel-input-0.txt",
+      "evidence/CFR3-170-cancel-input-1.jpg",
+      "evidence/CFR3-170-final-0.jpg",
+      "evidence/CFR3-170-refreshed-history-0.txt",
+      "evidence/CFR3-170-required-0.txt",
+      "evidence/CFR3-170-required-1.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Browser native confirm handling timeout prevents observing completed Cancel/discard path; no record mutation observed.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T04:13:30.577497+00:00"
+  },
+  {
+    "test_id": "CFR3-173",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Created independent urine order81 for David6 via physicianUI. Jamie Woods verified PAT-SYN-10032, matching label SPC-SYN-957c0fcbb2f7, site Clean-catch midstream urine(synthetic), marker173 collection notes. Saved once Dec11 22:24. Reload shows Urine Collected; timeline/admin audit lab_collect81 Success. UI provides no readback of collection site/notes; cannot prove their retention. Not asserting backend loss.",
+    "assertions": [
+      {
+        "expected": "尿液类型和采集详情保留",
+        "status": "BLOCKED",
+        "actual": "Urine retained and Collected after refresh. Submitted clean-catch midstream site and marker173 notes, but orders/status dialog/timeline/admin audit expose no saved site/notes, so detail persistence cannot be verified through allowed UI.",
+        "evidence": [
+          "evidence/CFR3-173-audit-0.txt",
+          "evidence/CFR3-173-audit-1.jpg",
+          "evidence/CFR3-173-audit-2.txt",
+          "evidence/CFR3-173-confirm-input-0.txt",
+          "evidence/CFR3-173-confirm-input-1.jpg",
+          "evidence/CFR3-173-physician-orders-0.txt",
+          "evidence/CFR3-173-physician-orders-1.jpg",
+          "evidence/CFR3-173-physician-orders-2.txt",
+          "evidence/CFR3-173-refreshed-0.txt",
+          "evidence/CFR3-173-refreshed-1.jpg",
+          "evidence/CFR3-173-saved-0.txt",
+          "evidence/CFR3-173-setup-input-0.txt",
+          "evidence/CFR3-173-setup-input-1.jpg",
+          "evidence/CFR3-173-setup-saved-0.txt",
+          "evidence/CFR3-173-setup-saved-1.txt",
+          "evidence/CFR3-173-specimen-inventory-0.txt",
+          "evidence/CFR3-173-specimen-inventory-1.jpg",
+          "evidence/CFR3-173-status-inspection-0.txt",
+          "evidence/CFR3-173-status-inspection-1.txt",
+          "evidence/CFR3-173-status-inspection-2.jpg",
+          "evidence/CFR3-173-timeline-0.txt",
+          "evidence/CFR3-173-timeline-1.jpg",
+          "evidence/CFR3-173-urine-fixture-0.txt",
+          "evidence/CFR3-173-urine-fixture-1.jpg",
+          "evidence/CFR3-173-urine-fixture-2.txt",
+          "evidence/CFR3-173-wristband-0.txt",
+          "evidence/CFR3-173-wristband-1.jpg"
+        ]
+      },
+      {
+        "expected": "无错误套用血样类型",
+        "status": "PASS",
+        "actual": "Dedicated record remains Urine; no Blood type applied. Patient David6/MRN SYN-10032 and label SPC-SYN-957c0fcbb2f7 verified.",
+        "evidence": [
+          "evidence/CFR3-173-audit-0.txt",
+          "evidence/CFR3-173-audit-1.jpg",
+          "evidence/CFR3-173-audit-2.txt",
+          "evidence/CFR3-173-confirm-input-0.txt",
+          "evidence/CFR3-173-confirm-input-1.jpg",
+          "evidence/CFR3-173-physician-orders-0.txt",
+          "evidence/CFR3-173-physician-orders-1.jpg",
+          "evidence/CFR3-173-physician-orders-2.txt",
+          "evidence/CFR3-173-refreshed-0.txt",
+          "evidence/CFR3-173-refreshed-1.jpg",
+          "evidence/CFR3-173-saved-0.txt",
+          "evidence/CFR3-173-setup-input-0.txt",
+          "evidence/CFR3-173-setup-input-1.jpg",
+          "evidence/CFR3-173-setup-saved-0.txt",
+          "evidence/CFR3-173-setup-saved-1.txt",
+          "evidence/CFR3-173-specimen-inventory-0.txt",
+          "evidence/CFR3-173-specimen-inventory-1.jpg",
+          "evidence/CFR3-173-status-inspection-0.txt",
+          "evidence/CFR3-173-status-inspection-1.txt",
+          "evidence/CFR3-173-status-inspection-2.jpg",
+          "evidence/CFR3-173-timeline-0.txt",
+          "evidence/CFR3-173-timeline-1.jpg",
+          "evidence/CFR3-173-urine-fixture-0.txt",
+          "evidence/CFR3-173-urine-fixture-1.jpg",
+          "evidence/CFR3-173-urine-fixture-2.txt",
+          "evidence/CFR3-173-wristband-0.txt",
+          "evidence/CFR3-173-wristband-1.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-173-audit-0.txt",
+      "evidence/CFR3-173-audit-1.jpg",
+      "evidence/CFR3-173-audit-2.txt",
+      "evidence/CFR3-173-confirm-input-0.txt",
+      "evidence/CFR3-173-confirm-input-1.jpg",
+      "evidence/CFR3-173-physician-orders-0.txt",
+      "evidence/CFR3-173-physician-orders-1.jpg",
+      "evidence/CFR3-173-physician-orders-2.txt",
+      "evidence/CFR3-173-refreshed-0.txt",
+      "evidence/CFR3-173-refreshed-1.jpg",
+      "evidence/CFR3-173-saved-0.txt",
+      "evidence/CFR3-173-setup-input-0.txt",
+      "evidence/CFR3-173-setup-input-1.jpg",
+      "evidence/CFR3-173-setup-saved-0.txt",
+      "evidence/CFR3-173-setup-saved-1.txt",
+      "evidence/CFR3-173-specimen-inventory-0.txt",
+      "evidence/CFR3-173-specimen-inventory-1.jpg",
+      "evidence/CFR3-173-status-inspection-0.txt",
+      "evidence/CFR3-173-status-inspection-1.txt",
+      "evidence/CFR3-173-status-inspection-2.jpg",
+      "evidence/CFR3-173-timeline-0.txt",
+      "evidence/CFR3-173-timeline-1.jpg",
+      "evidence/CFR3-173-urine-fixture-0.txt",
+      "evidence/CFR3-173-urine-fixture-1.jpg",
+      "evidence/CFR3-173-urine-fixture-2.txt",
+      "evidence/CFR3-173-wristband-0.txt",
+      "evidence/CFR3-173-wristband-1.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Collection site/notes persistence not observable in orders, status dialog, timeline or admin audit UI.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T04:27:38.876260+00:00"
   }
 ]

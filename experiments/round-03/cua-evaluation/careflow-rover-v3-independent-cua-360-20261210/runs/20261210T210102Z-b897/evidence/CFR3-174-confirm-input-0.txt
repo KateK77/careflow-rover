@@ -1,0 +1,34 @@
+ "Confirm specimen collection":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Confirm specimen collection" [level=2]
+  - button "Close dialog": ×
+  - strong: David Thompson
+  - text: · SYN-10032 · 417A
+  - text: No documented allergies
+  - generic: STEP 2 · COLLECT & VERIFY LABEL
+  - text: CFR3-174 synthetic throat swab · Swab
+  - text: "Label:"
+  - strong: SPC-SYN-2a72755f4a65
+  - text: Patient wristband
+  - textbox "Patient wristband":
+    - /placeholder: Scan or enter barcode
+    - text: PAT-SYN-10032
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - text: Specimen label barcode
+  - textbox "Specimen label barcode":
+    - /placeholder: Scan or enter barcode
+    - text: SPC-SYN-2a72755f4a65
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - text: Collection site
+  - textbox "Collection site": Throat (synthetic swab)
+  - text: Collection notes
+  - textbox "Collection notes": CFR3_20261210T210102Z-b897_CFR3-174_A01 throat swab collected per synthetic instructions.
+  - checkbox "Confirm this synthetic specimen collection." [checked] [active]
+  - text: Confirm this synthetic specimen collection.
+  - alert
+  - button "Cancel"
+  - button "Confirm collection"

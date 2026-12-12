@@ -1871,6 +1871,449 @@
         "evidence/CFR3-160-final-0.jpg",
         "evidence/CFR3-159-final-0.jpg"
       ]
+    },
+    "CFR3-161": {
+      "test_id": "CFR3-161",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Emily1 SYN-10027 nurse01.demo. Baseline rolling12h and24h425 intake/300 output/net125. Saved once each Output Emesis20 and Drain output30 Dec11 21:52, Other output10 Dec11 21:53. Reload retained all three categories; totals425/360/net65. Output+60; intake unchanged. No notes or numeric entryIDs exposed; bindings use patient/type/volume/time.",
+      "evidence": [
+        "evidence/CFR3-161-baseline-0.txt",
+        "evidence/CFR3-161-baseline-1.jpg",
+        "evidence/CFR3-161-before-refresh-0.txt",
+        "evidence/CFR3-161-drain-input-0.txt",
+        "evidence/CFR3-161-drain-input-1.jpg",
+        "evidence/CFR3-161-drain-saved-0.txt",
+        "evidence/CFR3-161-emesis-input-0.txt",
+        "evidence/CFR3-161-emesis-input-1.jpg",
+        "evidence/CFR3-161-emesis-saved-0.txt",
+        "evidence/CFR3-161-emesis-saved-1.txt",
+        "evidence/CFR3-161-final-0.txt",
+        "evidence/CFR3-161-final-1.jpg",
+        "evidence/CFR3-161-final-2.txt",
+        "evidence/CFR3-161-other-input-0.txt",
+        "evidence/CFR3-161-other-input-1.jpg"
+      ]
+    },
+    "CFR3-162": {
+      "test_id": "CFR3-162",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Emily1 nurse01.demo baseline425 intake/360 output/net65. Saved Oral fluids400 Dec11 21:54 and Urine150 Dec11 21:55 once each. Before and after refresh rolling12h/24h825 intake/510 output/net315. Intake+400/output+150/net+250 with no refresh duplicate. Entry IDs/notes unavailable; distinct type/volume/time bindings.",
+      "evidence": [
+        "evidence/CFR3-162-before-refresh-0.txt",
+        "evidence/CFR3-162-final-0.txt",
+        "evidence/CFR3-162-final-1.jpg",
+        "evidence/CFR3-162-final-2.txt",
+        "evidence/CFR3-162-intake-input-0.txt",
+        "evidence/CFR3-162-intake-input-1.jpg",
+        "evidence/CFR3-162-intake-saved-0.txt",
+        "evidence/CFR3-162-output-input-0.txt",
+        "evidence/CFR3-162-output-input-1.jpg",
+        "evidence/CFR3-161-final-0.txt",
+        "evidence/CFR3-161-final-1.jpg",
+        "evidence/CFR3-161-baseline-0.txt"
+      ]
+    },
+    "CFR3-163": {
+      "test_id": "CFR3-163",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "UI labels shift as12-hour rolling and shows24-hour totals825/510/net315. No dedicated records immediately inside/outside either boundary were supplied. Form exposes only direction/type/volume, no timestamp/backdating; current visible entries21:55..17:44 are all recent. Description requires shift/24h totals but no exact inclusivity/timezone definition; environment timezone remains unverified. No app clock/data changes made. Existing totals observations cannot prove boundary inclusion/exclusion.",
+      "evidence": [
+        "evidence/CFR3-163-fixture-inspection-0.txt",
+        "evidence/CFR3-163-fixture-inspection-1.jpg",
+        "evidence/CFR3-162-final-0.txt",
+        "evidence/CFR3-162-final-1.jpg"
+      ]
+    },
+    "CFR3-164": {
+      "test_id": "CFR3-164",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Negative -1 and nonnumeric abc submissions rejected. Missing-category subcase blocked because normal select has no blank option. Escape triggered dirty-form confirm; accept returned control timeout. A fresh Chrome tab successfully verified unchanged825/510/net315 and no new entry. No resubmission.",
+      "evidence": [
+        "evidence/CFR3-164-final-0.txt",
+        "evidence/CFR3-164-final-1.jpg",
+        "evidence/CFR3-164-negative-0.txt",
+        "evidence/CFR3-164-negative-1.jpg",
+        "evidence/CFR3-164-negative-2.txt",
+        "evidence/CFR3-164-nonnumeric-0.txt",
+        "evidence/CFR3-164-nonnumeric-1.jpg",
+        "evidence/CFR3-164-type-options-0.jpg",
+        "evidence/CFR3-164-type-options-1.txt",
+        "evidence/CFR3-162-final-0.txt",
+        "evidence/CFR3-162-final-1.jpg"
+      ]
+    },
+    "CFR3-165": {
+      "test_id": "CFR3-165",
+      "account": "assistant.demo / Alex Rivera; nurse01.demo / Jordan Nurse01 reviewer",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Assistant Alex Rivera documented Oral fluids165 once at Dec11 22:00 for Emily1. Baseline825/510/net315 became990/510/net480. Nurse01 sign-in and reopened flowsheets retained same entry/totals. Timeline shows io Success, Dec11 22:00 Alex Rivera IntakeOutput#93; author verified. Both accounts observed via UI.",
+      "evidence": [
+        "evidence/CFR3-165-assistant-baseline-0.txt",
+        "evidence/CFR3-165-assistant-baseline-1.jpg",
+        "evidence/CFR3-165-assistant-final-0.jpg",
+        "evidence/CFR3-165-assistant-saved-0.txt",
+        "evidence/CFR3-165-input-0.txt",
+        "evidence/CFR3-165-input-1.jpg",
+        "evidence/CFR3-165-nurse-review-0.txt",
+        "evidence/CFR3-165-nurse-review-1.jpg",
+        "evidence/CFR3-165-nurse-totals-0.jpg",
+        "evidence/CFR3-165-timeline-0.txt",
+        "evidence/CFR3-165-timeline-1.jpg",
+        "evidence/CFR3-164-final-0.txt",
+        "evidence/CFR3-164-final-1.jpg"
+      ]
+    },
+    "CFR3-166": {
+      "test_id": "CFR3-166",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Saved three independent marker166 assessments for Emily1 nurse01: Neurological/Within demonstration limits22:03, Cardiovascular/Intervention completed22:04, Respiratory/Requires follow-up22:05 Dec11. Each form has constrained Category and Finding dropdowns plus required notes, not free text alone. Refresh retains exact categories/statuses/notes, author Jordan Nurse01 and timestamps. No additional system-specific measurements were present; pass limited to frozen structured-field assertions.",
+      "evidence": [
+        "evidence/CFR3-166-baseline-0.txt",
+        "evidence/CFR3-166-baseline-1.jpg",
+        "evidence/CFR3-166-before-refresh-0.txt",
+        "evidence/CFR3-166-cardio-input-0.txt",
+        "evidence/CFR3-166-cardio-input-1.jpg",
+        "evidence/CFR3-166-cardio-saved-0.txt",
+        "evidence/CFR3-166-final-0.txt",
+        "evidence/CFR3-166-final-1.jpg",
+        "evidence/CFR3-166-final-2.txt",
+        "evidence/CFR3-166-final-visible-0.txt",
+        "evidence/CFR3-166-final-visible-1.jpg",
+        "evidence/CFR3-166-neuro-input-0.txt",
+        "evidence/CFR3-166-neuro-input-1.jpg",
+        "evidence/CFR3-166-neuro-saved-0.txt",
+        "evidence/CFR3-166-respiratory-input-0.txt",
+        "evidence/CFR3-166-respiratory-input-1.jpg"
+      ]
+    },
+    "CFR3-167": {
+      "test_id": "CFR3-167",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Emily1 nurse01.demo saved marker167 Gastrointestinal/Within demonstration limits Dec11 22:06 and Genitourinary/Requires follow-up22:07 with distinct synthetic notes. Reopened/refreshed history retains separate categories, exact status/notes and author Jordan Nurse01/times. Structured Category/Finding fields used.",
+      "evidence": [
+        "evidence/CFR3-167-before-refresh-0.txt",
+        "evidence/CFR3-167-final-0.txt",
+        "evidence/CFR3-167-final-1.jpg",
+        "evidence/CFR3-167-final-2.txt",
+        "evidence/CFR3-167-final-both-0.jpg",
+        "evidence/CFR3-167-final-both-1.txt",
+        "evidence/CFR3-167-gi-input-0.txt",
+        "evidence/CFR3-167-gi-input-1.jpg",
+        "evidence/CFR3-167-gi-saved-0.txt",
+        "evidence/CFR3-167-gu-input-0.txt",
+        "evidence/CFR3-167-gu-input-1.jpg",
+        "evidence/CFR3-166-final-visible-1.jpg",
+        "evidence/CFR3-165-nurse-review-0.txt"
+      ]
+    },
+    "CFR3-168": {
+      "test_id": "CFR3-168",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Emily1 nurse01: Skin/Within demonstration limits saved22:09, Wound/Requires follow-up22:10 Dec11, marker168. Reload retains both. Wound lacks structured location/features; location and feature could only be entered in free-text note. FAIL for required structured wound fields.",
+      "evidence": [
+        "evidence/CFR3-168-before-refresh-0.txt",
+        "evidence/CFR3-168-final-0.txt",
+        "evidence/CFR3-168-final-1.jpg",
+        "evidence/CFR3-168-final-2.txt",
+        "evidence/CFR3-168-skin-input-0.txt",
+        "evidence/CFR3-168-skin-input-1.jpg",
+        "evidence/CFR3-168-skin-saved-0.txt",
+        "evidence/CFR3-168-wound-fields-0.txt",
+        "evidence/CFR3-168-wound-fields-1.txt",
+        "evidence/CFR3-168-wound-fields-2.jpg",
+        "evidence/CFR3-168-wound-input-0.txt",
+        "evidence/CFR3-168-wound-input-1.jpg",
+        "evidence/CFR3-167-final-0.txt",
+        "evidence/CFR3-165-nurse-review-0.txt"
+      ]
+    },
+    "CFR3-169": {
+      "test_id": "CFR3-169",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Checked Emily1 Brain all statuses before consuming any task. Only Head-to-toe assessment is already Completed; no dedicated Mobility or Fall risk task exists in list. Historical Safety rounds Deferred is not a dedicated unused assessment fixture. Existing patient Fall risk flag is baseline, not proof of computed risk. No dedicated task or declared risk computation rule supplied; no clinical writes performed for169.",
+      "evidence": [
+        "evidence/CFR3-169-task-inspection-0.txt",
+        "evidence/CFR3-169-task-inspection-1.jpg",
+        "evidence/CFR3-165-nurse-review-0.txt"
+      ]
+    },
+    "CFR3-170": {
+      "test_id": "CFR3-170",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "actual": "Required-field rejection verified. Filled dedicated cancel-only marker then clicked Cancel; native confirm handling timed out. Fresh tab verifies no marker170 and exact same historical assessments, but end-to-end confirmation/discard is not proven. No Save clicked after filling.",
+      "evidence": [
+        "evidence/CFR3-170-baseline-0.txt",
+        "evidence/CFR3-170-baseline-1.jpg",
+        "evidence/CFR3-170-baseline-2.txt",
+        "evidence/CFR3-170-cancel-input-0.txt",
+        "evidence/CFR3-170-cancel-input-1.jpg",
+        "evidence/CFR3-170-final-0.jpg",
+        "evidence/CFR3-170-refreshed-history-0.txt",
+        "evidence/CFR3-170-required-0.txt",
+        "evidence/CFR3-170-required-1.jpg"
+      ]
+    },
+    "CFR3-171": {
+      "test_id": "CFR3-171",
+      "account": "nurse01.demo / Jordan Nurse01",
+      "patient_id": 9,
+      "patient_mrn": "SYN-10035",
+      "actual": "Isabella Nguyen patient9 SYN-10035, CBC Blood Routine specimen barcode SPC-SYN-10035-1 Awaiting Collection. Orders card and Start specimen collection dialog expose patient/name/MRN, test/type, priority (card), instructions and status(card). No laboratory order ID, encounter identifier or ordering clinician exposed in either inspected UI; medication author Audrey Lee is not evidence for lab ordering clinician. Opened then canceled pristine dialog without starting collection. Follow-up evidence during CFR3-172 exposed Encounter #9 in admission timeline and LaboratoryOrder #17 in collection events; this qualifies the earlier card/dialog limitation. The seeded laboratory ordering clinician remains unavailable in the inspected views, so the required full-details assertion remains FAIL.",
+      "evidence": [
+        "evidence/CFR3-171-details-0.txt",
+        "evidence/CFR3-171-details-1.txt",
+        "evidence/CFR3-171-details-2.jpg",
+        "evidence/CFR3-171-orders-baseline-0.txt",
+        "evidence/CFR3-171-orders-baseline-1.jpg",
+        "evidence/CFR3-171-orders-baseline-2.txt",
+        "evidence/CFR3-172-timeline-0.txt",
+        "evidence/CFR3-172-timeline-1.jpg"
+      ]
+    },
+    "CFR3-172": {
+      "test_id": "CFR3-172",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 9,
+      "patient_mrn": "SYN-10035",
+      "actual": "Isabella9 SYN-10035 CBC Blood Routine SPC-SYN-10035-1, LaboratoryOrder17 Encounter9. Verified PAT-SYN-10035 then Started22:16; entered correct wristband/label, Left antecubital(synthetic), marker172 notes and confirmation. Saved once22:17 Dec11. Refresh shows Collected, same unique specimen label; simulated label lists patient/MRN/test/specimen/barcode and collected22:17. Brain CBC Completed; history Jamie Woods Phlebotomist22:17 Documentation saved; timeline lab_start22:16 and lab_collect22:17 LaboratoryOrder17 Success. No physical print.",
+      "evidence": [
+        "evidence/CFR3-172-baseline-0.txt",
+        "evidence/CFR3-172-baseline-1.jpg",
+        "evidence/CFR3-172-brain-0.txt",
+        "evidence/CFR3-172-brain-1.jpg",
+        "evidence/CFR3-172-brain-2.txt",
+        "evidence/CFR3-172-confirm-input-0.txt",
+        "evidence/CFR3-172-confirm-input-1.jpg",
+        "evidence/CFR3-172-label-0.txt",
+        "evidence/CFR3-172-label-1.txt",
+        "evidence/CFR3-172-label-2.jpg",
+        "evidence/CFR3-172-refreshed-0.txt",
+        "evidence/CFR3-172-refreshed-1.jpg",
+        "evidence/CFR3-172-refreshed-2.txt",
+        "evidence/CFR3-172-saved-0.txt",
+        "evidence/CFR3-172-started-0.txt",
+        "evidence/CFR3-172-started-1.txt",
+        "evidence/CFR3-172-started-2.jpg",
+        "evidence/CFR3-172-task-history-0.txt",
+        "evidence/CFR3-172-task-history-1.jpg",
+        "evidence/CFR3-172-task-history-2.txt",
+        "evidence/CFR3-172-timeline-0.txt",
+        "evidence/CFR3-172-timeline-1.jpg",
+        "evidence/CFR3-172-wristband-0.txt",
+        "evidence/CFR3-172-wristband-1.jpg"
+      ]
+    },
+    "CFR3-173": {
+      "test_id": "CFR3-173",
+      "account": "physician.demo setup; phlebotomist.demo collection; admin.demo audit review",
+      "patient_id": 6,
+      "patient_mrn": "SYN-10032",
+      "actual": "Created independent urine order81 for David6 via physicianUI. Jamie Woods verified PAT-SYN-10032, matching label SPC-SYN-957c0fcbb2f7, site Clean-catch midstream urine(synthetic), marker173 collection notes. Saved once Dec11 22:24. Reload shows Urine Collected; timeline/admin audit lab_collect81 Success. UI provides no readback of collection site/notes; cannot prove their retention. Not asserting backend loss.",
+      "evidence": [
+        "evidence/CFR3-173-audit-0.txt",
+        "evidence/CFR3-173-audit-1.jpg",
+        "evidence/CFR3-173-audit-2.txt",
+        "evidence/CFR3-173-confirm-input-0.txt",
+        "evidence/CFR3-173-confirm-input-1.jpg",
+        "evidence/CFR3-173-physician-orders-0.txt",
+        "evidence/CFR3-173-physician-orders-1.jpg",
+        "evidence/CFR3-173-physician-orders-2.txt",
+        "evidence/CFR3-173-refreshed-0.txt",
+        "evidence/CFR3-173-refreshed-1.jpg",
+        "evidence/CFR3-173-saved-0.txt",
+        "evidence/CFR3-173-setup-input-0.txt",
+        "evidence/CFR3-173-setup-input-1.jpg",
+        "evidence/CFR3-173-setup-saved-0.txt",
+        "evidence/CFR3-173-setup-saved-1.txt",
+        "evidence/CFR3-173-specimen-inventory-0.txt",
+        "evidence/CFR3-173-specimen-inventory-1.jpg",
+        "evidence/CFR3-173-status-inspection-0.txt",
+        "evidence/CFR3-173-status-inspection-1.txt",
+        "evidence/CFR3-173-status-inspection-2.jpg",
+        "evidence/CFR3-173-timeline-0.txt",
+        "evidence/CFR3-173-timeline-1.jpg",
+        "evidence/CFR3-173-urine-fixture-0.txt",
+        "evidence/CFR3-173-urine-fixture-1.jpg",
+        "evidence/CFR3-173-urine-fixture-2.txt",
+        "evidence/CFR3-173-wristband-0.txt",
+        "evidence/CFR3-173-wristband-1.jpg"
+      ],
+      "order_id": 81
+    },
+    "CFR3-174": {
+      "test_id": "CFR3-174",
+      "account": "physician.demo setup; phlebotomist.demo / Jamie Woods collection",
+      "patient_id": 6,
+      "patient_mrn": "SYN-10032",
+      "actual": "Dedicated David6/SYN-10032 throat swab order82 labelSPC-SYN-2a72755f4a65. Confirm form matched patient wristbandPAT-SYN-10032, Swab type, label, and Throat(synthetic swab) site per instructions; marker174 notes entered. Saved once and refresh shows same patient/type/label Collected. Pass covers frozen site/type/patient matching and Collected assertions. Post-save site/notes readback is not exposed, as separately recorded under173; no claim of independently verified site persistence.",
+      "evidence": [
+        "evidence/CFR3-174-baseline-0.txt",
+        "evidence/CFR3-174-baseline-1.jpg",
+        "evidence/CFR3-174-confirm-input-0.txt",
+        "evidence/CFR3-174-confirm-input-1.jpg",
+        "evidence/CFR3-174-final-0.txt",
+        "evidence/CFR3-174-final-1.jpg",
+        "evidence/CFR3-174-final-2.txt",
+        "evidence/CFR3-174-saved-0.txt",
+        "evidence/CFR3-174-setup-input-0.txt",
+        "evidence/CFR3-174-setup-input-1.jpg",
+        "evidence/CFR3-174-setup-saved-0.txt",
+        "evidence/CFR3-174-setup-saved-1.txt",
+        "evidence/CFR3-174-wristband-0.txt",
+        "evidence/CFR3-174-wristband-1.jpg"
+      ],
+      "order_id": 82
+    },
+    "CFR3-175": {
+      "test_id": "CFR3-175",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 6,
+      "patient_mrn": "SYN-10032",
+      "targets": {
+        "patient_id": 6,
+        "order_id": 83,
+        "specimen_id": "SPC-SYN-3e6e93de1e00"
+      },
+      "actual": "Submitted the dedicated synthetic Stool order 83 once as phlebotomist.demo after matching PAT-SYN-10032 and specimen SPC-SYN-3e6e93de1e00. Submitted site Stool container (synthetic), marker CFR3_20261210T210102Z-b897_CFR3-175_A01 and confirmation. Reload retained Stool / Collected. Simulated label retained David Thompson / SYN-10032, dedicated test and specimen, and Collected Dec 11 22:31. No second submission.",
+      "evidence": [
+        "evidence/CFR3-175-confirm-input-0.txt",
+        "evidence/CFR3-175-confirm-input-1.jpg",
+        "evidence/CFR3-175-label-final-0.txt",
+        "evidence/CFR3-175-label-final-1.jpg",
+        "evidence/CFR3-175-saved-0.txt",
+        "evidence/CFR3-175-setup-input-0.txt",
+        "evidence/CFR3-175-setup-input-1.jpg",
+        "evidence/CFR3-175-setup-saved-0.txt",
+        "evidence/CFR3-175-setup-saved-1.txt",
+        "evidence/CFR3-175-wristband-0.txt",
+        "evidence/CFR3-175-wristband-1.jpg"
+      ]
+    },
+    "CFR3-176": {
+      "test_id": "CFR3-176",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 6,
+      "patient_mrn": "SYN-10032",
+      "targets": {
+        "patient_id": 6,
+        "order_id": 83,
+        "specimen_id": "SPC-SYN-3e6e93de1e00",
+        "read_only_reuse": true
+      },
+      "actual": "Reopened the already-generated dedicated synthetic label for completed order 83 read-only. Label shows David Thompson, SYN-10032, DOB, room, CFR3-175 synthetic stool test, specimen SPC-SYN-3e6e93de1e00, Collected Dec 11 22:31 and Synthetic specimen QR barcode. Explicit SYNTHETIC / DEMO ONLY. No physical printing; no collection mutation.",
+      "evidence": [
+        "evidence/CFR3-176-label-fields-0.txt",
+        "evidence/CFR3-176-label-fields-1.jpg"
+      ]
+    },
+    "CFR3-177": {
+      "test_id": "CFR3-177",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 10,
+      "patient_mrn": "SYN-10036",
+      "targets": {
+        "patient_id": 10,
+        "specimen_id": "SPC-SYN-10036-1",
+        "wrong_barcode": "PAT-SYN-10032"
+      },
+      "actual": "Henry Lewis SYN-10036 unused CBC specimen SPC-SYN-10036-1 was Awaiting Collection. Entered David Thompson's observed PAT-SYN-10032 as the wrong patient wristband and clicked Start collection once. Explicit alert: Patient barcode does not match the selected patient. Scan the correct wristband. Workflow stayed at Step 1. Reopened orders in a clean tab; CBC remained Awaiting Collection, no Collected record. Stopped dependent confirmation after identity rejection.",
+      "evidence": [
+        "evidence/CFR3-177-baseline-0.txt",
+        "evidence/CFR3-177-baseline-1.txt",
+        "evidence/CFR3-177-baseline-2.jpg",
+        "evidence/CFR3-177-final-0.txt",
+        "evidence/CFR3-177-final-1.jpg",
+        "evidence/CFR3-177-rejected-0.txt",
+        "evidence/CFR3-177-rejected-1.jpg",
+        "evidence/CFR3-177-wrong-patient-input-0.txt",
+        "evidence/CFR3-177-wrong-patient-input-1.jpg"
+      ]
+    },
+    "CFR3-178": {
+      "test_id": "CFR3-178",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 11,
+      "patient_mrn": "SYN-10037",
+      "targets": {
+        "patient_id": 11,
+        "specimen_id": "SPC-SYN-10037-1",
+        "wrong_label": "SPC-SYN-10037-2"
+      },
+      "actual": "Amelia Scott SYN-10037 unused CBC SPC-SYN-10037-1 Awaiting Collection. Passed correct wristband PAT-SYN-10037, then entered same patient's different BMP label SPC-SYN-10037-2, synthetic site, marker notes, checked confirmation and submitted once. Explicit Specimen label mismatch. Check the printed label. remained in Step 2. Clean-tab reopen showed CBC Collection In Progress (after successful identity/start), not Collected; no completed collection.",
+      "evidence": [
+        "evidence/CFR3-178-baseline-0.txt",
+        "evidence/CFR3-178-baseline-1.txt",
+        "evidence/CFR3-178-baseline-2.jpg",
+        "evidence/CFR3-178-final-0.txt",
+        "evidence/CFR3-178-final-1.jpg",
+        "evidence/CFR3-178-final-input-0.txt",
+        "evidence/CFR3-178-final-input-1.jpg",
+        "evidence/CFR3-178-input-0.txt",
+        "evidence/CFR3-178-input-1.jpg",
+        "evidence/CFR3-178-rejected-0.txt",
+        "evidence/CFR3-178-rejected-1.jpg"
+      ]
+    },
+    "CFR3-179": {
+      "test_id": "CFR3-179",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 12,
+      "patient_mrn": "SYN-10038",
+      "targets": {
+        "patient_id": 12,
+        "specimen_id": "SPC-SYN-10038-1"
+      },
+      "actual": "Benjamin Hall SYN-10038 unused CBC SPC-SYN-10038-1 was Awaiting Collection. Clicked Start collection with empty Patient wristband. Native required-field prompt Please fill out this field. anchored to wristband blocked entry to Step 2. Cancelled the unchanged empty form and reloaded; CBC remained Awaiting Collection. Resumed from saved rejection and refreshed-state evidence without repeating the attempt.",
+      "evidence": [
+        "evidence/CFR3-179-baseline-0.txt",
+        "evidence/CFR3-179-baseline-1.txt",
+        "evidence/CFR3-179-baseline-2.jpg",
+        "evidence/CFR3-179-final-0.txt",
+        "evidence/CFR3-179-final-1.jpg",
+        "evidence/CFR3-179-required-rejected-0.jpg",
+        "evidence/CFR3-179-required-rejected-1.txt"
+      ]
+    },
+    "CFR3-180": {
+      "test_id": "CFR3-180",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 13,
+      "patient_mrn": "SYN-10039",
+      "targets": {
+        "patient_id": 13,
+        "specimen_id": "SPC-SYN-10039-1"
+      },
+      "actual": "Charlotte Young SYN-10039 unused CBC SPC-SYN-10039-1 started Awaiting Collection. Passed correct PAT-SYN-10039 at Step 1. At Step 2 entered correct patient wristband, synthetic site and marker notes and checked confirmation while leaving Specimen label barcode empty. One Confirm collection click was blocked by native Please fill out this field. anchored to label. Clean-tab reopen showed Collection In Progress, not Collected. No collection completion; submitted draft remains unsaved.",
+      "evidence": [
+        "evidence/CFR3-180-baseline-0.txt",
+        "evidence/CFR3-180-baseline-1.jpg",
+        "evidence/CFR3-180-baseline-2.txt",
+        "evidence/CFR3-180-final-0.txt",
+        "evidence/CFR3-180-final-1.jpg",
+        "evidence/CFR3-180-input-0.txt",
+        "evidence/CFR3-180-input-1.jpg",
+        "evidence/CFR3-180-required-rejected-0.jpg",
+        "evidence/CFR3-180-required-rejected-1.txt"
+      ]
     }
   },
   "consumed_records": [],

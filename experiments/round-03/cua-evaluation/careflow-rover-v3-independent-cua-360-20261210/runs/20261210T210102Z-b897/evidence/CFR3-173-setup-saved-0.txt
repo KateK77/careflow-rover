@@ -1,0 +1,17 @@
+ [level=2]
+  - heading "CFR3-173 synthetic urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-957c0fcbb2f7
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-173_A01 dedicated Urine fixture. Synthetic clean-catch midstream sample; verify patient and label.
+  - generic: Awaiting Collection
+  - button "Print label"
+  - heading "Urinalysis" [level=3]
+  - paragraph: Urine · Routine · SPC-SYN-10032-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10032-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Print label"
+  - 

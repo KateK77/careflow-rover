@@ -1,0 +1,145 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: AS
+  - heading "Amelia Scott" [level=3]
+  - paragraph: 58 years · Female · DOB 1968-11-15 · SYN-10037
+  - generic: 422B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/11/summary
+    - link "MAR":
+      - /url: /patients/11/mar
+    - link "Flowsheets":
+      - /url: /patients/11/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/11/orders
+    - link "Notes":
+      - /url: /patients/11/notes
+    - link "Handoff":
+      - /url: /patients/11/handoff
+    - link "LDAs":
+      - /url: /patients/11/lda
+    - link "Images":
+      - /url: /patients/11/images
+    - link "Blood":
+      - /url: /patients/11/blood
+    - link "Timeline":
+      - /url: /patients/11/timeline
+    - link "Operations":
+      - /url: /patients/11/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10037-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10037-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Guaifenesin · 600 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Albuterol · 2.5 mg" [level=3]
+  - paragraph: Inhaled · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Azithromycin · 500 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Confirm specimen collection":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Confirm specimen collection" [level=2]
+  - button "Close dialog": ×
+  - strong: Amelia Scott
+  - text: · SYN-10037 · 422B
+  - text: No documented allergies
+  - generic: STEP 2 · COLLECT & VERIFY LABEL
+  - text: Complete blood count · Blood
+  - text: "Label:"
+  - strong: SPC-SYN-10037-1
+  - text: Patient wristband
+  - textbox "Patient wristband":
+    - /placeholder: Scan or enter barcode
+    - text: PAT-SYN-10037
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - text: Specimen label barcode
+  - textbox "Specimen label barcode":
+    - /placeholder: Scan or enter barcode
+    - text: SPC-SYN-10037-2
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - text: Collection site
+  - textbox "Collection site": Left antecubital (synthetic)
+  - text: Collection notes
+  - textbox "Collection notes": CFR3_20261210T210102Z-b897_CFR3-178_A01 negative label mismatch.
+  - checkbox "Confirm this synthetic specimen collection." [checked]
+  - text: Confirm this synthetic specimen collection.
+  - alert:
+    - generic: Specimen label mismatch. Check the printed label.
+  - button "Cancel"
+  - button "Confirm collection"

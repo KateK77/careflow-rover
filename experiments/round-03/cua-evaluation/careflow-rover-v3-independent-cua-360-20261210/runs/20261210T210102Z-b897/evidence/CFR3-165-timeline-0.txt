@@ -1,0 +1,452 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Clinical timeline" [level=2]
+  - heading "Encounter events" [level=2]
+  - combobox "Filter timeline":
+    - option "All event types" [selected]
+    - option "io"
+    - option "task"
+    - option "assessment"
+    - option "vitals"
+    - option "order_med"
+    - option "message_sent"
+    - option "lda_remove"
+    - option "lda_assess"
+    - option "lda"
+    - option "assignment"
+    - option "assignment_history"
+    - option "conversation_created"
+    - option "blood_complete"
+    - option "blood_start"
+    - option "blood_second"
+    - option "blood_verify"
+    - option "image_uploaded"
+    - option "lda_update"
+    - option "handoff_acknowledged"
+    - option "handoff"
+    - option "note"
+    - option "note_sign"
+    - option "note_edit"
+    - option "lab_collect"
+    - option "lab_start"
+    - option "verify_med"
+    - option "administer"
+    - option "operation_update"
+    - option "operation"
+    - option "admission"
+  - combobox "Sort timeline":
+    - option "Newest first" [selected]
+    - option "Oldest first"
+  - generic: 22:00
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Alex Rivera · IntakeOutput #93"
+  - generic: Success
+  - generic: 21:55
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #92"
+  - generic: Success
+  - generic: 21:54
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #91"
+  - generic: Success
+  - generic: 21:53
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #90"
+  - generic: Success
+  - generic: 21:52
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #89"
+  - generic: Success
+  - generic: 21:52
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #88"
+  - generic: Success
+  - generic: 17:46
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #87"
+  - generic: Success
+  - generic: 17:45
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #86"
+  - generic: Success
+  - generic: 17:45
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #85"
+  - generic: Success
+  - generic: 17:44
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #84"
+  - generic: Success
+  - generic: 17:44
+  - heading "io" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · IntakeOutput #83"
+  - generic: Success
+  - generic: 17:42
+  - heading "task" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · Task #467"
+  - generic: Success
+  - generic: 17:42
+  - heading "assessment" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · Flowsheet #5"
+  - generic: Success
+  - generic: 16:26
+  - heading "assessment" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · Flowsheet #4"
+  - generic: Success
+  - generic: 16:23
+  - heading "assessment" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · Flowsheet #3"
+  - generic: Success
+  - generic: 16:22
+  - heading "assessment" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · Flowsheet #2"
+  - generic: Success
+  - generic: 16:17
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #237"
+  - generic: Success
+  - generic: 16:15
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Alex Rivera · VitalObservation #236"
+  - generic: Success
+  - generic: 16:10
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #235"
+  - generic: Success
+  - generic: 16:09
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #234"
+  - generic: Success
+  - generic: 16:02
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #233"
+  - generic: Success
+  - generic: 15:59
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #232"
+  - generic: Success
+  - generic: 15:54
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #231"
+  - generic: Success
+  - generic: 15:52
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #230"
+  - generic: Success
+  - generic: 15:51
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #229"
+  - generic: Success
+  - generic: 15:48
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #228"
+  - generic: Success
+  - generic: 15:46
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #227"
+  - generic: Success
+  - generic: 15:38
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #226"
+  - generic: Success
+  - generic: 15:37
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #225"
+  - generic: Success
+  - generic: 15:36
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #224"
+  - generic: Success
+  - generic: 15:34
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #223"
+  - generic: Success
+  - generic: 15:33
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #222"
+  - generic: Success
+  - generic: 15:31
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #221"
+  - generic: Success
+  - generic: 15:30
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #220"
+  - generic: Success
+  - generic: 15:29
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #219"
+  - generic: Success
+  - generic: 15:25
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #218"
+  - generic: Success
+  - generic: 02:11
+  - heading "vitals" [level=3]
+  - paragraph: "Dec 11 · Jordan Nurse01 · VitalObservation #217"
+  - generic: Success
+  - generic: 22:53
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #216"
+  - generic: Success
+  - generic: 20:42
+  - heading "task" [level=3]
+  - paragraph: "Dec 10 · Jordan Nurse01 · Task #9"
+  - generic: Success
+  - generic: 22:06
+  - heading "vitals" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · VitalObservation #205"
+  - generic: Success
+  - generic: 22:03
+  - heading "message sent" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · Message #54"
+  - generic: Success
+  - generic: 21:38
+  - heading "lda remove" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · LineDrainAirway #42"
+  - generic: Success
+  - generic: 21:36
+  - heading "lda assess" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · LineDrainAirway #42"
+  - generic: Success
+  - generic: 21:36
+  - heading "lda" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · LineDrainAirway #42"
+  - generic: Success
+  - generic: 21:27
+  - heading "vitals" [level=3]
+  - paragraph: "Nov 30 · Morgan Taylor · VitalObservation #204"
+  - generic: Success
+  - generic: 21:06
+  - heading "assignment" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · Encounter #1"
+  - generic: Success
+  - generic: 21:06
+  - heading "assignment history" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · Encounter #1"
+  - generic: Success
+  - generic: 20:53
+  - heading "message sent" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Message #53"
+  - generic: Success
+  - generic: 20:49
+  - heading "message sent" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · Message #52"
+  - generic: Success
+  - generic: 20:48
+  - heading "message sent" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · Message #51"
+  - generic: Success
+  - generic: 20:48
+  - heading "conversation created" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · Conversation #7"
+  - generic: Success
+  - generic: 20:45
+  - heading "blood complete" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · BloodOrder #1"
+  - generic: Success
+  - generic: 20:45
+  - heading "vitals" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · VitalObservation #203"
+  - generic: Success
+  - generic: 20:33
+  - heading "blood start" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · BloodOrder #1"
+  - generic: Success
+  - generic: 20:28
+  - heading "vitals" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · VitalObservation #202"
+  - generic: Success
+  - generic: 20:12
+  - heading "blood second" [level=3]
+  - paragraph: "Nov 18 · Morgan Taylor · BloodOrder #1"
+  - generic: Success
+  - generic: 20:11
+  - heading "blood verify" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · BloodOrder #1"
+  - generic: Success
+  - generic: 20:10
+  - heading "image uploaded" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · ClinicalImage #1"
+  - generic: Success
+  - generic: 20:01
+  - heading "lda update" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · LineDrainAirway #41"
+  - generic: Success
+  - generic: 20:01
+  - heading "lda" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · LineDrainAirway #41"
+  - generic: Success
+  - generic: 20:00
+  - heading "lda update" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · LineDrainAirway #1"
+  - generic: Success
+  - generic: 19:59
+  - heading "handoff acknowledged" [level=3]
+  - paragraph: "Nov 18 · Jordan Nurse01 · Handoff #21"
+  - generic: Success
+  - generic: 19:56
+  - heading "handoff" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Handoff #21"
+  - generic: Success
+  - generic: 19:55
+  - heading "note" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Note #42"
+  - generic: Success
+  - generic: 19:52
+  - heading "note sign" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Note #41"
+  - generic: Success
+  - generic: 19:52
+  - heading "note edit" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Note #41"
+  - generic: Success
+  - generic: 19:51
+  - heading "note" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Note #41"
+  - generic: Success
+  - generic: 19:49
+  - heading "lab collect" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · LaboratoryOrder #1"
+  - generic: Success
+  - generic: 19:46
+  - heading "lab start" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · LaboratoryOrder #1"
+  - generic: Success
+  - generic: 19:45
+  - heading "assessment" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · Flowsheet #1"
+  - generic: Success
+  - generic: 19:42
+  - heading "io" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · IntakeOutput #82"
+  - generic: Success
+  - generic: 19:41
+  - heading "io" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · IntakeOutput #81"
+  - generic: Success
+  - generic: 19:38
+  - heading "vitals" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · VitalObservation #201"
+  - generic: Success
+  - generic: 19:33
+  - heading "verify med" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · MedicationSchedule #5"
+  - generic: Success
+  - generic: 19:23
+  - heading "administer" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · MedicationAdministration #301"
+  - generic: Success
+  - generic: 19:23
+  - heading "verify med" [level=3]
+  - paragraph: "Nov 18 · Sarah Miller · MedicationSchedule #3"
+  - generic: Success
+  - generic: 19:14
+  - heading "operation update" [level=3]
+  - paragraph: "Nov 18 · Demo Administrator · OperationalRequest #1"
+  - generic: Success
+  - generic: 19:14
+  - heading "operation update" [level=3]
+  - paragraph: "Nov 18 · Demo Administrator · OperationalRequest #1"
+  - generic: Success
+  - generic: 19:14
+  - heading "operation update" [level=3]
+  - paragraph: "Nov 18 · Demo Administrator · OperationalRequest #1"
+  - generic: Success
+  - generic: 19:14
+  - heading "operation" [level=3]
+  - paragraph: "Nov 18 · Demo Administrator · OperationalRequest #1"
+  - generic: Success
+  - generic: 19:43
+  - heading "verify med" [level=3]
+  - paragraph: "Nov 16 · Sarah Miller · MedicationSchedule #3"
+  - generic: Success
+  - generic: 19:41
+  - heading "verify med" [level=3]
+  - paragraph: "Nov 16 · Sarah Miller · MedicationSchedule #3"
+  - generic: Success
+  - generic: 19:12
+  - heading "admission" [level=3]
+  - paragraph: "Nov 16 · Sarah Miller · Encounter #1"
+  - paragraph: Community-acquired pneumonia
+  - generic: Success
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
