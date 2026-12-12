@@ -1,0 +1,28 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation"
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Clinical workspace
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: SM
+  - strong
+  - button "Sign out"
+- main:
+  - generic: Loading your clinical workspace…
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

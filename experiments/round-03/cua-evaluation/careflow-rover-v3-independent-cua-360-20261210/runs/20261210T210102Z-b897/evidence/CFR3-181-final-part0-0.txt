@@ -1,0 +1,158 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: DA
+  - heading "Daniel Allen" [level=3]
+  - paragraph: 55 years · Male · DOB 1971-02-18 · SYN-10040
+  - generic: 425A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/14/summary
+    - link "MAR":
+      - /url: /patients/14/mar
+    - link "Flowsheets":
+      - /url: /patients/14/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/14/orders
+    - link "Notes":
+      - /url: /patients/14/notes
+    - link "Handoff":
+      - /url: /patients/14/handoff
+    - link "LDAs":
+      - /url: /patients/14/lda
+    - link "Images":
+      - /url: /patients/14/images
+    - link "Blood":
+      - /url: /patients/14/blood
+    - link "Timeline":
+      - /url: /patients/14/timeline
+    - link "Operations":
+      - /url: /patients/14/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10040-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10040-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Collection In Progress
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once CFR3-102 exclusive browser resubmission · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once CFR3-101 exclusive double-click · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-086 exclusive route mismatch fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-085 exclusive dose mismatch fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-084 exclusive missing-reason fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-083 exclusive Not Given fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-082 exclusive Refused fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-081 exclusive Held fixture · Audrey Lee
+  - generic: Active
+  - heading "Sodium chloride infusion · 1 mL/h" [level=3]
+  - paragraph: IV · continuous - CFR3-080 exclusive infusion workflow · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · once - CFR3-079 exclusive SC workflow · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · once - CFR3-078 exclusive PO workflow · Audrey Lee
+  - generic: Active
+  - heading "Vitamin B12 · 1 mcg" [level=3]
+  - paragraph: Intramuscular · once - CFR3-077 display-only IM fixture · Audrey Lee
+  - generic: Active
+  - heading "Hydrocortisone cream · 1 application" [level=3]
+  - paragraph: Topical · once - CFR3-077 display-only topical fixture · Audrey Lee
+  - generic: Active
+  - heading "Sodium chloride infusion · 1 mL/h" [level=3]
+  - paragraph: IV · continuous - CFR3-077 display-only fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 500 mg" [level=3]
+  - paragraph: PO · once - CFR3-060 task-start fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 325 mg" [level=3]
+  - paragraph: PO · once - synthetic status-filter fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Metoprolol · 25 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Lisinopril · 5 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Furosemide · 20 mg" [level=3]
+  - paragraph: IV · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

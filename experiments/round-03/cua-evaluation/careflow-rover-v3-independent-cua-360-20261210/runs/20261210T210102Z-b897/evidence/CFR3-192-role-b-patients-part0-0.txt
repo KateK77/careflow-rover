@@ -1,0 +1,92 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Cardiology
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: RW
+  - strong: Robin Wells
+  - generic: Phlebotomist
+  - generic: phlebotomist1.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My patients" [level=1]
+  - paragraph: A clear picture of your patients. A confident start to your shift.
+  - button "Refresh":
+    - text: Refresh
+  - text: Assigned patients
+  - strong: "0"
+  - text: In your care
+  - text: Due this hour
+  - strong: "0"
+  - text: Upcoming tasks
+  - text: Needs attention
+  - strong: "0"
+  - text: Overdue tasks
+  - text: Completed
+  - strong: "0"
+  - text: Documented tasks
+  - heading "Your patient list 0" [level=2]
+  - generic: Cardiology
+  - textbox "Search patients":
+    - /placeholder: Search name, MRN, or room
+  - combobox "Filter by unit":
+    - option "All units" [selected]
+    - option "Medical-Surgical"
+    - option "Cardiology"
+    - option "Orthopedics"
+  - combobox "Filter by nurse":
+    - option "All nurses" [selected]
+    - option "Unassigned"
+    - option "Sarah Miller"
+    - option "Morgan Taylor"
+    - option "Jordan Nurse01"
+    - option "Jordan Nurse02"
+    - option "Jordan Nurse03"
+    - option "Jordan Nurse04"
+    - option "Jordan Nurse05"
+    - option "Jordan Nurse06"
+    - option "Jordan Nurse07"
+    - option "Jordan Nurse08"
+    - option "Jordan Nurse09"
+    - option "Jordan Nurse10"
+    - option "Jordan Nurse11"
+    - option "Drew Foster"
+  - combobox "Sort patients":
+    - option "Room ↑" [selected]
+    - option "Name A–Z"
+  - strong: No patients match
+  - text: Try another name, MRN, room, or filter.
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

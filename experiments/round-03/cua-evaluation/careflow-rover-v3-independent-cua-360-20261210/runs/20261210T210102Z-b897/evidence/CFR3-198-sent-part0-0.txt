@@ -1,0 +1,91 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 3 unread":
+    - /url: /notifications
+    - generic: "3"
+  - generic: AL
+  - strong: Audrey Lee
+  - generic: Physician
+  - generic: physician.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Care team chat" [level=1]
+  - paragraph: Patient conversations and team coordination.
+  - button "+ New conversation"
+  - textbox "Search conversations":
+    - /placeholder: Find a conversation
+  - button "Emily Carter · Care team 3 participants · 0 unread":
+    - heading "Emily Carter · Care team" [level=3]
+    - paragraph: 3 participants · 0 unread
+  - button "James Wilson · Care team 3 participants · 5 unread":
+    - heading "James Wilson · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Olivia Martinez · Care team 3 participants · 5 unread":
+    - heading "Olivia Martinez · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Robert Chen · Care team 3 participants · 5 unread":
+    - heading "Robert Chen · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Margaret Davis · Care team 3 participants · 5 unread":
+    - heading "Margaret Davis · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "[Demo] Unit coordination 5 participants · 0 unread":
+    - heading "[Demo] Unit coordination" [level=3]
+    - paragraph: 5 participants · 0 unread
+  - button "CFR3-194 direct synthetic test 2 participants · 0 unread":
+    - heading "CFR3-194 direct synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - button "CFR3-195 three-person synthetic team 3 participants · 0 unread":
+    - heading "CFR3-195 three-person synthetic team" [level=3]
+    - paragraph: 3 participants · 0 unread
+  - button "CFR3-196 patient-context synthetic test 2 participants · 0 unread":
+    - heading "CFR3-196 patient-context synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - button "CFR3-197 persistence synthetic test 2 participants · 0 unread":
+    - heading "CFR3-197 persistence synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - button "CFR3-198 read-state synthetic test 2 participants · 0 unread" [pressed]:
+    - heading "CFR3-198 read-state synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - heading "CFR3-198 read-state synthetic test" [level=3]
+  - text: Sarah Miller · Available / Audrey Lee · Available
+  - time: Dec 12, 2026
+  - text: CFR3_20261210T210102Z-b897_CFR3-198_A01 synthetic read-state test; no clinical action requested.
+  - text: Audrey Lee ·
+  - time: Dec 12, 2026 · 00:35
+  - text: · Delivered
+  - textbox "Message":
+    - /placeholder: Write to your care team…
+  - button "Send"

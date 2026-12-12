@@ -1,0 +1,56 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 10 unread":
+    - /url: /notifications
+    - generic: "10"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Care team chat" [level=1]
+  - paragraph: Patient conversations and team coordination.
+  - button "+ New conversation"
+  - textbox "Search conversations" [active]:
+    - /placeholder: Find a conversation
+    - text: CFR3-194
+  - button "CFR3-194 direct synthetic test 2 participants · 0 unread":
+    - heading "CFR3-194 direct synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - link "Back to conversations":
+    - /url: /chat
+  - strong: Conversation unavailable
+  - text: Choose a conversation you are authorized to view.

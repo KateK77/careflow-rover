@@ -1,0 +1,107 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Explore CareFlow Rover" [level=1]
+  - paragraph: An independent educational clinical workflow simulation.
+  - strong: Friday, Dec 11
+  - text: Day shift · 07:00 – 19:00
+  - generic: Educational demonstration — synthetic patient data only. Not for clinical use. No Epic affiliation or certification.
+  - heading "Start with a bedside workflow" [level=2]
+  - list:
+    - text: Sign in as
+    - code: nurse.demo
+    - text: with
+    - code: CareFlow-Demo!2026
+    - text: .
+    - text: Open
+    - strong: Emily Carter · SYN-10027 · Room 412B
+    - text: . Review the summary and allergies.
+    - text: Open MAR, choose Azithromycin, and use
+    - strong: Verify & administer
+    - text: . Select the correct synthetic wristband and product, verify, then explicitly confirm.
+    - listitem: Return to Brain and view completed tasks. The MAR, task, and clinical timeline share the same saved record.
+    - listitem: Record vital signs, collect the pending CBC specimen, and send a care-team message.
+  - heading "Try the safety scenarios" [level=2]
+  - list:
+    - strong: "Wrong patient / medication:"
+    - text: use the wrong-barcode buttons in any medication verification dialog. The server rejects both.
+    - strong: "Allergy conflict:"
+    - text: Emily Carter has a Penicillin allergy and an Amoxicillin order. Administration is blocked.
+    - strong: "Discontinued:"
+    - text: Emily’s Albuterol order is discontinued. Historical administrations remain visible.
+    - strong: "Duplicate administration:"
+    - text: already saved occurrences cannot be administered again. Select “All records & history” to inspect them.
+    - strong: "Required assessment:"
+    - text: James Wilson · SYN-10028 has insulin orders. An assessment is required. PRN medications create reassessment tasks.
+    - strong: "Specimen mismatch:"
+    - text: enter an incorrect label during collection. A completed collection cannot be duplicated.
+    - strong: "Abnormal observations:"
+    - text: Emily’s seeded observations trigger demonstration warnings.
+    - strong: "Role boundaries:"
+    - text: assistant.demo can record vitals and I/O but cannot administer. admin.demo manages the demo but has no medication privileges.
+  - heading "Handoff and second-user verification" [level=2]
+  - paragraph: Prepare an SBAR for a nurse in the same unit. Sign in as that recipient to acknowledge the handoff under More → Shift handoff. Only a charge nurse or administrator changes assignment. For blood simulation, nurse.demo verifies Emily’s product, then charge.demo provides the independent second verification. Record baseline and monitoring vitals for start and completion.
+  - heading "Other roles" [level=2]
+  - paragraph:
+    - code: nurse.demo
+    - text: — Registered Nurse
+    - code: assistant.demo
+    - text: — Patient Care Technician
+    - code: charge.demo
+    - text: — Charge Nurse
+    - code: phlebotomist.demo
+    - text: — Phlebotomist
+    - code: physician.demo
+    - text: — Physician
+    - code: admin.demo
+    - text: — Administrator
+  - paragraph: Additional accounts nurse01.demo through nurse11.demo support handoff scenarios. All dedicated demo accounts use the demo password above.
+  - heading "Restore the synthetic dataset" [level=2]
+  - paragraph:
+    - text: As admin.demo, open Administration, choose Reset synthetic data, and type
+    - code: RESET SYNTHETIC DATA
+    - text: . Only designated SYN demo patients and their dependent records are replaced. Staff, catalog, non-demo patients, and prior audit history are preserved. Timestamps are regenerated relative to reset time. Shared visitors see shared changes.
+  - heading "Simulation boundaries" [level=2]
+  - paragraph: No real orders, clinical advice, medication dispensing, external EHR integration, blood-bank compatibility calculation, or medical device control. Camera support depends on BarcodeDetector and camera permission. Manual scanning remains available. Secure chat is an authenticated local simulation with 10-second polling, not an emergency communication system.
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

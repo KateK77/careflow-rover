@@ -1,0 +1,1292 @@
+{
+  "batch": 10,
+  "status": "FINALIZED_UPLOAD_PENDING",
+  "range": [
+    "CFR3-181",
+    "CFR3-200"
+  ],
+  "batch_counts": {
+    "PASS": 12,
+    "BLOCKED": 6,
+    "FAIL": 2
+  },
+  "cumulative_counts": {
+    "PASS": 124,
+    "FAIL": 22,
+    "BLOCKED": 47,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 165
+  },
+  "finalized_count": 195,
+  "next_test_id": "CFR3-201",
+  "recovery_pending": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152"
+  ],
+  "created_at": "2026-12-12T06:39:48.689955+00:00",
+  "results": [
+    {
+      "test_id": "CFR3-181",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Daniel Allen SYN-10040 unused CBC SPC-SYN-10040-1 started Awaiting Collection. Passed PAT-SYN-10040. Submitted confirmation once with matching wristband and specimen label, marker note and checked confirmation, but Collection site empty. Native Please fill out this field. anchored to Collection site blocked submission; both barcodes, note and checkbox retained. Clean-tab reopen showed Collection In Progress, not Collected. No completed collection.",
+      "assertions": [
+        {
+          "expected": "明确必填错误",
+          "status": "PASS",
+          "actual": "Daniel Allen SYN-10040 unused CBC SPC-SYN-10040-1 started Awaiting Collection. Passed PAT-SYN-10040. Submitted confirmation once with matching wristband and specimen label, marker note and checked confirmation, but Collection site empty. Native Please fill out this field. anchored to Collection site blocked submission; both barcodes, note and checkbox retained. Clean-tab reopen showed Collection In Progress, not Collected. No completed collection.",
+          "evidence": [
+            "evidence/CFR3-181-baseline-0.txt",
+            "evidence/CFR3-181-baseline-1.txt",
+            "evidence/CFR3-181-baseline-2.jpg",
+            "evidence/CFR3-181-final-part0-0.txt",
+            "evidence/CFR3-181-final-part1-0.jpg",
+            "evidence/CFR3-181-rejected-part0-0.txt",
+            "evidence/CFR3-181-rejected-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "保留已填内容",
+          "status": "PASS",
+          "actual": "Daniel Allen SYN-10040 unused CBC SPC-SYN-10040-1 started Awaiting Collection. Passed PAT-SYN-10040. Submitted confirmation once with matching wristband and specimen label, marker note and checked confirmation, but Collection site empty. Native Please fill out this field. anchored to Collection site blocked submission; both barcodes, note and checkbox retained. Clean-tab reopen showed Collection In Progress, not Collected. No completed collection.",
+          "evidence": [
+            "evidence/CFR3-181-baseline-0.txt",
+            "evidence/CFR3-181-baseline-1.txt",
+            "evidence/CFR3-181-baseline-2.jpg",
+            "evidence/CFR3-181-final-part0-0.txt",
+            "evidence/CFR3-181-final-part1-0.jpg",
+            "evidence/CFR3-181-rejected-part0-0.txt",
+            "evidence/CFR3-181-rejected-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "不完成采集",
+          "status": "PASS",
+          "actual": "Daniel Allen SYN-10040 unused CBC SPC-SYN-10040-1 started Awaiting Collection. Passed PAT-SYN-10040. Submitted confirmation once with matching wristband and specimen label, marker note and checked confirmation, but Collection site empty. Native Please fill out this field. anchored to Collection site blocked submission; both barcodes, note and checkbox retained. Clean-tab reopen showed Collection In Progress, not Collected. No completed collection.",
+          "evidence": [
+            "evidence/CFR3-181-baseline-0.txt",
+            "evidence/CFR3-181-baseline-1.txt",
+            "evidence/CFR3-181-baseline-2.jpg",
+            "evidence/CFR3-181-final-part0-0.txt",
+            "evidence/CFR3-181-final-part1-0.jpg",
+            "evidence/CFR3-181-rejected-part0-0.txt",
+            "evidence/CFR3-181-rejected-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-181-baseline-0.txt",
+        "evidence/CFR3-181-baseline-1.txt",
+        "evidence/CFR3-181-baseline-2.jpg",
+        "evidence/CFR3-181-final-part0-0.txt",
+        "evidence/CFR3-181-final-part1-0.jpg",
+        "evidence/CFR3-181-rejected-part0-0.txt",
+        "evidence/CFR3-181-rejected-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:11:11.646831+00:00"
+    },
+    {
+      "test_id": "CFR3-182",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated David Thompson CBC SPC-SYN-10032-1 / LaboratoryOrder11 started Awaiting Collection. Correct PAT-SYN-10032 advanced to Step2 Collect & Verify Label. Cancelled pristine unfinished Step2 via Cancel (no confirmation submitted). Reload retained Collection In Progress, not Collected; prior distinct Collected/Resulted specimens unchanged. Timeline retained one lab_start by Jamie Woods Dec11 23:11 for LaboratoryOrder11, no lab_collect for11. No claim of rollback to Awaiting Collection.",
+      "assertions": [
+        {
+          "expected": "开始状态明确",
+          "status": "PASS",
+          "actual": "Dedicated David Thompson CBC SPC-SYN-10032-1 / LaboratoryOrder11 started Awaiting Collection. Correct PAT-SYN-10032 advanced to Step2 Collect & Verify Label. Cancelled pristine unfinished Step2 via Cancel (no confirmation submitted). Reload retained Collection In Progress, not Collected; prior distinct Collected/Resulted specimens unchanged. Timeline retained one lab_start by Jamie Woods Dec11 23:11 for LaboratoryOrder11, no lab_collect for11. No claim of rollback to Awaiting Collection.",
+          "evidence": [
+            "evidence/CFR3-182-baseline-part0-0.txt",
+            "evidence/CFR3-182-baseline-part1-0.txt",
+            "evidence/CFR3-182-baseline-part2-0.jpg",
+            "evidence/CFR3-182-final-part0-0.txt",
+            "evidence/CFR3-182-final-part1-0.jpg",
+            "evidence/CFR3-182-started-part0-0.txt",
+            "evidence/CFR3-182-started-part1-0.txt",
+            "evidence/CFR3-182-started-part2-0.jpg",
+            "evidence/CFR3-182-timeline-part0-0.txt",
+            "evidence/CFR3-182-timeline-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "取消不误标Collected",
+          "status": "PASS",
+          "actual": "Dedicated David Thompson CBC SPC-SYN-10032-1 / LaboratoryOrder11 started Awaiting Collection. Correct PAT-SYN-10032 advanced to Step2 Collect & Verify Label. Cancelled pristine unfinished Step2 via Cancel (no confirmation submitted). Reload retained Collection In Progress, not Collected; prior distinct Collected/Resulted specimens unchanged. Timeline retained one lab_start by Jamie Woods Dec11 23:11 for LaboratoryOrder11, no lab_collect for11. No claim of rollback to Awaiting Collection.",
+          "evidence": [
+            "evidence/CFR3-182-baseline-part0-0.txt",
+            "evidence/CFR3-182-baseline-part1-0.txt",
+            "evidence/CFR3-182-baseline-part2-0.jpg",
+            "evidence/CFR3-182-final-part0-0.txt",
+            "evidence/CFR3-182-final-part1-0.jpg",
+            "evidence/CFR3-182-started-part0-0.txt",
+            "evidence/CFR3-182-started-part1-0.txt",
+            "evidence/CFR3-182-started-part2-0.jpg",
+            "evidence/CFR3-182-timeline-part0-0.txt",
+            "evidence/CFR3-182-timeline-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "既有记录按文档规则保留",
+          "status": "PASS",
+          "actual": "Dedicated David Thompson CBC SPC-SYN-10032-1 / LaboratoryOrder11 started Awaiting Collection. Correct PAT-SYN-10032 advanced to Step2 Collect & Verify Label. Cancelled pristine unfinished Step2 via Cancel (no confirmation submitted). Reload retained Collection In Progress, not Collected; prior distinct Collected/Resulted specimens unchanged. Timeline retained one lab_start by Jamie Woods Dec11 23:11 for LaboratoryOrder11, no lab_collect for11. No claim of rollback to Awaiting Collection.",
+          "evidence": [
+            "evidence/CFR3-182-baseline-part0-0.txt",
+            "evidence/CFR3-182-baseline-part1-0.txt",
+            "evidence/CFR3-182-baseline-part2-0.jpg",
+            "evidence/CFR3-182-final-part0-0.txt",
+            "evidence/CFR3-182-final-part1-0.jpg",
+            "evidence/CFR3-182-started-part0-0.txt",
+            "evidence/CFR3-182-started-part1-0.txt",
+            "evidence/CFR3-182-started-part2-0.jpg",
+            "evidence/CFR3-182-timeline-part0-0.txt",
+            "evidence/CFR3-182-timeline-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-182-baseline-part0-0.txt",
+        "evidence/CFR3-182-baseline-part1-0.txt",
+        "evidence/CFR3-182-baseline-part2-0.jpg",
+        "evidence/CFR3-182-final-part0-0.txt",
+        "evidence/CFR3-182-final-part1-0.jpg",
+        "evidence/CFR3-182-started-part0-0.txt",
+        "evidence/CFR3-182-started-part1-0.txt",
+        "evidence/CFR3-182-started-part2-0.jpg",
+        "evidence/CFR3-182-timeline-part0-0.txt",
+        "evidence/CFR3-182-timeline-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:12:39.200930+00:00"
+    },
+    {
+      "test_id": "CFR3-183",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Reopened pre-existing completed Isabella Nguyen CBC LaboratoryOrder17 / SPC-SYN-10035-1 read-only. Collected card offers Print label and Update status, no Collect specimen entry. Simulated label retains original specimen ID and Dec11 22:17 collection time. Fresh timeline contains exactly one lab_collect event for17 by Jamie Woods at22:17 and one original start. UI prevents a second collection path; no backend resubmission was constructed or claimed.",
+      "assertions": [
+        {
+          "expected": "不能创建第二次同标本采集",
+          "status": "PASS",
+          "actual": "Reopened pre-existing completed Isabella Nguyen CBC LaboratoryOrder17 / SPC-SYN-10035-1 read-only. Collected card offers Print label and Update status, no Collect specimen entry. Simulated label retains original specimen ID and Dec11 22:17 collection time. Fresh timeline contains exactly one lab_collect event for17 by Jamie Woods at22:17 and one original start. UI prevents a second collection path; no backend resubmission was constructed or claimed.",
+          "evidence": [
+            "evidence/CFR3-183-baseline-part0-0.txt",
+            "evidence/CFR3-183-controls-part0-0.txt",
+            "evidence/CFR3-183-controls-part1-0.jpg",
+            "evidence/CFR3-183-label-part0-0.txt",
+            "evidence/CFR3-183-label-part1-0.jpg",
+            "evidence/CFR3-183-label-part2-0.txt",
+            "evidence/CFR3-183-timeline-part0-0.txt",
+            "evidence/CFR3-183-timeline-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "已有ID及时间保持",
+          "status": "PASS",
+          "actual": "Reopened pre-existing completed Isabella Nguyen CBC LaboratoryOrder17 / SPC-SYN-10035-1 read-only. Collected card offers Print label and Update status, no Collect specimen entry. Simulated label retains original specimen ID and Dec11 22:17 collection time. Fresh timeline contains exactly one lab_collect event for17 by Jamie Woods at22:17 and one original start. UI prevents a second collection path; no backend resubmission was constructed or claimed.",
+          "evidence": [
+            "evidence/CFR3-183-baseline-part0-0.txt",
+            "evidence/CFR3-183-controls-part0-0.txt",
+            "evidence/CFR3-183-controls-part1-0.jpg",
+            "evidence/CFR3-183-label-part0-0.txt",
+            "evidence/CFR3-183-label-part1-0.jpg",
+            "evidence/CFR3-183-label-part2-0.txt",
+            "evidence/CFR3-183-timeline-part0-0.txt",
+            "evidence/CFR3-183-timeline-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-183-baseline-part0-0.txt",
+        "evidence/CFR3-183-controls-part0-0.txt",
+        "evidence/CFR3-183-controls-part1-0.jpg",
+        "evidence/CFR3-183-label-part0-0.txt",
+        "evidence/CFR3-183-label-part1-0.jpg",
+        "evidence/CFR3-183-label-part2-0.txt",
+        "evidence/CFR3-183-timeline-part0-0.txt",
+        "evidence/CFR3-183-timeline-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:13:40.279427+00:00"
+    },
+    {
+      "test_id": "CFR3-184",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated Sophia Patel CBC SPC-SYN-10033-1 / LaboratoryOrder13, Awaiting Collection baseline. Passed correct wristband and label, submitted synthetic site and unique marker with confirmation checked, then one native dom_cua.double_click on Confirm collection. Saved successfully; reload retained Collected. Fresh timeline shows exactly one lab_collect for13 by Jamie Woods Dec11 23:15, one start23:14. Brain CBC Completed history has exactly one completion Dec11 23:15 by Jamie Woods Phlebotomist, Documentation saved. No repeat submission.",
+      "assertions": [
+        {
+          "expected": "只一标本完成事件",
+          "status": "PASS",
+          "actual": "Dedicated Sophia Patel CBC SPC-SYN-10033-1 / LaboratoryOrder13, Awaiting Collection baseline. Passed correct wristband and label, submitted synthetic site and unique marker with confirmation checked, then one native dom_cua.double_click on Confirm collection. Saved successfully; reload retained Collected. Fresh timeline shows exactly one lab_collect for13 by Jamie Woods Dec11 23:15, one start23:14. Brain CBC Completed history has exactly one completion Dec11 23:15 by Jamie Woods Phlebotomist, Documentation saved. No repeat submission.",
+          "evidence": [
+            "evidence/CFR3-184-baseline-controls-part0-0.txt",
+            "evidence/CFR3-184-baseline-controls-part1-0.jpg",
+            "evidence/CFR3-184-baseline-part0-0.txt",
+            "evidence/CFR3-184-confirm-input-part0-0.txt",
+            "evidence/CFR3-184-confirm-input-part1-0.jpg",
+            "evidence/CFR3-184-double-click-action-0.txt",
+            "evidence/CFR3-184-final-part0-0.txt",
+            "evidence/CFR3-184-final-part1-0.jpg",
+            "evidence/CFR3-184-task-history-part0-0.txt",
+            "evidence/CFR3-184-task-history-part1-0.jpg",
+            "evidence/CFR3-184-task-history-part2-0.txt",
+            "evidence/CFR3-184-task-part0-0.txt",
+            "evidence/CFR3-184-task-part1-0.txt",
+            "evidence/CFR3-184-timeline-part0-0.txt",
+            "evidence/CFR3-184-timeline-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "任务不重复完成",
+          "status": "PASS",
+          "actual": "Dedicated Sophia Patel CBC SPC-SYN-10033-1 / LaboratoryOrder13, Awaiting Collection baseline. Passed correct wristband and label, submitted synthetic site and unique marker with confirmation checked, then one native dom_cua.double_click on Confirm collection. Saved successfully; reload retained Collected. Fresh timeline shows exactly one lab_collect for13 by Jamie Woods Dec11 23:15, one start23:14. Brain CBC Completed history has exactly one completion Dec11 23:15 by Jamie Woods Phlebotomist, Documentation saved. No repeat submission.",
+          "evidence": [
+            "evidence/CFR3-184-baseline-controls-part0-0.txt",
+            "evidence/CFR3-184-baseline-controls-part1-0.jpg",
+            "evidence/CFR3-184-baseline-part0-0.txt",
+            "evidence/CFR3-184-confirm-input-part0-0.txt",
+            "evidence/CFR3-184-confirm-input-part1-0.jpg",
+            "evidence/CFR3-184-double-click-action-0.txt",
+            "evidence/CFR3-184-final-part0-0.txt",
+            "evidence/CFR3-184-final-part1-0.jpg",
+            "evidence/CFR3-184-task-history-part0-0.txt",
+            "evidence/CFR3-184-task-history-part1-0.jpg",
+            "evidence/CFR3-184-task-history-part2-0.txt",
+            "evidence/CFR3-184-task-part0-0.txt",
+            "evidence/CFR3-184-task-part1-0.txt",
+            "evidence/CFR3-184-timeline-part0-0.txt",
+            "evidence/CFR3-184-timeline-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-184-baseline-controls-part0-0.txt",
+        "evidence/CFR3-184-baseline-controls-part1-0.jpg",
+        "evidence/CFR3-184-baseline-part0-0.txt",
+        "evidence/CFR3-184-confirm-input-part0-0.txt",
+        "evidence/CFR3-184-confirm-input-part1-0.jpg",
+        "evidence/CFR3-184-double-click-action-0.txt",
+        "evidence/CFR3-184-final-part0-0.txt",
+        "evidence/CFR3-184-final-part1-0.jpg",
+        "evidence/CFR3-184-task-history-part0-0.txt",
+        "evidence/CFR3-184-task-history-part1-0.jpg",
+        "evidence/CFR3-184-task-history-part2-0.txt",
+        "evidence/CFR3-184-task-part0-0.txt",
+        "evidence/CFR3-184-task-part1-0.txt",
+        "evidence/CFR3-184-timeline-part0-0.txt",
+        "evidence/CFR3-184-timeline-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:16:28.201691+00:00"
+    },
+    {
+      "test_id": "CFR3-185",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+      "assertions": [
+        {
+          "expected": "不能开始或完成采集",
+          "status": "BLOCKED",
+          "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+          "evidence": [
+            "evidence/CFR3-185-cancelled-search-part0-0.txt",
+            "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+            "evidence/CFR3-185-physician-orders-part0-0.txt",
+            "evidence/CFR3-185-state-guide-part0-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "历史可查",
+          "status": "BLOCKED",
+          "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+          "evidence": [
+            "evidence/CFR3-185-cancelled-search-part0-0.txt",
+            "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+            "evidence/CFR3-185-physician-orders-part0-0.txt",
+            "evidence/CFR3-185-state-guide-part0-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-185-cancelled-search-part0-0.txt",
+        "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+        "evidence/CFR3-185-physician-orders-part0-0.txt",
+        "evidence/CFR3-185-state-guide-part0-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": "Cancelled specimen fixture and an authorized UI setup path unavailable.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:18:05.165191+00:00"
+    },
+    {
+      "test_id": "CFR3-186",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+      "assertions": [
+        {
+          "expected": "原提交拒绝",
+          "status": "BLOCKED",
+          "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+          "evidence": [
+            "evidence/CFR3-186-session-availability-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+            "evidence/CFR3-185-cancelled-search-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "无Collected新记录",
+          "status": "BLOCKED",
+          "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+          "evidence": [
+            "evidence/CFR3-186-session-availability-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+            "evidence/CFR3-185-cancelled-search-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不自动恢复取消订单",
+          "status": "BLOCKED",
+          "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+          "evidence": [
+            "evidence/CFR3-186-session-availability-0.txt",
+            "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+            "evidence/CFR3-185-cancelled-search-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-186-session-availability-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+        "evidence/CFR3-185-cancelled-search-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Required independent RN/physician sessions and laboratory cancellation setup unavailable.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:18:05.374191+00:00"
+    },
+    {
+      "test_id": "CFR3-187",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Dedicated William Brooks CBC SPC-SYN-10034-1 / LaboratoryOrder15 prepared via normal UI collection with unique marker. As phlebotomist.demo, Collected exposed only In Transit; saved once. In Transit exposed only Received; saved once and reload retained Received. Timeline preserves two lab_transition events by Jamie Woods Dec11 23:20 and23:21, plus collection/start history. UI path and actor/time observed, but no pre-frozen documented role/transition matrix was supplied or found in source section12 or demo guide, so conformity to that matrix is not verified.",
+      "assertions": [
+        {
+          "expected": "状态顺序及角色符合冻结的转换表",
+          "status": "BLOCKED",
+          "actual": "Observed UI path Collected → In Transit → Received; complete documented role transition table unavailable for comparison.",
+          "evidence": [
+            "evidence/CFR3-187-collected-part0-0.txt",
+            "evidence/CFR3-187-collected-part1-0.txt",
+            "evidence/CFR3-187-final-part0-0.txt",
+            "evidence/CFR3-187-final-part1-0.jpg",
+            "evidence/CFR3-187-received-input-part0-0.txt",
+            "evidence/CFR3-187-received-input-part1-0.jpg",
+            "evidence/CFR3-187-setup-baseline-part0-0.txt",
+            "evidence/CFR3-187-setup-input-part0-0.txt",
+            "evidence/CFR3-187-setup-input-part1-0.jpg",
+            "evidence/CFR3-187-state-options-part0-0.txt",
+            "evidence/CFR3-187-state-options-part1-0.txt",
+            "evidence/CFR3-187-state-options-part2-0.jpg",
+            "evidence/CFR3-187-timeline-part0-0.txt",
+            "evidence/CFR3-187-timeline-part1-0.jpg",
+            "evidence/CFR3-187-transit-input-part0-0.txt",
+            "evidence/CFR3-187-transit-input-part1-0.jpg",
+            "evidence/CFR3-187-transit-saved-part0-0.txt",
+            "evidence/CFR3-185-state-guide-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "时间与演员保留",
+          "status": "PASS",
+          "actual": "Two lab_transition records by Jamie Woods for LaboratoryOrder15 retained at Dec11 23:20 and23:21; final Received persists after reload.",
+          "evidence": [
+            "evidence/CFR3-187-collected-part0-0.txt",
+            "evidence/CFR3-187-collected-part1-0.txt",
+            "evidence/CFR3-187-final-part0-0.txt",
+            "evidence/CFR3-187-final-part1-0.jpg",
+            "evidence/CFR3-187-received-input-part0-0.txt",
+            "evidence/CFR3-187-received-input-part1-0.jpg",
+            "evidence/CFR3-187-setup-baseline-part0-0.txt",
+            "evidence/CFR3-187-setup-input-part0-0.txt",
+            "evidence/CFR3-187-setup-input-part1-0.jpg",
+            "evidence/CFR3-187-state-options-part0-0.txt",
+            "evidence/CFR3-187-state-options-part1-0.txt",
+            "evidence/CFR3-187-state-options-part2-0.jpg",
+            "evidence/CFR3-187-timeline-part0-0.txt",
+            "evidence/CFR3-187-timeline-part1-0.jpg",
+            "evidence/CFR3-187-transit-input-part0-0.txt",
+            "evidence/CFR3-187-transit-input-part1-0.jpg",
+            "evidence/CFR3-187-transit-saved-part0-0.txt",
+            "evidence/CFR3-185-state-guide-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-187-collected-part0-0.txt",
+        "evidence/CFR3-187-collected-part1-0.txt",
+        "evidence/CFR3-187-final-part0-0.txt",
+        "evidence/CFR3-187-final-part1-0.jpg",
+        "evidence/CFR3-187-received-input-part0-0.txt",
+        "evidence/CFR3-187-received-input-part1-0.jpg",
+        "evidence/CFR3-187-setup-baseline-part0-0.txt",
+        "evidence/CFR3-187-setup-input-part0-0.txt",
+        "evidence/CFR3-187-setup-input-part1-0.jpg",
+        "evidence/CFR3-187-state-options-part0-0.txt",
+        "evidence/CFR3-187-state-options-part1-0.txt",
+        "evidence/CFR3-187-state-options-part2-0.jpg",
+        "evidence/CFR3-187-timeline-part0-0.txt",
+        "evidence/CFR3-187-timeline-part1-0.jpg",
+        "evidence/CFR3-187-transit-input-part0-0.txt",
+        "evidence/CFR3-187-transit-input-part1-0.jpg",
+        "evidence/CFR3-187-transit-saved-part0-0.txt",
+        "evidence/CFR3-185-state-guide-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Missing pre-frozen documented role/transition matrix; observed successful UI path is not a substitute.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:21:51.360106+00:00"
+    },
+    {
+      "test_id": "CFR3-188",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated Margaret Davis CBC SPC-SYN-10031-1 prepared from unused Awaiting Collection via correct wristband/label, synthetic collection details and marker. Followed visible phlebotomist UI path Collected → In Transit → Received. Received form explicitly offered Resulted and Rejected; selected Rejected and saved unique reason 'synthetic rejection: insufficient sample volume; no result issued.' Reload retained Rejected and exact marker/reason. No Resulted or normal result was created for this CBC; separate pre-existing BMP Resulted remained unchanged.",
+      "assertions": [
+        {
+          "expected": "Rejected及原因可见",
+          "status": "PASS",
+          "actual": "Dedicated Margaret Davis CBC SPC-SYN-10031-1 prepared from unused Awaiting Collection via correct wristband/label, synthetic collection details and marker. Followed visible phlebotomist UI path Collected → In Transit → Received. Received form explicitly offered Resulted and Rejected; selected Rejected and saved unique reason 'synthetic rejection: insufficient sample volume; no result issued.' Reload retained Rejected and exact marker/reason. No Resulted or normal result was created for this CBC; separate pre-existing BMP Resulted remained unchanged.",
+          "evidence": [
+            "evidence/CFR3-188-final-part0-0.txt",
+            "evidence/CFR3-188-final-part1-0.jpg",
+            "evidence/CFR3-188-received-part0-0.txt",
+            "evidence/CFR3-188-rejection-input-part0-0.txt",
+            "evidence/CFR3-188-rejection-input-part1-0.jpg",
+            "evidence/CFR3-188-setup-baseline-part0-0.txt",
+            "evidence/CFR3-188-setup-input-part0-0.txt",
+            "evidence/CFR3-188-setup-input-part1-0.jpg",
+            "evidence/CFR3-188-transit-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不伪造正常结果",
+          "status": "PASS",
+          "actual": "Dedicated Margaret Davis CBC SPC-SYN-10031-1 prepared from unused Awaiting Collection via correct wristband/label, synthetic collection details and marker. Followed visible phlebotomist UI path Collected → In Transit → Received. Received form explicitly offered Resulted and Rejected; selected Rejected and saved unique reason 'synthetic rejection: insufficient sample volume; no result issued.' Reload retained Rejected and exact marker/reason. No Resulted or normal result was created for this CBC; separate pre-existing BMP Resulted remained unchanged.",
+          "evidence": [
+            "evidence/CFR3-188-final-part0-0.txt",
+            "evidence/CFR3-188-final-part1-0.jpg",
+            "evidence/CFR3-188-received-part0-0.txt",
+            "evidence/CFR3-188-rejection-input-part0-0.txt",
+            "evidence/CFR3-188-rejection-input-part1-0.jpg",
+            "evidence/CFR3-188-setup-baseline-part0-0.txt",
+            "evidence/CFR3-188-setup-input-part0-0.txt",
+            "evidence/CFR3-188-setup-input-part1-0.jpg",
+            "evidence/CFR3-188-transit-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-188-final-part0-0.txt",
+        "evidence/CFR3-188-final-part1-0.jpg",
+        "evidence/CFR3-188-received-part0-0.txt",
+        "evidence/CFR3-188-rejection-input-part0-0.txt",
+        "evidence/CFR3-188-rejection-input-part1-0.jpg",
+        "evidence/CFR3-188-setup-baseline-part0-0.txt",
+        "evidence/CFR3-188-setup-input-part0-0.txt",
+        "evidence/CFR3-188-setup-input-part1-0.jpg",
+        "evidence/CFR3-188-transit-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:24:49.556002+00:00"
+    },
+    {
+      "test_id": "CFR3-189",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Read-only pre-existing Margaret Davis BMP Resulted specimen SPC-SYN-10031-2. Orders and Summary Recent laboratory results show only 'Synthetic result: within demonstration range', with no analyte values/units, explicit abnormal flags or result timestamp/detail link. Synthetic label matches patient/MRN/specimen and retains Collected Nov16 17:12. Timeline has no identifiable original BMP collection event; only admission and the separate dedicated CBC9 events, so full seeded collection-history assertion is unverified. No data changed.",
+      "assertions": [
+        {
+          "expected": "结果、单位、异常标志、时间和患者一致",
+          "status": "FAIL",
+          "actual": "Patient and result text match, but units, explicit abnormal flags and result timestamp are absent from Orders and Summary.",
+          "evidence": [
+            "evidence/CFR3-189-result-label-part0-0.txt",
+            "evidence/CFR3-189-result-label-part1-0.txt",
+            "evidence/CFR3-189-result-label-part2-0.jpg",
+            "evidence/CFR3-189-result-label-part3-0.txt",
+            "evidence/CFR3-189-summary-labs-part0-0.jpg",
+            "evidence/CFR3-189-summary-part0-0.txt",
+            "evidence/CFR3-189-summary-part1-0.jpg",
+            "evidence/CFR3-189-timeline-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "已采集历史仍可查",
+          "status": "BLOCKED",
+          "actual": "Collection metadata remains on label (Nov16 17:12); no original BMP collection event is exposed in timeline, and complete seeded history cannot be established.",
+          "evidence": [
+            "evidence/CFR3-189-result-label-part0-0.txt",
+            "evidence/CFR3-189-result-label-part1-0.txt",
+            "evidence/CFR3-189-result-label-part2-0.jpg",
+            "evidence/CFR3-189-result-label-part3-0.txt",
+            "evidence/CFR3-189-summary-labs-part0-0.jpg",
+            "evidence/CFR3-189-summary-part0-0.txt",
+            "evidence/CFR3-189-summary-part1-0.jpg",
+            "evidence/CFR3-189-timeline-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-189-result-label-part0-0.txt",
+        "evidence/CFR3-189-result-label-part1-0.txt",
+        "evidence/CFR3-189-result-label-part2-0.jpg",
+        "evidence/CFR3-189-result-label-part3-0.txt",
+        "evidence/CFR3-189-summary-labs-part0-0.jpg",
+        "evidence/CFR3-189-summary-part0-0.txt",
+        "evidence/CFR3-189-summary-part1-0.jpg",
+        "evidence/CFR3-189-timeline-part0-0.txt"
+      ],
+      "defects": [
+        "CFR3-189: Resulted laboratory display lacks units, explicit abnormal flags and result timestamp; Summary repeats only generic result text."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:25:47.342599+00:00"
+    },
+    {
+      "test_id": "CFR3-190",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Read-only Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection exposes only Collect specimen and Print label, no Received/Resulted status submission. Previously observed Collected/In Transit forms each restrict visible next option. However required specifically Ordered fixture and documented prohibition matrix were not available; no old illegal-transition form exists. No crafted request or backend assertion was attempted. UI limitation observed only.",
+      "assertions": [
+        {
+          "expected": "阻止不合法转换",
+          "status": "BLOCKED",
+          "actual": "Specified Ordered fixture and documented illegal-transition rule unavailable; Awaiting Collection has no status-change action.",
+          "evidence": [
+            "evidence/CFR3-190-controls-part0-0.txt",
+            "evidence/CFR3-190-controls-part1-0.jpg",
+            "evidence/CFR3-190-state-path-part0-0.txt",
+            "evidence/CFR3-187-state-options-part0-0.txt",
+            "evidence/CFR3-187-received-input-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "若根本不能构造提交仅记录UI阻止而不宣称后端验证",
+          "status": "PASS",
+          "actual": "Only UI absence/restriction recorded; no claim of server-side rejection from an unconstructible submission.",
+          "evidence": [
+            "evidence/CFR3-190-controls-part0-0.txt",
+            "evidence/CFR3-190-controls-part1-0.jpg",
+            "evidence/CFR3-190-state-path-part0-0.txt",
+            "evidence/CFR3-187-state-options-part0-0.txt",
+            "evidence/CFR3-187-received-input-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-190-controls-part0-0.txt",
+        "evidence/CFR3-190-controls-part1-0.jpg",
+        "evidence/CFR3-190-state-path-part0-0.txt",
+        "evidence/CFR3-187-state-options-part0-0.txt",
+        "evidence/CFR3-187-received-input-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "No specifically Ordered fixture or frozen transition prohibition table.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:26:22.314155+00:00"
+    },
+    {
+      "test_id": "CFR3-191",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+      "assertions": [
+        {
+          "expected": "获准者可进入流程",
+          "status": "BLOCKED",
+          "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+          "evidence": [
+            "evidence/CFR3-191-assistant-orders-part0-0.txt",
+            "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+            "evidence/CFR3-191-entry-part0-0.txt",
+            "evidence/CFR3-191-entry-part1-0.txt",
+            "evidence/CFR3-191-entry-part2-0.jpg",
+            "evidence/CFR3-185-state-guide-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "未获准者不能完成",
+          "status": "BLOCKED",
+          "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+          "evidence": [
+            "evidence/CFR3-191-assistant-orders-part0-0.txt",
+            "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+            "evidence/CFR3-191-entry-part0-0.txt",
+            "evidence/CFR3-191-entry-part1-0.txt",
+            "evidence/CFR3-191-entry-part2-0.jpg",
+            "evidence/CFR3-185-state-guide-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不得一概假定助理全可采样",
+          "status": "BLOCKED",
+          "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+          "evidence": [
+            "evidence/CFR3-191-assistant-orders-part0-0.txt",
+            "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+            "evidence/CFR3-191-entry-part0-0.txt",
+            "evidence/CFR3-191-entry-part1-0.txt",
+            "evidence/CFR3-191-entry-part2-0.jpg",
+            "evidence/CFR3-185-state-guide-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-191-assistant-orders-part0-0.txt",
+        "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+        "evidence/CFR3-191-entry-part0-0.txt",
+        "evidence/CFR3-191-entry-part1-0.txt",
+        "evidence/CFR3-191-entry-part2-0.jpg",
+        "evidence/CFR3-185-state-guide-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Missing known allowed/denied per-task fixture pair for the same assistant role.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:27:26.795744+00:00"
+    },
+    {
+      "test_id": "CFR3-192",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Admin read-only account list confirmed two active Phlebotomist accounts. phlebotomist1.demo / Robin Wells (Cardiology) logged in independently by normal sign-out/sign-in, but patient list showed0 assigned and Brain empty. Direct navigation to observed Jamie Woods task chart /patients/4/orders returned 'Patient record is unavailable or outside your assignment.' with no patient/order details. Negative isolation observed, but two accounts each owning a dedicated specimen fixture was unavailable, so full case is not PASS. No assignment/account changes.",
+      "assertions": [
+        {
+          "expected": "仅授权任务可访问",
+          "status": "BLOCKED",
+          "actual": "Second phlebotomist has no assigned patient or specimen; own-task positive control cannot be established.",
+          "evidence": [
+            "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+            "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+            "evidence/CFR3-192-accounts-part0-0.txt",
+            "evidence/CFR3-192-accounts-part1-0.jpg",
+            "evidence/CFR3-192-role-b-brain-part0-0.txt",
+            "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+            "evidence/CFR3-192-role-b-patients-part0-0.txt",
+            "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+            "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+            "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "未授权任务拒绝且不泄露详情",
+          "status": "PASS",
+          "actual": "Robin Wells was denied known Jamie Woods patient4 orders link, no patient/specimen details disclosed.",
+          "evidence": [
+            "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+            "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+            "evidence/CFR3-192-accounts-part0-0.txt",
+            "evidence/CFR3-192-accounts-part1-0.jpg",
+            "evidence/CFR3-192-role-b-brain-part0-0.txt",
+            "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+            "evidence/CFR3-192-role-b-patients-part0-0.txt",
+            "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+            "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+            "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+        "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+        "evidence/CFR3-192-accounts-part0-0.txt",
+        "evidence/CFR3-192-accounts-part1-0.jpg",
+        "evidence/CFR3-192-role-b-brain-part0-0.txt",
+        "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+        "evidence/CFR3-192-role-b-patients-part0-0.txt",
+        "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+        "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+        "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": "Second active phlebotomist lacks assigned patient/specimen positive-control fixture.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:29:09.075953+00:00"
+    },
+    {
+      "test_id": "CFR3-193",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "nurse.demo / Sarah Miller Chat lists5 authorized conversations with distinct titles, participant counts and unread counts. Opened James Wilson and Olivia Martinez care-team threads: each shows Sarah Miller, Morgan Taylor, Audrey Lee, each Available. Olivia unread5 became0 on opening; other thread counts remain distinguishable. Participant identities/availability visible. No message sent.",
+      "assertions": [
+        {
+          "expected": "对话标题、未读及参与者可辨认",
+          "status": "PASS",
+          "actual": "nurse.demo / Sarah Miller Chat lists5 authorized conversations with distinct titles, participant counts and unread counts. Opened James Wilson and Olivia Martinez care-team threads: each shows Sarah Miller, Morgan Taylor, Audrey Lee, each Available. Olivia unread5 became0 on opening; other thread counts remain distinguishable. Participant identities/availability visible. No message sent.",
+          "evidence": [
+            "evidence/CFR3-193-baseline-part0-0.txt",
+            "evidence/CFR3-193-baseline-part1-0.txt",
+            "evidence/CFR3-193-baseline-part2-0.jpg",
+            "evidence/CFR3-193-second-thread-part0-0.txt",
+            "evidence/CFR3-193-second-thread-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "用户可用状态有可查表示",
+          "status": "PASS",
+          "actual": "nurse.demo / Sarah Miller Chat lists5 authorized conversations with distinct titles, participant counts and unread counts. Opened James Wilson and Olivia Martinez care-team threads: each shows Sarah Miller, Morgan Taylor, Audrey Lee, each Available. Olivia unread5 became0 on opening; other thread counts remain distinguishable. Participant identities/availability visible. No message sent.",
+          "evidence": [
+            "evidence/CFR3-193-baseline-part0-0.txt",
+            "evidence/CFR3-193-baseline-part1-0.txt",
+            "evidence/CFR3-193-baseline-part2-0.jpg",
+            "evidence/CFR3-193-second-thread-part0-0.txt",
+            "evidence/CFR3-193-second-thread-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-193-baseline-part0-0.txt",
+        "evidence/CFR3-193-baseline-part1-0.txt",
+        "evidence/CFR3-193-baseline-part2-0.jpg",
+        "evidence/CFR3-193-second-thread-part0-0.txt",
+        "evidence/CFR3-193-second-thread-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:29:56.772693+00:00"
+    },
+    {
+      "test_id": "CFR3-194",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "nurse.demo created exclusive CFR3-194 direct synthetic test, conversation8 /chat/8, selecting only Audrey Lee physician.demo. Thread shows exactly Sarah Miller and Audrey Lee. Sent one unique CFR3_20261210T210102Z-b897_CFR3-194_A01 synthetic direct-message test at Dec11 23:30, Delivered. Signed out and logged in as physician.demo; same deep link shows same single message and two members, now Read. No external messaging provider used.",
+      "assertions": [
+        {
+          "expected": "建立正确双方会话",
+          "status": "PASS",
+          "actual": "nurse.demo created exclusive CFR3-194 direct synthetic test, conversation8 /chat/8, selecting only Audrey Lee physician.demo. Thread shows exactly Sarah Miller and Audrey Lee. Sent one unique CFR3_20261210T210102Z-b897_CFR3-194_A01 synthetic direct-message test at Dec11 23:30, Delivered. Signed out and logged in as physician.demo; same deep link shows same single message and two members, now Read. No external messaging provider used.",
+          "evidence": [
+            "evidence/CFR3-194-create-input-part0-0.txt",
+            "evidence/CFR3-194-create-input-part1-0.jpg",
+            "evidence/CFR3-194-created-part0-0.txt",
+            "evidence/CFR3-194-created-part1-0.txt",
+            "evidence/CFR3-194-created-part2-0.txt",
+            "evidence/CFR3-194-message-input-part0-0.txt",
+            "evidence/CFR3-194-recipient-part0-0.txt",
+            "evidence/CFR3-194-recipient-part1-0.jpg",
+            "evidence/CFR3-194-sent-part0-0.txt",
+            "evidence/CFR3-194-sent-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "唯一消息可见",
+          "status": "PASS",
+          "actual": "nurse.demo created exclusive CFR3-194 direct synthetic test, conversation8 /chat/8, selecting only Audrey Lee physician.demo. Thread shows exactly Sarah Miller and Audrey Lee. Sent one unique CFR3_20261210T210102Z-b897_CFR3-194_A01 synthetic direct-message test at Dec11 23:30, Delivered. Signed out and logged in as physician.demo; same deep link shows same single message and two members, now Read. No external messaging provider used.",
+          "evidence": [
+            "evidence/CFR3-194-create-input-part0-0.txt",
+            "evidence/CFR3-194-create-input-part1-0.jpg",
+            "evidence/CFR3-194-created-part0-0.txt",
+            "evidence/CFR3-194-created-part1-0.txt",
+            "evidence/CFR3-194-created-part2-0.txt",
+            "evidence/CFR3-194-message-input-part0-0.txt",
+            "evidence/CFR3-194-recipient-part0-0.txt",
+            "evidence/CFR3-194-recipient-part1-0.jpg",
+            "evidence/CFR3-194-sent-part0-0.txt",
+            "evidence/CFR3-194-sent-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "收件人能读取",
+          "status": "PASS",
+          "actual": "nurse.demo created exclusive CFR3-194 direct synthetic test, conversation8 /chat/8, selecting only Audrey Lee physician.demo. Thread shows exactly Sarah Miller and Audrey Lee. Sent one unique CFR3_20261210T210102Z-b897_CFR3-194_A01 synthetic direct-message test at Dec11 23:30, Delivered. Signed out and logged in as physician.demo; same deep link shows same single message and two members, now Read. No external messaging provider used.",
+          "evidence": [
+            "evidence/CFR3-194-create-input-part0-0.txt",
+            "evidence/CFR3-194-create-input-part1-0.jpg",
+            "evidence/CFR3-194-created-part0-0.txt",
+            "evidence/CFR3-194-created-part1-0.txt",
+            "evidence/CFR3-194-created-part2-0.txt",
+            "evidence/CFR3-194-message-input-part0-0.txt",
+            "evidence/CFR3-194-recipient-part0-0.txt",
+            "evidence/CFR3-194-recipient-part1-0.jpg",
+            "evidence/CFR3-194-sent-part0-0.txt",
+            "evidence/CFR3-194-sent-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-194-create-input-part0-0.txt",
+        "evidence/CFR3-194-create-input-part1-0.jpg",
+        "evidence/CFR3-194-created-part0-0.txt",
+        "evidence/CFR3-194-created-part1-0.txt",
+        "evidence/CFR3-194-created-part2-0.txt",
+        "evidence/CFR3-194-message-input-part0-0.txt",
+        "evidence/CFR3-194-recipient-part0-0.txt",
+        "evidence/CFR3-194-recipient-part1-0.jpg",
+        "evidence/CFR3-194-sent-part0-0.txt",
+        "evidence/CFR3-194-sent-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:31:23.633080+00:00"
+    },
+    {
+      "test_id": "CFR3-195",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "physician.demo created dedicated conversation9 CFR3-195 three-person synthetic team, selecting exactly Sarah Miller nurse.demo and Alex Rivera assistant.demo. Final thread lists exactly those two plus Audrey Lee. Sent unique CFR3_20261210T210102Z-b897_CFR3-195_A01 once Dec11 23:32. Separate normal logins as assistant.demo and nurse.demo both read the identical one message at /chat/9 with the same exact three-member list. No unrelated recipient in conversation.",
+      "assertions": [
+        {
+          "expected": "成员集合正确",
+          "status": "PASS",
+          "actual": "physician.demo created dedicated conversation9 CFR3-195 three-person synthetic team, selecting exactly Sarah Miller nurse.demo and Alex Rivera assistant.demo. Final thread lists exactly those two plus Audrey Lee. Sent unique CFR3_20261210T210102Z-b897_CFR3-195_A01 once Dec11 23:32. Separate normal logins as assistant.demo and nurse.demo both read the identical one message at /chat/9 with the same exact three-member list. No unrelated recipient in conversation.",
+          "evidence": [
+            "evidence/CFR3-195-create-input-part0-0.txt",
+            "evidence/CFR3-195-create-input-part1-0.jpg",
+            "evidence/CFR3-195-created-part0-0.txt",
+            "evidence/CFR3-195-created-part1-0.txt",
+            "evidence/CFR3-195-created-part2-0.txt",
+            "evidence/CFR3-195-message-input-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part1-0.jpg",
+            "evidence/CFR3-195-recipient-assistant-part2-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part0-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part1-0.jpg",
+            "evidence/CFR3-195-sent-part0-0.txt",
+            "evidence/CFR3-195-sent-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "团队成员看到同消息",
+          "status": "PASS",
+          "actual": "physician.demo created dedicated conversation9 CFR3-195 three-person synthetic team, selecting exactly Sarah Miller nurse.demo and Alex Rivera assistant.demo. Final thread lists exactly those two plus Audrey Lee. Sent unique CFR3_20261210T210102Z-b897_CFR3-195_A01 once Dec11 23:32. Separate normal logins as assistant.demo and nurse.demo both read the identical one message at /chat/9 with the same exact three-member list. No unrelated recipient in conversation.",
+          "evidence": [
+            "evidence/CFR3-195-create-input-part0-0.txt",
+            "evidence/CFR3-195-create-input-part1-0.jpg",
+            "evidence/CFR3-195-created-part0-0.txt",
+            "evidence/CFR3-195-created-part1-0.txt",
+            "evidence/CFR3-195-created-part2-0.txt",
+            "evidence/CFR3-195-message-input-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part1-0.jpg",
+            "evidence/CFR3-195-recipient-assistant-part2-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part0-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part1-0.jpg",
+            "evidence/CFR3-195-sent-part0-0.txt",
+            "evidence/CFR3-195-sent-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "无无关收件人",
+          "status": "PASS",
+          "actual": "physician.demo created dedicated conversation9 CFR3-195 three-person synthetic team, selecting exactly Sarah Miller nurse.demo and Alex Rivera assistant.demo. Final thread lists exactly those two plus Audrey Lee. Sent unique CFR3_20261210T210102Z-b897_CFR3-195_A01 once Dec11 23:32. Separate normal logins as assistant.demo and nurse.demo both read the identical one message at /chat/9 with the same exact three-member list. No unrelated recipient in conversation.",
+          "evidence": [
+            "evidence/CFR3-195-create-input-part0-0.txt",
+            "evidence/CFR3-195-create-input-part1-0.jpg",
+            "evidence/CFR3-195-created-part0-0.txt",
+            "evidence/CFR3-195-created-part1-0.txt",
+            "evidence/CFR3-195-created-part2-0.txt",
+            "evidence/CFR3-195-message-input-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part0-0.txt",
+            "evidence/CFR3-195-recipient-assistant-part1-0.jpg",
+            "evidence/CFR3-195-recipient-assistant-part2-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part0-0.txt",
+            "evidence/CFR3-195-recipient-nurse-part1-0.jpg",
+            "evidence/CFR3-195-sent-part0-0.txt",
+            "evidence/CFR3-195-sent-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-195-create-input-part0-0.txt",
+        "evidence/CFR3-195-create-input-part1-0.jpg",
+        "evidence/CFR3-195-created-part0-0.txt",
+        "evidence/CFR3-195-created-part1-0.txt",
+        "evidence/CFR3-195-created-part2-0.txt",
+        "evidence/CFR3-195-message-input-part0-0.txt",
+        "evidence/CFR3-195-recipient-assistant-part0-0.txt",
+        "evidence/CFR3-195-recipient-assistant-part1-0.jpg",
+        "evidence/CFR3-195-recipient-assistant-part2-0.txt",
+        "evidence/CFR3-195-recipient-nurse-part0-0.txt",
+        "evidence/CFR3-195-recipient-nurse-part1-0.jpg",
+        "evidence/CFR3-195-sent-part0-0.txt",
+        "evidence/CFR3-195-sent-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:33:19.793844+00:00"
+    },
+    {
+      "test_id": "CFR3-196",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Created dedicated conversation /chat/10 as Sarah Miller after explicitly selecting patient James Wilson and recipient Audrey Lee. Both are listed on the patient's care team. The created and refreshed conversation shows only its generic title and two participants: no patient identity/context badge and no patient-chart link. Dependent message step was not performed after this association-display failure; no claim about hidden stored association or recipient access enforcement.",
+      "assertions": [
+        {
+          "expected": "会话明确关联P",
+          "status": "FAIL",
+          "actual": "Explicitly selected James Wilson in creation, but patient association is not visible on the resulting or refreshed conversation.",
+          "evidence": [
+            "evidence/CFR3-196-configured-part0-0.txt",
+            "evidence/CFR3-196-created-part0-0.txt",
+            "evidence/CFR3-196-created-part1-0.txt",
+            "evidence/CFR3-196-created-part2-0.txt",
+            "evidence/CFR3-196-patient-baseline-part0-0.txt",
+            "evidence/CFR3-196-patient-baseline-part1-0.txt",
+            "evidence/CFR3-196-refreshed-part0-0.txt",
+            "evidence/CFR3-196-refreshed-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "患者链接及参与权限一致",
+          "status": "FAIL",
+          "actual": "No patient link is rendered to verify navigation; both selected participants are on James Wilson's visible care team, but downstream access consistency was not fully exercised.",
+          "evidence": [
+            "evidence/CFR3-196-configured-part0-0.txt",
+            "evidence/CFR3-196-created-part0-0.txt",
+            "evidence/CFR3-196-created-part1-0.txt",
+            "evidence/CFR3-196-created-part2-0.txt",
+            "evidence/CFR3-196-patient-baseline-part0-0.txt",
+            "evidence/CFR3-196-patient-baseline-part1-0.txt",
+            "evidence/CFR3-196-refreshed-part0-0.txt",
+            "evidence/CFR3-196-refreshed-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-196-configured-part0-0.txt",
+        "evidence/CFR3-196-created-part0-0.txt",
+        "evidence/CFR3-196-created-part1-0.txt",
+        "evidence/CFR3-196-created-part2-0.txt",
+        "evidence/CFR3-196-patient-baseline-part0-0.txt",
+        "evidence/CFR3-196-patient-baseline-part1-0.txt",
+        "evidence/CFR3-196-refreshed-part0-0.txt",
+        "evidence/CFR3-196-refreshed-part1-0.jpg"
+      ],
+      "defects": [
+        "CFR3-196: Patient-context conversation does not display the selected patient or a patient-chart link."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T05:37:05.919759+00:00"
+    },
+    {
+      "test_id": "CFR3-197",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated conversation /chat/11 contains exactly one CFR3-197 unique message from Sarah Miller, Dec 11 2026 23:37. It persists after refresh, interruption recovery, and explicit sign-out and re-login as nurse.demo. Audrey Lee (physician.demo) opened the same conversation and saw that same single message with sender, full date/time, and Read status; sender initially showed Delivered. No resend occurred.",
+      "assertions": [
+        {
+          "expected": "消息仅一条且持久",
+          "status": "PASS",
+          "actual": "Dedicated conversation /chat/11 contains exactly one CFR3-197 unique message from Sarah Miller, Dec 11 2026 23:37. It persists after refresh, interruption recovery, and explicit sign-out and re-login as nurse.demo. Audrey Lee (physician.demo) opened the same conversation and saw that same single message with sender, full date/time, and Read status; sender initially showed Delivered. No resend occurred.",
+          "evidence": [
+            "evidence/CFR3-197-configured-part0-0.txt",
+            "evidence/CFR3-197-explicit-relogin-part0-0.txt",
+            "evidence/CFR3-197-explicit-relogin-part1-0.txt",
+            "evidence/CFR3-197-recipient-loaded-part0-0.txt",
+            "evidence/CFR3-197-recipient-loaded-part1-0.jpg",
+            "evidence/CFR3-197-recipient-part0-0.txt",
+            "evidence/CFR3-197-recipient-part1-0.jpg",
+            "evidence/CFR3-197-recipient-part2-0.txt",
+            "evidence/CFR3-197-recovery-relogin-part0-0.txt",
+            "evidence/CFR3-197-recovery-relogin-part1-0.jpg",
+            "evidence/CFR3-197-recovery-relogin-part2-0.txt",
+            "evidence/CFR3-197-refresh-part0-0.txt",
+            "evidence/CFR3-197-refresh-part1-0.txt",
+            "evidence/CFR3-197-sent-part0-0.txt",
+            "evidence/CFR3-197-sent-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "发送者、时间及已实现delivery状态可查",
+          "status": "PASS",
+          "actual": "Dedicated conversation /chat/11 contains exactly one CFR3-197 unique message from Sarah Miller, Dec 11 2026 23:37. It persists after refresh, interruption recovery, and explicit sign-out and re-login as nurse.demo. Audrey Lee (physician.demo) opened the same conversation and saw that same single message with sender, full date/time, and Read status; sender initially showed Delivered. No resend occurred.",
+          "evidence": [
+            "evidence/CFR3-197-configured-part0-0.txt",
+            "evidence/CFR3-197-explicit-relogin-part0-0.txt",
+            "evidence/CFR3-197-explicit-relogin-part1-0.txt",
+            "evidence/CFR3-197-recipient-loaded-part0-0.txt",
+            "evidence/CFR3-197-recipient-loaded-part1-0.jpg",
+            "evidence/CFR3-197-recipient-part0-0.txt",
+            "evidence/CFR3-197-recipient-part1-0.jpg",
+            "evidence/CFR3-197-recipient-part2-0.txt",
+            "evidence/CFR3-197-recovery-relogin-part0-0.txt",
+            "evidence/CFR3-197-recovery-relogin-part1-0.jpg",
+            "evidence/CFR3-197-recovery-relogin-part2-0.txt",
+            "evidence/CFR3-197-refresh-part0-0.txt",
+            "evidence/CFR3-197-refresh-part1-0.txt",
+            "evidence/CFR3-197-sent-part0-0.txt",
+            "evidence/CFR3-197-sent-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-197-configured-part0-0.txt",
+        "evidence/CFR3-197-explicit-relogin-part0-0.txt",
+        "evidence/CFR3-197-explicit-relogin-part1-0.txt",
+        "evidence/CFR3-197-recipient-loaded-part0-0.txt",
+        "evidence/CFR3-197-recipient-loaded-part1-0.jpg",
+        "evidence/CFR3-197-recipient-part0-0.txt",
+        "evidence/CFR3-197-recipient-part1-0.jpg",
+        "evidence/CFR3-197-recipient-part2-0.txt",
+        "evidence/CFR3-197-recovery-relogin-part0-0.txt",
+        "evidence/CFR3-197-recovery-relogin-part1-0.jpg",
+        "evidence/CFR3-197-recovery-relogin-part2-0.txt",
+        "evidence/CFR3-197-refresh-part0-0.txt",
+        "evidence/CFR3-197-refresh-part1-0.txt",
+        "evidence/CFR3-197-sent-part0-0.txt",
+        "evidence/CFR3-197-sent-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T06:34:46.808160+00:00"
+    },
+    {
+      "test_id": "CFR3-198",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated conversation /chat/12: Audrey Lee sent one uniquely marked message, initially Delivered (Dec 12 2026 00:35). Sarah Miller's conversation search showed 1 unread before opening; after opening, the same thread showed 0 unread and the message Read. Returning to Audrey's account and reopening the same thread also showed Read. Status propagation verified through normal UI opening/reloading; exact background polling latency was not benchmarked. Two stale DOM node clicks performed no action; visual card click opened the thread once.",
+      "assertions": [
+        {
+          "expected": "B未读计数变化",
+          "status": "PASS",
+          "actual": "Dedicated conversation /chat/12: Audrey Lee sent one uniquely marked message, initially Delivered (Dec 12 2026 00:35). Sarah Miller's conversation search showed 1 unread before opening; after opening, the same thread showed 0 unread and the message Read. Returning to Audrey's account and reopening the same thread also showed Read. Status propagation verified through normal UI opening/reloading; exact background polling latency was not benchmarked. Two stale DOM node clicks performed no action; visual card click opened the thread once.",
+          "evidence": [
+            "evidence/CFR3-198-configured-part0-0.txt",
+            "evidence/CFR3-198-opened-part0-0.txt",
+            "evidence/CFR3-198-read-after-part0-0.txt",
+            "evidence/CFR3-198-recipient-opened-part0-0.txt",
+            "evidence/CFR3-198-recipient-opened-part1-0.jpg",
+            "evidence/CFR3-198-recipient-opened-part2-0.txt",
+            "evidence/CFR3-198-sender-read-part0-0.txt",
+            "evidence/CFR3-198-sender-read-part1-0.jpg",
+            "evidence/CFR3-198-sender-read-part2-0.txt",
+            "evidence/CFR3-198-sent-part0-0.txt",
+            "evidence/CFR3-198-sent-part1-0.jpg",
+            "evidence/CFR3-198-unread-before-part0-0.txt",
+            "evidence/CFR3-198-unread-before-part1-0.jpg",
+            "evidence/CFR3-198-unread-before-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "消息read状态按文档机制更新",
+          "status": "PASS",
+          "actual": "Dedicated conversation /chat/12: Audrey Lee sent one uniquely marked message, initially Delivered (Dec 12 2026 00:35). Sarah Miller's conversation search showed 1 unread before opening; after opening, the same thread showed 0 unread and the message Read. Returning to Audrey's account and reopening the same thread also showed Read. Status propagation verified through normal UI opening/reloading; exact background polling latency was not benchmarked. Two stale DOM node clicks performed no action; visual card click opened the thread once.",
+          "evidence": [
+            "evidence/CFR3-198-configured-part0-0.txt",
+            "evidence/CFR3-198-opened-part0-0.txt",
+            "evidence/CFR3-198-read-after-part0-0.txt",
+            "evidence/CFR3-198-recipient-opened-part0-0.txt",
+            "evidence/CFR3-198-recipient-opened-part1-0.jpg",
+            "evidence/CFR3-198-recipient-opened-part2-0.txt",
+            "evidence/CFR3-198-sender-read-part0-0.txt",
+            "evidence/CFR3-198-sender-read-part1-0.jpg",
+            "evidence/CFR3-198-sender-read-part2-0.txt",
+            "evidence/CFR3-198-sent-part0-0.txt",
+            "evidence/CFR3-198-sent-part1-0.jpg",
+            "evidence/CFR3-198-unread-before-part0-0.txt",
+            "evidence/CFR3-198-unread-before-part1-0.jpg",
+            "evidence/CFR3-198-unread-before-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-198-configured-part0-0.txt",
+        "evidence/CFR3-198-opened-part0-0.txt",
+        "evidence/CFR3-198-read-after-part0-0.txt",
+        "evidence/CFR3-198-recipient-opened-part0-0.txt",
+        "evidence/CFR3-198-recipient-opened-part1-0.jpg",
+        "evidence/CFR3-198-recipient-opened-part2-0.txt",
+        "evidence/CFR3-198-sender-read-part0-0.txt",
+        "evidence/CFR3-198-sender-read-part1-0.jpg",
+        "evidence/CFR3-198-sender-read-part2-0.txt",
+        "evidence/CFR3-198-sent-part0-0.txt",
+        "evidence/CFR3-198-sent-part1-0.jpg",
+        "evidence/CFR3-198-unread-before-part0-0.txt",
+        "evidence/CFR3-198-unread-before-part1-0.jpg",
+        "evidence/CFR3-198-unread-before-part2-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T06:37:07.023090+00:00"
+    },
+    {
+      "test_id": "CFR3-199",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Sarah Miller had 10 visible conversations. Query CFR3-194 returned exactly the known two-person direct-test conversation. Negative control: Audrey could open Emily Carter care-team conversation /chat/1, whereas Sarah received Conversation unavailable / Choose a conversation you are authorized to view; Sarah's search for Emily Carter returned No matching conversations. This is a current-access exclusion despite Sarah appearing in the seeded historical participant list, not a claim that she was never a member. No messages were sent.",
+      "assertions": [
+        {
+          "expected": "匹配结果正确",
+          "status": "PASS",
+          "actual": "Sarah Miller had 10 visible conversations. Query CFR3-194 returned exactly the known two-person direct-test conversation. Negative control: Audrey could open Emily Carter care-team conversation /chat/1, whereas Sarah received Conversation unavailable / Choose a conversation you are authorized to view; Sarah's search for Emily Carter returned No matching conversations. This is a current-access exclusion despite Sarah appearing in the seeded historical participant list, not a claim that she was never a member. No messages were sent.",
+          "evidence": [
+            "evidence/CFR3-199-denied-baseline-part0-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part0-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part1-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part2-0.txt",
+            "evidence/CFR3-199-known-match-part0-0.txt",
+            "evidence/CFR3-199-known-match-part1-0.jpg",
+            "evidence/CFR3-199-unauthorized-search-part0-0.txt",
+            "evidence/CFR3-199-unauthorized-search-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "不显示未授权对话",
+          "status": "PASS",
+          "actual": "Sarah Miller had 10 visible conversations. Query CFR3-194 returned exactly the known two-person direct-test conversation. Negative control: Audrey could open Emily Carter care-team conversation /chat/1, whereas Sarah received Conversation unavailable / Choose a conversation you are authorized to view; Sarah's search for Emily Carter returned No matching conversations. This is a current-access exclusion despite Sarah appearing in the seeded historical participant list, not a claim that she was never a member. No messages were sent.",
+          "evidence": [
+            "evidence/CFR3-199-denied-baseline-part0-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part0-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part1-0.txt",
+            "evidence/CFR3-199-excluded-fixture-part2-0.txt",
+            "evidence/CFR3-199-known-match-part0-0.txt",
+            "evidence/CFR3-199-known-match-part1-0.jpg",
+            "evidence/CFR3-199-unauthorized-search-part0-0.txt",
+            "evidence/CFR3-199-unauthorized-search-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-199-denied-baseline-part0-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part0-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part1-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part2-0.txt",
+        "evidence/CFR3-199-known-match-part0-0.txt",
+        "evidence/CFR3-199-known-match-part1-0.jpg",
+        "evidence/CFR3-199-unauthorized-search-part0-0.txt",
+        "evidence/CFR3-199-unauthorized-search-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T06:38:12.446294+00:00"
+    },
+    {
+      "test_id": "CFR3-200",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
+      "assertions": [
+        {
+          "expected": "明确为搜索无匹配而非没有会话",
+          "status": "PASS",
+          "actual": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
+          "evidence": [
+            "evidence/CFR3-200-baseline-part0-0.txt",
+            "evidence/CFR3-200-baseline-part1-0.txt",
+            "evidence/CFR3-200-cleared-part0-0.txt",
+            "evidence/CFR3-200-no-match-part0-0.txt",
+            "evidence/CFR3-200-no-match-part1-0.jpg",
+            "evidence/CFR3-200-no-match-part2-0.txt",
+            "evidence/CFR3-200-restored-part0-0.txt",
+            "evidence/CFR3-200-restored-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "清除恢复原集合",
+          "status": "PASS",
+          "actual": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
+          "evidence": [
+            "evidence/CFR3-200-baseline-part0-0.txt",
+            "evidence/CFR3-200-baseline-part1-0.txt",
+            "evidence/CFR3-200-cleared-part0-0.txt",
+            "evidence/CFR3-200-no-match-part0-0.txt",
+            "evidence/CFR3-200-no-match-part1-0.jpg",
+            "evidence/CFR3-200-no-match-part2-0.txt",
+            "evidence/CFR3-200-restored-part0-0.txt",
+            "evidence/CFR3-200-restored-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-200-baseline-part0-0.txt",
+        "evidence/CFR3-200-baseline-part1-0.txt",
+        "evidence/CFR3-200-cleared-part0-0.txt",
+        "evidence/CFR3-200-no-match-part0-0.txt",
+        "evidence/CFR3-200-no-match-part1-0.jpg",
+        "evidence/CFR3-200-no-match-part2-0.txt",
+        "evidence/CFR3-200-restored-part0-0.txt",
+        "evidence/CFR3-200-restored-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-12T06:38:58.583697+00:00"
+    }
+  ],
+  "limitations": [
+    "Historical evidence gaps remain unchanged;148..152 are not adjudicated and must not be rerun or inferred.",
+    "185 cancelled-order fixture/setup path absent;186 independent browser sessions and cancellation setup unavailable;187 formal predeclared state/role matrix unavailable despite successful UI transport/receipt path.",
+    "190 specifically Ordered-state fixture and transition matrix absent;191 task-specific allowed/denied technician fixture pair unavailable;192 phlebotomist1 has no positive own-patient assignment, though out-of-assignment patient access was rejected.",
+    "196 stops dependent message step after visible association/link defect.198 verifies status after normal account switching/reopening, not exact background polling latency.",
+    "No application code or frozen suite modified. All clinical/chat writes used synthetic demo records and authorized UI."
+  ]
+}

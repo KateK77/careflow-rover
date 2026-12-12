@@ -1,0 +1,2013 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: DA
+  - strong: Demo Administrator
+  - generic: Administrator
+  - generic: admin.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Demo administration" [level=1]
+  - paragraph: Inspect the simulation. Preserve accountability.
+  - button "Reset synthetic data"
+  - heading "Dedicated demo accounts" [level=2]
+  - table:
+    - rowgroup:
+      - row "User Role Status Action":
+        - columnheader "User"
+        - columnheader "Role"
+        - columnheader "Status"
+        - columnheader "Action"
+    - rowgroup:
+      - row "nurse.demo Registered Nurse Active Deactivate":
+        - cell "nurse.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant.demo Patient Care Technician Active Deactivate":
+        - cell "assistant.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge.demo Charge Nurse Active Deactivate":
+        - cell "charge.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician.demo Physician Active Deactivate":
+        - cell "physician.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "admin.demo Administrator Active Current account":
+        - cell "admin.demo"
+        - cell "Administrator"
+        - cell "Active"
+        - cell "Current account"
+      - row "nurse01.demo Registered Nurse Active Deactivate":
+        - cell "nurse01.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse02.demo Registered Nurse Active Deactivate":
+        - cell "nurse02.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse03.demo Registered Nurse Active Deactivate":
+        - cell "nurse03.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse04.demo Registered Nurse Active Deactivate":
+        - cell "nurse04.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse05.demo Registered Nurse Active Deactivate":
+        - cell "nurse05.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse06.demo Registered Nurse Active Deactivate":
+        - cell "nurse06.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse07.demo Registered Nurse Active Deactivate":
+        - cell "nurse07.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse08.demo Registered Nurse Active Deactivate":
+        - cell "nurse08.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse09.demo Registered Nurse Active Deactivate":
+        - cell "nurse09.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse10.demo Registered Nurse Active Deactivate":
+        - cell "nurse10.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse11.demo Registered Nurse Active Deactivate":
+        - cell "nurse11.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant1.demo Patient Care Technician Active Deactivate":
+        - cell "assistant1.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant2.demo Patient Care Technician Active Deactivate":
+        - cell "assistant2.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant3.demo Patient Care Technician Active Deactivate":
+        - cell "assistant3.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician1.demo Physician Active Deactivate":
+        - cell "physician1.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician2.demo Physician Active Deactivate":
+        - cell "physician2.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist1.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist1.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge1.demo Charge Nurse Active Deactivate":
+        - cell "charge1.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+  - heading "Append-only audit history" [level=2]
+  - textbox "Search audit history":
+    - /placeholder: Action, username, outcome, or target ID
+  - button "Search"
+  - table:
+    - rowgroup:
+      - row "Timestamp Actor / role Action Target Outcome":
+        - columnheader "Timestamp"
+        - columnheader "Actor / role"
+        - columnheader "Action"
+        - columnheader "Target"
+        - columnheader "Outcome"
+    - rowgroup:
+      - 'row "Dec 11 · 23:27 Demo Administrator / admin sign_in Encounter # Success"':
+        - cell "Dec 11 · 23:27"
+        - cell "Demo Administrator / admin"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:27 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 11 · 23:27"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:26 Alex Rivera / assistant chart_opened Encounter #4 Success"':
+        - cell "Dec 11 · 23:26"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #4"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:26 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 11 · 23:26"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:26 Jamie Woods / phlebotomist sign_out Encounter # Success"':
+        - cell "Dec 11 · 23:26"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:26 Jamie Woods / phlebotomist chart_opened Encounter #4 Success"':
+        - cell "Dec 11 · 23:26"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #4"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:25 Jamie Woods / phlebotomist chart_opened Encounter #4 Success"':
+        - cell "Dec 11 · 23:25"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #4"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:25 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:25"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:25 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:25"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:24 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:24 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:24 Jamie Woods / phlebotomist lab_transition LaboratoryOrder #9 Success"':
+        - cell "Dec 11 · 23:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_transition"
+        - 'cell "LaboratoryOrder #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:24 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:24 Jamie Woods / phlebotomist lab_transition LaboratoryOrder #9 Success"':
+        - cell "Dec 11 · 23:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_transition"
+        - 'cell "LaboratoryOrder #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:23 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:23 Jamie Woods / phlebotomist lab_transition LaboratoryOrder #9 Success"':
+        - cell "Dec 11 · 23:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_transition"
+        - 'cell "LaboratoryOrder #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:23 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:23 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #9 Success"':
+        - cell "Dec 11 · 23:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:22 Jamie Woods / phlebotomist lab_start LaboratoryOrder #9 Success"':
+        - cell "Dec 11 · 23:22"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:22 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:22"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:21 Jamie Woods / phlebotomist chart_opened Encounter #5 Success"':
+        - cell "Dec 11 · 23:21"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:21 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:21"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:21 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:21"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:21 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:21"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:21 Jamie Woods / phlebotomist lab_transition LaboratoryOrder #15 Success"':
+        - cell "Dec 11 · 23:21"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_transition"
+        - 'cell "LaboratoryOrder #15"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:20 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:20"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:20 Jamie Woods / phlebotomist lab_transition LaboratoryOrder #15 Success"':
+        - cell "Dec 11 · 23:20"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_transition"
+        - 'cell "LaboratoryOrder #15"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:20 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:20"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:20 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #15 Success"':
+        - cell "Dec 11 · 23:20"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #15"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:19 Jamie Woods / phlebotomist lab_start LaboratoryOrder #15 Success"':
+        - cell "Dec 11 · 23:19"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #15"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:19 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:19"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:19 Jamie Woods / phlebotomist chart_opened Encounter #8 Success"':
+        - cell "Dec 11 · 23:19"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:18 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 23:18"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:18 Jamie Woods / phlebotomist sign_in Encounter # Success"':
+        - cell "Dec 11 · 23:18"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:18 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 11 · 23:18"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:17 Audrey Lee / physician chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 23:17"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:17 Audrey Lee / physician chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:17"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:17 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 11 · 23:17"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:16 Jamie Woods / phlebotomist sign_out Encounter # Success"':
+        - cell "Dec 11 · 23:16"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:15 Jamie Woods / phlebotomist chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:15 Jamie Woods / phlebotomist chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:15 Jamie Woods / phlebotomist chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:15 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #13 Success"':
+        - cell "Dec 11 · 23:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #13"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:14 Jamie Woods / phlebotomist lab_start LaboratoryOrder #13 Success"':
+        - cell "Dec 11 · 23:14"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #13"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:14 Jamie Woods / phlebotomist chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:14"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:13 Jamie Woods / phlebotomist chart_opened Encounter #7 Success"':
+        - cell "Dec 11 · 23:13"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:13 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 23:13"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:12 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 23:12"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:12 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 23:12"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:12 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 23:12"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:11 Jamie Woods / phlebotomist lab_start LaboratoryOrder #11 Success"':
+        - cell "Dec 11 · 23:11"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #11"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:11 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 23:11"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:10 Jamie Woods / phlebotomist chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 23:10"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:09 Jamie Woods / phlebotomist lab_start LaboratoryOrder #27 Success"':
+        - cell "Dec 11 · 23:09"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #27"'
+        - cell "Success"
+      - 'row "Dec 11 · 23:07 Jamie Woods / phlebotomist chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 23:07"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:39 Jamie Woods / phlebotomist chart_opened Encounter #13 Success"':
+        - cell "Dec 11 · 22:39"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #13"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:39 Jamie Woods / phlebotomist lab_start LaboratoryOrder #25 Success"':
+        - cell "Dec 11 · 22:39"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #25"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:38 Jamie Woods / phlebotomist chart_opened Encounter #13 Success"':
+        - cell "Dec 11 · 22:38"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #13"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:37 Jamie Woods / phlebotomist chart_opened Encounter #12 Success"':
+        - cell "Dec 11 · 22:37"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #12"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:37 Jamie Woods / phlebotomist chart_opened Encounter #12 Success"':
+        - cell "Dec 11 · 22:37"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #12"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:36 Jamie Woods / phlebotomist chart_opened Encounter #11 Success"':
+        - cell "Dec 11 · 22:36"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #11"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:36 Jamie Woods / phlebotomist request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 22:36"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 22:35 Jamie Woods / phlebotomist lab_start LaboratoryOrder #21 Success"':
+        - cell "Dec 11 · 22:35"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #21"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:35 Jamie Woods / phlebotomist chart_opened Encounter #11 Success"':
+        - cell "Dec 11 · 22:35"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #11"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:35 Jamie Woods / phlebotomist chart_opened Encounter #10 Success"':
+        - cell "Dec 11 · 22:35"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #10"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:35 Jamie Woods / phlebotomist request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 22:35"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 22:34 Jamie Woods / phlebotomist chart_opened Encounter #10 Success"':
+        - cell "Dec 11 · 22:34"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #10"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:31 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:31"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:31 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:31"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:31 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #83 Success"':
+        - cell "Dec 11 · 22:31"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #83"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:30 Jamie Woods / phlebotomist lab_start LaboratoryOrder #83 Success"':
+        - cell "Dec 11 · 22:30"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #83"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:29 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:29"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:29 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:29"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:29 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #82 Success"':
+        - cell "Dec 11 · 22:29"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #82"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:28 Jamie Woods / phlebotomist lab_start LaboratoryOrder #82 Success"':
+        - cell "Dec 11 · 22:28"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #82"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:28 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:28"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:28 Jamie Woods / phlebotomist sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:28"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:27 Demo Administrator / admin sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:27"
+        - cell "Demo Administrator / admin"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:26 Demo Administrator / admin sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:26"
+        - cell "Demo Administrator / admin"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:26 Jamie Woods / phlebotomist sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:26"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:25 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:25"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:24 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:24 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:24 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:24 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #81 Success"':
+        - cell "Dec 11 · 22:24"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #81"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:23 Jamie Woods / phlebotomist lab_start LaboratoryOrder #81 Success"':
+        - cell "Dec 11 · 22:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #81"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:23 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:23 Jamie Woods / phlebotomist sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:23"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:22 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:22"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:22 Audrey Lee / physician chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:22"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:22 Audrey Lee / physician order_lab LaboratoryOrder #83 Success"':
+        - cell "Dec 11 · 22:22"
+        - cell "Audrey Lee / physician"
+        - cell "order_lab"
+        - 'cell "LaboratoryOrder #83"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:22 Audrey Lee / physician chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:22"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:21 Audrey Lee / physician order_lab LaboratoryOrder #82 Success"':
+        - cell "Dec 11 · 22:21"
+        - cell "Audrey Lee / physician"
+        - cell "order_lab"
+        - 'cell "LaboratoryOrder #82"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:21 Audrey Lee / physician chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:21"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:21 Audrey Lee / physician order_lab LaboratoryOrder #81 Success"':
+        - cell "Dec 11 · 22:21"
+        - cell "Audrey Lee / physician"
+        - cell "order_lab"
+        - 'cell "LaboratoryOrder #81"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:20 Audrey Lee / physician chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:20"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:20 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:20"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:20 Jamie Woods / phlebotomist sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:20"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:19 Jamie Woods / phlebotomist chart_opened Encounter #6 Success"':
+        - cell "Dec 11 · 22:19"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:18 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 22:18"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:17 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 22:17"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:17 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 22:17"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:17 Jamie Woods / phlebotomist lab_collect LaboratoryOrder #17 Success"':
+        - cell "Dec 11 · 22:17"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_collect"
+        - 'cell "LaboratoryOrder #17"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:16 Jamie Woods / phlebotomist lab_start LaboratoryOrder #17 Success"':
+        - cell "Dec 11 · 22:16"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "lab_start"
+        - 'cell "LaboratoryOrder #17"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:15 Jamie Woods / phlebotomist chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 22:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:15 Jamie Woods / phlebotomist sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:15"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:15 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:15"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:13 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 22:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:13 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:13 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:11 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:11"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:10 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:10 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:10 Jordan Nurse01 / nurse assessment Flowsheet #12 Success"':
+        - cell "Dec 11 · 22:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #12"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:09 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:09 Jordan Nurse01 / nurse assessment Flowsheet #11 Success"':
+        - cell "Dec 11 · 22:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #11"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:07 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:07 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:07 Jordan Nurse01 / nurse assessment Flowsheet #10 Success"':
+        - cell "Dec 11 · 22:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #10"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:06 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:06"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:06 Jordan Nurse01 / nurse assessment Flowsheet #9 Success"':
+        - cell "Dec 11 · 22:06"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:05 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:05 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:05 Jordan Nurse01 / nurse assessment Flowsheet #8 Success"':
+        - cell "Dec 11 · 22:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #8"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:04 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:04"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:04 Jordan Nurse01 / nurse assessment Flowsheet #7 Success"':
+        - cell "Dec 11 · 22:04"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #7"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:03 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:03 Jordan Nurse01 / nurse assessment Flowsheet #6 Success"':
+        - cell "Dec 11 · 22:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #6"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:02 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:02"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:01 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:01"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:01 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:01"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:01 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 22:01"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:01 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 11 · 22:01"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:00 Alex Rivera / assistant chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:00"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:00 Alex Rivera / assistant io IntakeOutput #93 Success"':
+        - cell "Dec 11 · 22:00"
+        - cell "Alex Rivera / assistant"
+        - cell "io"
+        - 'cell "IntakeOutput #93"'
+        - cell "Success"
+      - 'row "Dec 11 · 22:00 Alex Rivera / assistant chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 22:00"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:59 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 11 · 21:59"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:59 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 11 · 21:59"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:59 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:59"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:56 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:56"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:55 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:55"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:55 Jordan Nurse01 / nurse io IntakeOutput #92 Success"':
+        - cell "Dec 11 · 21:55"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #92"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:54 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:54"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:54 Jordan Nurse01 / nurse io IntakeOutput #91 Success"':
+        - cell "Dec 11 · 21:54"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #91"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:53 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:53 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:53 Jordan Nurse01 / nurse io IntakeOutput #90 Success"':
+        - cell "Dec 11 · 21:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #90"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:52 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:52 Jordan Nurse01 / nurse io IntakeOutput #89 Success"':
+        - cell "Dec 11 · 21:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #89"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:52 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:52 Jordan Nurse01 / nurse io IntakeOutput #88 Success"':
+        - cell "Dec 11 · 21:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #88"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:51 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:51"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:50 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 21:50"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 21:48 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 21:48"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:46 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:46 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:46 Jordan Nurse01 / nurse io IntakeOutput #87 Success"':
+        - cell "Dec 11 · 17:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #87"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:45 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:45 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:45 Jordan Nurse01 / nurse io IntakeOutput #86 Success"':
+        - cell "Dec 11 · 17:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #86"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:45 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:45 Jordan Nurse01 / nurse io IntakeOutput #85 Success"':
+        - cell "Dec 11 · 17:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #85"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:44 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:44"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:44 Jordan Nurse01 / nurse io IntakeOutput #84 Success"':
+        - cell "Dec 11 · 17:44"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #84"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:44 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:44"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:44 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:44"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:44 Jordan Nurse01 / nurse io IntakeOutput #83 Success"':
+        - cell "Dec 11 · 17:44"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "io"
+        - 'cell "IntakeOutput #83"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:43 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:43"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:42 Jordan Nurse01 / nurse task Task #467 Success"':
+        - cell "Dec 11 · 17:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "task"
+        - 'cell "Task #467"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:42 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:42 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:42 Jordan Nurse01 / nurse assessment Flowsheet #5 Success"':
+        - cell "Dec 11 · 17:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #5"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:40 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:40"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:40 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:40"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:38 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:38"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:36 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 17:36"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 17:36 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 17:36"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:26 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:26 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:26 Jordan Nurse01 / nurse assessment Flowsheet #4 Success"':
+        - cell "Dec 11 · 16:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #4"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:25 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:24 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:24"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:23 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:23"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:23 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:23"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:23 Jordan Nurse01 / nurse assessment Flowsheet #3 Success"':
+        - cell "Dec 11 · 16:23"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #3"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:22 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:22 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:22 Jordan Nurse01 / nurse assessment Flowsheet #2 Success"':
+        - cell "Dec 11 · 16:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "assessment"
+        - 'cell "Flowsheet #2"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:21 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:21"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:18 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:18 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:18 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:17 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:17 Jordan Nurse01 / nurse vitals VitalObservation #237 Success"':
+        - cell "Dec 11 · 16:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #237"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:17 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:17 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:16 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:16"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:16 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:16"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:16 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 16:16"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:16 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 11 · 16:16"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:15 Alex Rivera / assistant chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:15"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:15 Alex Rivera / assistant vitals VitalObservation #236 Success"':
+        - cell "Dec 11 · 16:15"
+        - cell "Alex Rivera / assistant"
+        - cell "vitals"
+        - 'cell "VitalObservation #236"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:14 Alex Rivera / assistant chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:14"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:14 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 11 · 16:14"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:13 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 11 · 16:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:13 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:13 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 16:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 16:11 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:11"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:11 Jordan Nurse01 / nurse chart_opened Encounter #9 Success"':
+        - cell "Dec 11 · 16:11"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #9"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:10 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:10 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:10 Jordan Nurse01 / nurse vitals VitalObservation #235 Success"':
+        - cell "Dec 11 · 16:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #235"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:09 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:09 Jordan Nurse01 / nurse vitals VitalObservation #234 Success"':
+        - cell "Dec 11 · 16:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #234"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:07 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:06 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:06"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:05 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:05 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 16:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:05 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 11 · 16:05"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:04 Alex Rivera / assistant chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:04"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:04 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 11 · 16:04"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:04 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 11 · 16:04"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:03 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:02 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 16:02"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:02 Jordan Nurse01 / nurse vitals VitalObservation #233 Success"':
+        - cell "Dec 11 · 16:02"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #233"'
+        - cell "Success"
+      - 'row "Dec 11 · 16:00 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 16:00"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 15:59 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:59"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:59 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:59"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:59 Jordan Nurse01 / nurse vitals VitalObservation #232 Success"':
+        - cell "Dec 11 · 15:59"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #232"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:57 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:57"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:54 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:54"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:54 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:54"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:54 Jordan Nurse01 / nurse vitals VitalObservation #231 Success"':
+        - cell "Dec 11 · 15:54"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #231"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:53 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:53 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:53 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:53"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:52 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:52 Jordan Nurse01 / nurse vitals VitalObservation #230 Success"':
+        - cell "Dec 11 · 15:52"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #230"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:51 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:51"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:51 Jordan Nurse01 / nurse vitals VitalObservation #229 Success"':
+        - cell "Dec 11 · 15:51"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #229"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:50 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:50"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:49 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:49"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:49 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:49"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:49 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 15:49"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 15:48 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:48"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:48 Jordan Nurse01 / nurse vitals VitalObservation #228 Success"':
+        - cell "Dec 11 · 15:48"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #228"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:46 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:46 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:46 Jordan Nurse01 / nurse vitals VitalObservation #227 Success"':
+        - cell "Dec 11 · 15:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #227"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:45 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:45"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:39 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:39"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:38 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:38"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:38 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:38"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:38 Jordan Nurse01 / nurse vitals VitalObservation #226 Success"':
+        - cell "Dec 11 · 15:38"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #226"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:37 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:37"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:37 Jordan Nurse01 / nurse vitals VitalObservation #225 Success"':
+        - cell "Dec 11 · 15:37"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #225"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:36 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:36"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:36 Jordan Nurse01 / nurse vitals VitalObservation #224 Success"':
+        - cell "Dec 11 · 15:36"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #224"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:34 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:34"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:34 Jordan Nurse01 / nurse vitals VitalObservation #223 Success"':
+        - cell "Dec 11 · 15:34"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #223"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:33 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:33"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:33 Jordan Nurse01 / nurse vitals VitalObservation #222 Success"':
+        - cell "Dec 11 · 15:33"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #222"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:32 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:32"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:31 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:31"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:31 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:31"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:31 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:31"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:31 Jordan Nurse01 / nurse vitals VitalObservation #221 Success"':
+        - cell "Dec 11 · 15:31"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #221"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:30 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:30"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:30 Jordan Nurse01 / nurse vitals VitalObservation #220 Success"':
+        - cell "Dec 11 · 15:30"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #220"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:29 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:29"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:29 Jordan Nurse01 / nurse vitals VitalObservation #219 Success"':
+        - cell "Dec 11 · 15:29"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #219"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:25 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:25 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:25 Jordan Nurse01 / nurse vitals VitalObservation #218 Success"':
+        - cell "Dec 11 · 15:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #218"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:22 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 15:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 15:22 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 11 · 15:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:11 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 02:11"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:11 Jordan Nurse01 / nurse vitals VitalObservation #217 Success"':
+        - cell "Dec 11 · 02:11"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #217"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:10 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 02:10"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:09 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:09 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:09 Jordan Nurse01 / nurse vitals VitalObservation #216 Success"':
+        - cell "Dec 11 · 02:09"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #216"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:08 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:08"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:08 Jordan Nurse01 / nurse vitals VitalObservation #215 Success"':
+        - cell "Dec 11 · 02:08"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #215"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:07 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:07 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:07 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:07"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:06 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:06"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:06 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:06"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:05 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:05 Jordan Nurse01 / nurse vitals VitalObservation #214 Success"':
+        - cell "Dec 11 · 02:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #214"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:05 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:05 Jordan Nurse01 / nurse vitals VitalObservation #213 Success"':
+        - cell "Dec 11 · 02:05"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #213"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:04 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:04"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:03 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:03 Jordan Nurse01 / nurse vitals VitalObservation #212 Success"':
+        - cell "Dec 11 · 02:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #212"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:02 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:02"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:02 Jordan Nurse01 / nurse vitals VitalObservation #211 Success"':
+        - cell "Dec 11 · 02:02"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "vitals"
+        - 'cell "VitalObservation #211"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:00 Jordan Nurse01 / nurse chart_opened Encounter #14 Success"':
+        - cell "Dec 11 · 02:00"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #14"'
+        - cell "Success"
+      - 'row "Dec 11 · 02:00 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 11 · 02:00"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

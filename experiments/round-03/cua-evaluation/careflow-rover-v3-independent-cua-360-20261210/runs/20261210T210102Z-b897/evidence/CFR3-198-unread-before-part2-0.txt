@@ -1,0 +1,15 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 7</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 10 unread" href="/notifications">10</a>
+<button node_id=10>Sign out</button>
+<button node_id=11 type="button">+ New conversation</button>
+<input node_id=12 aria-label="Search conversations" placeholder="Find a conversation" value="CFR3-198" />
+<button node_id=19 type="button">CFR3-198 read-state synthetic test 2 participants · 1 unread</button>
+<input node_id=17 aria-label="Message" name="content" placeholder="Write to your care team…" required="true" />
+<button node_id=18>Send</button>

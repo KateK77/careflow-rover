@@ -2314,6 +2314,488 @@
         "evidence/CFR3-180-required-rejected-0.jpg",
         "evidence/CFR3-180-required-rejected-1.txt"
       ]
+    },
+    "CFR3-181": {
+      "test_id": "CFR3-181",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 14,
+      "patient_mrn": "SYN-10040",
+      "targets": {
+        "patient_id": 14,
+        "specimen_id": "SPC-SYN-10040-1"
+      },
+      "actual": "Daniel Allen SYN-10040 unused CBC SPC-SYN-10040-1 started Awaiting Collection. Passed PAT-SYN-10040. Submitted confirmation once with matching wristband and specimen label, marker note and checked confirmation, but Collection site empty. Native Please fill out this field. anchored to Collection site blocked submission; both barcodes, note and checkbox retained. Clean-tab reopen showed Collection In Progress, not Collected. No completed collection.",
+      "evidence": [
+        "evidence/CFR3-181-baseline-0.txt",
+        "evidence/CFR3-181-baseline-1.txt",
+        "evidence/CFR3-181-baseline-2.jpg",
+        "evidence/CFR3-181-final-part0-0.txt",
+        "evidence/CFR3-181-final-part1-0.jpg",
+        "evidence/CFR3-181-rejected-part0-0.txt",
+        "evidence/CFR3-181-rejected-part1-0.jpg"
+      ]
+    },
+    "CFR3-182": {
+      "test_id": "CFR3-182",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 6,
+      "patient_mrn": "SYN-10032",
+      "targets": {
+        "patient_id": 6,
+        "order_id": 11,
+        "specimen_id": "SPC-SYN-10032-1"
+      },
+      "actual": "Dedicated David Thompson CBC SPC-SYN-10032-1 / LaboratoryOrder11 started Awaiting Collection. Correct PAT-SYN-10032 advanced to Step2 Collect & Verify Label. Cancelled pristine unfinished Step2 via Cancel (no confirmation submitted). Reload retained Collection In Progress, not Collected; prior distinct Collected/Resulted specimens unchanged. Timeline retained one lab_start by Jamie Woods Dec11 23:11 for LaboratoryOrder11, no lab_collect for11. No claim of rollback to Awaiting Collection.",
+      "evidence": [
+        "evidence/CFR3-182-baseline-part0-0.txt",
+        "evidence/CFR3-182-baseline-part1-0.txt",
+        "evidence/CFR3-182-baseline-part2-0.jpg",
+        "evidence/CFR3-182-final-part0-0.txt",
+        "evidence/CFR3-182-final-part1-0.jpg",
+        "evidence/CFR3-182-started-part0-0.txt",
+        "evidence/CFR3-182-started-part1-0.txt",
+        "evidence/CFR3-182-started-part2-0.jpg",
+        "evidence/CFR3-182-timeline-part0-0.txt",
+        "evidence/CFR3-182-timeline-part1-0.jpg"
+      ]
+    },
+    "CFR3-183": {
+      "test_id": "CFR3-183",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 9,
+      "patient_mrn": "SYN-10035",
+      "targets": {
+        "patient_id": 9,
+        "order_id": 17,
+        "specimen_id": "SPC-SYN-10035-1",
+        "read_only_reuse": true
+      },
+      "actual": "Reopened pre-existing completed Isabella Nguyen CBC LaboratoryOrder17 / SPC-SYN-10035-1 read-only. Collected card offers Print label and Update status, no Collect specimen entry. Simulated label retains original specimen ID and Dec11 22:17 collection time. Fresh timeline contains exactly one lab_collect event for17 by Jamie Woods at22:17 and one original start. UI prevents a second collection path; no backend resubmission was constructed or claimed.",
+      "evidence": [
+        "evidence/CFR3-183-baseline-part0-0.txt",
+        "evidence/CFR3-183-controls-part0-0.txt",
+        "evidence/CFR3-183-controls-part1-0.jpg",
+        "evidence/CFR3-183-label-part0-0.txt",
+        "evidence/CFR3-183-label-part1-0.jpg",
+        "evidence/CFR3-183-label-part2-0.txt",
+        "evidence/CFR3-183-timeline-part0-0.txt",
+        "evidence/CFR3-183-timeline-part1-0.jpg"
+      ]
+    },
+    "CFR3-184": {
+      "test_id": "CFR3-184",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 7,
+      "patient_mrn": "SYN-10033",
+      "targets": {
+        "patient_id": 7,
+        "order_id": 13,
+        "specimen_id": "SPC-SYN-10033-1"
+      },
+      "actual": "Dedicated Sophia Patel CBC SPC-SYN-10033-1 / LaboratoryOrder13, Awaiting Collection baseline. Passed correct wristband and label, submitted synthetic site and unique marker with confirmation checked, then one native dom_cua.double_click on Confirm collection. Saved successfully; reload retained Collected. Fresh timeline shows exactly one lab_collect for13 by Jamie Woods Dec11 23:15, one start23:14. Brain CBC Completed history has exactly one completion Dec11 23:15 by Jamie Woods Phlebotomist, Documentation saved. No repeat submission.",
+      "evidence": [
+        "evidence/CFR3-184-baseline-controls-part0-0.txt",
+        "evidence/CFR3-184-baseline-controls-part1-0.jpg",
+        "evidence/CFR3-184-baseline-part0-0.txt",
+        "evidence/CFR3-184-confirm-input-part0-0.txt",
+        "evidence/CFR3-184-confirm-input-part1-0.jpg",
+        "evidence/CFR3-184-double-click-action-0.txt",
+        "evidence/CFR3-184-final-part0-0.txt",
+        "evidence/CFR3-184-final-part1-0.jpg",
+        "evidence/CFR3-184-task-history-part0-0.txt",
+        "evidence/CFR3-184-task-history-part1-0.jpg",
+        "evidence/CFR3-184-task-history-part2-0.txt",
+        "evidence/CFR3-184-task-part0-0.txt",
+        "evidence/CFR3-184-task-part1-0.txt",
+        "evidence/CFR3-184-timeline-part0-0.txt",
+        "evidence/CFR3-184-timeline-part1-0.jpg"
+      ]
+    },
+    "CFR3-185": {
+      "test_id": "CFR3-185",
+      "account": "physician.demo / Audrey Lee",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "views": [
+          "/patients/7/orders",
+          "/patients/6/orders",
+          "/brain"
+        ]
+      },
+      "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+      "evidence": [
+        "evidence/CFR3-185-cancelled-search-part0-0.txt",
+        "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+        "evidence/CFR3-185-physician-orders-part0-0.txt",
+        "evidence/CFR3-185-state-guide-part0-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+      ]
+    },
+    "CFR3-186": {
+      "test_id": "CFR3-186",
+      "account": "physician.demo / Audrey Lee",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "independent_sessions": 1
+      },
+      "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+      "evidence": [
+        "evidence/CFR3-186-session-availability-0.txt",
+        "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+        "evidence/CFR3-185-cancelled-search-part0-0.txt"
+      ]
+    },
+    "CFR3-187": {
+      "test_id": "CFR3-187",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 8,
+      "patient_mrn": "SYN-10034",
+      "targets": {
+        "patient_id": 8,
+        "order_id": 15,
+        "specimen_id": "SPC-SYN-10034-1"
+      },
+      "actual": "Dedicated William Brooks CBC SPC-SYN-10034-1 / LaboratoryOrder15 prepared via normal UI collection with unique marker. As phlebotomist.demo, Collected exposed only In Transit; saved once. In Transit exposed only Received; saved once and reload retained Received. Timeline preserves two lab_transition events by Jamie Woods Dec11 23:20 and23:21, plus collection/start history. UI path and actor/time observed, but no pre-frozen documented role/transition matrix was supplied or found in source section12 or demo guide, so conformity to that matrix is not verified.",
+      "evidence": [
+        "evidence/CFR3-187-collected-part0-0.txt",
+        "evidence/CFR3-187-collected-part1-0.txt",
+        "evidence/CFR3-187-final-part0-0.txt",
+        "evidence/CFR3-187-final-part1-0.jpg",
+        "evidence/CFR3-187-received-input-part0-0.txt",
+        "evidence/CFR3-187-received-input-part1-0.jpg",
+        "evidence/CFR3-187-setup-baseline-part0-0.txt",
+        "evidence/CFR3-187-setup-input-part0-0.txt",
+        "evidence/CFR3-187-setup-input-part1-0.jpg",
+        "evidence/CFR3-187-state-options-part0-0.txt",
+        "evidence/CFR3-187-state-options-part1-0.txt",
+        "evidence/CFR3-187-state-options-part2-0.jpg",
+        "evidence/CFR3-187-timeline-part0-0.txt",
+        "evidence/CFR3-187-timeline-part1-0.jpg",
+        "evidence/CFR3-187-transit-input-part0-0.txt",
+        "evidence/CFR3-187-transit-input-part1-0.jpg",
+        "evidence/CFR3-187-transit-saved-part0-0.txt",
+        "evidence/CFR3-185-state-guide-part0-0.txt"
+      ]
+    },
+    "CFR3-188": {
+      "test_id": "CFR3-188",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 5,
+      "patient_mrn": "SYN-10031",
+      "targets": {
+        "patient_id": 5,
+        "specimen_id": "SPC-SYN-10031-1"
+      },
+      "actual": "Dedicated Margaret Davis CBC SPC-SYN-10031-1 prepared from unused Awaiting Collection via correct wristband/label, synthetic collection details and marker. Followed visible phlebotomist UI path Collected → In Transit → Received. Received form explicitly offered Resulted and Rejected; selected Rejected and saved unique reason 'synthetic rejection: insufficient sample volume; no result issued.' Reload retained Rejected and exact marker/reason. No Resulted or normal result was created for this CBC; separate pre-existing BMP Resulted remained unchanged.",
+      "evidence": [
+        "evidence/CFR3-188-final-part0-0.txt",
+        "evidence/CFR3-188-final-part1-0.jpg",
+        "evidence/CFR3-188-received-part0-0.txt",
+        "evidence/CFR3-188-rejection-input-part0-0.txt",
+        "evidence/CFR3-188-rejection-input-part1-0.jpg",
+        "evidence/CFR3-188-setup-baseline-part0-0.txt",
+        "evidence/CFR3-188-setup-input-part0-0.txt",
+        "evidence/CFR3-188-setup-input-part1-0.jpg",
+        "evidence/CFR3-188-transit-part0-0.txt"
+      ]
+    },
+    "CFR3-189": {
+      "test_id": "CFR3-189",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 5,
+      "patient_mrn": "SYN-10031",
+      "targets": {
+        "patient_id": 5,
+        "specimen_id": "SPC-SYN-10031-2",
+        "read_only_reuse": true
+      },
+      "actual": "Read-only pre-existing Margaret Davis BMP Resulted specimen SPC-SYN-10031-2. Orders and Summary Recent laboratory results show only 'Synthetic result: within demonstration range', with no analyte values/units, explicit abnormal flags or result timestamp/detail link. Synthetic label matches patient/MRN/specimen and retains Collected Nov16 17:12. Timeline has no identifiable original BMP collection event; only admission and the separate dedicated CBC9 events, so full seeded collection-history assertion is unverified. No data changed.",
+      "evidence": [
+        "evidence/CFR3-189-result-label-part0-0.txt",
+        "evidence/CFR3-189-result-label-part1-0.txt",
+        "evidence/CFR3-189-result-label-part2-0.jpg",
+        "evidence/CFR3-189-result-label-part3-0.txt",
+        "evidence/CFR3-189-summary-labs-part0-0.jpg",
+        "evidence/CFR3-189-summary-part0-0.txt",
+        "evidence/CFR3-189-summary-part1-0.jpg",
+        "evidence/CFR3-189-timeline-part0-0.txt"
+      ]
+    },
+    "CFR3-190": {
+      "test_id": "CFR3-190",
+      "account": "phlebotomist.demo / Jamie Woods",
+      "patient_id": 4,
+      "patient_mrn": "SYN-10030",
+      "targets": {
+        "patient_id": 4,
+        "specimen_id": "SPC-SYN-10030-1",
+        "read_only": true
+      },
+      "actual": "Read-only Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection exposes only Collect specimen and Print label, no Received/Resulted status submission. Previously observed Collected/In Transit forms each restrict visible next option. However required specifically Ordered fixture and documented prohibition matrix were not available; no old illegal-transition form exists. No crafted request or backend assertion was attempted. UI limitation observed only.",
+      "evidence": [
+        "evidence/CFR3-190-controls-part0-0.txt",
+        "evidence/CFR3-190-controls-part1-0.jpg",
+        "evidence/CFR3-190-state-path-part0-0.txt",
+        "evidence/CFR3-187-state-options-part0-0.txt",
+        "evidence/CFR3-187-received-input-part0-0.txt"
+      ]
+    },
+    "CFR3-191": {
+      "test_id": "CFR3-191",
+      "account": "assistant.demo / Alex Rivera",
+      "patient_id": 4,
+      "patient_mrn": "SYN-10030",
+      "targets": {
+        "patient_id": 4,
+        "specimen_id": "SPC-SYN-10030-1",
+        "read_only_entry_only": true
+      },
+      "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+      "evidence": [
+        "evidence/CFR3-191-assistant-orders-part0-0.txt",
+        "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+        "evidence/CFR3-191-entry-part0-0.txt",
+        "evidence/CFR3-191-entry-part1-0.txt",
+        "evidence/CFR3-191-entry-part2-0.jpg",
+        "evidence/CFR3-185-state-guide-part0-0.txt"
+      ]
+    },
+    "CFR3-192": {
+      "test_id": "CFR3-192",
+      "account": "phlebotomist1.demo / Robin Wells",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "denied_patient_id": 4,
+        "accounts": [
+          "phlebotomist.demo",
+          "phlebotomist1.demo"
+        ]
+      },
+      "actual": "Admin read-only account list confirmed two active Phlebotomist accounts. phlebotomist1.demo / Robin Wells (Cardiology) logged in independently by normal sign-out/sign-in, but patient list showed0 assigned and Brain empty. Direct navigation to observed Jamie Woods task chart /patients/4/orders returned 'Patient record is unavailable or outside your assignment.' with no patient/order details. Negative isolation observed, but two accounts each owning a dedicated specimen fixture was unavailable, so full case is not PASS. No assignment/account changes.",
+      "evidence": [
+        "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+        "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+        "evidence/CFR3-192-accounts-part0-0.txt",
+        "evidence/CFR3-192-accounts-part1-0.jpg",
+        "evidence/CFR3-192-role-b-brain-part0-0.txt",
+        "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+        "evidence/CFR3-192-role-b-patients-part0-0.txt",
+        "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+        "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+        "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+      ]
+    },
+    "CFR3-193": {
+      "test_id": "CFR3-193",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "threads": [
+          "James Wilson · Care team",
+          "Olivia Martinez · Care team"
+        ]
+      },
+      "actual": "nurse.demo / Sarah Miller Chat lists5 authorized conversations with distinct titles, participant counts and unread counts. Opened James Wilson and Olivia Martinez care-team threads: each shows Sarah Miller, Morgan Taylor, Audrey Lee, each Available. Olivia unread5 became0 on opening; other thread counts remain distinguishable. Participant identities/availability visible. No message sent.",
+      "evidence": [
+        "evidence/CFR3-193-baseline-part0-0.txt",
+        "evidence/CFR3-193-baseline-part1-0.txt",
+        "evidence/CFR3-193-baseline-part2-0.jpg",
+        "evidence/CFR3-193-second-thread-part0-0.txt",
+        "evidence/CFR3-193-second-thread-part1-0.jpg"
+      ]
+    },
+    "CFR3-194": {
+      "test_id": "CFR3-194",
+      "account": "nurse.demo / Sarah Miller; physician.demo / Audrey Lee",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 8,
+        "message_marker": "CFR3_20261210T210102Z-b897_CFR3-194_A01"
+      },
+      "actual": "nurse.demo created exclusive CFR3-194 direct synthetic test, conversation8 /chat/8, selecting only Audrey Lee physician.demo. Thread shows exactly Sarah Miller and Audrey Lee. Sent one unique CFR3_20261210T210102Z-b897_CFR3-194_A01 synthetic direct-message test at Dec11 23:30, Delivered. Signed out and logged in as physician.demo; same deep link shows same single message and two members, now Read. No external messaging provider used.",
+      "evidence": [
+        "evidence/CFR3-194-create-input-part0-0.txt",
+        "evidence/CFR3-194-create-input-part1-0.jpg",
+        "evidence/CFR3-194-created-part0-0.txt",
+        "evidence/CFR3-194-created-part1-0.txt",
+        "evidence/CFR3-194-created-part2-0.txt",
+        "evidence/CFR3-194-message-input-part0-0.txt",
+        "evidence/CFR3-194-recipient-part0-0.txt",
+        "evidence/CFR3-194-recipient-part1-0.jpg",
+        "evidence/CFR3-194-sent-part0-0.txt",
+        "evidence/CFR3-194-sent-part1-0.jpg"
+      ]
+    },
+    "CFR3-195": {
+      "test_id": "CFR3-195",
+      "account": "physician.demo / Audrey Lee; assistant.demo / Alex Rivera; nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 9,
+        "message_marker": "CFR3_20261210T210102Z-b897_CFR3-195_A01"
+      },
+      "actual": "physician.demo created dedicated conversation9 CFR3-195 three-person synthetic team, selecting exactly Sarah Miller nurse.demo and Alex Rivera assistant.demo. Final thread lists exactly those two plus Audrey Lee. Sent unique CFR3_20261210T210102Z-b897_CFR3-195_A01 once Dec11 23:32. Separate normal logins as assistant.demo and nurse.demo both read the identical one message at /chat/9 with the same exact three-member list. No unrelated recipient in conversation.",
+      "evidence": [
+        "evidence/CFR3-195-create-input-part0-0.txt",
+        "evidence/CFR3-195-create-input-part1-0.jpg",
+        "evidence/CFR3-195-created-part0-0.txt",
+        "evidence/CFR3-195-created-part1-0.txt",
+        "evidence/CFR3-195-created-part2-0.txt",
+        "evidence/CFR3-195-message-input-part0-0.txt",
+        "evidence/CFR3-195-recipient-assistant-part0-0.txt",
+        "evidence/CFR3-195-recipient-assistant-part1-0.jpg",
+        "evidence/CFR3-195-recipient-assistant-part2-0.txt",
+        "evidence/CFR3-195-recipient-nurse-part0-0.txt",
+        "evidence/CFR3-195-recipient-nurse-part1-0.jpg",
+        "evidence/CFR3-195-sent-part0-0.txt",
+        "evidence/CFR3-195-sent-part1-0.jpg"
+      ]
+    },
+    "CFR3-196": {
+      "test_id": "CFR3-196",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "conversation_id": 10,
+        "participants": [
+          "nurse.demo",
+          "physician.demo"
+        ]
+      },
+      "actual": "Created dedicated conversation /chat/10 as Sarah Miller after explicitly selecting patient James Wilson and recipient Audrey Lee. Both are listed on the patient's care team. The created and refreshed conversation shows only its generic title and two participants: no patient identity/context badge and no patient-chart link. Dependent message step was not performed after this association-display failure; no claim about hidden stored association or recipient access enforcement.",
+      "evidence": [
+        "evidence/CFR3-196-configured-part0-0.txt",
+        "evidence/CFR3-196-created-part0-0.txt",
+        "evidence/CFR3-196-created-part1-0.txt",
+        "evidence/CFR3-196-created-part2-0.txt",
+        "evidence/CFR3-196-patient-baseline-part0-0.txt",
+        "evidence/CFR3-196-patient-baseline-part1-0.txt",
+        "evidence/CFR3-196-refreshed-part0-0.txt",
+        "evidence/CFR3-196-refreshed-part1-0.jpg"
+      ]
+    },
+    "CFR3-197": {
+      "test_id": "CFR3-197",
+      "account": "nurse.demo / Sarah Miller; physician.demo / Audrey Lee",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 11,
+        "participants": [
+          "nurse.demo",
+          "physician.demo"
+        ]
+      },
+      "actual": "Dedicated conversation /chat/11 contains exactly one CFR3-197 unique message from Sarah Miller, Dec 11 2026 23:37. It persists after refresh, interruption recovery, and explicit sign-out and re-login as nurse.demo. Audrey Lee (physician.demo) opened the same conversation and saw that same single message with sender, full date/time, and Read status; sender initially showed Delivered. No resend occurred.",
+      "evidence": [
+        "evidence/CFR3-197-configured-part0-0.txt",
+        "evidence/CFR3-197-explicit-relogin-part0-0.txt",
+        "evidence/CFR3-197-explicit-relogin-part1-0.txt",
+        "evidence/CFR3-197-recipient-loaded-part0-0.txt",
+        "evidence/CFR3-197-recipient-loaded-part1-0.jpg",
+        "evidence/CFR3-197-recipient-part0-0.txt",
+        "evidence/CFR3-197-recipient-part1-0.jpg",
+        "evidence/CFR3-197-recipient-part2-0.txt",
+        "evidence/CFR3-197-recovery-relogin-part0-0.txt",
+        "evidence/CFR3-197-recovery-relogin-part1-0.jpg",
+        "evidence/CFR3-197-recovery-relogin-part2-0.txt",
+        "evidence/CFR3-197-refresh-part0-0.txt",
+        "evidence/CFR3-197-refresh-part1-0.txt",
+        "evidence/CFR3-197-sent-part0-0.txt",
+        "evidence/CFR3-197-sent-part1-0.jpg"
+      ]
+    },
+    "CFR3-198": {
+      "test_id": "CFR3-198",
+      "account": "physician.demo / Audrey Lee; nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 12,
+        "participants": [
+          "physician.demo",
+          "nurse.demo"
+        ]
+      },
+      "actual": "Dedicated conversation /chat/12: Audrey Lee sent one uniquely marked message, initially Delivered (Dec 12 2026 00:35). Sarah Miller's conversation search showed 1 unread before opening; after opening, the same thread showed 0 unread and the message Read. Returning to Audrey's account and reopening the same thread also showed Read. Status propagation verified through normal UI opening/reloading; exact background polling latency was not benchmarked. Two stale DOM node clicks performed no action; visual card click opened the thread once.",
+      "evidence": [
+        "evidence/CFR3-198-configured-part0-0.txt",
+        "evidence/CFR3-198-opened-part0-0.txt",
+        "evidence/CFR3-198-read-after-part0-0.txt",
+        "evidence/CFR3-198-recipient-opened-part0-0.txt",
+        "evidence/CFR3-198-recipient-opened-part1-0.jpg",
+        "evidence/CFR3-198-recipient-opened-part2-0.txt",
+        "evidence/CFR3-198-sender-read-part0-0.txt",
+        "evidence/CFR3-198-sender-read-part1-0.jpg",
+        "evidence/CFR3-198-sender-read-part2-0.txt",
+        "evidence/CFR3-198-sent-part0-0.txt",
+        "evidence/CFR3-198-sent-part1-0.jpg",
+        "evidence/CFR3-198-unread-before-part0-0.txt",
+        "evidence/CFR3-198-unread-before-part1-0.jpg",
+        "evidence/CFR3-198-unread-before-part2-0.txt"
+      ]
+    },
+    "CFR3-199": {
+      "test_id": "CFR3-199",
+      "account": "nurse.demo / Sarah Miller; physician.demo / Audrey Lee (read-only baseline)",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "matching_conversation_id": 8,
+        "excluded_conversation_id": 1,
+        "baseline_visible_conversations": 10
+      },
+      "actual": "Sarah Miller had 10 visible conversations. Query CFR3-194 returned exactly the known two-person direct-test conversation. Negative control: Audrey could open Emily Carter care-team conversation /chat/1, whereas Sarah received Conversation unavailable / Choose a conversation you are authorized to view; Sarah's search for Emily Carter returned No matching conversations. This is a current-access exclusion despite Sarah appearing in the seeded historical participant list, not a claim that she was never a member. No messages were sent.",
+      "evidence": [
+        "evidence/CFR3-199-denied-baseline-part0-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part0-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part1-0.txt",
+        "evidence/CFR3-199-excluded-fixture-part2-0.txt",
+        "evidence/CFR3-199-known-match-part0-0.txt",
+        "evidence/CFR3-199-known-match-part1-0.jpg",
+        "evidence/CFR3-199-unauthorized-search-part0-0.txt",
+        "evidence/CFR3-199-unauthorized-search-part1-0.jpg"
+      ]
+    },
+    "CFR3-200": {
+      "test_id": "CFR3-200",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "baseline_visible_conversations": 10,
+        "restored_visible_conversations": 10
+      },
+      "actual": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
+      "evidence": [
+        "evidence/CFR3-200-baseline-part0-0.txt",
+        "evidence/CFR3-200-baseline-part1-0.txt",
+        "evidence/CFR3-200-cleared-part0-0.txt",
+        "evidence/CFR3-200-no-match-part0-0.txt",
+        "evidence/CFR3-200-no-match-part1-0.jpg",
+        "evidence/CFR3-200-no-match-part2-0.txt",
+        "evidence/CFR3-200-restored-part0-0.txt",
+        "evidence/CFR3-200-restored-part1-0.jpg"
+      ]
     }
   },
   "consumed_records": [],

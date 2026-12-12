@@ -1,0 +1,81 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 1 unread":
+    - /url: /notifications
+    - generic: "1"
+  - generic: AL
+  - strong: Audrey Lee
+  - generic: Physician
+  - generic: physician.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My Brain" [level=1]
+  - paragraph: One worklist. Every patient. Your next best step.
+  - strong: Friday, Dec 11
+  - text: Day shift · 07:00 – 19:00
+  - heading "Shift worklist" [level=2]
+  - combobox "Filter tasks by patient"
+  - combobox "Filter tasks by status":
+    - option "Open tasks"
+    - option "All statuses"
+    - option "Scheduled"
+    - option "Due Soon"
+    - option "Due"
+    - option "Overdue"
+    - option "In Progress"
+    - option "Completed"
+    - option "Deferred"
+    - option "Cancelled" [selected]
+    - option "Discontinued"
+    - option "Expired"
+    - option "Not started"
+  - combobox "Filter tasks by priority":
+    - option "All priorities" [selected]
+    - option "High"
+    - option "Routine"
+  - combobox "Filter tasks by category" [active]:
+    - option "All categories"
+    - option "Medication"
+    - option "Vitals"
+    - option "Assessment"
+    - option "Intake / output"
+    - option "Care"
+    - option "Specimen" [selected]
+    - option "Reassessment"
+  - strong: Your worklist is clear
+  - text: Change the filters to view other tasks.
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

@@ -983,5 +983,117 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-12T04:14:40.798611+00:00"
+  },
+  {
+    "test_id": "CFR3-189",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Read-only pre-existing Margaret Davis BMP Resulted specimen SPC-SYN-10031-2. Orders and Summary Recent laboratory results show only 'Synthetic result: within demonstration range', with no analyte values/units, explicit abnormal flags or result timestamp/detail link. Synthetic label matches patient/MRN/specimen and retains Collected Nov16 17:12. Timeline has no identifiable original BMP collection event; only admission and the separate dedicated CBC9 events, so full seeded collection-history assertion is unverified. No data changed.",
+    "assertions": [
+      {
+        "expected": "结果、单位、异常标志、时间和患者一致",
+        "status": "FAIL",
+        "actual": "Patient and result text match, but units, explicit abnormal flags and result timestamp are absent from Orders and Summary.",
+        "evidence": [
+          "evidence/CFR3-189-result-label-part0-0.txt",
+          "evidence/CFR3-189-result-label-part1-0.txt",
+          "evidence/CFR3-189-result-label-part2-0.jpg",
+          "evidence/CFR3-189-result-label-part3-0.txt",
+          "evidence/CFR3-189-summary-labs-part0-0.jpg",
+          "evidence/CFR3-189-summary-part0-0.txt",
+          "evidence/CFR3-189-summary-part1-0.jpg",
+          "evidence/CFR3-189-timeline-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "已采集历史仍可查",
+        "status": "BLOCKED",
+        "actual": "Collection metadata remains on label (Nov16 17:12); no original BMP collection event is exposed in timeline, and complete seeded history cannot be established.",
+        "evidence": [
+          "evidence/CFR3-189-result-label-part0-0.txt",
+          "evidence/CFR3-189-result-label-part1-0.txt",
+          "evidence/CFR3-189-result-label-part2-0.jpg",
+          "evidence/CFR3-189-result-label-part3-0.txt",
+          "evidence/CFR3-189-summary-labs-part0-0.jpg",
+          "evidence/CFR3-189-summary-part0-0.txt",
+          "evidence/CFR3-189-summary-part1-0.jpg",
+          "evidence/CFR3-189-timeline-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-189-result-label-part0-0.txt",
+      "evidence/CFR3-189-result-label-part1-0.txt",
+      "evidence/CFR3-189-result-label-part2-0.jpg",
+      "evidence/CFR3-189-result-label-part3-0.txt",
+      "evidence/CFR3-189-summary-labs-part0-0.jpg",
+      "evidence/CFR3-189-summary-part0-0.txt",
+      "evidence/CFR3-189-summary-part1-0.jpg",
+      "evidence/CFR3-189-timeline-part0-0.txt"
+    ],
+    "defects": [
+      "CFR3-189: Resulted laboratory display lacks units, explicit abnormal flags and result timestamp; Summary repeats only generic result text."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:25:47.342599+00:00"
+  },
+  {
+    "test_id": "CFR3-196",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Created dedicated conversation /chat/10 as Sarah Miller after explicitly selecting patient James Wilson and recipient Audrey Lee. Both are listed on the patient's care team. The created and refreshed conversation shows only its generic title and two participants: no patient identity/context badge and no patient-chart link. Dependent message step was not performed after this association-display failure; no claim about hidden stored association or recipient access enforcement.",
+    "assertions": [
+      {
+        "expected": "会话明确关联P",
+        "status": "FAIL",
+        "actual": "Explicitly selected James Wilson in creation, but patient association is not visible on the resulting or refreshed conversation.",
+        "evidence": [
+          "evidence/CFR3-196-configured-part0-0.txt",
+          "evidence/CFR3-196-created-part0-0.txt",
+          "evidence/CFR3-196-created-part1-0.txt",
+          "evidence/CFR3-196-created-part2-0.txt",
+          "evidence/CFR3-196-patient-baseline-part0-0.txt",
+          "evidence/CFR3-196-patient-baseline-part1-0.txt",
+          "evidence/CFR3-196-refreshed-part0-0.txt",
+          "evidence/CFR3-196-refreshed-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "患者链接及参与权限一致",
+        "status": "FAIL",
+        "actual": "No patient link is rendered to verify navigation; both selected participants are on James Wilson's visible care team, but downstream access consistency was not fully exercised.",
+        "evidence": [
+          "evidence/CFR3-196-configured-part0-0.txt",
+          "evidence/CFR3-196-created-part0-0.txt",
+          "evidence/CFR3-196-created-part1-0.txt",
+          "evidence/CFR3-196-created-part2-0.txt",
+          "evidence/CFR3-196-patient-baseline-part0-0.txt",
+          "evidence/CFR3-196-patient-baseline-part1-0.txt",
+          "evidence/CFR3-196-refreshed-part0-0.txt",
+          "evidence/CFR3-196-refreshed-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-196-configured-part0-0.txt",
+      "evidence/CFR3-196-created-part0-0.txt",
+      "evidence/CFR3-196-created-part1-0.txt",
+      "evidence/CFR3-196-created-part2-0.txt",
+      "evidence/CFR3-196-patient-baseline-part0-0.txt",
+      "evidence/CFR3-196-patient-baseline-part1-0.txt",
+      "evidence/CFR3-196-refreshed-part0-0.txt",
+      "evidence/CFR3-196-refreshed-part1-0.jpg"
+    ],
+    "defects": [
+      "CFR3-196: Patient-context conversation does not display the selected patient or a patient-chart link."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:37:05.919759+00:00"
   }
 ]

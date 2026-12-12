@@ -1,0 +1,103 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: SP
+  - heading "Sophia Patel" [level=3]
+  - paragraph: 62 years · Female · DOB 1964-07-11 · SYN-10033
+  - generic: 418B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/7/summary
+    - link "MAR":
+      - /url: /patients/7/mar
+    - link "Flowsheets":
+      - /url: /patients/7/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/7/orders
+    - link "Notes":
+      - /url: /patients/7/notes
+    - link "Handoff":
+      - /url: /patients/7/handoff
+    - link "LDAs":
+      - /url: /patients/7/lda
+    - link "Images":
+      - /url: /patients/7/images
+    - link "Blood":
+      - /url: /patients/7/blood
+    - link "Timeline":
+      - /url: /patients/7/timeline
+    - link "Operations":
+      - /url: /patients/7/operations
+  - heading "Clinical timeline" [level=2]
+  - heading "Encounter events" [level=2]
+  - combobox "Filter timeline":
+    - option "All event types" [selected]
+    - option "lab_collect"
+    - option "lab_start"
+    - option "admission"
+  - combobox "Sort timeline":
+    - option "Newest first" [selected]
+    - option "Oldest first"
+  - generic: 23:15
+  - heading "lab collect" [level=3]
+  - paragraph: "Dec 11 · Jamie Woods · LaboratoryOrder #13"
+  - generic: Success
+  - generic: 23:14
+  - heading "lab start" [level=3]
+  - paragraph: "Dec 11 · Jamie Woods · LaboratoryOrder #13"
+  - generic: Success
+  - generic: 19:12
+  - heading "admission" [level=3]
+  - paragraph: "Nov 16 · Sarah Miller · Encounter #7"
+  - paragraph: COPD exacerbation
+  - generic: Success
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

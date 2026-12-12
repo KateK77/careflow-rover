@@ -1,0 +1,140 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 3 unread":
+    - /url: /notifications
+    - generic: "3"
+  - generic: AL
+  - strong: Audrey Lee
+  - generic: Physician
+  - generic: physician.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Care team chat" [level=1]
+  - paragraph: Patient conversations and team coordination.
+  - button "+ New conversation"
+  - textbox "Search conversations":
+    - /placeholder: Find a conversation
+  - button "Emily Carter · Care team 3 participants · 0 unread":
+    - heading "Emily Carter · Care team" [level=3]
+    - paragraph: 3 participants · 0 unread
+  - button "James Wilson · Care team 3 participants · 5 unread":
+    - heading "James Wilson · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Olivia Martinez · Care team 3 participants · 5 unread":
+    - heading "Olivia Martinez · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Robert Chen · Care team 3 participants · 5 unread":
+    - heading "Robert Chen · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "Margaret Davis · Care team 3 participants · 5 unread":
+    - heading "Margaret Davis · Care team" [level=3]
+    - paragraph: 3 participants · 5 unread
+  - button "[Demo] Unit coordination 5 participants · 0 unread":
+    - heading "[Demo] Unit coordination" [level=3]
+    - paragraph: 5 participants · 0 unread
+  - button "CFR3-194 direct synthetic test 2 participants · 0 unread":
+    - heading "CFR3-194 direct synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - button "CFR3-195 three-person synthetic team 3 participants · 0 unread":
+    - heading "CFR3-195 three-person synthetic team" [level=3]
+    - paragraph: 3 participants · 0 unread
+  - button "CFR3-196 patient-context synthetic test 2 participants · 0 unread":
+    - heading "CFR3-196 patient-context synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - button "CFR3-197 persistence synthetic test 2 participants · 0 unread" [pressed]:
+    - heading "CFR3-197 persistence synthetic test" [level=3]
+    - paragraph: 2 participants · 0 unread
+  - heading "CFR3-197 persistence synthetic test" [level=3]
+  - text: Sarah Miller · Available / Audrey Lee · Available
+  - time: Dec 11, 2026
+  - text: CFR3_20261210T210102Z-b897_CFR3-197_A01 synthetic persistence test; no clinical action requested.
+  - text: Sarah Miller ·
+  - time: Dec 11, 2026 · 23:37
+  - text: · Read
+  - textbox "Message":
+    - /placeholder: Write to your care team…
+  - button "Send"
+- dialog "New care-team conversation":
+  - generic: CAREFLOW WORKFLOW
+  - heading "New care-team conversation" [level=2]
+  - button "Close dialog": ×
+  - text: Conversation title
+  - textbox "Conversation title": CFR3-198 read-state synthetic test
+  - text: Patient context (optional)
+  - combobox "Patient context (optional)":
+    - option "General team conversation" [selected]
+    - option "Emily Carter"
+    - option "James Wilson"
+    - option "Olivia Martinez"
+    - option "Robert Chen"
+    - option "Margaret Davis"
+    - option "David Thompson"
+    - option "Sophia Patel"
+    - option "William Brooks"
+    - option "Isabella Nguyen"
+    - option "Henry Lewis"
+    - option "Amelia Scott"
+    - option "Benjamin Hall"
+    - option "Charlotte Young"
+    - option "Daniel Allen"
+  - text: Participants
+  - listbox "Participants" [active]:
+    - option "Sarah Miller · Registered Nurse" [selected]
+    - option "Alex Rivera · Patient Care Technician"
+    - option "Morgan Taylor · Charge Nurse"
+    - option "Jamie Woods · Phlebotomist"
+    - option "Demo Administrator · Administrator"
+    - option "Jordan Nurse01 · Registered Nurse"
+    - option "Jordan Nurse02 · Registered Nurse"
+    - option "Jordan Nurse03 · Registered Nurse"
+    - option "Jordan Nurse04 · Registered Nurse"
+    - option "Jordan Nurse05 · Registered Nurse"
+    - option "Jordan Nurse06 · Registered Nurse"
+    - option "Jordan Nurse07 · Registered Nurse"
+    - option "Jordan Nurse08 · Registered Nurse"
+    - option "Jordan Nurse09 · Registered Nurse"
+    - option "Jordan Nurse10 · Registered Nurse"
+    - option "Jordan Nurse11 · Registered Nurse"
+    - option "Casey Tech1 · Patient Care Technician"
+    - option "Casey Tech2 · Patient Care Technician"
+    - option "Casey Tech3 · Patient Care Technician"
+    - option "Taylor Physician1 · Physician"
+    - option "Taylor Physician2 · Physician"
+    - option "Robin Wells · Phlebotomist"
+    - option "Drew Foster · Charge Nurse"
+  - generic: Select one recipient, or Ctrl/Cmd-click for a team.
+  - alert
+  - button "Cancel"
+  - button "Create conversation"

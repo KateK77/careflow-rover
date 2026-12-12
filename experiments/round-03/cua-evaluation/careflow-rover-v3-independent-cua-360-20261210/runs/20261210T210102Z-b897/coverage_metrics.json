@@ -1,18 +1,18 @@
 {
   "total": 360,
   "counts": {
-    "PASS": 112,
-    "FAIL": 20,
-    "BLOCKED": 41,
+    "PASS": 124,
+    "FAIL": 22,
+    "BLOCKED": 47,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 185
+    "NOT_RUN": 165
   },
   "recovery_pending": 5,
-  "genuinely_unstarted": 180,
+  "genuinely_unstarted": 160,
   "applicable": 358,
-  "execution_coverage": 0.3687150837988827,
-  "observed_pass_rate": 0.8484848484848485,
-  "applicable_success_fraction": 0.3128491620111732,
+  "execution_coverage": 0.40782122905027934,
+  "observed_pass_rate": 0.8493150684931506,
+  "applicable_success_fraction": 0.3463687150837989,
   "evidence_limitations": "Recovered adjudications have original evidence gaps;148..152 excluded as pending, not inferred.",
-  "finalized": 175
+  "finalized": 195
 }

@@ -1,0 +1,117 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 1 unread":
+    - /url: /notifications
+    - generic: "1"
+  - generic: AL
+  - strong: Audrey Lee
+  - generic: Physician
+  - generic: physician.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: SP
+  - heading "Sophia Patel" [level=3]
+  - paragraph: 62 years · Female · DOB 1964-07-11 · SYN-10033
+  - generic: 418B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/7/summary
+    - link "MAR":
+      - /url: /patients/7/mar
+    - link "Flowsheets":
+      - /url: /patients/7/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/7/orders
+    - link "Notes":
+      - /url: /patients/7/notes
+    - link "Handoff":
+      - /url: /patients/7/handoff
+    - link "LDAs":
+      - /url: /patients/7/lda
+    - link "Images":
+      - /url: /patients/7/images
+    - link "Blood":
+      - /url: /patients/7/blood
+    - link "Timeline":
+      - /url: /patients/7/timeline
+    - link "Operations":
+      - /url: /patients/7/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - button "+ Medication"
+  - button "+ Lab order"
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10033-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10033-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Collected
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Prednisone · 40 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Azithromycin · 500 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Albuterol · 2.5 mg" [level=3]
+  - paragraph: Inhaled · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

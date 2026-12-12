@@ -1,0 +1,14 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=52 href="/patients">Patients 14</a>
+<a node_id=53 href="/brain">Brain</a>
+<a node_id=54 href="/scan">Scan</a>
+<a node_id=55 href="/chat">Chat</a>
+<a node_id=56 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=71 type="button">Print label</button>
+<button node_id=72 type="button">Update status</button>
+<button node_id=32 aria-label="Close dialog">×</button>
+<select node_id=73 aria-label="Next status" name="status" value="In Transit">In Transit</select>
+<textarea node_id=74 name="result" />
+<button node_id=75 type="button">Cancel</button>
+<button node_id=76 type="submit">Save documentation</button>

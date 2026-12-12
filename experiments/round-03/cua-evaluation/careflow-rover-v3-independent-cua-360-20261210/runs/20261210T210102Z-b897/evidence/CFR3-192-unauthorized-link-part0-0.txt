@@ -1,0 +1,48 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Cardiology
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: RW
+  - strong: Robin Wells
+  - generic: Phlebotomist
+  - generic: phlebotomist1.demo
+  - button "Sign out"
+- main:
+  - alert: Patient record is unavailable or outside your assignment.
+  - button "Try again"
+  - link "Back to patients":
+    - /url: /patients
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

@@ -1,0 +1,10 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=24 href="/patients">Patients 14</a>
+<a node_id=25 href="/brain">Brain</a>
+<a node_id=26 href="/scan">Scan</a>
+<a node_id=27 href="/chat">Chat</a>
+<a node_id=28 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=29 type="button">Print label</button>
+<button node_id=30 type="button">Collect specimen</button>
+<button node_id=31 type="button">Print label</button>

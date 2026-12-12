@@ -3,23 +3,24 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-180",
+  "last_finalized_test_id": "CFR3-200",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-181",
-  "last_action": "Charlotte Young SYN-10039 unused CBC SPC-SYN-10039-1 started Awaiting Collection. Passed correct PAT-SYN-10039 at Step 1. At Step 2 entered correct patient wristband, synthetic site and marker notes and checked confirmation while leaving Specimen label barcode empty. One Confirm collection click was blocked by native Please fill out this field. anchored to label. Clean-tab reopen showed Collection In Progress, not Collected. No collection completion; submitted draft remains unsaved.",
+  "next_test_id": "CFR3-201",
+  "last_action": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
   "last_target_ids": {
-    "patient_id": 13,
-    "specimen_id": "SPC-SYN-10039-1"
+    "patient_id": null,
+    "baseline_visible_conversations": 10,
+    "restored_visible_conversations": 10
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 112,
-    "FAIL": 20,
-    "BLOCKED": 41,
+    "PASS": 124,
+    "FAIL": 22,
+    "BLOCKED": 47,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 185
+    "NOT_RUN": 165
   },
-  "last_saved_at": "2026-12-12T04:45:57.132358+00:00",
+  "last_saved_at": "2026-12-12T06:39:48.689955+00:00",
   "last_verified_upload": {
     "batch": 9,
     "status": "VERIFIED",
@@ -30,10 +31,12 @@
     "verified_at": "2026-12-12T04:45:57.132358+00:00",
     "verification": "Fetched remote branch head matched data commit and full local tree; all 227 changed files compared byte-for-byte and SHA256. Batch009 hash manifest describes the data commit snapshot before the later receipt/checkpoint update."
   },
-  "pending_upload_batches": [],
-  "notes": "Batch009 161..180 verified on GitHub. Resume181. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence limitations unchanged. Contiguous finalized sequence remains147.",
-  "run_status": "READY_TO_RESUME",
-  "last_archived_batch": 9,
+  "pending_upload_batches": [
+    10
+  ],
+  "notes": "Batch010 181..200 finalized, pending upload verification. Resume201 after remote verification. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence gaps unchanged. Contiguous finalized sequence remains147. Browser left on clean nurse.demo Chat page.",
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 10,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [

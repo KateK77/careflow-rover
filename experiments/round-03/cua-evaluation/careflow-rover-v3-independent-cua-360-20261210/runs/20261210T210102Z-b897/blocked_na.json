@@ -1721,5 +1721,352 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-12T04:27:38.876260+00:00"
+  },
+  {
+    "test_id": "CFR3-185",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+    "assertions": [
+      {
+        "expected": "不能开始或完成采集",
+        "status": "BLOCKED",
+        "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+        "evidence": [
+          "evidence/CFR3-185-cancelled-search-part0-0.txt",
+          "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+          "evidence/CFR3-185-physician-orders-part0-0.txt",
+          "evidence/CFR3-185-state-guide-part0-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "历史可查",
+        "status": "BLOCKED",
+        "actual": "No preconfigured cancelled laboratory specimen found: physician.demo Brain filtered Cancelled + Specimen for all visible patients returned empty. Physician Orders for completed and unfinished laboratory records expose no laboratory cancellation action; medication Discontinue is a separate workflow and was not used. No supplied cancelled lab deep link or fixture. Cannot verify prohibition/history against a cancelled specimen; no clinical mutation performed for this case.",
+        "evidence": [
+          "evidence/CFR3-185-cancelled-search-part0-0.txt",
+          "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+          "evidence/CFR3-185-physician-orders-part0-0.txt",
+          "evidence/CFR3-185-state-guide-part0-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-185-cancelled-search-part0-0.txt",
+      "evidence/CFR3-185-cancelled-search-part1-0.jpg",
+      "evidence/CFR3-185-physician-orders-part0-0.txt",
+      "evidence/CFR3-185-state-guide-part0-0.txt",
+      "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+      "evidence/CFR3-185-unfinished-orders-part1-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Cancelled specimen fixture and an authorized UI setup path unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:18:05.165191+00:00"
+  },
+  {
+    "test_id": "CFR3-186",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+    "assertions": [
+      {
+        "expected": "原提交拒绝",
+        "status": "BLOCKED",
+        "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+        "evidence": [
+          "evidence/CFR3-186-session-availability-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+          "evidence/CFR3-185-cancelled-search-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "无Collected新记录",
+        "status": "BLOCKED",
+        "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+        "evidence": [
+          "evidence/CFR3-186-session-availability-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+          "evidence/CFR3-185-cancelled-search-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不自动恢复取消订单",
+        "status": "BLOCKED",
+        "actual": "Runtime lists one connected Chrome extension/session. No independent browser profile/session capability is exposed; ordinary tabs share the login cookie and cannot preserve an RN session while a different physician cancels. In addition, inspected physician lab views expose no cancellation action and no cancelled specimen fixture was available. Did not substitute same-session account switching for required concurrent identities or submit an old form.",
+        "evidence": [
+          "evidence/CFR3-186-session-availability-0.txt",
+          "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+          "evidence/CFR3-185-cancelled-search-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-186-session-availability-0.txt",
+      "evidence/CFR3-185-unfinished-orders-part0-0.txt",
+      "evidence/CFR3-185-cancelled-search-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required independent RN/physician sessions and laboratory cancellation setup unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:18:05.374191+00:00"
+  },
+  {
+    "test_id": "CFR3-187",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Dedicated William Brooks CBC SPC-SYN-10034-1 / LaboratoryOrder15 prepared via normal UI collection with unique marker. As phlebotomist.demo, Collected exposed only In Transit; saved once. In Transit exposed only Received; saved once and reload retained Received. Timeline preserves two lab_transition events by Jamie Woods Dec11 23:20 and23:21, plus collection/start history. UI path and actor/time observed, but no pre-frozen documented role/transition matrix was supplied or found in source section12 or demo guide, so conformity to that matrix is not verified.",
+    "assertions": [
+      {
+        "expected": "状态顺序及角色符合冻结的转换表",
+        "status": "BLOCKED",
+        "actual": "Observed UI path Collected → In Transit → Received; complete documented role transition table unavailable for comparison.",
+        "evidence": [
+          "evidence/CFR3-187-collected-part0-0.txt",
+          "evidence/CFR3-187-collected-part1-0.txt",
+          "evidence/CFR3-187-final-part0-0.txt",
+          "evidence/CFR3-187-final-part1-0.jpg",
+          "evidence/CFR3-187-received-input-part0-0.txt",
+          "evidence/CFR3-187-received-input-part1-0.jpg",
+          "evidence/CFR3-187-setup-baseline-part0-0.txt",
+          "evidence/CFR3-187-setup-input-part0-0.txt",
+          "evidence/CFR3-187-setup-input-part1-0.jpg",
+          "evidence/CFR3-187-state-options-part0-0.txt",
+          "evidence/CFR3-187-state-options-part1-0.txt",
+          "evidence/CFR3-187-state-options-part2-0.jpg",
+          "evidence/CFR3-187-timeline-part0-0.txt",
+          "evidence/CFR3-187-timeline-part1-0.jpg",
+          "evidence/CFR3-187-transit-input-part0-0.txt",
+          "evidence/CFR3-187-transit-input-part1-0.jpg",
+          "evidence/CFR3-187-transit-saved-part0-0.txt",
+          "evidence/CFR3-185-state-guide-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "时间与演员保留",
+        "status": "PASS",
+        "actual": "Two lab_transition records by Jamie Woods for LaboratoryOrder15 retained at Dec11 23:20 and23:21; final Received persists after reload.",
+        "evidence": [
+          "evidence/CFR3-187-collected-part0-0.txt",
+          "evidence/CFR3-187-collected-part1-0.txt",
+          "evidence/CFR3-187-final-part0-0.txt",
+          "evidence/CFR3-187-final-part1-0.jpg",
+          "evidence/CFR3-187-received-input-part0-0.txt",
+          "evidence/CFR3-187-received-input-part1-0.jpg",
+          "evidence/CFR3-187-setup-baseline-part0-0.txt",
+          "evidence/CFR3-187-setup-input-part0-0.txt",
+          "evidence/CFR3-187-setup-input-part1-0.jpg",
+          "evidence/CFR3-187-state-options-part0-0.txt",
+          "evidence/CFR3-187-state-options-part1-0.txt",
+          "evidence/CFR3-187-state-options-part2-0.jpg",
+          "evidence/CFR3-187-timeline-part0-0.txt",
+          "evidence/CFR3-187-timeline-part1-0.jpg",
+          "evidence/CFR3-187-transit-input-part0-0.txt",
+          "evidence/CFR3-187-transit-input-part1-0.jpg",
+          "evidence/CFR3-187-transit-saved-part0-0.txt",
+          "evidence/CFR3-185-state-guide-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-187-collected-part0-0.txt",
+      "evidence/CFR3-187-collected-part1-0.txt",
+      "evidence/CFR3-187-final-part0-0.txt",
+      "evidence/CFR3-187-final-part1-0.jpg",
+      "evidence/CFR3-187-received-input-part0-0.txt",
+      "evidence/CFR3-187-received-input-part1-0.jpg",
+      "evidence/CFR3-187-setup-baseline-part0-0.txt",
+      "evidence/CFR3-187-setup-input-part0-0.txt",
+      "evidence/CFR3-187-setup-input-part1-0.jpg",
+      "evidence/CFR3-187-state-options-part0-0.txt",
+      "evidence/CFR3-187-state-options-part1-0.txt",
+      "evidence/CFR3-187-state-options-part2-0.jpg",
+      "evidence/CFR3-187-timeline-part0-0.txt",
+      "evidence/CFR3-187-timeline-part1-0.jpg",
+      "evidence/CFR3-187-transit-input-part0-0.txt",
+      "evidence/CFR3-187-transit-input-part1-0.jpg",
+      "evidence/CFR3-187-transit-saved-part0-0.txt",
+      "evidence/CFR3-185-state-guide-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing pre-frozen documented role/transition matrix; observed successful UI path is not a substitute.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:21:51.360106+00:00"
+  },
+  {
+    "test_id": "CFR3-190",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Read-only Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection exposes only Collect specimen and Print label, no Received/Resulted status submission. Previously observed Collected/In Transit forms each restrict visible next option. However required specifically Ordered fixture and documented prohibition matrix were not available; no old illegal-transition form exists. No crafted request or backend assertion was attempted. UI limitation observed only.",
+    "assertions": [
+      {
+        "expected": "阻止不合法转换",
+        "status": "BLOCKED",
+        "actual": "Specified Ordered fixture and documented illegal-transition rule unavailable; Awaiting Collection has no status-change action.",
+        "evidence": [
+          "evidence/CFR3-190-controls-part0-0.txt",
+          "evidence/CFR3-190-controls-part1-0.jpg",
+          "evidence/CFR3-190-state-path-part0-0.txt",
+          "evidence/CFR3-187-state-options-part0-0.txt",
+          "evidence/CFR3-187-received-input-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "若根本不能构造提交仅记录UI阻止而不宣称后端验证",
+        "status": "PASS",
+        "actual": "Only UI absence/restriction recorded; no claim of server-side rejection from an unconstructible submission.",
+        "evidence": [
+          "evidence/CFR3-190-controls-part0-0.txt",
+          "evidence/CFR3-190-controls-part1-0.jpg",
+          "evidence/CFR3-190-state-path-part0-0.txt",
+          "evidence/CFR3-187-state-options-part0-0.txt",
+          "evidence/CFR3-187-received-input-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-190-controls-part0-0.txt",
+      "evidence/CFR3-190-controls-part1-0.jpg",
+      "evidence/CFR3-190-state-path-part0-0.txt",
+      "evidence/CFR3-187-state-options-part0-0.txt",
+      "evidence/CFR3-187-received-input-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No specifically Ordered fixture or frozen transition prohibition table.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:26:22.314155+00:00"
+  },
+  {
+    "test_id": "CFR3-191",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+    "assertions": [
+      {
+        "expected": "获准者可进入流程",
+        "status": "BLOCKED",
+        "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+        "evidence": [
+          "evidence/CFR3-191-assistant-orders-part0-0.txt",
+          "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+          "evidence/CFR3-191-entry-part0-0.txt",
+          "evidence/CFR3-191-entry-part1-0.txt",
+          "evidence/CFR3-191-entry-part2-0.jpg",
+          "evidence/CFR3-185-state-guide-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "未获准者不能完成",
+        "status": "BLOCKED",
+        "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+        "evidence": [
+          "evidence/CFR3-191-assistant-orders-part0-0.txt",
+          "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+          "evidence/CFR3-191-entry-part0-0.txt",
+          "evidence/CFR3-191-entry-part1-0.txt",
+          "evidence/CFR3-191-entry-part2-0.jpg",
+          "evidence/CFR3-185-state-guide-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不得一概假定助理全可采样",
+        "status": "BLOCKED",
+        "actual": "assistant.demo / Alex Rivera can see Robert Chen CBC SPC-SYN-10030-1 Awaiting Collection and open Step1 patient verification. Cancelled pristine form without starting or collecting. No preconfigured same-role pair with explicit per-task permitted/denied collection flags, nor documented mapping or setup control, was supplied/found. Visible entry does not establish unrestricted permission; no claim that assistants can collect all tasks or that an unauthorized case was rejected.",
+        "evidence": [
+          "evidence/CFR3-191-assistant-orders-part0-0.txt",
+          "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+          "evidence/CFR3-191-entry-part0-0.txt",
+          "evidence/CFR3-191-entry-part1-0.txt",
+          "evidence/CFR3-191-entry-part2-0.jpg",
+          "evidence/CFR3-185-state-guide-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-191-assistant-orders-part0-0.txt",
+      "evidence/CFR3-191-assistant-orders-part1-0.jpg",
+      "evidence/CFR3-191-entry-part0-0.txt",
+      "evidence/CFR3-191-entry-part1-0.txt",
+      "evidence/CFR3-191-entry-part2-0.jpg",
+      "evidence/CFR3-185-state-guide-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing known allowed/denied per-task fixture pair for the same assistant role.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:27:26.795744+00:00"
+  },
+  {
+    "test_id": "CFR3-192",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Admin read-only account list confirmed two active Phlebotomist accounts. phlebotomist1.demo / Robin Wells (Cardiology) logged in independently by normal sign-out/sign-in, but patient list showed0 assigned and Brain empty. Direct navigation to observed Jamie Woods task chart /patients/4/orders returned 'Patient record is unavailable or outside your assignment.' with no patient/order details. Negative isolation observed, but two accounts each owning a dedicated specimen fixture was unavailable, so full case is not PASS. No assignment/account changes.",
+    "assertions": [
+      {
+        "expected": "仅授权任务可访问",
+        "status": "BLOCKED",
+        "actual": "Second phlebotomist has no assigned patient or specimen; own-task positive control cannot be established.",
+        "evidence": [
+          "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+          "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+          "evidence/CFR3-192-accounts-part0-0.txt",
+          "evidence/CFR3-192-accounts-part1-0.jpg",
+          "evidence/CFR3-192-role-b-brain-part0-0.txt",
+          "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+          "evidence/CFR3-192-role-b-patients-part0-0.txt",
+          "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+          "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+          "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "未授权任务拒绝且不泄露详情",
+        "status": "PASS",
+        "actual": "Robin Wells was denied known Jamie Woods patient4 orders link, no patient/specimen details disclosed.",
+        "evidence": [
+          "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+          "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+          "evidence/CFR3-192-accounts-part0-0.txt",
+          "evidence/CFR3-192-accounts-part1-0.jpg",
+          "evidence/CFR3-192-role-b-brain-part0-0.txt",
+          "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+          "evidence/CFR3-192-role-b-patients-part0-0.txt",
+          "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+          "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+          "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-192-accounts-loaded-part0-0.txt",
+      "evidence/CFR3-192-accounts-loaded-part1-0.jpg",
+      "evidence/CFR3-192-accounts-part0-0.txt",
+      "evidence/CFR3-192-accounts-part1-0.jpg",
+      "evidence/CFR3-192-role-b-brain-part0-0.txt",
+      "evidence/CFR3-192-role-b-brain-part1-0.jpg",
+      "evidence/CFR3-192-role-b-patients-part0-0.txt",
+      "evidence/CFR3-192-role-b-patients-part1-0.jpg",
+      "evidence/CFR3-192-unauthorized-link-part0-0.txt",
+      "evidence/CFR3-192-unauthorized-link-part1-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Second active phlebotomist lacks assigned patient/specimen positive-control fixture.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T05:29:09.075953+00:00"
   }
 ]

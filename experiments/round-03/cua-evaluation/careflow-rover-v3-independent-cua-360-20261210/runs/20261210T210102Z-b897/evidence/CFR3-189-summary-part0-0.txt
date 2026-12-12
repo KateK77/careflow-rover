@@ -1,0 +1,138 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: MD
+  - heading "Margaret Davis" [level=3]
+  - paragraph: 64 years · Female · DOB 1962-05-09 · SYN-10031
+  - generic: 416B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/5/summary
+    - link "MAR":
+      - /url: /patients/5/mar
+    - link "Flowsheets":
+      - /url: /patients/5/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/5/orders
+    - link "Notes":
+      - /url: /patients/5/notes
+    - link "Handoff":
+      - /url: /patients/5/handoff
+    - link "LDAs":
+      - /url: /patients/5/lda
+    - link "Images":
+      - /url: /patients/5/images
+    - link "Blood":
+      - /url: /patients/5/blood
+    - link "Timeline":
+      - /url: /patients/5/timeline
+    - link "Operations":
+      - /url: /patients/5/operations
+  - heading "Patient overview" [level=2]
+  - paragraph: Connected information for thoughtful bedside care.
+  - generic: Heart rate
+  - strong: "96"
+  - text: bpm
+  - generic: Blood pressure
+  - strong: 122/76
+  - text: mmHg
+  - generic: Temperature
+  - strong: "37.1"
+  - text: °C
+  - generic: Oxygen saturation
+  - strong: "96"
+  - text: "%"
+  - paragraph: Latest observations · Nov 16 · 19:12 · Demonstration thresholds only
+  - heading "Clinical summary" [level=2]
+  - generic: Admission diagnosis
+  - generic: Chronic kidney disease
+  - generic: Chief complaint
+  - generic: Fatigue and renal monitoring
+  - generic: Active problems
+  - generic: CKD, Hypertension
+  - generic: Medical history
+  - generic: "Synthetic history: CKD, Hypertension"
+  - generic: Surgical history
+  - generic: No major prior surgery in this synthetic record.
+  - heading "Active medications" [level=2]
+  - link "Open MAR →":
+    - /url: /patients/5/mar
+  - heading "Recent nursing note" [level=2]
+  - paragraph: Patient alert and oriented. Fatigue and renal monitoring. Plan reviewed; safety precautions maintained.
+  - heading "Care team" [level=2]
+  - generic: Attending
+  - generic: Audrey Lee
+  - generic: Assigned nurse
+  - generic: Sarah Miller
+  - generic: Registered Nurse
+  - generic: Sarah Miller
+  - generic: Patient Care Technician
+  - generic: Alex Rivera
+  - generic: Charge Nurse
+  - generic: Morgan Taylor
+  - generic: Phlebotomist
+  - generic: Jamie Woods
+  - generic: Physician
+  - generic: Audrey Lee
+  - generic: Patient Care Technician
+  - generic: Casey Tech3
+  - heading "Fluid balance · past 24 hours" [level=2]
+  - generic: Intake
+  - generic: 0 mL
+  - generic: Output
+  - generic: 0 mL
+  - generic: Net balance
+  - generic: 0 mL
+  - heading "Recent laboratory results" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: "Synthetic result: within demonstration range"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

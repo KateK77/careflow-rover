@@ -1,0 +1,126 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JW
+  - strong: Jamie Woods
+  - generic: Phlebotomist
+  - generic: phlebotomist.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: MD
+  - heading "Margaret Davis" [level=3]
+  - paragraph: 64 years · Female · DOB 1962-05-09 · SYN-10031
+  - generic: 416B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/5/summary
+    - link "MAR":
+      - /url: /patients/5/mar
+    - link "Flowsheets":
+      - /url: /patients/5/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/5/orders
+    - link "Notes":
+      - /url: /patients/5/notes
+    - link "Handoff":
+      - /url: /patients/5/handoff
+    - link "LDAs":
+      - /url: /patients/5/lda
+    - link "Images":
+      - /url: /patients/5/images
+    - link "Blood":
+      - /url: /patients/5/blood
+    - link "Timeline":
+      - /url: /patients/5/timeline
+    - link "Operations":
+      - /url: /patients/5/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10031-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10031-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Received
+  - button "Print label"
+  - button "Update status"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Heparin · 5000 units" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Sodium bicarbonate · 650 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Sevelamer · 800 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Amlodipine · 5 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Update specimen status":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Update specimen status" [level=2]
+  - button "Close dialog": ×
+  - strong: Margaret Davis
+  - text: · SYN-10031 · 416B
+  - text: "Allergy: Penicillin"
+  - text: Next status
+  - combobox "Next status":
+    - option "Resulted"
+    - option "Rejected" [selected]
+  - text: Result / rejection reason (required when applicable)
+  - textbox "Result / rejection reason (required when applicable)" [active]: "CFR3_20261210T210102Z-b897_CFR3-188_A01 synthetic rejection: insufficient sample volume; no result issued."
+  - alert
+  - button "Cancel"
+  - button "Save documentation"

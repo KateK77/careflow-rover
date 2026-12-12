@@ -1,0 +1,98 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 10 unread":
+    - /url: /notifications
+    - generic: "10"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Care team chat" [level=1]
+  - paragraph: Patient conversations and team coordination.
+  - button "+ New conversation"
+  - textbox "Search conversations" [active]:
+    - /placeholder: Find a conversation
+    - text: CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH
+  - strong: No matching conversations
+  - text: Try a different name or clear your search.
+  - button "Clear search"
+  - heading "James Wilson · Care team" [level=3]
+  - text: Sarah Miller · Available / Morgan Taylor · Available / Audrey Lee · Available
+  - time: Nov 16, 2026
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:12
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:17
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:22
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:27
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:32
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:37
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:42
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:47
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:52
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:57
+  - text: · Read
+  - textbox "Message":
+    - /placeholder: Write to your care team…
+  - button "Send"
