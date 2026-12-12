@@ -21,23 +21,21 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 145
   },
-  "last_saved_at": "2026-12-12T22:21:00.717795+00:00",
+  "last_saved_at": "2026-12-12T22:25:41.122473+00:00",
   "last_verified_upload": {
-    "batch": 10,
+    "batch": 11,
     "status": "VERIFIED",
-    "commit": "884ead579ce5ef05a5f137f8dd889a098bf238b0",
-    "tree": "702549647d988c7fd5ae2a31f6c7546c85cd619c",
+    "commit": "9dc1a01381f2eda61354ae32737b70d42277649c",
+    "tree": "9a2f86b59c44e9a0aaeee9547b93d2c67ab77836",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "verified_at": "2026-12-12T06:43:59.772747+00:00",
-    "verification": "Fetched remote branch matched data commit and full local tree. All 191 changed files compared byte-for-byte and SHA256. Batch010 hash manifest describes the data commit snapshot before this later receipt/checkpoint update.",
-    "files_verified": 191
+    "verified_at": "2026-12-12T22:25:41.122473+00:00",
+    "verification": "Fetched remote branch matched data commit and full local tree. All 131 changed files compared byte-for-byte and SHA256. Batch011 hash manifest describes the data commit snapshot before this later receipt/checkpoint update.",
+    "files_verified": 131
   },
-  "pending_upload_batches": [
-    11
-  ],
-  "notes": "Batch011 201..220 finalized, pending upload verification. Resume221 after remote verification. No reruns. 148..152 remain recovery pending and batch008 partial; historical evidence gaps unchanged. Contiguous finalized sequence remains147. Browser nurse02.demo at Notifications, two CFR3-220 notifications Read; viewport override reset.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch011 201..220 verified on GitHub. Resume221. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence limitations unchanged. Contiguous finalized sequence remains147. Browser nurse02.demo at Notifications, two CFR3-220 notifications Read; viewport override reset.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 11,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
