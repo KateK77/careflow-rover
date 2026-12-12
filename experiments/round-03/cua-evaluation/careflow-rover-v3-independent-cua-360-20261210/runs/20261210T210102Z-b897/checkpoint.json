@@ -20,22 +20,21 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 165
   },
-  "last_saved_at": "2026-12-12T06:39:48.689955+00:00",
+  "last_saved_at": "2026-12-12T06:43:59.772747+00:00",
   "last_verified_upload": {
-    "batch": 9,
+    "batch": 10,
     "status": "VERIFIED",
-    "commit": "6109c8f6b9dcf04ab18315a004ac11fd7d53c266",
-    "tree": "ceb9cacde5436cf3378f9ae440d5d94b191707d9",
+    "commit": "884ead579ce5ef05a5f137f8dd889a098bf238b0",
+    "tree": "702549647d988c7fd5ae2a31f6c7546c85cd619c",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "verified_at": "2026-12-12T04:45:57.132358+00:00",
-    "verification": "Fetched remote branch head matched data commit and full local tree; all 227 changed files compared byte-for-byte and SHA256. Batch009 hash manifest describes the data commit snapshot before the later receipt/checkpoint update."
+    "verified_at": "2026-12-12T06:43:59.772747+00:00",
+    "verification": "Fetched remote branch matched data commit and full local tree. All 191 changed files compared byte-for-byte and SHA256. Batch010 hash manifest describes the data commit snapshot before this later receipt/checkpoint update.",
+    "files_verified": 191
   },
-  "pending_upload_batches": [
-    10
-  ],
-  "notes": "Batch010 181..200 finalized, pending upload verification. Resume201 after remote verification. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence gaps unchanged. Contiguous finalized sequence remains147. Browser left on clean nurse.demo Chat page.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch010 181..200 verified on GitHub. Resume201. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence limitations unchanged. Contiguous finalized sequence remains147. Browser left on clean nurse.demo Chat page.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 10,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
