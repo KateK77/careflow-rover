@@ -3,24 +3,25 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-200",
+  "last_finalized_test_id": "CFR3-220",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-201",
-  "last_action": "Nurse Sarah Miller began with 10 visible conversations. Searching CFR3_20261210T210102Z-b897_CFR3-200_A01_NO_MATCH displayed No matching conversations and Try a different name or clear your search, with a Clear search button. Clicking Clear search emptied the input and restored the exact same 10 conversation titles and participant/unread counts. No new messages or conversations were created. An initial stale DOM click had no effect; a screenshot-grounded click activated the button.",
+  "next_test_id": "CFR3-221",
+  "last_action": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
   "last_target_ids": {
     "patient_id": null,
-    "baseline_visible_conversations": 10,
-    "restored_visible_conversations": 10
+    "conversation_id": 17,
+    "unread_before": 2,
+    "unread_after": 0
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 124,
+    "PASS": 139,
     "FAIL": 22,
-    "BLOCKED": 47,
+    "BLOCKED": 52,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 165
+    "NOT_RUN": 145
   },
-  "last_saved_at": "2026-12-12T06:43:59.772747+00:00",
+  "last_saved_at": "2026-12-12T22:21:00.717795+00:00",
   "last_verified_upload": {
     "batch": 10,
     "status": "VERIFIED",
@@ -32,10 +33,12 @@
     "verification": "Fetched remote branch matched data commit and full local tree. All 191 changed files compared byte-for-byte and SHA256. Batch010 hash manifest describes the data commit snapshot before this later receipt/checkpoint update.",
     "files_verified": 191
   },
-  "pending_upload_batches": [],
-  "notes": "Batch010 181..200 verified on GitHub. Resume201. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence limitations unchanged. Contiguous finalized sequence remains147. Browser left on clean nurse.demo Chat page.",
-  "run_status": "READY_TO_RESUME",
-  "last_archived_batch": 10,
+  "pending_upload_batches": [
+    11
+  ],
+  "notes": "Batch011 201..220 finalized, pending upload verification. Resume221 after remote verification. No reruns. 148..152 remain recovery pending and batch008 partial; historical evidence gaps unchanged. Contiguous finalized sequence remains147. Browser nurse02.demo at Notifications, two CFR3-220 notifications Read; viewport override reset.",
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 11,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [

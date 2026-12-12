@@ -1,0 +1,13 @@
+<a node_id=1 aria-label="Notifications" href="/notifications" />
+<button node_id=2>Sign out</button>
+<button node_id=3 type="button">+ New conversation</button>
+<input node_id=4 aria-label="Search conversations" placeholder="Find a conversation" />
+<button node_id=5 type="button">CFR3-202 empty-thread synthetic test 2 participants · 0 unread</button>
+<button node_id=6 type="button">CFR3-203 blank-message synthetic test 2 participants · 0 unread</button>
+<button node_id=7 type="button">CFR3-205 draft A synthetic test 2 participants · 0 unread</button>
+<button node_id=8 type="button">CFR3-205 draft B synthetic test 2 participants · 0 unread</button>
+<a node_id=9 href="/patients">Patients</a>
+<a node_id=10 href="/brain">Brain</a>
+<a node_id=11 href="/scan">Scan</a>
+<a node_id=12 href="/chat">Chat</a>
+<a node_id=13 href="/more">More</a>

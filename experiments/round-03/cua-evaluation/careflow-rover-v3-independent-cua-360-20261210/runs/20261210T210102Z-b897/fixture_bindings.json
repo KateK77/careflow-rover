@@ -2796,6 +2796,428 @@
         "evidence/CFR3-200-restored-part0-0.txt",
         "evidence/CFR3-200-restored-part1-0.jpg"
       ]
+    },
+    "CFR3-201": {
+      "test_id": "CFR3-201",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "visible_conversations": 0
+      },
+      "actual": "physician1.demo / Taylor Physician1 has no conversations and a blank search. Chat shows No conversations yet and Start a conversation to connect with your care team. Both New conversation controls are visible; the empty-state control opens the normal creation dialog. No conversation or message was created for this case.",
+      "evidence": [
+        "evidence/CFR3-201-create-entry-part0-0.jpg",
+        "evidence/CFR3-201-create-entry-part1-0.txt",
+        "evidence/CFR3-201-empty-part0-0.txt",
+        "evidence/CFR3-201-empty-part1-0.txt"
+      ]
+    },
+    "CFR3-202": {
+      "test_id": "CFR3-202",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 13,
+        "participants": [
+          "physician1.demo",
+          "nurse.demo"
+        ]
+      },
+      "actual": "Created dedicated general conversation /chat/13 with Taylor Physician1 and Sarah Miller. It shows Start the conversation / Write your first message below and select Send, with no message history. The composer accepted the unique unsent test text; it was then cleared without sending. Input and Send controls remain available.",
+      "evidence": [
+        "evidence/CFR3-202-composer-part0-0.txt",
+        "evidence/CFR3-202-composer-part1-0.txt",
+        "evidence/CFR3-202-configured-part0-0.txt",
+        "evidence/CFR3-202-created-part0-0.txt",
+        "evidence/CFR3-202-created-part1-0.txt",
+        "evidence/CFR3-202-created-part2-0.jpg",
+        "evidence/CFR3-202-created-part3-0.txt"
+      ]
+    },
+    "CFR3-203": {
+      "test_id": "CFR3-203",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 14
+      },
+      "actual": "Dedicated /chat/14 began empty. Empty-string Send triggered native Please fill out this field. Three spaces triggered Content is required. Refresh still shows Start the conversation and no message history, confirming neither submission created a message.",
+      "evidence": [
+        "evidence/CFR3-203-baseline-part0-0.txt",
+        "evidence/CFR3-203-baseline-part1-0.txt",
+        "evidence/CFR3-203-baseline-part2-0.txt",
+        "evidence/CFR3-203-empty-rejected-part0-0.jpg",
+        "evidence/CFR3-203-empty-rejected-part1-0.txt",
+        "evidence/CFR3-203-refreshed-part0-0.txt",
+        "evidence/CFR3-203-whitespace-part0-0.txt",
+        "evidence/CFR3-203-whitespace-part1-0.jpg"
+      ]
+    },
+    "CFR3-204": {
+      "test_id": "CFR3-204",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "browser_id": "0"
+      },
+      "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+      "evidence": [
+        "evidence/CFR3-204-session-capabilities-part1-0.txt",
+        "evidence/CFR3-204-session-capabilities-part2-0.txt"
+      ]
+    },
+    "CFR3-205": {
+      "test_id": "CFR3-205",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_A": 15,
+        "conversation_B": 16
+      },
+      "actual": "Created dedicated conversations A=/chat/15 and B=/chat/16, both Taylor Physician1 + Sarah Miller. Entered unique unsent draft A, switched to B and entered different draft B, returned to A then B. Each composer retained its own full text; neither text crossed into the other thread or became a sent message, and both histories remained empty.",
+      "evidence": [
+        "evidence/CFR3-205-A-created-part0-0.txt",
+        "evidence/CFR3-205-A-created-part1-0.txt",
+        "evidence/CFR3-205-A-created-part2-0.txt",
+        "evidence/CFR3-205-A-draft-part0-0.txt",
+        "evidence/CFR3-205-A-draft-part1-0.jpg",
+        "evidence/CFR3-205-A-return-part0-0.txt",
+        "evidence/CFR3-205-A-return-part1-0.jpg",
+        "evidence/CFR3-205-B-created-part0-0.txt",
+        "evidence/CFR3-205-B-created-part1-0.txt",
+        "evidence/CFR3-205-B-created-part2-0.txt",
+        "evidence/CFR3-205-B-draft-part0-0.txt",
+        "evidence/CFR3-205-B-draft-part1-0.jpg",
+        "evidence/CFR3-205-B-return-part0-0.txt",
+        "evidence/CFR3-205-B-return-part1-0.jpg",
+        "evidence/CFR3-205-B-return-part2-0.txt"
+      ]
+    },
+    "CFR3-206": {
+      "test_id": "CFR3-206",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 14,
+        "viewport_css": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      "actual": "Browser viewport capability applied 390x844 CSS pixels. Chat list contains four conversations. Selecting the second (CFR3-203 /chat/14) opens a dedicated thread view with no stacked conversation list and an explicit Back to conversations link. Screenshot confirms mobile navigation below the composer.",
+      "evidence": [
+        "evidence/CFR3-206-narrow-baseline-part0-0.txt",
+        "evidence/CFR3-206-narrow-baseline-part1-0.txt",
+        "evidence/CFR3-206-narrow-baseline-part2-0.jpg",
+        "evidence/CFR3-206-thread-part0-0.txt",
+        "evidence/CFR3-206-thread-part1-0.txt",
+        "evidence/CFR3-206-thread-part2-0.jpg"
+      ]
+    },
+    "CFR3-207": {
+      "test_id": "CFR3-207",
+      "account": "physician1.demo / Taylor Physician1",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_ids": [
+          14,
+          13
+        ],
+        "viewport_css": {
+          "width": 1280,
+          "height": 900
+        }
+      },
+      "actual": "At browser-enforced 1280x900 CSS pixels, conversation list and active thread render side by side. Initially CFR3-203 is selected with its matching thread. Selecting CFR3-202 updates the pressed/highlighted list item and heading to CFR3-202 while preserving the side-by-side layout.",
+      "evidence": [
+        "evidence/CFR3-207-switched-part0-0.txt",
+        "evidence/CFR3-207-switched-part1-0.jpg",
+        "evidence/CFR3-207-wide-baseline-part0-0.txt",
+        "evidence/CFR3-207-wide-baseline-part1-0.jpg",
+        "evidence/CFR3-207-wide-baseline-part2-0.txt"
+      ]
+    },
+    "CFR3-208": {
+      "test_id": "CFR3-208",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "conversation_id": 2,
+        "viewport_css": {
+          "width": 375,
+          "height": 812
+        }
+      },
+      "actual": "At browser-enforced 375x812 CSS pixels, James Wilson's existing 10-message conversation /chat/2 was used without sending or altering its history. Dragging the visible thread scrollbar moved between earliest and latest messages while header/composer/navigation stayed fixed. The long unique unsent draft remained editable, accepted an appended Edited end, and its beginning/end could be inspected. Composer and Send remained above bottom navigation. Draft cleared afterward. Initial synthetic-scroll gesture timed out without movement; visible scrollbar drag provided the verified scroll action.",
+      "evidence": [
+        "evidence/CFR3-208-baseline-part0-0.txt",
+        "evidence/CFR3-208-baseline-part1-0.txt",
+        "evidence/CFR3-208-baseline-part2-0.jpg",
+        "evidence/CFR3-208-baseline-part3-0.txt",
+        "evidence/CFR3-208-cleanup-part0-0.jpg",
+        "evidence/CFR3-208-cleanup-part1-0.txt",
+        "evidence/CFR3-208-history-scroll-part0-0.jpg",
+        "evidence/CFR3-208-long-draft-part0-0.jpg",
+        "evidence/CFR3-208-long-draft-part1-0.txt",
+        "evidence/CFR3-208-long-draft-part2-0.jpg",
+        "evidence/CFR3-208-scroll-draft-part0-0.txt",
+        "evidence/CFR3-208-scroll-observed-part0-0.jpg",
+        "evidence/CFR3-208-scroll-observed-part1-0.txt"
+      ]
+    },
+    "CFR3-209": {
+      "test_id": "CFR3-209",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "browser_id": "0"
+      },
+      "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+      "evidence": [
+        "evidence/CFR3-209-device-limit-part2-0.txt",
+        "evidence/CFR3-209-device-limit-part3-0.txt"
+      ]
+    },
+    "CFR3-210": {
+      "test_id": "CFR3-210",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": 3,
+      "patient_mrn": "SYN-10029",
+      "targets": {
+        "patient_id": 3,
+        "conversation_id": 3
+      },
+      "actual": "Selected Olivia Martinez, the second visible conversation, through the UI and obtained /chat/3. Refresh retained that URL, pressed item and Olivia thread. Opening that exact URL in a new tab also selected Olivia rather than first-listed James Wilson. Both pages retain the same authorized nurse identity and thread content.",
+      "evidence": [
+        "evidence/CFR3-210-new-tab-part0-0.txt",
+        "evidence/CFR3-210-new-tab-part1-0.txt",
+        "evidence/CFR3-210-new-tab-part2-0.jpg",
+        "evidence/CFR3-210-refresh-part0-0.txt",
+        "evidence/CFR3-210-refresh-part1-0.txt",
+        "evidence/CFR3-210-refresh-part2-0.jpg",
+        "evidence/CFR3-210-selected-part0-0.txt",
+        "evidence/CFR3-210-selected-part1-0.txt"
+      ]
+    },
+    "CFR3-211": {
+      "test_id": "CFR3-211",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_A": 3,
+        "conversation_B": 2
+      },
+      "actual": "Using authorized existing threads without sending, entered distinct unique drafts in A=Olivia /chat/3 and B=James /chat/2. Browser Back returned URL, selected item, heading and full A draft to Olivia. Forward returned all corresponding B state to James. No thread misselection or sent test message observed. Both unsent drafts cleared after verification.",
+      "evidence": [
+        "evidence/CFR3-211-A-baseline-part0-0.txt",
+        "evidence/CFR3-211-A-baseline-part1-0.jpg",
+        "evidence/CFR3-211-back-part0-0.txt",
+        "evidence/CFR3-211-back-part1-0.txt",
+        "evidence/CFR3-211-back-part2-0.txt",
+        "evidence/CFR3-211-back-part3-0.txt",
+        "evidence/CFR3-211-back-part4-0.jpg",
+        "evidence/CFR3-211-cleanup-part0-0.txt",
+        "evidence/CFR3-211-forward-part0-0.txt",
+        "evidence/CFR3-211-forward-part1-0.txt",
+        "evidence/CFR3-211-forward-part2-0.jpg",
+        "evidence/CFR3-211-forward-part3-0.txt"
+      ]
+    },
+    "CFR3-212": {
+      "test_id": "CFR3-212",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "invalid_conversation_id": 999999
+      },
+      "actual": "Navigated once through the browser to /chat/999999 using the UI-observed /chat/{id} pattern and an invalid synthetic test ID. URL remained /chat/999999; thread pane explicitly says Conversation unavailable / Choose a conversation you are authorized to view. The valid list remains present but no alternative conversation or message content was automatically selected.",
+      "evidence": [
+        "evidence/CFR3-212-unavailable-part0-0.txt",
+        "evidence/CFR3-212-unavailable-part1-0.txt",
+        "evidence/CFR3-212-unavailable-part2-0.jpg"
+      ]
+    },
+    "CFR3-213": {
+      "test_id": "CFR3-213",
+      "account": "nurse.demo / Sarah Miller; nurse02.demo / Jordan Nurse02",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 8,
+        "authorized_members": [
+          "nurse.demo",
+          "physician.demo"
+        ],
+        "nonmember": "nurse02.demo"
+      },
+      "actual": "Authorized Sarah Miller opened /chat/8 and confirmed exactly Sarah + Audrey with one existing uniquely marked message. Non-member Jordan Nurse02 then navigated to that UI-observed URL. The pane says Conversation unavailable with no message content or composer. The account still has No conversations yet, including after refresh, so the visit did not auto-enroll the user.",
+      "evidence": [
+        "evidence/CFR3-213-authorized-baseline-part0-0.txt",
+        "evidence/CFR3-213-authorized-baseline-part1-0.txt",
+        "evidence/CFR3-213-authorized-baseline-part2-0.txt",
+        "evidence/CFR3-213-denied-part0-0.txt",
+        "evidence/CFR3-213-denied-part1-0.jpg",
+        "evidence/CFR3-213-denied-part2-0.txt",
+        "evidence/CFR3-213-refresh-part0-0.txt"
+      ]
+    },
+    "CFR3-214": {
+      "test_id": "CFR3-214",
+      "account": "nurse02.demo / Jordan Nurse02",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "browser_id": "0"
+      },
+      "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+      "evidence": [
+        "evidence/CFR3-214-session-limit-part1-0.txt"
+      ]
+    },
+    "CFR3-215": {
+      "test_id": "CFR3-215",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "inspected_conversations": [
+          2,
+          3,
+          6,
+          8,
+          11,
+          12
+        ]
+      },
+      "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+      "evidence": [
+        "evidence/CFR3-215-existing-history-part0-0.txt",
+        "evidence/CFR3-215-existing-history-part1-0.txt",
+        "evidence/CFR3-215-existing-history-part2-0.jpg",
+        "evidence/CFR3-210-new-tab-part0-0.txt",
+        "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+      ]
+    },
+    "CFR3-216": {
+      "test_id": "CFR3-216",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "browser_id": "0"
+      },
+      "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+      "evidence": [
+        "evidence/CFR3-216-session-limit-part3-0.txt"
+      ]
+    },
+    "CFR3-217": {
+      "test_id": "CFR3-217",
+      "account": "nurse02.demo / Jordan Nurse02",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "unread_count": 0
+      },
+      "actual": "Jordan Nurse02's notification center is empty (You're all caught up), establishing zero unread. On initial page load and after refresh, the header bell remains visibly present with accessible Notifications link and no numeric 0 badge. No notifications were marked or deleted.",
+      "evidence": [
+        "evidence/CFR3-217-refreshed-part0-0.txt",
+        "evidence/CFR3-217-refreshed-part1-0.jpg",
+        "evidence/CFR3-217-refreshed-part2-0.txt",
+        "evidence/CFR3-217-zero-initial-part0-0.txt",
+        "evidence/CFR3-217-zero-initial-part1-0.jpg"
+      ]
+    },
+    "CFR3-218": {
+      "test_id": "CFR3-218",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "unread_count": 10
+      },
+      "actual": "Sarah Miller's notification center contains exactly ten entries offering Mark read. Header badge shows 10 and its accessible label is Notifications, 10 unread. The ten listed unread entries match the displayed positive count. Read-only verification; no notification changed for this case.",
+      "evidence": [
+        "evidence/CFR3-218-positive-part0-0.txt",
+        "evidence/CFR3-218-positive-part1-0.jpg",
+        "evidence/CFR3-218-positive-part2-0.txt"
+      ]
+    },
+    "CFR3-219": {
+      "test_id": "CFR3-219",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "notification_title": "CFR3-198 read-state synthetic test",
+        "source_conversation_id": 12,
+        "unread_before": 10,
+        "unread_after": 9
+      },
+      "actual": "Bound the unread notification for CFR3-198 read-state synthetic test (Dec 12 2026 00:35, Open /chat/12), among ten unread Sarah notifications. Clicked only its Mark read once. It changed to Read and badge 10→9, retained after refresh. The other nine rows, timestamps, links and Mark read controls match the pre-action snapshot exactly. Message read status and notification read status were kept distinct.",
+      "evidence": [
+        "evidence/CFR3-219-refreshed-part0-0.txt",
+        "evidence/CFR3-219-refreshed-part1-0.jpg",
+        "evidence/CFR3-219-single-read-part0-0.txt",
+        "evidence/CFR3-219-single-read-part1-0.jpg",
+        "evidence/CFR3-219-single-read-part2-0.txt"
+      ]
+    },
+    "CFR3-220": {
+      "test_id": "CFR3-220",
+      "account": "nurse.demo / Sarah Miller (setup); nurse02.demo / Jordan Nurse02 (test)",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 17,
+        "unread_before": 2,
+        "unread_after": 0
+      },
+      "actual": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
+      "evidence": [
+        "evidence/CFR3-220-before-markall-part0-0.txt",
+        "evidence/CFR3-220-before-markall-part1-0.jpg",
+        "evidence/CFR3-220-before-markall-part2-0.txt",
+        "evidence/CFR3-220-configured-part0-0.txt",
+        "evidence/CFR3-220-message-one-part0-0.txt",
+        "evidence/CFR3-220-message-one-part1-0.txt",
+        "evidence/CFR3-220-message-two-part0-0.txt",
+        "evidence/CFR3-220-message-two-part1-0.jpg",
+        "evidence/CFR3-220-read-all-part0-0.txt",
+        "evidence/CFR3-220-read-all-part1-0.txt",
+        "evidence/CFR3-220-read-all-part2-0.jpg",
+        "evidence/CFR3-217-zero-initial-part0-0.txt"
+      ]
     }
   },
   "consumed_records": [],

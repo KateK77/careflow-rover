@@ -1,0 +1,33 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=2 href="/patients">Patients 14</a>
+<a node_id=3 href="/brain">Brain</a>
+<a node_id=4 href="/scan">Scan</a>
+<a node_id=5 href="/chat">Chat</a>
+<a node_id=6 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications" href="/notifications" />
+<button node_id=10>Sign out</button>
+<button node_id=11 type="button">+ New conversation</button>
+<input node_id=12 aria-label="Search conversations" placeholder="Find a conversation" />
+<button node_id=13 type="button">+ New conversation</button>
+<a node_id=14 href="/chat">Back to conversations</a>
+<button node_id=15 aria-label="Close dialog">×</button>
+<input node_id=16 name="title" type="text" required="true" />
+<select node_id=17 aria-label="Patient context (optional)" name="encounter">General team conversation Evelyn King Michael Wright Harper Green Alexander Baker Abigail Adams Samuel Nelson Elizabeth Hill Joseph Campbell Sofia Mitchell Matt</select>
+<select node_id=18 aria-label="Participants" name="participants" multiple="true" required="true">Sarah Miller · Registered Nurse Alex Rivera · Patient Care Technician Morgan Taylor · Charge Nurse Jamie Woods · Phlebotomist Audrey Lee · Physician Demo Admini</select>
+<option node_id=19 value="1">Sarah Miller · Registered Nurse</option>
+<option node_id=20 value="2">Alex Rivera · Patient Care Technician</option>
+<option node_id=21 value="3">Morgan Taylor · Charge Nurse</option>
+<option node_id=22 value="4">Jamie Woods · Phlebotomist</option>
+<option node_id=23 value="5">Audrey Lee · Physician</option>
+<option node_id=24 value="6">Demo Administrator · Administrator</option>
+<option node_id=25 value="7">Jordan Nurse01 · Registered Nurse</option>
+<option node_id=26 value="8">Jordan Nurse02 · Registered Nurse</option>
+<option node_id=27 value="9">Jordan Nurse03 · Registered Nurse</option>
+<option node_id=28 value="10">Jordan Nurse04 · Registered Nurse</option>
+<option node_id=29 value="11">Jordan Nurse05 · Registered Nurse</option>
+<option node_id=30 value="12">Jordan Nurse06 · Registered Nurse</option>
+<option node_id=31 value="13">Jordan Nurse07 · Registered Nurse</option>
+<button node_id=32 type="button">Cancel</button>
+<button node_id=33 type="submit">Create conversation</button>

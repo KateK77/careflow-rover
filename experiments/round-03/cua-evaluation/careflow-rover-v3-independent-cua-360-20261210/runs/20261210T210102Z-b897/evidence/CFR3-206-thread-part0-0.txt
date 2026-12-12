@@ -1,0 +1,36 @@
+- link "Skip to main content":
+  - /url: "#main"
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - link "Notifications":
+    - /url: /notifications
+  - strong: Taylor Physician1
+  - generic: Physician
+  - generic: physician1.demo
+  - button "Sign out"
+- main:
+  - link "← Back to conversations":
+    - /url: /chat
+  - heading "CFR3-203 blank-message synthetic test" [level=3]
+  - text: Sarah Miller · Available / Taylor Physician1 · Available
+  - strong: Start the conversation
+  - text: Write your first message below and select Send.
+  - textbox "Message":
+    - /placeholder: Write to your care team…
+  - button "Send"
+- navigation "Mobile navigation":
+  - link "Patients":
+    - /url: /patients
+    - text: Patients
+  - link "Brain":
+    - /url: /brain
+    - text: Brain
+  - link "Scan":
+    - /url: /scan
+    - text: Scan
+  - link "Chat":
+    - /url: /chat
+    - text: Chat
+  - link "More":
+    - /url: /more
+    - text: More

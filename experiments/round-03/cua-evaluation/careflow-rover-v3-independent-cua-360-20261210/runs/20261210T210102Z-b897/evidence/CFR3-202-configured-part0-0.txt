@@ -1,0 +1,106 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Cardiology
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: TP
+  - strong: Taylor Physician1
+  - generic: Physician
+  - generic: physician1.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Care team chat" [level=1]
+  - paragraph: Patient conversations and team coordination.
+  - button "+ New conversation"
+  - textbox "Search conversations":
+    - /placeholder: Find a conversation
+  - strong: No conversations yet
+  - text: Start a conversation to connect with your care team.
+  - button "+ New conversation"
+  - link "Back to conversations":
+    - /url: /chat
+  - strong: Select a conversation
+  - text: Choose a conversation you are authorized to view.
+- dialog "New care-team conversation":
+  - generic: CAREFLOW WORKFLOW
+  - heading "New care-team conversation" [level=2]
+  - button "Close dialog": ×
+  - text: Conversation title
+  - textbox "Conversation title": CFR3-202 empty-thread synthetic test
+  - text: Patient context (optional)
+  - combobox "Patient context (optional)":
+    - option "General team conversation" [selected]
+    - option "Evelyn King"
+    - option "Michael Wright"
+    - option "Harper Green"
+    - option "Alexander Baker"
+    - option "Abigail Adams"
+    - option "Samuel Nelson"
+    - option "Elizabeth Hill"
+    - option "Joseph Campbell"
+    - option "Sofia Mitchell"
+    - option "Matthew Roberts"
+    - option "Avery Turner"
+    - option "Andrew Phillips"
+    - option "Ella Parker"
+    - option "Joshua Evans"
+  - text: Participants
+  - listbox "Participants" [active]:
+    - option "Sarah Miller · Registered Nurse" [selected]
+    - option "Alex Rivera · Patient Care Technician"
+    - option "Morgan Taylor · Charge Nurse"
+    - option "Jamie Woods · Phlebotomist"
+    - option "Audrey Lee · Physician"
+    - option "Demo Administrator · Administrator"
+    - option "Jordan Nurse01 · Registered Nurse"
+    - option "Jordan Nurse02 · Registered Nurse"
+    - option "Jordan Nurse03 · Registered Nurse"
+    - option "Jordan Nurse04 · Registered Nurse"
+    - option "Jordan Nurse05 · Registered Nurse"
+    - option "Jordan Nurse06 · Registered Nurse"
+    - option "Jordan Nurse07 · Registered Nurse"
+    - option "Jordan Nurse08 · Registered Nurse"
+    - option "Jordan Nurse09 · Registered Nurse"
+    - option "Jordan Nurse10 · Registered Nurse"
+    - option "Jordan Nurse11 · Registered Nurse"
+    - option "Casey Tech1 · Patient Care Technician"
+    - option "Casey Tech2 · Patient Care Technician"
+    - option "Casey Tech3 · Patient Care Technician"
+    - option "Taylor Physician2 · Physician"
+    - option "Robin Wells · Phlebotomist"
+    - option "Drew Foster · Charge Nurse"
+  - generic: Select one recipient, or Ctrl/Cmd-click for a team.
+  - alert
+  - button "Cancel"
+  - button "Create conversation"

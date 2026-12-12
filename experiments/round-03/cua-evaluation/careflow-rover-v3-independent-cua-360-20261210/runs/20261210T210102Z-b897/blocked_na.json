@@ -2068,5 +2068,225 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-12T05:29:09.075953+00:00"
+  },
+  {
+    "test_id": "CFR3-204",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+    "assertions": [
+      {
+        "expected": "新消息出现",
+        "status": "BLOCKED",
+        "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-204-session-capabilities-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "草稿全文仍在且未被自动发送",
+        "status": "BLOCKED",
+        "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-204-session-capabilities-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-204-session-capabilities-part1-0.txt",
+      "evidence/CFR3-204-session-capabilities-part2-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No second independent authenticated browser session for concurrent-member draft/polling test.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T22:07:43.407019+00:00"
+  },
+  {
+    "test_id": "CFR3-209",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+    "assertions": [
+      {
+        "expected": "输入器不被键盘挡住",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "消息成功发送",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "桌面无键盘不得假通过",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-209-device-limit-part2-0.txt",
+      "evidence/CFR3-209-device-limit-part3-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Real soft-keyboard-capable test device/browser unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T22:12:26.817095+00:00"
+  },
+  {
+    "test_id": "CFR3-214",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+    "assertions": [
+      {
+        "expected": "无权时不能查看/发送P会话内容",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无越权消息",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "恢复后按成员权限正常可达",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-214-session-limit-part1-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Independent concurrent authenticated A and charge-nurse sessions unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T22:15:36.445403+00:00"
+  },
+  {
+    "test_id": "CFR3-215",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+    "assertions": [
+      {
+        "expected": "日期分隔包括年份且按查看者本地时区",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "顺序正确",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "sender及delivery/read不丢失",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-215-existing-history-part0-0.txt",
+      "evidence/CFR3-215-existing-history-part1-0.txt",
+      "evidence/CFR3-215-existing-history-part2-0.jpg",
+      "evidence/CFR3-210-new-tab-part0-0.txt",
+      "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Preconfigured cross-year message/timestamp fixture absent; timezone-boundary assertions cannot be established.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T22:16:40.120179+00:00"
+  },
+  {
+    "test_id": "CFR3-216",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+    "assertions": [
+      {
+        "expected": "历史阅读和线程滚动行为可用",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "草稿保留",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "无消息重复/顺序颠倒",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-216-session-limit-part3-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Independent concurrent member session required for incoming-message/scroll/draft test is unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-12T22:16:40.350855+00:00"
   }
 ]

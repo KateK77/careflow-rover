@@ -1,0 +1,1 @@
+Temporary viewport override reset; only desktop Chrome is connected. No real soft keyboard device is available.

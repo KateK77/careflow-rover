@@ -1,0 +1,77 @@
+- link "Skip to main content":
+  - /url: "#main"
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - link "Notifications, 10 unread":
+    - /url: /notifications
+    - generic: "10"
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Back to conversations":
+    - /url: /chat
+  - heading "James Wilson · Care team" [level=3]
+  - text: Sarah Miller · Available / Morgan Taylor · Available / Audrey Lee · Available
+  - time: Nov 16, 2026
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:12
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:17
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:22
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:27
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:32
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:37
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:42
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:47
+  - text: · Read
+  - text: Please review the latest observations.
+  - text: Sarah Miller ·
+  - time: Nov 16, 2026 · 18:52
+  - text: · Delivered
+  - text: Thank you. I will review the chart.
+  - text: Audrey Lee ·
+  - time: Nov 16, 2026 · 18:57
+  - text: · Read
+  - textbox "Message" [active]:
+    - /placeholder: Write to your care team…
+    - text: CFR3_20261210T210102Z-b897_CFR3-208_A01 UNSENT synthetic layout draft. Checking that a long care-team draft remains editable while the message thread scrolls independently. This is a demonstration only; no clinical action is requested and this text must not be sent. Edited end.
+  - button "Send"
+- navigation "Mobile navigation":
+  - link "Patients":
+    - /url: /patients
+    - text: Patients
+  - link "Brain":
+    - /url: /brain
+    - text: Brain
+  - link "Scan":
+    - /url: /scan
+    - text: Scan
+  - link "Chat":
+    - /url: /chat
+    - text: Chat
+  - link "More":
+    - /url: /more
+    - text: More

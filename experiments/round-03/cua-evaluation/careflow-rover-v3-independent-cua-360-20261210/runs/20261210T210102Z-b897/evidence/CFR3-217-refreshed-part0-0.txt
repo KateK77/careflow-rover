@@ -1,0 +1,51 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Cardiology
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: JN
+  - strong: Jordan Nurse02
+  - generic: Registered Nurse
+  - generic: nurse02.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Notifications" [level=1]
+  - paragraph: Stay connected to changes in your care workspace.
+  - button "Mark all as read"
+  - heading "Your updates" [level=2]
+  - strong: You’re all caught up
+  - text: Saved records will appear here.
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

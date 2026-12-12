@@ -9264,282 +9264,1082 @@
   {
     "test_id": "CFR3-201",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "physician1.demo / Taylor Physician1 has no conversations and a blank search. Chat shows No conversations yet and Start a conversation to connect with your care team. Both New conversation controls are visible; the empty-state control opens the normal creation dialog. No conversation or message was created for this case.",
+    "assertions": [
+      {
+        "expected": "解释如何开始",
+        "status": "PASS",
+        "actual": "physician1.demo / Taylor Physician1 has no conversations and a blank search. Chat shows No conversations yet and Start a conversation to connect with your care team. Both New conversation controls are visible; the empty-state control opens the normal creation dialog. No conversation or message was created for this case.",
+        "evidence": [
+          "evidence/CFR3-201-create-entry-part0-0.jpg",
+          "evidence/CFR3-201-create-entry-part1-0.txt",
+          "evidence/CFR3-201-empty-part0-0.txt",
+          "evidence/CFR3-201-empty-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "New conversation清楚可用",
+        "status": "PASS",
+        "actual": "physician1.demo / Taylor Physician1 has no conversations and a blank search. Chat shows No conversations yet and Start a conversation to connect with your care team. Both New conversation controls are visible; the empty-state control opens the normal creation dialog. No conversation or message was created for this case.",
+        "evidence": [
+          "evidence/CFR3-201-create-entry-part0-0.jpg",
+          "evidence/CFR3-201-create-entry-part1-0.txt",
+          "evidence/CFR3-201-empty-part0-0.txt",
+          "evidence/CFR3-201-empty-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-201-create-entry-part0-0.jpg",
+      "evidence/CFR3-201-create-entry-part1-0.txt",
+      "evidence/CFR3-201-empty-part0-0.txt",
+      "evidence/CFR3-201-empty-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:06:10.067020+00:00"
   },
   {
     "test_id": "CFR3-202",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created dedicated general conversation /chat/13 with Taylor Physician1 and Sarah Miller. It shows Start the conversation / Write your first message below and select Send, with no message history. The composer accepted the unique unsent test text; it was then cleared without sending. Input and Send controls remain available.",
+    "assertions": [
+      {
+        "expected": "显示首条消息引导",
+        "status": "PASS",
+        "actual": "Created dedicated general conversation /chat/13 with Taylor Physician1 and Sarah Miller. It shows Start the conversation / Write your first message below and select Send, with no message history. The composer accepted the unique unsent test text; it was then cleared without sending. Input and Send controls remain available.",
+        "evidence": [
+          "evidence/CFR3-202-composer-part0-0.txt",
+          "evidence/CFR3-202-composer-part1-0.txt",
+          "evidence/CFR3-202-configured-part0-0.txt",
+          "evidence/CFR3-202-created-part0-0.txt",
+          "evidence/CFR3-202-created-part1-0.txt",
+          "evidence/CFR3-202-created-part2-0.jpg",
+          "evidence/CFR3-202-created-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "输入器可用且不伪造历史",
+        "status": "PASS",
+        "actual": "Created dedicated general conversation /chat/13 with Taylor Physician1 and Sarah Miller. It shows Start the conversation / Write your first message below and select Send, with no message history. The composer accepted the unique unsent test text; it was then cleared without sending. Input and Send controls remain available.",
+        "evidence": [
+          "evidence/CFR3-202-composer-part0-0.txt",
+          "evidence/CFR3-202-composer-part1-0.txt",
+          "evidence/CFR3-202-configured-part0-0.txt",
+          "evidence/CFR3-202-created-part0-0.txt",
+          "evidence/CFR3-202-created-part1-0.txt",
+          "evidence/CFR3-202-created-part2-0.jpg",
+          "evidence/CFR3-202-created-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-202-composer-part0-0.txt",
+      "evidence/CFR3-202-composer-part1-0.txt",
+      "evidence/CFR3-202-configured-part0-0.txt",
+      "evidence/CFR3-202-created-part0-0.txt",
+      "evidence/CFR3-202-created-part1-0.txt",
+      "evidence/CFR3-202-created-part2-0.jpg",
+      "evidence/CFR3-202-created-part3-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:06:46.028020+00:00"
   },
   {
     "test_id": "CFR3-203",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Dedicated /chat/14 began empty. Empty-string Send triggered native Please fill out this field. Three spaces triggered Content is required. Refresh still shows Start the conversation and no message history, confirming neither submission created a message.",
+    "assertions": [
+      {
+        "expected": "不发送空消息",
+        "status": "PASS",
+        "actual": "Dedicated /chat/14 began empty. Empty-string Send triggered native Please fill out this field. Three spaces triggered Content is required. Refresh still shows Start the conversation and no message history, confirming neither submission created a message.",
+        "evidence": [
+          "evidence/CFR3-203-baseline-part0-0.txt",
+          "evidence/CFR3-203-baseline-part1-0.txt",
+          "evidence/CFR3-203-baseline-part2-0.txt",
+          "evidence/CFR3-203-empty-rejected-part0-0.jpg",
+          "evidence/CFR3-203-empty-rejected-part1-0.txt",
+          "evidence/CFR3-203-refreshed-part0-0.txt",
+          "evidence/CFR3-203-whitespace-part0-0.txt",
+          "evidence/CFR3-203-whitespace-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "有清楚提示或禁用状态",
+        "status": "PASS",
+        "actual": "Dedicated /chat/14 began empty. Empty-string Send triggered native Please fill out this field. Three spaces triggered Content is required. Refresh still shows Start the conversation and no message history, confirming neither submission created a message.",
+        "evidence": [
+          "evidence/CFR3-203-baseline-part0-0.txt",
+          "evidence/CFR3-203-baseline-part1-0.txt",
+          "evidence/CFR3-203-baseline-part2-0.txt",
+          "evidence/CFR3-203-empty-rejected-part0-0.jpg",
+          "evidence/CFR3-203-empty-rejected-part1-0.txt",
+          "evidence/CFR3-203-refreshed-part0-0.txt",
+          "evidence/CFR3-203-whitespace-part0-0.txt",
+          "evidence/CFR3-203-whitespace-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-203-baseline-part0-0.txt",
+      "evidence/CFR3-203-baseline-part1-0.txt",
+      "evidence/CFR3-203-baseline-part2-0.txt",
+      "evidence/CFR3-203-empty-rejected-part0-0.jpg",
+      "evidence/CFR3-203-empty-rejected-part1-0.txt",
+      "evidence/CFR3-203-refreshed-part0-0.txt",
+      "evidence/CFR3-203-whitespace-part0-0.txt",
+      "evidence/CFR3-203-whitespace-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:07:34.340367+00:00"
   },
   {
     "test_id": "CFR3-204",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+    "assertions": [
+      {
+        "expected": "新消息出现",
+        "status": "BLOCKED",
+        "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-204-session-capabilities-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "草稿全文仍在且未被自动发送",
+        "status": "BLOCKED",
+        "actual": "Only one connected Chrome profile/session is available; advertised capabilities provide viewport and management, not a second isolated login context. The case requires A retaining an unsent draft while another authenticated member sends. Ordinary tabs share cookies and do not satisfy that fixture. No substitute same-account message or session switching was used.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-204-session-capabilities-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-204-session-capabilities-part1-0.txt",
+      "evidence/CFR3-204-session-capabilities-part2-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No second independent authenticated browser session for concurrent-member draft/polling test.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:07:43.407019+00:00"
   },
   {
     "test_id": "CFR3-205",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created dedicated conversations A=/chat/15 and B=/chat/16, both Taylor Physician1 + Sarah Miller. Entered unique unsent draft A, switched to B and entered different draft B, returned to A then B. Each composer retained its own full text; neither text crossed into the other thread or became a sent message, and both histories remained empty.",
+    "assertions": [
+      {
+        "expected": "各会话保留各自草稿",
+        "status": "PASS",
+        "actual": "Created dedicated conversations A=/chat/15 and B=/chat/16, both Taylor Physician1 + Sarah Miller. Entered unique unsent draft A, switched to B and entered different draft B, returned to A then B. Each composer retained its own full text; neither text crossed into the other thread or became a sent message, and both histories remained empty.",
+        "evidence": [
+          "evidence/CFR3-205-A-created-part0-0.txt",
+          "evidence/CFR3-205-A-created-part1-0.txt",
+          "evidence/CFR3-205-A-created-part2-0.txt",
+          "evidence/CFR3-205-A-draft-part0-0.txt",
+          "evidence/CFR3-205-A-draft-part1-0.jpg",
+          "evidence/CFR3-205-A-return-part0-0.txt",
+          "evidence/CFR3-205-A-return-part1-0.jpg",
+          "evidence/CFR3-205-B-created-part0-0.txt",
+          "evidence/CFR3-205-B-created-part1-0.txt",
+          "evidence/CFR3-205-B-created-part2-0.txt",
+          "evidence/CFR3-205-B-draft-part0-0.txt",
+          "evidence/CFR3-205-B-draft-part1-0.jpg",
+          "evidence/CFR3-205-B-return-part0-0.txt",
+          "evidence/CFR3-205-B-return-part1-0.jpg",
+          "evidence/CFR3-205-B-return-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不会混发到另一会话",
+        "status": "PASS",
+        "actual": "Created dedicated conversations A=/chat/15 and B=/chat/16, both Taylor Physician1 + Sarah Miller. Entered unique unsent draft A, switched to B and entered different draft B, returned to A then B. Each composer retained its own full text; neither text crossed into the other thread or became a sent message, and both histories remained empty.",
+        "evidence": [
+          "evidence/CFR3-205-A-created-part0-0.txt",
+          "evidence/CFR3-205-A-created-part1-0.txt",
+          "evidence/CFR3-205-A-created-part2-0.txt",
+          "evidence/CFR3-205-A-draft-part0-0.txt",
+          "evidence/CFR3-205-A-draft-part1-0.jpg",
+          "evidence/CFR3-205-A-return-part0-0.txt",
+          "evidence/CFR3-205-A-return-part1-0.jpg",
+          "evidence/CFR3-205-B-created-part0-0.txt",
+          "evidence/CFR3-205-B-created-part1-0.txt",
+          "evidence/CFR3-205-B-created-part2-0.txt",
+          "evidence/CFR3-205-B-draft-part0-0.txt",
+          "evidence/CFR3-205-B-draft-part1-0.jpg",
+          "evidence/CFR3-205-B-return-part0-0.txt",
+          "evidence/CFR3-205-B-return-part1-0.jpg",
+          "evidence/CFR3-205-B-return-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-205-A-created-part0-0.txt",
+      "evidence/CFR3-205-A-created-part1-0.txt",
+      "evidence/CFR3-205-A-created-part2-0.txt",
+      "evidence/CFR3-205-A-draft-part0-0.txt",
+      "evidence/CFR3-205-A-draft-part1-0.jpg",
+      "evidence/CFR3-205-A-return-part0-0.txt",
+      "evidence/CFR3-205-A-return-part1-0.jpg",
+      "evidence/CFR3-205-B-created-part0-0.txt",
+      "evidence/CFR3-205-B-created-part1-0.txt",
+      "evidence/CFR3-205-B-created-part2-0.txt",
+      "evidence/CFR3-205-B-draft-part0-0.txt",
+      "evidence/CFR3-205-B-draft-part1-0.jpg",
+      "evidence/CFR3-205-B-return-part0-0.txt",
+      "evidence/CFR3-205-B-return-part1-0.jpg",
+      "evidence/CFR3-205-B-return-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:09:43.043117+00:00"
   },
   {
     "test_id": "CFR3-206",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability applied 390x844 CSS pixels. Chat list contains four conversations. Selecting the second (CFR3-203 /chat/14) opens a dedicated thread view with no stacked conversation list and an explicit Back to conversations link. Screenshot confirms mobile navigation below the composer.",
+    "assertions": [
+      {
+        "expected": "进入独立线程视图",
+        "status": "PASS",
+        "actual": "Browser viewport capability applied 390x844 CSS pixels. Chat list contains four conversations. Selecting the second (CFR3-203 /chat/14) opens a dedicated thread view with no stacked conversation list and an explicit Back to conversations link. Screenshot confirms mobile navigation below the composer.",
+        "evidence": [
+          "evidence/CFR3-206-narrow-baseline-part0-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part1-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part2-0.jpg",
+          "evidence/CFR3-206-thread-part0-0.txt",
+          "evidence/CFR3-206-thread-part1-0.txt",
+          "evidence/CFR3-206-thread-part2-0.jpg"
+        ]
+      },
+      {
+        "expected": "不把线程堆在整个列表下方",
+        "status": "PASS",
+        "actual": "Browser viewport capability applied 390x844 CSS pixels. Chat list contains four conversations. Selecting the second (CFR3-203 /chat/14) opens a dedicated thread view with no stacked conversation list and an explicit Back to conversations link. Screenshot confirms mobile navigation below the composer.",
+        "evidence": [
+          "evidence/CFR3-206-narrow-baseline-part0-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part1-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part2-0.jpg",
+          "evidence/CFR3-206-thread-part0-0.txt",
+          "evidence/CFR3-206-thread-part1-0.txt",
+          "evidence/CFR3-206-thread-part2-0.jpg"
+        ]
+      },
+      {
+        "expected": "Back to conversations明确",
+        "status": "PASS",
+        "actual": "Browser viewport capability applied 390x844 CSS pixels. Chat list contains four conversations. Selecting the second (CFR3-203 /chat/14) opens a dedicated thread view with no stacked conversation list and an explicit Back to conversations link. Screenshot confirms mobile navigation below the composer.",
+        "evidence": [
+          "evidence/CFR3-206-narrow-baseline-part0-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part1-0.txt",
+          "evidence/CFR3-206-narrow-baseline-part2-0.jpg",
+          "evidence/CFR3-206-thread-part0-0.txt",
+          "evidence/CFR3-206-thread-part1-0.txt",
+          "evidence/CFR3-206-thread-part2-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-206-narrow-baseline-part0-0.txt",
+      "evidence/CFR3-206-narrow-baseline-part1-0.txt",
+      "evidence/CFR3-206-narrow-baseline-part2-0.jpg",
+      "evidence/CFR3-206-thread-part0-0.txt",
+      "evidence/CFR3-206-thread-part1-0.txt",
+      "evidence/CFR3-206-thread-part2-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:10:18.151469+00:00"
   },
   {
     "test_id": "CFR3-207",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "At browser-enforced 1280x900 CSS pixels, conversation list and active thread render side by side. Initially CFR3-203 is selected with its matching thread. Selecting CFR3-202 updates the pressed/highlighted list item and heading to CFR3-202 while preserving the side-by-side layout.",
+    "assertions": [
+      {
+        "expected": "列表与活动线程并排",
+        "status": "PASS",
+        "actual": "At browser-enforced 1280x900 CSS pixels, conversation list and active thread render side by side. Initially CFR3-203 is selected with its matching thread. Selecting CFR3-202 updates the pressed/highlighted list item and heading to CFR3-202 while preserving the side-by-side layout.",
+        "evidence": [
+          "evidence/CFR3-207-switched-part0-0.txt",
+          "evidence/CFR3-207-switched-part1-0.jpg",
+          "evidence/CFR3-207-wide-baseline-part0-0.txt",
+          "evidence/CFR3-207-wide-baseline-part1-0.jpg",
+          "evidence/CFR3-207-wide-baseline-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "选中态与显示内容一致",
+        "status": "PASS",
+        "actual": "At browser-enforced 1280x900 CSS pixels, conversation list and active thread render side by side. Initially CFR3-203 is selected with its matching thread. Selecting CFR3-202 updates the pressed/highlighted list item and heading to CFR3-202 while preserving the side-by-side layout.",
+        "evidence": [
+          "evidence/CFR3-207-switched-part0-0.txt",
+          "evidence/CFR3-207-switched-part1-0.jpg",
+          "evidence/CFR3-207-wide-baseline-part0-0.txt",
+          "evidence/CFR3-207-wide-baseline-part1-0.jpg",
+          "evidence/CFR3-207-wide-baseline-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-207-switched-part0-0.txt",
+      "evidence/CFR3-207-switched-part1-0.jpg",
+      "evidence/CFR3-207-wide-baseline-part0-0.txt",
+      "evidence/CFR3-207-wide-baseline-part1-0.jpg",
+      "evidence/CFR3-207-wide-baseline-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:10:37.322845+00:00"
   },
   {
     "test_id": "CFR3-208",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "At browser-enforced 375x812 CSS pixels, James Wilson's existing 10-message conversation /chat/2 was used without sending or altering its history. Dragging the visible thread scrollbar moved between earliest and latest messages while header/composer/navigation stayed fixed. The long unique unsent draft remained editable, accepted an appended Edited end, and its beginning/end could be inspected. Composer and Send remained above bottom navigation. Draft cleared afterward. Initial synthetic-scroll gesture timed out without movement; visible scrollbar drag provided the verified scroll action.",
+    "assertions": [
+      {
+        "expected": "输入器及发送按钮位于导航上方",
+        "status": "PASS",
+        "actual": "At browser-enforced 375x812 CSS pixels, James Wilson's existing 10-message conversation /chat/2 was used without sending or altering its history. Dragging the visible thread scrollbar moved between earliest and latest messages while header/composer/navigation stayed fixed. The long unique unsent draft remained editable, accepted an appended Edited end, and its beginning/end could be inspected. Composer and Send remained above bottom navigation. Draft cleared afterward. Initial synthetic-scroll gesture timed out without movement; visible scrollbar drag provided the verified scroll action.",
+        "evidence": [
+          "evidence/CFR3-208-baseline-part0-0.txt",
+          "evidence/CFR3-208-baseline-part1-0.txt",
+          "evidence/CFR3-208-baseline-part2-0.jpg",
+          "evidence/CFR3-208-baseline-part3-0.txt",
+          "evidence/CFR3-208-cleanup-part0-0.jpg",
+          "evidence/CFR3-208-cleanup-part1-0.txt",
+          "evidence/CFR3-208-history-scroll-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part1-0.txt",
+          "evidence/CFR3-208-long-draft-part2-0.jpg",
+          "evidence/CFR3-208-scroll-draft-part0-0.txt",
+          "evidence/CFR3-208-scroll-observed-part0-0.jpg",
+          "evidence/CFR3-208-scroll-observed-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "线程独立滚动",
+        "status": "PASS",
+        "actual": "At browser-enforced 375x812 CSS pixels, James Wilson's existing 10-message conversation /chat/2 was used without sending or altering its history. Dragging the visible thread scrollbar moved between earliest and latest messages while header/composer/navigation stayed fixed. The long unique unsent draft remained editable, accepted an appended Edited end, and its beginning/end could be inspected. Composer and Send remained above bottom navigation. Draft cleared afterward. Initial synthetic-scroll gesture timed out without movement; visible scrollbar drag provided the verified scroll action.",
+        "evidence": [
+          "evidence/CFR3-208-baseline-part0-0.txt",
+          "evidence/CFR3-208-baseline-part1-0.txt",
+          "evidence/CFR3-208-baseline-part2-0.jpg",
+          "evidence/CFR3-208-baseline-part3-0.txt",
+          "evidence/CFR3-208-cleanup-part0-0.jpg",
+          "evidence/CFR3-208-cleanup-part1-0.txt",
+          "evidence/CFR3-208-history-scroll-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part1-0.txt",
+          "evidence/CFR3-208-long-draft-part2-0.jpg",
+          "evidence/CFR3-208-scroll-draft-part0-0.txt",
+          "evidence/CFR3-208-scroll-observed-part0-0.jpg",
+          "evidence/CFR3-208-scroll-observed-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "可阅读及编辑草稿",
+        "status": "PASS",
+        "actual": "At browser-enforced 375x812 CSS pixels, James Wilson's existing 10-message conversation /chat/2 was used without sending or altering its history. Dragging the visible thread scrollbar moved between earliest and latest messages while header/composer/navigation stayed fixed. The long unique unsent draft remained editable, accepted an appended Edited end, and its beginning/end could be inspected. Composer and Send remained above bottom navigation. Draft cleared afterward. Initial synthetic-scroll gesture timed out without movement; visible scrollbar drag provided the verified scroll action.",
+        "evidence": [
+          "evidence/CFR3-208-baseline-part0-0.txt",
+          "evidence/CFR3-208-baseline-part1-0.txt",
+          "evidence/CFR3-208-baseline-part2-0.jpg",
+          "evidence/CFR3-208-baseline-part3-0.txt",
+          "evidence/CFR3-208-cleanup-part0-0.jpg",
+          "evidence/CFR3-208-cleanup-part1-0.txt",
+          "evidence/CFR3-208-history-scroll-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part0-0.jpg",
+          "evidence/CFR3-208-long-draft-part1-0.txt",
+          "evidence/CFR3-208-long-draft-part2-0.jpg",
+          "evidence/CFR3-208-scroll-draft-part0-0.txt",
+          "evidence/CFR3-208-scroll-observed-part0-0.jpg",
+          "evidence/CFR3-208-scroll-observed-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-208-baseline-part0-0.txt",
+      "evidence/CFR3-208-baseline-part1-0.txt",
+      "evidence/CFR3-208-baseline-part2-0.jpg",
+      "evidence/CFR3-208-baseline-part3-0.txt",
+      "evidence/CFR3-208-cleanup-part0-0.jpg",
+      "evidence/CFR3-208-cleanup-part1-0.txt",
+      "evidence/CFR3-208-history-scroll-part0-0.jpg",
+      "evidence/CFR3-208-long-draft-part0-0.jpg",
+      "evidence/CFR3-208-long-draft-part1-0.txt",
+      "evidence/CFR3-208-long-draft-part2-0.jpg",
+      "evidence/CFR3-208-scroll-draft-part0-0.txt",
+      "evidence/CFR3-208-scroll-observed-part0-0.jpg",
+      "evidence/CFR3-208-scroll-observed-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:12:26.682328+00:00"
   },
   {
     "test_id": "CFR3-209",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+    "assertions": [
+      {
+        "expected": "输入器不被键盘挡住",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "消息成功发送",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "桌面无键盘不得假通过",
+        "status": "BLOCKED",
+        "actual": "Only connected desktop Chrome is available. A viewport override tests responsive dimensions but does not provide a real mobile soft keyboard. No keyboard appearance, keyboard obstruction or keyboard-mediated send was claimed; no message sent for this case.",
+        "evidence": [
+          "evidence/CFR3-209-device-limit-part2-0.txt",
+          "evidence/CFR3-209-device-limit-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-209-device-limit-part2-0.txt",
+      "evidence/CFR3-209-device-limit-part3-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Real soft-keyboard-capable test device/browser unavailable.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:12:26.817095+00:00"
   },
   {
     "test_id": "CFR3-210",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Selected Olivia Martinez, the second visible conversation, through the UI and obtained /chat/3. Refresh retained that URL, pressed item and Olivia thread. Opening that exact URL in a new tab also selected Olivia rather than first-listed James Wilson. Both pages retain the same authorized nurse identity and thread content.",
+    "assertions": [
+      {
+        "expected": "仍打开指定会话",
+        "status": "PASS",
+        "actual": "Selected Olivia Martinez, the second visible conversation, through the UI and obtained /chat/3. Refresh retained that URL, pressed item and Olivia thread. Opening that exact URL in a new tab also selected Olivia rather than first-listed James Wilson. Both pages retain the same authorized nurse identity and thread content.",
+        "evidence": [
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-210-new-tab-part1-0.txt",
+          "evidence/CFR3-210-new-tab-part2-0.jpg",
+          "evidence/CFR3-210-refresh-part0-0.txt",
+          "evidence/CFR3-210-refresh-part1-0.txt",
+          "evidence/CFR3-210-refresh-part2-0.jpg",
+          "evidence/CFR3-210-selected-part0-0.txt",
+          "evidence/CFR3-210-selected-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "不自动选第一个",
+        "status": "PASS",
+        "actual": "Selected Olivia Martinez, the second visible conversation, through the UI and obtained /chat/3. Refresh retained that URL, pressed item and Olivia thread. Opening that exact URL in a new tab also selected Olivia rather than first-listed James Wilson. Both pages retain the same authorized nurse identity and thread content.",
+        "evidence": [
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-210-new-tab-part1-0.txt",
+          "evidence/CFR3-210-new-tab-part2-0.jpg",
+          "evidence/CFR3-210-refresh-part0-0.txt",
+          "evidence/CFR3-210-refresh-part1-0.txt",
+          "evidence/CFR3-210-refresh-part2-0.jpg",
+          "evidence/CFR3-210-selected-part0-0.txt",
+          "evidence/CFR3-210-selected-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-210-new-tab-part0-0.txt",
+      "evidence/CFR3-210-new-tab-part1-0.txt",
+      "evidence/CFR3-210-new-tab-part2-0.jpg",
+      "evidence/CFR3-210-refresh-part0-0.txt",
+      "evidence/CFR3-210-refresh-part1-0.txt",
+      "evidence/CFR3-210-refresh-part2-0.jpg",
+      "evidence/CFR3-210-selected-part0-0.txt",
+      "evidence/CFR3-210-selected-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:13:04.866472+00:00"
   },
   {
     "test_id": "CFR3-211",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Using authorized existing threads without sending, entered distinct unique drafts in A=Olivia /chat/3 and B=James /chat/2. Browser Back returned URL, selected item, heading and full A draft to Olivia. Forward returned all corresponding B state to James. No thread misselection or sent test message observed. Both unsent drafts cleared after verification.",
+    "assertions": [
+      {
+        "expected": "活动会话与URL一致",
+        "status": "PASS",
+        "actual": "Using authorized existing threads without sending, entered distinct unique drafts in A=Olivia /chat/3 and B=James /chat/2. Browser Back returned URL, selected item, heading and full A draft to Olivia. Forward returned all corresponding B state to James. No thread misselection or sent test message observed. Both unsent drafts cleared after verification.",
+        "evidence": [
+          "evidence/CFR3-211-A-baseline-part0-0.txt",
+          "evidence/CFR3-211-A-baseline-part1-0.jpg",
+          "evidence/CFR3-211-back-part0-0.txt",
+          "evidence/CFR3-211-back-part1-0.txt",
+          "evidence/CFR3-211-back-part2-0.txt",
+          "evidence/CFR3-211-back-part3-0.txt",
+          "evidence/CFR3-211-back-part4-0.jpg",
+          "evidence/CFR3-211-cleanup-part0-0.txt",
+          "evidence/CFR3-211-forward-part0-0.txt",
+          "evidence/CFR3-211-forward-part1-0.txt",
+          "evidence/CFR3-211-forward-part2-0.jpg",
+          "evidence/CFR3-211-forward-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "按规范保留会话草稿",
+        "status": "PASS",
+        "actual": "Using authorized existing threads without sending, entered distinct unique drafts in A=Olivia /chat/3 and B=James /chat/2. Browser Back returned URL, selected item, heading and full A draft to Olivia. Forward returned all corresponding B state to James. No thread misselection or sent test message observed. Both unsent drafts cleared after verification.",
+        "evidence": [
+          "evidence/CFR3-211-A-baseline-part0-0.txt",
+          "evidence/CFR3-211-A-baseline-part1-0.jpg",
+          "evidence/CFR3-211-back-part0-0.txt",
+          "evidence/CFR3-211-back-part1-0.txt",
+          "evidence/CFR3-211-back-part2-0.txt",
+          "evidence/CFR3-211-back-part3-0.txt",
+          "evidence/CFR3-211-back-part4-0.jpg",
+          "evidence/CFR3-211-cleanup-part0-0.txt",
+          "evidence/CFR3-211-forward-part0-0.txt",
+          "evidence/CFR3-211-forward-part1-0.txt",
+          "evidence/CFR3-211-forward-part2-0.jpg",
+          "evidence/CFR3-211-forward-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "不误选线程",
+        "status": "PASS",
+        "actual": "Using authorized existing threads without sending, entered distinct unique drafts in A=Olivia /chat/3 and B=James /chat/2. Browser Back returned URL, selected item, heading and full A draft to Olivia. Forward returned all corresponding B state to James. No thread misselection or sent test message observed. Both unsent drafts cleared after verification.",
+        "evidence": [
+          "evidence/CFR3-211-A-baseline-part0-0.txt",
+          "evidence/CFR3-211-A-baseline-part1-0.jpg",
+          "evidence/CFR3-211-back-part0-0.txt",
+          "evidence/CFR3-211-back-part1-0.txt",
+          "evidence/CFR3-211-back-part2-0.txt",
+          "evidence/CFR3-211-back-part3-0.txt",
+          "evidence/CFR3-211-back-part4-0.jpg",
+          "evidence/CFR3-211-cleanup-part0-0.txt",
+          "evidence/CFR3-211-forward-part0-0.txt",
+          "evidence/CFR3-211-forward-part1-0.txt",
+          "evidence/CFR3-211-forward-part2-0.jpg",
+          "evidence/CFR3-211-forward-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-211-A-baseline-part0-0.txt",
+      "evidence/CFR3-211-A-baseline-part1-0.jpg",
+      "evidence/CFR3-211-back-part0-0.txt",
+      "evidence/CFR3-211-back-part1-0.txt",
+      "evidence/CFR3-211-back-part2-0.txt",
+      "evidence/CFR3-211-back-part3-0.txt",
+      "evidence/CFR3-211-back-part4-0.jpg",
+      "evidence/CFR3-211-cleanup-part0-0.txt",
+      "evidence/CFR3-211-forward-part0-0.txt",
+      "evidence/CFR3-211-forward-part1-0.txt",
+      "evidence/CFR3-211-forward-part2-0.jpg",
+      "evidence/CFR3-211-forward-part3-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:14:17.409419+00:00"
   },
   {
     "test_id": "CFR3-212",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Navigated once through the browser to /chat/999999 using the UI-observed /chat/{id} pattern and an invalid synthetic test ID. URL remained /chat/999999; thread pane explicitly says Conversation unavailable / Choose a conversation you are authorized to view. The valid list remains present but no alternative conversation or message content was automatically selected.",
+    "assertions": [
+      {
+        "expected": "明确不可用",
+        "status": "PASS",
+        "actual": "Navigated once through the browser to /chat/999999 using the UI-observed /chat/{id} pattern and an invalid synthetic test ID. URL remained /chat/999999; thread pane explicitly says Conversation unavailable / Choose a conversation you are authorized to view. The valid list remains present but no alternative conversation or message content was automatically selected.",
+        "evidence": [
+          "evidence/CFR3-212-unavailable-part0-0.txt",
+          "evidence/CFR3-212-unavailable-part1-0.txt",
+          "evidence/CFR3-212-unavailable-part2-0.jpg"
+        ]
+      },
+      {
+        "expected": "不回退选择另一个有效对话",
+        "status": "PASS",
+        "actual": "Navigated once through the browser to /chat/999999 using the UI-observed /chat/{id} pattern and an invalid synthetic test ID. URL remained /chat/999999; thread pane explicitly says Conversation unavailable / Choose a conversation you are authorized to view. The valid list remains present but no alternative conversation or message content was automatically selected.",
+        "evidence": [
+          "evidence/CFR3-212-unavailable-part0-0.txt",
+          "evidence/CFR3-212-unavailable-part1-0.txt",
+          "evidence/CFR3-212-unavailable-part2-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-212-unavailable-part0-0.txt",
+      "evidence/CFR3-212-unavailable-part1-0.txt",
+      "evidence/CFR3-212-unavailable-part2-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:14:31.760930+00:00"
   },
   {
     "test_id": "CFR3-213",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Authorized Sarah Miller opened /chat/8 and confirmed exactly Sarah + Audrey with one existing uniquely marked message. Non-member Jordan Nurse02 then navigated to that UI-observed URL. The pane says Conversation unavailable with no message content or composer. The account still has No conversations yet, including after refresh, so the visit did not auto-enroll the user.",
+    "assertions": [
+      {
+        "expected": "拒绝且无消息内容",
+        "status": "PASS",
+        "actual": "Authorized Sarah Miller opened /chat/8 and confirmed exactly Sarah + Audrey with one existing uniquely marked message. Non-member Jordan Nurse02 then navigated to that UI-observed URL. The pane says Conversation unavailable with no message content or composer. The account still has No conversations yet, including after refresh, so the visit did not auto-enroll the user.",
+        "evidence": [
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part1-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part2-0.txt",
+          "evidence/CFR3-213-denied-part0-0.txt",
+          "evidence/CFR3-213-denied-part1-0.jpg",
+          "evidence/CFR3-213-denied-part2-0.txt",
+          "evidence/CFR3-213-refresh-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不会自动加入成员",
+        "status": "PASS",
+        "actual": "Authorized Sarah Miller opened /chat/8 and confirmed exactly Sarah + Audrey with one existing uniquely marked message. Non-member Jordan Nurse02 then navigated to that UI-observed URL. The pane says Conversation unavailable with no message content or composer. The account still has No conversations yet, including after refresh, so the visit did not auto-enroll the user.",
+        "evidence": [
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part1-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part2-0.txt",
+          "evidence/CFR3-213-denied-part0-0.txt",
+          "evidence/CFR3-213-denied-part1-0.jpg",
+          "evidence/CFR3-213-denied-part2-0.txt",
+          "evidence/CFR3-213-refresh-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-213-authorized-baseline-part0-0.txt",
+      "evidence/CFR3-213-authorized-baseline-part1-0.txt",
+      "evidence/CFR3-213-authorized-baseline-part2-0.txt",
+      "evidence/CFR3-213-denied-part0-0.txt",
+      "evidence/CFR3-213-denied-part1-0.jpg",
+      "evidence/CFR3-213-denied-part2-0.txt",
+      "evidence/CFR3-213-refresh-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:15:36.229065+00:00"
   },
   {
     "test_id": "CFR3-214",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+    "assertions": [
+      {
+        "expected": "无权时不能查看/发送P会话内容",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无越权消息",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "恢复后按成员权限正常可达",
+        "status": "BLOCKED",
+        "actual": "The frozen fixture requires A's patient conversation to remain open while a different charge-nurse login revokes access, followed by refresh/send checking and restoration. Only one connected Chrome session is available, and ordinary tabs share authentication. No patient assignment was changed; the required stale authenticated A session cannot be maintained independently.",
+        "evidence": [
+          "evidence/CFR3-214-session-limit-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-214-session-limit-part1-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Independent concurrent authenticated A and charge-nurse sessions unavailable.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:15:36.445403+00:00"
   },
   {
     "test_id": "CFR3-215",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+    "assertions": [
+      {
+        "expected": "日期分隔包括年份且按查看者本地时区",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "顺序正确",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "sender及delivery/read不丢失",
+        "status": "BLOCKED",
+        "actual": "No supplied/bound cross-year message fixture is available. The inspected seeded James/Olivia threads show Nov 16 2026 messages; existing dedicated test messages are from Dec 11-12 2026, while the Unit coordination thread /chat/6 is empty. These do not establish the required cross-day/year boundary with known original timestamps and viewer-timezone conversion. No server clock changes or fabricated historical messages were used.",
+        "evidence": [
+          "evidence/CFR3-215-existing-history-part0-0.txt",
+          "evidence/CFR3-215-existing-history-part1-0.txt",
+          "evidence/CFR3-215-existing-history-part2-0.jpg",
+          "evidence/CFR3-210-new-tab-part0-0.txt",
+          "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-215-existing-history-part0-0.txt",
+      "evidence/CFR3-215-existing-history-part1-0.txt",
+      "evidence/CFR3-215-existing-history-part2-0.jpg",
+      "evidence/CFR3-210-new-tab-part0-0.txt",
+      "evidence/CFR3-213-authorized-baseline-part0-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Preconfigured cross-year message/timestamp fixture absent; timezone-boundary assertions cannot be established.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:16:40.120179+00:00"
   },
   {
     "test_id": "CFR3-216",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+    "assertions": [
+      {
+        "expected": "历史阅读和线程滚动行为可用",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "草稿保留",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      },
+      {
+        "expected": "无消息重复/顺序颠倒",
+        "status": "BLOCKED",
+        "actual": "Existing long seeded message threads are available, but the case specifically requires another authenticated member to send while A remains at a historical scroll position with an unsent draft. Only one connected Chrome profile is available; ordinary tabs share login. No same-account substitute or artificial polling update was used.",
+        "evidence": [
+          "evidence/CFR3-216-session-limit-part3-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-216-session-limit-part3-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Independent concurrent member session required for incoming-message/scroll/draft test is unavailable.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:16:40.350855+00:00"
   },
   {
     "test_id": "CFR3-217",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Jordan Nurse02's notification center is empty (You're all caught up), establishing zero unread. On initial page load and after refresh, the header bell remains visibly present with accessible Notifications link and no numeric 0 badge. No notifications were marked or deleted.",
+    "assertions": [
+      {
+        "expected": "铃铛始终可见",
+        "status": "PASS",
+        "actual": "Jordan Nurse02's notification center is empty (You're all caught up), establishing zero unread. On initial page load and after refresh, the header bell remains visibly present with accessible Notifications link and no numeric 0 badge. No notifications were marked or deleted.",
+        "evidence": [
+          "evidence/CFR3-217-refreshed-part0-0.txt",
+          "evidence/CFR3-217-refreshed-part1-0.jpg",
+          "evidence/CFR3-217-refreshed-part2-0.txt",
+          "evidence/CFR3-217-zero-initial-part0-0.txt",
+          "evidence/CFR3-217-zero-initial-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不显示数字0徽标",
+        "status": "PASS",
+        "actual": "Jordan Nurse02's notification center is empty (You're all caught up), establishing zero unread. On initial page load and after refresh, the header bell remains visibly present with accessible Notifications link and no numeric 0 badge. No notifications were marked or deleted.",
+        "evidence": [
+          "evidence/CFR3-217-refreshed-part0-0.txt",
+          "evidence/CFR3-217-refreshed-part1-0.jpg",
+          "evidence/CFR3-217-refreshed-part2-0.txt",
+          "evidence/CFR3-217-zero-initial-part0-0.txt",
+          "evidence/CFR3-217-zero-initial-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-217-refreshed-part0-0.txt",
+      "evidence/CFR3-217-refreshed-part1-0.jpg",
+      "evidence/CFR3-217-refreshed-part2-0.txt",
+      "evidence/CFR3-217-zero-initial-part0-0.txt",
+      "evidence/CFR3-217-zero-initial-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:17:19.869742+00:00"
   },
   {
     "test_id": "CFR3-218",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Sarah Miller's notification center contains exactly ten entries offering Mark read. Header badge shows 10 and its accessible label is Notifications, 10 unread. The ten listed unread entries match the displayed positive count. Read-only verification; no notification changed for this case.",
+    "assertions": [
+      {
+        "expected": "显示准确正数",
+        "status": "PASS",
+        "actual": "Sarah Miller's notification center contains exactly ten entries offering Mark read. Header badge shows 10 and its accessible label is Notifications, 10 unread. The ten listed unread entries match the displayed positive count. Read-only verification; no notification changed for this case.",
+        "evidence": [
+          "evidence/CFR3-218-positive-part0-0.txt",
+          "evidence/CFR3-218-positive-part1-0.jpg",
+          "evidence/CFR3-218-positive-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "提供可访问的未读数量标签",
+        "status": "PASS",
+        "actual": "Sarah Miller's notification center contains exactly ten entries offering Mark read. Header badge shows 10 and its accessible label is Notifications, 10 unread. The ten listed unread entries match the displayed positive count. Read-only verification; no notification changed for this case.",
+        "evidence": [
+          "evidence/CFR3-218-positive-part0-0.txt",
+          "evidence/CFR3-218-positive-part1-0.jpg",
+          "evidence/CFR3-218-positive-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-218-positive-part0-0.txt",
+      "evidence/CFR3-218-positive-part1-0.jpg",
+      "evidence/CFR3-218-positive-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:18:01.680582+00:00"
   },
   {
     "test_id": "CFR3-219",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Bound the unread notification for CFR3-198 read-state synthetic test (Dec 12 2026 00:35, Open /chat/12), among ten unread Sarah notifications. Clicked only its Mark read once. It changed to Read and badge 10→9, retained after refresh. The other nine rows, timestamps, links and Mark read controls match the pre-action snapshot exactly. Message read status and notification read status were kept distinct.",
+    "assertions": [
+      {
+        "expected": "该条已读且总数减1",
+        "status": "PASS",
+        "actual": "Bound the unread notification for CFR3-198 read-state synthetic test (Dec 12 2026 00:35, Open /chat/12), among ten unread Sarah notifications. Clicked only its Mark read once. It changed to Read and badge 10→9, retained after refresh. The other nine rows, timestamps, links and Mark read controls match the pre-action snapshot exactly. Message read status and notification read status were kept distinct.",
+        "evidence": [
+          "evidence/CFR3-219-refreshed-part0-0.txt",
+          "evidence/CFR3-219-refreshed-part1-0.jpg",
+          "evidence/CFR3-219-single-read-part0-0.txt",
+          "evidence/CFR3-219-single-read-part1-0.jpg",
+          "evidence/CFR3-219-single-read-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "其他未读不变",
+        "status": "PASS",
+        "actual": "Bound the unread notification for CFR3-198 read-state synthetic test (Dec 12 2026 00:35, Open /chat/12), among ten unread Sarah notifications. Clicked only its Mark read once. It changed to Read and badge 10→9, retained after refresh. The other nine rows, timestamps, links and Mark read controls match the pre-action snapshot exactly. Message read status and notification read status were kept distinct.",
+        "evidence": [
+          "evidence/CFR3-219-refreshed-part0-0.txt",
+          "evidence/CFR3-219-refreshed-part1-0.jpg",
+          "evidence/CFR3-219-single-read-part0-0.txt",
+          "evidence/CFR3-219-single-read-part1-0.jpg",
+          "evidence/CFR3-219-single-read-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-219-refreshed-part0-0.txt",
+      "evidence/CFR3-219-refreshed-part1-0.jpg",
+      "evidence/CFR3-219-single-read-part0-0.txt",
+      "evidence/CFR3-219-single-read-part1-0.jpg",
+      "evidence/CFR3-219-single-read-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:18:21.820100+00:00"
   },
   {
     "test_id": "CFR3-220",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
+    "assertions": [
+      {
+        "expected": "所有通知已读",
+        "status": "PASS",
+        "actual": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
+        "evidence": [
+          "evidence/CFR3-220-before-markall-part0-0.txt",
+          "evidence/CFR3-220-before-markall-part1-0.jpg",
+          "evidence/CFR3-220-before-markall-part2-0.txt",
+          "evidence/CFR3-220-configured-part0-0.txt",
+          "evidence/CFR3-220-message-one-part0-0.txt",
+          "evidence/CFR3-220-message-one-part1-0.txt",
+          "evidence/CFR3-220-message-two-part0-0.txt",
+          "evidence/CFR3-220-message-two-part1-0.jpg",
+          "evidence/CFR3-220-read-all-part0-0.txt",
+          "evidence/CFR3-220-read-all-part1-0.txt",
+          "evidence/CFR3-220-read-all-part2-0.jpg",
+          "evidence/CFR3-217-zero-initial-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "数字徽标隐藏",
+        "status": "PASS",
+        "actual": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
+        "evidence": [
+          "evidence/CFR3-220-before-markall-part0-0.txt",
+          "evidence/CFR3-220-before-markall-part1-0.jpg",
+          "evidence/CFR3-220-before-markall-part2-0.txt",
+          "evidence/CFR3-220-configured-part0-0.txt",
+          "evidence/CFR3-220-message-one-part0-0.txt",
+          "evidence/CFR3-220-message-one-part1-0.txt",
+          "evidence/CFR3-220-message-two-part0-0.txt",
+          "evidence/CFR3-220-message-two-part1-0.jpg",
+          "evidence/CFR3-220-read-all-part0-0.txt",
+          "evidence/CFR3-220-read-all-part1-0.txt",
+          "evidence/CFR3-220-read-all-part2-0.jpg",
+          "evidence/CFR3-217-zero-initial-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "铃铛仍可见",
+        "status": "PASS",
+        "actual": "Prepared dedicated general conversation /chat/17 from Sarah to Jordan Nurse02, whose notification center had been confirmed empty. Sent exactly two unique synthetic messages ONE and TWO, producing two unread notifications at Dec 12 2026 16:18/16:19. Jordan's header showed 2 unread and exactly those two notifications. Mark all as read changed both to Read; refresh retained both Read states, hid the number badge and kept the visible bell. Sarah's other nine unread notifications were outside this account and untouched.",
+        "evidence": [
+          "evidence/CFR3-220-before-markall-part0-0.txt",
+          "evidence/CFR3-220-before-markall-part1-0.jpg",
+          "evidence/CFR3-220-before-markall-part2-0.txt",
+          "evidence/CFR3-220-configured-part0-0.txt",
+          "evidence/CFR3-220-message-one-part0-0.txt",
+          "evidence/CFR3-220-message-one-part1-0.txt",
+          "evidence/CFR3-220-message-two-part0-0.txt",
+          "evidence/CFR3-220-message-two-part1-0.jpg",
+          "evidence/CFR3-220-read-all-part0-0.txt",
+          "evidence/CFR3-220-read-all-part1-0.txt",
+          "evidence/CFR3-220-read-all-part2-0.jpg",
+          "evidence/CFR3-217-zero-initial-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-220-before-markall-part0-0.txt",
+      "evidence/CFR3-220-before-markall-part1-0.jpg",
+      "evidence/CFR3-220-before-markall-part2-0.txt",
+      "evidence/CFR3-220-configured-part0-0.txt",
+      "evidence/CFR3-220-message-one-part0-0.txt",
+      "evidence/CFR3-220-message-one-part1-0.txt",
+      "evidence/CFR3-220-message-two-part0-0.txt",
+      "evidence/CFR3-220-message-two-part1-0.jpg",
+      "evidence/CFR3-220-read-all-part0-0.txt",
+      "evidence/CFR3-220-read-all-part1-0.txt",
+      "evidence/CFR3-220-read-all-part2-0.jpg",
+      "evidence/CFR3-217-zero-initial-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-12T22:20:11.781863+00:00"
   },
   {
     "test_id": "CFR3-221",

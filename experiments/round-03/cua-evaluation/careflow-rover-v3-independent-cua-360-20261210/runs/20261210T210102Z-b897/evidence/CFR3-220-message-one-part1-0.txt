@@ -1,0 +1,18 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=38 href="/patients">Patients 7</a>
+<a node_id=39 href="/brain">Brain</a>
+<a node_id=40 href="/scan">Scan</a>
+<a node_id=41 href="/chat">Chat</a>
+<a node_id=42 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=8>Mobile Preview</button>
+<a node_id=9 aria-label="Notifications, 9 unread" href="/notifications">9</a>
+<button node_id=10>Sign out</button>
+<button node_id=43 type="button">+ New conversation</button>
+<input node_id=44 aria-label="Search conversations" placeholder="Find a conversation" />
+<button node_id=51 type="button">James Wilson · Care team 3 participants · 0 unread</button>
+<button node_id=52 type="button">Olivia Martinez · Care team 3 participants · 0 unread</button>
+<button node_id=53 type="button">Robert Chen · Care team 3 participants · 5 unread</button>
+<button node_id=54 type="button">Margaret Davis · Care team 3 participants · 5 unread</button>
+<input node_id=49 aria-label="Message" name="content" placeholder="Write to your care team…" required="true" />
+<button node_id=50>Send</button>
