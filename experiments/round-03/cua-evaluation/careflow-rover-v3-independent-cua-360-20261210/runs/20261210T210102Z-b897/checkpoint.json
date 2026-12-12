@@ -19,20 +19,20 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 185
   },
-  "last_saved_at": "2026-12-12T04:41:15.379198+00:00",
+  "last_saved_at": "2026-12-12T04:45:57.132358+00:00",
   "last_verified_upload": {
-    "batch": 7,
+    "batch": 9,
+    "status": "VERIFIED",
+    "commit": "6109c8f6b9dcf04ab18315a004ac11fd7d53c266",
+    "tree": "ceb9cacde5436cf3378f9ae440d5d94b191707d9",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "commit": "928902fd9f188afc9376fed8d2af1f722ac539e4",
-    "verified_at": "2026-12-11T21:44:27.618880+00:00",
-    "status": "VERIFIED"
+    "verified_at": "2026-12-12T04:45:57.132358+00:00",
+    "verification": "Fetched remote branch head matched data commit and full local tree; all 227 changed files compared byte-for-byte and SHA256. Batch009 hash manifest describes the data commit snapshot before the later receipt/checkpoint update."
   },
-  "pending_upload_batches": [
-    9
-  ],
-  "notes": "Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending. Original recovered evidence limitations remain unchanged. Batch009 161..180 finalized, pending upload. Full contiguous finalized sequence remains147. Resume181 after batch009 remote verification.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch009 161..180 verified on GitHub. Resume181. Do not rerun finalized or recovery-pending cases. 148..152 remain recovery pending, batch008 partial; historical evidence limitations unchanged. Contiguous finalized sequence remains147.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 9,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
