@@ -1,0 +1,17 @@
+{
+  "purpose": "Dedicated synthetic CUA fixtures for252 and256. Frozen suite unchanged.",
+  "size_limit_ui": "PNG or JPEG maximum5MB, observed CFR3-251 upload dialog",
+  "files": [
+    {
+      "name": "cfr3_252_second.png",
+      "bytes": 752,
+      "sha256": "6abf6b7cf6c3148d93d1cc61fbfc9a128e7497415c3f284ac5b3beacc4ed999c"
+    },
+    {
+      "name": "cfr3_256_oversize.png",
+      "bytes": 6297974,
+      "sha256": "7274285e43a963061e129bd04b0a35c3bcfb5e9667c94c1e6805dd986830fb07"
+    }
+  ],
+  "validation": "Pillow decoded/verified both PNGs. Oversize PNG has uncompressed valid pixel data; no renamed text or invalid padding."
+}
