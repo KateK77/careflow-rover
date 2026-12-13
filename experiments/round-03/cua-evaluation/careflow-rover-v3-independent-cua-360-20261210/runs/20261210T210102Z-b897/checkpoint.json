@@ -19,7 +19,7 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 115
   },
-  "last_saved_at": "2026-12-13T01:49:49.166355+00:00",
+  "last_saved_at": "2026-12-13T01:56:40.472302+00:00",
   "last_verified_upload": {
     "batch": 12,
     "status": "VERIFIED",
@@ -31,11 +31,9 @@
     "verification": "Fetched remote branch matched data commit and full local tree. All138changed files compared byte-for-byte and SHA256. Batch012 hash manifest describes data commit snapshot before later receipt/checkpoint update.",
     "files_verified": 138
   },
-  "pending_upload_batches": [
-    13
-  ],
-  "notes": "Batch013 remains partial:241..250 finalized9PASS1FAIL.251 file chooser timed out; recovered UI explicitly shows No file chosen, no images. No upload submitted. Await Chrome extension file URL access setup, then verify browser-visible fixture path and resume251.252..260 NOT_RUN.148..152 recovery pending unchanged. Do not repeat completed notes or infer image results.",
-  "run_status": "WAITING_FILE_UPLOAD_RECOVERY",
+  "pending_upload_batches": [],
+  "notes": "Batch013 partial241..250 (9PASS1FAIL) uploaded and74files verified at4957e278.251 remains in progress, no successful upload or image record. User enabled extension file URL permission. Chooser displayed synthetic_image.png from cloud path, but subsequent page reload cleared form before submit. No submit completed; explicit history empty. Frozen fixture downloaded through GitHub UI, download.path returned null; browser blocks chrome://downloads, no workaround. Await user-provided full local path for downloaded synthetic_image.png. Do not repeat completed notes.252..260 NOT_RUN.148..152 recovery pending unchanged.",
+  "run_status": "WAITING_BROWSER_VISIBLE_FIXTURE_PATH",
   "last_archived_batch": 12,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
@@ -49,14 +47,11 @@
   "last_contiguous_finalized_test_id": "CFR3-147",
   "batch_008_status": "PARTIAL_RECOVERY_PENDING",
   "last_verified_partial_upload": {
-    "batch": 8,
-    "status": "VERIFIED_PARTIAL_BATCH",
-    "commit": "09766835372374edd9c0b0377ba73853195c4446",
-    "tree": "8188619fef09d661aaffc359080ce45e643e2fa2",
-    "repository": "KateK77/careflow-rover",
-    "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "verified_at": "2026-12-11T23:50:39.910071+00:00",
-    "verification": "Remote branch matched; fetched commit; all58changed files compared byte-for-byte and SHA256. Remote tree matches local full tree. Batch still incomplete:148..152 recovery pending."
+    "batch": 13,
+    "commit": "4957e2785212a19b894ad444eaedbb9f4a80615c",
+    "files_verified": 74,
+    "verified_at": "2026-12-13T01:56:40.472302+00:00",
+    "finalized_through": "CFR3-250"
   },
   "incomplete_batches": [
     8
@@ -66,6 +61,6 @@
     "tab_id": "432238958",
     "account": "nurse.demo",
     "url": "http://127.0.0.1:18081/patients/2/images",
-    "state": "Upload synthetic image dialog open; No file chosen; description blank; synthetic unchecked; no submit."
+    "state": "No clinical images yet. Upload form cleared by navigation; no successful submit."
   }
 }
