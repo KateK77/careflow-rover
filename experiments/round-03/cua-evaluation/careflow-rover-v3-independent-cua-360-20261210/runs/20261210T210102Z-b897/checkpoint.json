@@ -21,23 +21,21 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 125
   },
-  "last_saved_at": "2026-12-13T00:41:24.343837+00:00",
+  "last_saved_at": "2026-12-13T00:44:41.114412+00:00",
   "last_verified_upload": {
-    "batch": 11,
+    "batch": 12,
     "status": "VERIFIED",
-    "commit": "9dc1a01381f2eda61354ae32737b70d42277649c",
-    "tree": "9a2f86b59c44e9a0aaeee9547b93d2c67ab77836",
+    "commit": "1f348e50b81b4f0edcb4d1ff0e57360a4dc9342a",
+    "tree": "a1834281a3bb36a18459eb78ae9c539c9f8dad92",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897",
-    "verified_at": "2026-12-12T22:25:41.122473+00:00",
-    "verification": "Fetched remote branch matched data commit and full local tree. All 131 changed files compared byte-for-byte and SHA256. Batch011 hash manifest describes the data commit snapshot before this later receipt/checkpoint update.",
-    "files_verified": 131
+    "verified_at": "2026-12-13T00:44:41.114412+00:00",
+    "verification": "Fetched remote branch matched data commit and full local tree. All138changed files compared byte-for-byte and SHA256. Batch012 hash manifest describes data commit snapshot before later receipt/checkpoint update.",
+    "files_verified": 138
   },
-  "pending_upload_batches": [
-    12
-  ],
-  "notes": "Batch012 221..240 finalized; upload pending. Resume241 only after upload verification. 148..152 recovery pending, batch008 partial; original evidence gaps21..37 and121..137 unchanged. Current nurse.demo patient2 Notes; note240 Signed. Patient2 assignment restored to Sarah(id1). Use live tab432238958; old tab432238950 unresponsive after native Cancel confirmation239 and close timeout. Do not retry239 or resubmit240.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch012 221..240 finalized; remote data commit verified. Resume241. 148..152 recovery pending, batch008 partial; original evidence gaps21..37 and121..137 unchanged. Current nurse.demo patient2 Notes; note240 Signed. Patient2 assignment restored to Sarah(id1). Use live tab432238958; old tab432238950 unresponsive after native Cancel confirmation239 and close timeout. Do not retry239 or resubmit240.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 12,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
