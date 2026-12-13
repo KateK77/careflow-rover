@@ -15,7 +15,7 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 6
   },
-  "upload_state": "PENDING_AT_COMMIT_CREATION",
+  "upload_state": "VERIFIED",
   "recovery_pending_test_ids": [
     "CFR3-148",
     "CFR3-149",
@@ -467,5 +467,7 @@
       "recorded_at": "2026-12-13T22:52:01.760729+00:00",
       "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
     }
-  ]
+  ],
+  "verified_commit": "ab9af870836198e3402c45400799cbd9176ed368",
+  "files_verified": 102
 }

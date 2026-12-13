@@ -23,15 +23,15 @@
   },
   "last_saved_at": "2026-12-13T22:52:01.760729+00:00",
   "last_verified_upload": {
-    "batch": 17,
-    "commit": "ee0a2cf0f2c5e29c8b6aeb2016f8d70115220106",
-    "files_verified": 86,
+    "batch": 18,
+    "commit": "ab9af870836198e3402c45400799cbd9176ed368",
+    "files_verified": 102,
     "status": "VERIFIED",
-    "range": "CFR3-321..340"
+    "range": "CFR3-341..360",
+    "verified_at": "2026-12-13T22:55:44.224205+00:00",
+    "verification": "All changed Git blob SHAs matched the recursively fetched remote tree."
   },
-  "pending_upload_batches": [
-    18
-  ],
+  "pending_upload_batches": [],
   "notes": "All remaining sequential cases318..360 adjudicated. Historical148..152 and311 remain unknown, no rerun. Personal-context search returned conflicting recovery summaries for148..152 and no311final; candidates retained separately, not promoted toverifiedresults.",
   "run_status": "SEQUENCE_FINISHED_WITH_RECOVERY_GAPS",
   "last_archived_batch": 18,

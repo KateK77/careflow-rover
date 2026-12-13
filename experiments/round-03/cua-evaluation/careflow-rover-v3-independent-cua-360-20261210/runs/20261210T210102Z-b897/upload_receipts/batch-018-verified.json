@@ -1,0 +1,9 @@
+{
+  "batch": 18,
+  "commit": "ab9af870836198e3402c45400799cbd9176ed368",
+  "files_verified": 102,
+  "status": "VERIFIED",
+  "range": "CFR3-341..360",
+  "verified_at": "2026-12-13T22:55:44.224205+00:00",
+  "verification": "All changed Git blob SHAs matched the recursively fetched remote tree."
+}
