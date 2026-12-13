@@ -1,0 +1,2013 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: DA
+  - strong: Demo Administrator
+  - generic: Administrator
+  - generic: admin.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Demo administration" [level=1]
+  - paragraph: Inspect the simulation. Preserve accountability.
+  - button "Reset synthetic data"
+  - heading "Dedicated demo accounts" [level=2]
+  - table:
+    - rowgroup:
+      - row "User Role Status Action":
+        - columnheader "User"
+        - columnheader "Role"
+        - columnheader "Status"
+        - columnheader "Action"
+    - rowgroup:
+      - row "nurse.demo Registered Nurse Active Deactivate":
+        - cell "nurse.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant.demo Patient Care Technician Active Deactivate":
+        - cell "assistant.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge.demo Charge Nurse Active Deactivate":
+        - cell "charge.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician.demo Physician Active Deactivate":
+        - cell "physician.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "admin.demo Administrator Active Current account":
+        - cell "admin.demo"
+        - cell "Administrator"
+        - cell "Active"
+        - cell "Current account"
+      - row "nurse01.demo Registered Nurse Active Deactivate":
+        - cell "nurse01.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse02.demo Registered Nurse Active Deactivate":
+        - cell "nurse02.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse03.demo Registered Nurse Active Deactivate":
+        - cell "nurse03.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse04.demo Registered Nurse Active Deactivate":
+        - cell "nurse04.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse05.demo Registered Nurse Active Deactivate":
+        - cell "nurse05.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse06.demo Registered Nurse Active Deactivate":
+        - cell "nurse06.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse07.demo Registered Nurse Active Deactivate":
+        - cell "nurse07.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse08.demo Registered Nurse Active Deactivate":
+        - cell "nurse08.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse09.demo Registered Nurse Active Deactivate":
+        - cell "nurse09.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse10.demo Registered Nurse Active Deactivate":
+        - cell "nurse10.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse11.demo Registered Nurse Active Deactivate":
+        - cell "nurse11.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant1.demo Patient Care Technician Active Deactivate":
+        - cell "assistant1.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant2.demo Patient Care Technician Active Deactivate":
+        - cell "assistant2.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant3.demo Patient Care Technician Active Deactivate":
+        - cell "assistant3.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician1.demo Physician Active Deactivate":
+        - cell "physician1.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician2.demo Physician Active Deactivate":
+        - cell "physician2.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist1.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist1.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge1.demo Charge Nurse Active Deactivate":
+        - cell "charge1.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+  - heading "Append-only audit history" [level=2]
+  - textbox "Search audit history":
+    - /placeholder: Action, username, outcome, or target ID
+  - button "Search"
+  - table:
+    - rowgroup:
+      - row "Timestamp Actor / role Action Target Outcome":
+        - columnheader "Timestamp"
+        - columnheader "Actor / role"
+        - columnheader "Action"
+        - columnheader "Target"
+        - columnheader "Outcome"
+    - rowgroup:
+      - 'row "Dec 12 · 22:28 Demo Administrator / admin sign_in Encounter # Success"':
+        - cell "Dec 12 · 22:28"
+        - cell "Demo Administrator / admin"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:28 Morgan Taylor / charge sign_out Encounter # Success"':
+        - cell "Dec 12 · 22:28"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:28 Morgan Taylor / charge chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:28"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:28 Morgan Taylor / charge chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:28"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:28 Morgan Taylor / charge handoff_acknowledged Handoff #23 Success"':
+        - cell "Dec 12 · 22:28"
+        - cell "Morgan Taylor / charge"
+        - cell "handoff_acknowledged"
+        - 'cell "Handoff #23"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:27 Morgan Taylor / charge chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:27"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:27 Morgan Taylor / charge sign_in Encounter # Success"':
+        - cell "Dec 12 · 22:27"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:27 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 22:27"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:27 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:27"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:26 Jordan Nurse01 / nurse handoff Handoff #23 Success"':
+        - cell "Dec 12 · 22:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "handoff"
+        - 'cell "Handoff #23"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:26 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:26 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 22:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:25 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 22:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:24 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:24"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:23 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:23"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:23 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:23"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:22 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:22 Jordan Nurse01 / nurse handoff Handoff #22 Success"':
+        - cell "Dec 12 · 22:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "handoff"
+        - 'cell "Handoff #22"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:22 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:22"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:18 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:18 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:18 Jordan Nurse01 / nurse lda LineDrainAirway #58 Success"':
+        - cell "Dec 12 · 22:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #58"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:18 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:18 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:17 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 22:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:17 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 22:17"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:17 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 22:17"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:16 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 22:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 22:16 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 22:16"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:27 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:27"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:27 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:27"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:27 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:27"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:26 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 21:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:26 Jordan Nurse01 / nurse chart_opened Encounter #1 Success"':
+        - cell "Dec 12 · 21:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #1"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:26 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:26"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:26 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:26"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:25 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:25"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:25 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 21:25"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 21:25 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:25"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:25 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:25"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:24 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:24"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:24 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:24"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:24 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:24"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:23 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:23"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:23 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:23"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:23 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:23"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:22 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:22"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:22 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:22"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:22 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:22"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:21 Alex Rivera / assistant chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:21"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:21 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:21"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse lda_remove LineDrainAirway #57 Success"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_remove"
+        - 'cell "LineDrainAirway #57"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:19 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:19 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:19 Sarah Miller / nurse lda LineDrainAirway #57 Success"':
+        - cell "Dec 12 · 21:19"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #57"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:18 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:18"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:17 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:17"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:17 Sarah Miller / nurse lda LineDrainAirway #56 Success"':
+        - cell "Dec 12 · 21:17"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #56"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:17 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:17"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:17 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:17"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:17 Sarah Miller / nurse lda_remove LineDrainAirway #55 Success"':
+        - cell "Dec 12 · 21:17"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_remove"
+        - 'cell "LineDrainAirway #55"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:16 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:16 Sarah Miller / nurse lda_assess LineDrainAirway #55 Success"':
+        - cell "Dec 12 · 21:16"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_assess"
+        - 'cell "LineDrainAirway #55"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:16 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:16 Sarah Miller / nurse lda LineDrainAirway #55 Success"':
+        - cell "Dec 12 · 21:16"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #55"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:15 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:15"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:15 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:15"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:15 Sarah Miller / nurse lda LineDrainAirway #54 Success"':
+        - cell "Dec 12 · 21:15"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #54"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:14 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:14"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:14 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:14"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:14 Sarah Miller / nurse lda LineDrainAirway #53 Success"':
+        - cell "Dec 12 · 21:14"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #53"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:13 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:13"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:12 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:12"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:12 Sarah Miller / nurse lda LineDrainAirway #52 Success"':
+        - cell "Dec 12 · 21:12"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #52"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse lda_assess LineDrainAirway #51 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_assess"
+        - 'cell "LineDrainAirway #51"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse lda_assess LineDrainAirway #51 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_assess"
+        - 'cell "LineDrainAirway #51"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:11 Sarah Miller / nurse lda LineDrainAirway #51 Success"':
+        - cell "Dec 12 · 21:11"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #51"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:10 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:10"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:10 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:10"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:10 Sarah Miller / nurse lda_assess LineDrainAirway #50 Success"':
+        - cell "Dec 12 · 21:10"
+        - cell "Sarah Miller / nurse"
+        - cell "lda_assess"
+        - 'cell "LineDrainAirway #50"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:09 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:09"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:09 Sarah Miller / nurse lda LineDrainAirway #50 Success"':
+        - cell "Dec 12 · 21:09"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #50"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:09 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:09"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:09 Sarah Miller / nurse lda LineDrainAirway #49 Success"':
+        - cell "Dec 12 · 21:09"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #49"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:08 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:04 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:04"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:04 Sarah Miller / nurse lda LineDrainAirway #48 Success"':
+        - cell "Dec 12 · 21:04"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #48"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:04 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:04"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:04 Sarah Miller / nurse lda LineDrainAirway #47 Success"':
+        - cell "Dec 12 · 21:04"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #47"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse lda LineDrainAirway #46 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #46"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse lda LineDrainAirway #45 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #45"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:03 Sarah Miller / nurse lda LineDrainAirway #44 Success"':
+        - cell "Dec 12 · 21:03"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #44"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:02 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:02"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:02 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:02"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:02 Sarah Miller / nurse lda LineDrainAirway #43 Success"':
+        - cell "Dec 12 · 21:02"
+        - cell "Sarah Miller / nurse"
+        - cell "lda"
+        - 'cell "LineDrainAirway #43"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:01 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 21:01"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 21:01 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 21:01"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:14 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:14"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:14 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 20:14"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:14 Jordan Nurse02 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 20:14"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:14 Jordan Nurse02 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 12 · 20:14"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 12 · 20:14 Jordan Nurse02 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 12 · 20:14"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 12 · 20:13 Jordan Nurse02 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 20:13"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:13 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 20:13"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:13 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:13"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:12 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:12"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:11 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:11"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:10 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:10"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:10 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:10"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:10 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:10"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:09 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:09"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:08 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:08 Sarah Miller / nurse chart_opened Encounter #3 Success"':
+        - cell "Dec 12 · 20:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #3"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:08 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:08 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 20:08"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:08 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 20:08"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:07 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:07"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:07 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:07"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:07 Sarah Miller / nurse image_uploaded ClinicalImage #4 Success"':
+        - cell "Dec 12 · 20:07"
+        - cell "Sarah Miller / nurse"
+        - cell "image_uploaded"
+        - 'cell "ClinicalImage #4"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:00 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 20:00"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 20:00 Sarah Miller / nurse image_uploaded ClinicalImage #3 Success"':
+        - cell "Dec 12 · 20:00"
+        - cell "Sarah Miller / nurse"
+        - cell "image_uploaded"
+        - 'cell "ClinicalImage #3"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:58 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:58"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:58 Sarah Miller / nurse image_uploaded ClinicalImage #2 Success"':
+        - cell "Dec 12 · 19:58"
+        - cell "Sarah Miller / nurse"
+        - cell "image_uploaded"
+        - 'cell "ClinicalImage #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:54 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:54"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:53 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:53"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:53 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:53"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:19 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:19 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:19 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:19 Sarah Miller / nurse chart_opened Encounter #3 Success"':
+        - cell "Dec 12 · 19:19"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #3"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:16 Sarah Miller / nurse chart_opened Encounter #3 Success"':
+        - cell "Dec 12 · 19:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #3"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:16 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:16 Sarah Miller / nurse note Note #59 Success"':
+        - cell "Dec 12 · 19:16"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #59"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:16 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:16"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:16 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:16"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:15 Demo Administrator / admin sign_out Encounter # Success"':
+        - cell "Dec 12 · 19:15"
+        - cell "Demo Administrator / admin"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:14 Demo Administrator / admin sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:14"
+        - cell "Demo Administrator / admin"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:14 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 19:14"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:13 Sarah Miller / nurse note_sign Note #58 Success"':
+        - cell "Dec 12 · 19:13"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #58"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:12 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:12"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:12 Sarah Miller / nurse note Note #58 Success"':
+        - cell "Dec 12 · 19:12"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #58"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:12 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:12"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:12 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:12"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:12 Sarah Miller / nurse note_sign Note #57 Success"':
+        - cell "Dec 12 · 19:12"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #57"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:11 Sarah Miller / nurse note_edit Note #57 Success"':
+        - cell "Dec 12 · 19:11"
+        - cell "Sarah Miller / nurse"
+        - cell "note_edit"
+        - 'cell "Note #57"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:11 Sarah Miller / nurse note Note #57 Success"':
+        - cell "Dec 12 · 19:11"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #57"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:10 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:10"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:10 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:10"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:10 Alex Rivera / assistant sign_out Encounter # Success"':
+        - cell "Dec 12 · 19:10"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:09 Alex Rivera / assistant chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:09"
+        - cell "Alex Rivera / assistant"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:09 Alex Rivera / assistant sign_in Encounter # Success"':
+        - cell "Dec 12 · 19:09"
+        - cell "Alex Rivera / assistant"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:09 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 19:09"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:09 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:09"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:09 Sarah Miller / nurse note Note #56 Success"':
+        - cell "Dec 12 · 19:09"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #56"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:08 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:08 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:08"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:08 Sarah Miller / nurse note Note #55 Success"':
+        - cell "Dec 12 · 19:08"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #55"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse note Note #54 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #54"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse note_sign Note #53 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #53"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:07 Sarah Miller / nurse note Note #53 Success"':
+        - cell "Dec 12 · 19:07"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #53"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:06 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:06"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:06 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:06"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:06 Sarah Miller / nurse note_sign Note #52 Success"':
+        - cell "Dec 12 · 19:06"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #52"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:05 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:05"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:05 Sarah Miller / nurse note Note #52 Success"':
+        - cell "Dec 12 · 19:05"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #52"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:04 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:04"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:04 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:04"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:04 Sarah Miller / nurse note Note #51 Success"':
+        - cell "Dec 12 · 19:04"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #51"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:00 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:00"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:00 Sarah Miller / nurse note_sign Note #50 Success"':
+        - cell "Dec 12 · 19:00"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #50"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:00 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 19:00"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 19:00 Sarah Miller / nurse note Note #50 Success"':
+        - cell "Dec 12 · 19:00"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #50"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:59 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:59"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:59 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 18:59"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 18:59 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:59"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:59 Sarah Miller / nurse note_sign Note #49 Success"':
+        - cell "Dec 12 · 18:59"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #49"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:58 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:58"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:58 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:58"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:58 Sarah Miller / nurse note Note #49 Success"':
+        - cell "Dec 12 · 18:58"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #49"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:57 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:57"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:56 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:56"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:56 Sarah Miller / nurse note Note #48 Success"':
+        - cell "Dec 12 · 18:56"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #48"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:39 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:39"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:39 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:39"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:39 Sarah Miller / nurse note_sign Note #47 Success"':
+        - cell "Dec 12 · 18:39"
+        - cell "Sarah Miller / nurse"
+        - cell "note_sign"
+        - 'cell "Note #47"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:39 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:39"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:39 Sarah Miller / nurse note Note #47 Success"':
+        - cell "Dec 12 · 18:39"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #47"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:38 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:38"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:36 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:36"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:36 Sarah Miller / nurse note Note #46 Success"':
+        - cell "Dec 12 · 18:36"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #46"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:35 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:35"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:35 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:35"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:35 Sarah Miller / nurse note_edit Note #45 Success"':
+        - cell "Dec 12 · 18:35"
+        - cell "Sarah Miller / nurse"
+        - cell "note_edit"
+        - 'cell "Note #45"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:34 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:34"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:34 Sarah Miller / nurse note Note #45 Success"':
+        - cell "Dec 12 · 18:34"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #45"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:34 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:34"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:34 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:34"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:34 Sarah Miller / nurse note_edit Note #44 Success"':
+        - cell "Dec 12 · 18:34"
+        - cell "Sarah Miller / nurse"
+        - cell "note_edit"
+        - 'cell "Note #44"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:33 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:33"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:33 Sarah Miller / nurse note Note #44 Success"':
+        - cell "Dec 12 · 18:33"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #44"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:33 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:33"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:32 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:32"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:32 Sarah Miller / nurse note Note #43 Success"':
+        - cell "Dec 12 · 18:32"
+        - cell "Sarah Miller / nurse"
+        - cell "note"
+        - 'cell "Note #43"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:32 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:32"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:31 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:31"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:31 Morgan Taylor / charge sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:31"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:31 Morgan Taylor / charge message_sent Message #64 Success"':
+        - cell "Dec 12 · 18:31"
+        - cell "Morgan Taylor / charge"
+        - cell "message_sent"
+        - 'cell "Message #64"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:30 Morgan Taylor / charge conversation_created Conversation #21 Success"':
+        - cell "Dec 12 · 18:30"
+        - cell "Morgan Taylor / charge"
+        - cell "conversation_created"
+        - 'cell "Conversation #21"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:30 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:30"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:30 Morgan Taylor / charge assignment Encounter #2 Success"':
+        - cell "Dec 12 · 18:30"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:30 Morgan Taylor / charge assignment_history Encounter #2 Success"':
+        - cell "Dec 12 · 18:30"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment_history"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Morgan Taylor / charge sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Jordan Nurse01 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Jordan Nurse01 / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Jordan Nurse01 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:29 Morgan Taylor / charge sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:29"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:28 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:28"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:28 Morgan Taylor / charge assignment Encounter #2 Success"':
+        - cell "Dec 12 · 18:28"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:28 Morgan Taylor / charge assignment_history Encounter #2 Success"':
+        - cell "Dec 12 · 18:28"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment_history"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:28 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:28"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:27 Morgan Taylor / charge sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:27"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:27 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:27"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:27 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:27"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:27 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:27"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:27 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:27"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:26 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:26"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:26 Audrey Lee / physician order_lab LaboratoryOrder #84 Success"':
+        - cell "Dec 12 · 18:26"
+        - cell "Audrey Lee / physician"
+        - cell "order_lab"
+        - 'cell "LaboratoryOrder #84"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:26 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:26"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:26 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:26"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:26 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:26"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:25 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:25"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:25 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:25"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:25 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:25"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:25 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:25"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:25 Audrey Lee / physician order_med MedicationOrder #223 Success"':
+        - cell "Dec 12 · 18:25"
+        - cell "Audrey Lee / physician"
+        - cell "order_med"
+        - 'cell "MedicationOrder #223"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:24 Audrey Lee / physician chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:24"
+        - cell "Audrey Lee / physician"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:24 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:24"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:24 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:24"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:23 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:23"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:23 Jordan Nurse02 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:23"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:23 Jordan Nurse02 / nurse message_sent Message #63 Success"':
+        - cell "Dec 12 · 18:23"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "message_sent"
+        - 'cell "Message #63"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:23 Jordan Nurse02 / nurse conversation_created Conversation #20 Success"':
+        - cell "Dec 12 · 18:23"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "conversation_created"
+        - 'cell "Conversation #20"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:22 Jordan Nurse02 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:22"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:22 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:22"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:22 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:22"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:21 Jordan Nurse02 / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:21"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:21 Jordan Nurse02 / nurse message_sent Message #62 Success"':
+        - cell "Dec 12 · 18:21"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "message_sent"
+        - 'cell "Message #62"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:21 Jordan Nurse02 / nurse conversation_created Conversation #19 Success"':
+        - cell "Dec 12 · 18:21"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "conversation_created"
+        - 'cell "Conversation #19"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:20 Jordan Nurse02 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:20"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:20 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:20"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:19 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:19"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:19 Morgan Taylor / charge sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:19"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:19 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:19"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:19 Morgan Taylor / charge assignment Encounter #2 Success"':
+        - cell "Dec 12 · 18:19"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:19 Morgan Taylor / charge assignment_history Encounter #2 Success"':
+        - cell "Dec 12 · 18:19"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment_history"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:18 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:18"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:18 Morgan Taylor / charge sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:18"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:18 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:18"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:18 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:18"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:17 Morgan Taylor / charge sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:17"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:17 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:17"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:17 Morgan Taylor / charge assignment Encounter #2 Success"':
+        - cell "Dec 12 · 18:17"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:17 Morgan Taylor / charge assignment_history Encounter #2 Success"':
+        - cell "Dec 12 · 18:17"
+        - cell "Morgan Taylor / charge"
+        - cell "assignment_history"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:16 Morgan Taylor / charge chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:16"
+        - cell "Morgan Taylor / charge"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:13 Morgan Taylor / charge sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:13"
+        - cell "Morgan Taylor / charge"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:13 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:13"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:13 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:13"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:13 Audrey Lee / physician sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:13"
+        - cell "Audrey Lee / physician"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:12 Audrey Lee / physician message_sent Message #61 Success"':
+        - cell "Dec 12 · 18:12"
+        - cell "Audrey Lee / physician"
+        - cell "message_sent"
+        - 'cell "Message #61"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:12 Audrey Lee / physician conversation_created Conversation #18 Success"':
+        - cell "Dec 12 · 18:12"
+        - cell "Audrey Lee / physician"
+        - cell "conversation_created"
+        - 'cell "Conversation #18"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:11 Audrey Lee / physician sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:11"
+        - cell "Audrey Lee / physician"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:11 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 18:11"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:11 Sarah Miller / nurse chart_opened Encounter #2 Success"':
+        - cell "Dec 12 · 18:11"
+        - cell "Sarah Miller / nurse"
+        - cell "chart_opened"
+        - 'cell "Encounter #2"'
+        - cell "Success"
+      - 'row "Dec 12 · 18:08 Sarah Miller / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 18:08"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 16:19 Jordan Nurse02 / nurse sign_in Encounter # Success"':
+        - cell "Dec 12 · 16:19"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "sign_in"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 16:19 Sarah Miller / nurse sign_out Encounter # Success"':
+        - cell "Dec 12 · 16:19"
+        - cell "Sarah Miller / nurse"
+        - cell "sign_out"
+        - 'cell "Encounter #"'
+        - cell "Success"
+      - 'row "Dec 12 · 16:19 Sarah Miller / nurse message_sent Message #60 Success"':
+        - cell "Dec 12 · 16:19"
+        - cell "Sarah Miller / nurse"
+        - cell "message_sent"
+        - 'cell "Message #60"'
+        - cell "Success"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

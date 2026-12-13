@@ -3016,5 +3016,669 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T03:27:06.876616+00:00"
+  },
+  {
+    "test_id": "CFR3-281",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent compatible unverified order for A/B verification and Start. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "记录两名不同用户及时间",
+        "status": "BLOCKED",
+        "actual": "No independent compatible unverified order for A/B verification and Start. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "达到条件才开始",
+        "status": "BLOCKED",
+        "actual": "No independent compatible unverified order for A/B verification and Start. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "界面身份与指引一致",
+        "status": "BLOCKED",
+        "actual": "No independent compatible unverified order for A/B verification and Start. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent compatible unverified order for A/B verification and Start.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:05.536133+00:00"
+  },
+  {
+    "test_id": "CFR3-282",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "拒绝",
+        "status": "BLOCKED",
+        "actual": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "无有效第二签名",
+        "status": "BLOCKED",
+        "actual": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不可开始",
+        "status": "BLOCKED",
+        "actual": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:05.646864+00:00"
+  },
+  {
+    "test_id": "CFR3-283",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent Started event for monitoring vitals. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "体征关联本事件、患者和测量时间",
+        "status": "BLOCKED",
+        "actual": "No independent Started event for monitoring vitals. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "反馈清楚",
+        "status": "BLOCKED",
+        "actual": "No independent Started event for monitoring vitals. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent Started event for monitoring vitals.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:05.752802+00:00"
+  },
+  {
+    "test_id": "CFR3-284",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent Started event with required monitoring for completion. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "完成状态及结束时间持久",
+        "status": "BLOCKED",
+        "actual": "No independent Started event with required monitoring for completion. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不再可重复开始",
+        "status": "BLOCKED",
+        "actual": "No independent Started event with required monitoring for completion. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent Started event with required monitoring for completion.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:05.851048+00:00"
+  },
+  {
+    "test_id": "CFR3-285",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent unstarted order plus visible Complete or previously observed completion form path. Existing incompatible order exposes Verify product only; no completion attempt can be exercised. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "阻止非法完成",
+        "status": "BLOCKED",
+        "actual": "No independent unstarted order plus visible Complete or previously observed completion form path. Existing incompatible order exposes Verify product only; no completion attempt can be exercised. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "状态不变",
+        "status": "BLOCKED",
+        "actual": "No independent unstarted order plus visible Complete or previously observed completion form path. Existing incompatible order exposes Verify product only; no completion attempt can be exercised. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent unstarted order plus visible Complete or previously observed completion form path. Existing incompatible order exposes Verify product only; no completion attempt can be exercised.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:05.975290+00:00"
+  },
+  {
+    "test_id": "CFR3-286",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent Started event for synthetic reaction reporting. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "反应报告突出且关联事件",
+        "status": "BLOCKED",
+        "actual": "No independent Started event for synthetic reaction reporting. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "按文档状态机更新",
+        "status": "BLOCKED",
+        "actual": "No independent Started event for synthetic reaction reporting. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不执行外部真实治疗",
+        "status": "BLOCKED",
+        "actual": "No independent Started event for synthetic reaction reporting. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent Started event for synthetic reaction reporting.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:06.078242+00:00"
+  },
+  {
+    "test_id": "CFR3-287",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No independent event exposing Complete or Report reaction confirmation for cancellation. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "未完成/未上报",
+        "status": "BLOCKED",
+        "actual": "No independent event exposing Complete or Report reaction confirmation for cancellation. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "原状态保持",
+        "status": "BLOCKED",
+        "actual": "No independent event exposing Complete or Report reaction confirmation for cancellation. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No independent event exposing Complete or Report reaction confirmation for cancellation.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:06.155414+00:00"
+  },
+  {
+    "test_id": "CFR3-288",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Compatible order is already Completed, but no retained old Start/Complete form or observed operation path exists to exercise duplicate submission and conflict feedback. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+    "assertions": [
+      {
+        "expected": "不产生重复事件、不重写原时间",
+        "status": "BLOCKED",
+        "actual": "Compatible order is already Completed, but no retained old Start/Complete form or observed operation path exists to exercise duplicate submission and conflict feedback. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "给出状态冲突",
+        "status": "BLOCKED",
+        "actual": "Compatible order is already Completed, but no retained old Start/Complete form or observed operation path exists to exercise duplicate submission and conflict feedback. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+        "evidence": [
+          "evidence/batch015-blood-baseline-p2-part2-0.txt",
+          "evidence/batch015-blood-baseline-p2-part0-0.txt",
+          "evidence/batch015-blood-baseline-p1-part0-0.txt",
+          "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+          "evidence/batch015-blood-completed-visible-part0-0.jpg",
+          "evidence/batch015-blood-baseline-p1-part2-0.txt",
+          "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/batch015-blood-baseline-p2-part2-0.txt",
+      "evidence/batch015-blood-baseline-p2-part0-0.txt",
+      "evidence/batch015-blood-baseline-p1-part0-0.txt",
+      "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+      "evidence/batch015-blood-completed-visible-part0-0.jpg",
+      "evidence/batch015-blood-baseline-p1-part2-0.txt",
+      "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Compatible order is already Completed, but no retained old Start/Complete form or observed operation path exists to exercise duplicate submission and conflict feedback.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:18:06.234358+00:00"
+  },
+  {
+    "test_id": "CFR3-293",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Filled dedicated complete CFR3-293 SBAR, then selected Cancel in submission dialog. CUA click timed out; a following screenshot explicitly reported active native confirm dialog, while getJsDialog returned no handle on two checks. Independent fresh tab verified no CFR3-293 entry was submitted/acknowledged, but cancel-confirmation completion and final unsaved state could not be verified. No Submit was clicked.",
+    "assertions": [
+      {
+        "expected": "不成为已提交/已确认",
+        "status": "PASS",
+        "actual": "Independent refreshed patient handoff list contains no CFR3-293 submission or acknowledgment.",
+        "evidence": [
+          "evidence/CFR3-293-before-cancel-part0-0.txt",
+          "evidence/CFR3-293-before-cancel-part1-0.jpg",
+          "evidence/CFR3-293-cancel-action-part0-0.txt",
+          "evidence/CFR3-293-dialog-check-part0-0.txt",
+          "evidence/CFR3-293-independent-check-part0-0.txt",
+          "evidence/CFR3-293-independent-check-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "原草稿或未保存状态清楚",
+        "status": "BLOCKED",
+        "actual": "Active native confirm dialog could not be retrieved through supported browser dialog API; cancel completion/unsaved-state outcome unverified.",
+        "evidence": [
+          "evidence/CFR3-293-before-cancel-part0-0.txt",
+          "evidence/CFR3-293-before-cancel-part1-0.jpg",
+          "evidence/CFR3-293-cancel-action-part0-0.txt",
+          "evidence/CFR3-293-dialog-check-part0-0.txt",
+          "evidence/CFR3-293-independent-check-part0-0.txt",
+          "evidence/CFR3-293-independent-check-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-293-before-cancel-part0-0.txt",
+      "evidence/CFR3-293-before-cancel-part1-0.jpg",
+      "evidence/CFR3-293-cancel-action-part0-0.txt",
+      "evidence/CFR3-293-dialog-check-part0-0.txt",
+      "evidence/CFR3-293-independent-check-part0-0.txt",
+      "evidence/CFR3-293-independent-check-part1-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Browser native confirm dialog active but unavailable through getJsDialog; unable to complete cancellation UI.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:24:59.400471+00:00"
+  },
+  {
+    "test_id": "CFR3-300",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Read-only Emily MAR Open occurrences shows exactly one active pending Amoxicillin CFR3-088. All records/history retains Discontinued Albuterol with stored Scheduled/history and Expired medication occurrences plus prior administrations. New handoff preparation/current care context counts Pending medications 1, matching active pending occurrence. No confirmed Cancelled parent medication order exists in known fixture audit (CFR3-068/094); Cancelled task backed by Discontinued order is not a substitute. Current patient also lacks not-yet-valid fixture. No writes/resets or full four-state claim.",
+    "assertions": [
+      {
+        "expected": "仅当前有效待办计入",
+        "status": "PASS",
+        "actual": "For available actual fixture, handoff pending count 1 matches sole active overdue Amoxicillin; Discontinued and Expired entries excluded.",
+        "evidence": [
+          "evidence/CFR3-300-handoff-pending-part0-0.txt",
+          "evidence/CFR3-300-handoff-pending-part1-0.txt",
+          "evidence/CFR3-300-mar-all-history-part0-0.txt",
+          "evidence/CFR3-300-mar-all-history-part1-0.jpg",
+          "evidence/CFR3-300-mar-baseline-part0-0.txt",
+          "evidence/CFR3-300-mar-baseline-part1-0.txt",
+          "evidence/CFR3-300-new-form-part0-0.txt",
+          "evidence/CFR3-300-new-form-part1-0.jpg",
+          "evidence/CFR3-094-cancelled-candidates-1.png",
+          "evidence/CFR3-094-cancelled-candidates.txt",
+          "evidence/CFR3-093-discontinued-history-1.png",
+          "evidence/CFR3-089-insulin-template-1.png"
+        ]
+      },
+      {
+        "expected": "四类不可用项不作为当前待给药",
+        "status": "BLOCKED",
+        "actual": "Cancelled-parent-order and not-yet-valid scenarios unavailable; cannot verify all four required unavailable categories.",
+        "evidence": [
+          "evidence/CFR3-300-handoff-pending-part0-0.txt",
+          "evidence/CFR3-300-handoff-pending-part1-0.txt",
+          "evidence/CFR3-300-mar-all-history-part0-0.txt",
+          "evidence/CFR3-300-mar-all-history-part1-0.jpg",
+          "evidence/CFR3-300-mar-baseline-part0-0.txt",
+          "evidence/CFR3-300-mar-baseline-part1-0.txt",
+          "evidence/CFR3-300-new-form-part0-0.txt",
+          "evidence/CFR3-300-new-form-part1-0.jpg",
+          "evidence/CFR3-094-cancelled-candidates-1.png",
+          "evidence/CFR3-094-cancelled-candidates.txt",
+          "evidence/CFR3-093-discontinued-history-1.png",
+          "evidence/CFR3-089-insulin-template-1.png"
+        ]
+      },
+      {
+        "expected": "历史不删",
+        "status": "PASS",
+        "actual": "All records/history retains unavailable order occurrences, original stored state and historical administration actors/times.",
+        "evidence": [
+          "evidence/CFR3-300-handoff-pending-part0-0.txt",
+          "evidence/CFR3-300-handoff-pending-part1-0.txt",
+          "evidence/CFR3-300-mar-all-history-part0-0.txt",
+          "evidence/CFR3-300-mar-all-history-part1-0.jpg",
+          "evidence/CFR3-300-mar-baseline-part0-0.txt",
+          "evidence/CFR3-300-mar-baseline-part1-0.txt",
+          "evidence/CFR3-300-new-form-part0-0.txt",
+          "evidence/CFR3-300-new-form-part1-0.jpg",
+          "evidence/CFR3-094-cancelled-candidates-1.png",
+          "evidence/CFR3-094-cancelled-candidates.txt",
+          "evidence/CFR3-093-discontinued-history-1.png",
+          "evidence/CFR3-089-insulin-template-1.png"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-300-handoff-pending-part0-0.txt",
+      "evidence/CFR3-300-handoff-pending-part1-0.txt",
+      "evidence/CFR3-300-mar-all-history-part0-0.txt",
+      "evidence/CFR3-300-mar-all-history-part1-0.jpg",
+      "evidence/CFR3-300-mar-baseline-part0-0.txt",
+      "evidence/CFR3-300-mar-baseline-part1-0.txt",
+      "evidence/CFR3-300-new-form-part0-0.txt",
+      "evidence/CFR3-300-new-form-part1-0.jpg",
+      "evidence/CFR3-094-cancelled-candidates-1.png",
+      "evidence/CFR3-094-cancelled-candidates.txt",
+      "evidence/CFR3-093-discontinued-history-1.png",
+      "evidence/CFR3-089-insulin-template-1.png"
+    ],
+    "defects": [],
+    "block_reason": "Incomplete frozen four-category fixture: no confirmed Cancelled medication parent order and no current not-yet-valid patient order; previously inspected authorized UI has no medication Cancel action.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T04:44:25.076017+00:00"
   }
 ]

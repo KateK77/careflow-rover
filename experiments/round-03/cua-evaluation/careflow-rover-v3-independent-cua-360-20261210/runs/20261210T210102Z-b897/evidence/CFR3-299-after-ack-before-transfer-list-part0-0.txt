@@ -1,0 +1,177 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 17 unread":
+    - /url: /notifications
+    - generic: "17"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My patients" [level=1]
+  - paragraph: A clear picture of your patients. A confident start to your shift.
+  - button "Refresh":
+    - text: Refresh
+  - text: Assigned patients
+  - strong: "7"
+  - text: In your care
+  - text: Due this hour
+  - strong: "0"
+  - text: Upcoming tasks
+  - text: Needs attention
+  - strong: "38"
+  - text: Overdue tasks
+  - text: Completed
+  - strong: "16"
+  - text: Documented tasks
+  - heading "Your patient list 7" [level=2]
+  - generic: Medical-Surgical
+  - textbox "Search patients":
+    - /placeholder: Search name, MRN, or room
+  - combobox "Filter by unit":
+    - option "All units" [selected]
+    - option "Medical-Surgical"
+    - option "Cardiology"
+    - option "Orthopedics"
+  - combobox "Filter by nurse":
+    - option "All nurses" [selected]
+    - option "Unassigned"
+    - option "Sarah Miller"
+    - option "Morgan Taylor"
+    - option "Jordan Nurse01"
+    - option "Jordan Nurse02"
+    - option "Jordan Nurse03"
+    - option "Jordan Nurse04"
+    - option "Jordan Nurse05"
+    - option "Jordan Nurse06"
+    - option "Jordan Nurse07"
+    - option "Jordan Nurse08"
+    - option "Jordan Nurse09"
+    - option "Jordan Nurse10"
+    - option "Jordan Nurse11"
+    - option "Drew Foster"
+  - combobox "Sort patients":
+    - option "Room ↑" [selected]
+    - option "Name A–Z"
+  - link "JW James Wilson 67 years · Male · SYN-10028 413A Type 2 diabetes management Fall risk 11 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/2/summary
+    - generic: JW
+    - heading "James Wilson" [level=3]
+    - paragraph: 67 years · Male · SYN-10028
+    - generic: 413A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: 11 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "OM Olivia Martinez 66 years · Female · SYN-10029 414B Postoperative recovery Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/3/summary
+    - generic: OM
+    - heading "Olivia Martinez" [level=3]
+    - paragraph: 66 years · Female · SYN-10029
+    - generic: 414B
+    - paragraph: Postoperative recovery
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "RC Robert Chen 65 years · Male · SYN-10030 415A Acute heart failure Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/4/summary
+    - generic: RC
+    - heading "Robert Chen" [level=3]
+    - paragraph: 65 years · Male · SYN-10030
+    - generic: 415A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "MD Margaret Davis 64 years · Female · SYN-10031 416B Chronic kidney disease Penicillin allergy Fall risk 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/5/summary
+    - generic: MD
+    - heading "Margaret Davis" [level=3]
+    - paragraph: 64 years · Female · SYN-10031
+    - generic: 416B
+    - paragraph: Chronic kidney disease
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "DT David Thompson 63 years · Male · SYN-10032 417A Urinary tract infection Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/6/summary
+    - generic: DT
+    - heading "David Thompson" [level=3]
+    - paragraph: 63 years · Male · SYN-10032
+    - generic: 417A
+    - paragraph: Urinary tract infection
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "SP Sophia Patel 62 years · Female · SYN-10033 418B COPD exacerbation Fall risk 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/7/summary
+    - generic: SP
+    - heading "Sophia Patel" [level=3]
+    - paragraph: 62 years · Female · SYN-10033
+    - generic: 418B
+    - paragraph: COPD exacerbation
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "WB William Brooks 61 years · Male · SYN-10034 419A Orthopedic injury Fall risk Contact precautions 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/8/summary
+    - generic: WB
+    - heading "William Brooks" [level=3]
+    - paragraph: 61 years · Male · SYN-10034
+    - generic: 419A
+    - paragraph: Orthopedic injury
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

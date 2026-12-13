@@ -3,23 +3,29 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-280",
+  "last_finalized_test_id": "CFR3-300",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-281",
-  "last_action": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+  "next_test_id": "CFR3-301",
+  "last_action": "Read-only Emily MAR Open occurrences shows exactly one active pending Amoxicillin CFR3-088. All records/history retains Discontinued Albuterol with stored Scheduled/history and Expired medication occurrences plus prior administrations. New handoff preparation/current care context counts Pending medications 1, matching active pending occurrence. No confirmed Cancelled parent medication order exists in known fixture audit (CFR3-068/094); Cancelled task backed by Discontinued order is not a substitute. Current patient also lacks not-yet-valid fixture. No writes/resets or full four-state claim.",
   "last_target_ids": {
     "patient_id": 1,
-    "unusable_completed_product": "BLD-SYN-001"
+    "pending_medications": 1,
+    "readonly_fixtures": [
+      "CFR3-088 active Amoxicillin",
+      "seeded discontinued Albuterol",
+      "seeded expired medication history"
+    ],
+    "submitted": false
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 177,
+    "PASS": 187,
     "FAIL": 28,
-    "BLOCKED": 68,
+    "BLOCKED": 78,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 85
+    "NOT_RUN": 65
   },
-  "last_saved_at": "2026-12-13T03:31:43.983340+00:00",
+  "last_saved_at": "2026-12-13T04:45:34.002622+00:00",
   "last_verified_upload": {
     "batch": 14,
     "status": "VERIFIED",
@@ -30,10 +36,12 @@
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897"
   },
-  "pending_upload_batches": [],
-  "notes": "Batch014 261..280 finalized13PASS7BLOCKED. Upload verified. Resume281; do not rerun261..280. Nurse.demo restored patient2 blood. BLD-SYN-002 incompatible/Ordered/both verifiers Pending; BLD-SYN-001 on patient1 already Completed before279. No blood event written. 267 and271 dirty Cancel caused browser native-dialog timeouts; independent reads show original device baselines only. Do not rerun finalized cases.148..152 recovery pending and prior original evidence gaps unchanged.",
-  "run_status": "READY_TO_RESUME",
-  "last_archived_batch": 14,
+  "pending_upload_batches": [
+    15
+  ],
+  "notes": "Batch015 281..300 finalized10PASS10BLOCKED. Resume301 after upload verification. 281..288 missing independent blood fixtures/old forms;293 native confirm unavailable;300 incomplete four-category medication fixture. 297 setup target error recorded, corrected dedicated fixture then verified. 299 patient1 assignment restored Jordan Nurse01 and refresh verified. No reset/application/frozen-suite changes.148..152 recovery pending and original evidence gaps unchanged.",
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 15,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [
@@ -57,15 +65,20 @@
   ],
   "pending_restoration": null,
   "browser_resume": {
-    "tab_id": "432238974",
-    "account": "nurse.demo",
-    "url": "http://127.0.0.1:18081/patients/2/blood",
-    "state": "Original nurse restored. Product BLD-SYN-002 Ordered, incompatible, verifiers Pending. Next281 needs independent blood fixture.",
+    "tab_id": "432238997",
+    "account": "charge.demo",
+    "url": "http://127.0.0.1:18081/patients/1/handoff",
+    "state": "No modal or unsaved inputs. Emily assigned Jordan Nurse01 restored. Next301. One additional tab432238995 remains blocked in native cancel confirmation; current tab is safe continuation.",
     "interrupted_ui_tests": [
-      "CFR3-267",
-      "CFR3-271"
+      "CFR3-293"
     ],
-    "interrupted_ui_note": "Dirty Cancel mouse-dispatch timeout; no usable JS dialog handle. Independent fresh histories confirm no new assessment/removal. Only continuation tab marked to persist.",
-    "cleanup_status": "User requested closing old Rover tabs due lag. Requested removal of12 old tabs excluding432238974. Management close and subsequent inventory both timed out; final remaining tabs unconfirmed. Resume by current tab inventory, or reopen patient2 blood. No app submissions during cleanup."
+    "interrupted_ui_note": "Tab432238995 active native confirm, getJsDialog gives no handle and close rejected. No submission; independent read verified. Other temporary tabs closed."
+  },
+  "cleanup_required": null,
+  "cleanup_verified": {
+    "test_id": "CFR3-299",
+    "patient_id": 1,
+    "assigned_nurse": "Jordan Nurse01",
+    "fresh_reload_verified": true
   }
 }

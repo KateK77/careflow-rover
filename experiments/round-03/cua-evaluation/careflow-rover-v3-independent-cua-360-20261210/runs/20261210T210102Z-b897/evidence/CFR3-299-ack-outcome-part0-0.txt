@@ -1,0 +1,346 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 17 unread":
+    - /url: /notifications
+    - generic: "17"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Shift handoffs" [level=1]
+  - paragraph: A shared understanding, from one shift to the next.
+  - strong: Saturday, Dec 12
+  - text: Day shift · 07:00 – 19:00
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Dec 12 · 22:38
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-299_A01 acknowledgment separate from assignment.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-299 synthetic assessment; responsible nurse remains Jordan.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-299 Sarah acknowledges; charge nurse separately transfers assignment.
+  - paragraph: Acknowledged Dec 12 · 22:39
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 18 · 19:56
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Community-acquired pneumonia
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: 演示测试：本班护理记录已完成。
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: 下一班复核待办任务和最新观察记录。
+  - paragraph: Acknowledged Nov 18 · 19:59
+  - heading "Daniel Allen · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Acute heart failure
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for dyspnea and lower extremity edema
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "Charlotte Young · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Postoperative recovery
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for recovery after abdominal surgery
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "Benjamin Hall · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Type 2 diabetes management
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for elevated glucose and fatigue
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "Amelia Scott · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Community-acquired pneumonia
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for cough and shortness of breath
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "Henry Lewis · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: General medical admission
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for weakness and deconditioning
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "Isabella Nguyen · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Sarah Miller · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Sepsis evaluation
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for fever and suspected infection
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+  - heading "William Brooks · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Orthopedic injury
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for recovery following fracture repair
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "Sophia Patel · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: COPD exacerbation
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for wheezing and increased sputum
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "David Thompson · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Urinary tract infection
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for dysuria and fever
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "Margaret Davis · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Chronic kidney disease
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for fatigue and renal monitoring
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "Robert Chen · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Acute heart failure
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for dyspnea and lower extremity edema
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "Olivia Martinez · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Postoperative recovery
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for recovery after abdominal surgery
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "James Wilson · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Type 2 diabetes management
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for elevated glucose and fatigue
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - heading "Emily Carter · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Community-acquired pneumonia
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for cough and shortness of breath
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

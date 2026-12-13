@@ -1,0 +1,11 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=13 href="/patients">Patients 14</a>
+<a node_id=14 href="/brain">Brain</a>
+<a node_id=15 href="/scan">Scan</a>
+<a node_id=16 href="/chat">Chat</a>
+<a node_id=17 href="/more">More</a>
+<button node_id=19 type="button">Acknowledge receipt</button>
+<button node_id=9 aria-label="Close dialog">×</button>
+<input node_id=20 type="checkbox" required="true" />
+<button node_id=21 type="button">Cancel</button>
+<button node_id=22 type="submit">Acknowledge receipt</button>

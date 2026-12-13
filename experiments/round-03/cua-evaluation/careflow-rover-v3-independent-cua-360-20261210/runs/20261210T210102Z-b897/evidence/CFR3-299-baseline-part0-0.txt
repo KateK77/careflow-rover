@@ -1,0 +1,211 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Nursing handoff" [level=2]
+  - paragraph: Carry the patient’s story forward with structured SBAR.
+  - button "+ Prepare handoff"
+  - heading "Current care context" [level=2]
+  - generic: Allergies
+  - generic: Penicillin
+  - generic: Code status
+  - generic: Full code
+  - generic: Pending medications
+  - generic: "1"
+  - generic: Pending specimens
+  - generic: "0"
+  - generic: Active lines / drains
+  - generic: Peripheral IV · Right forearm CFR3-289 A01
+  - generic: Outstanding assessments
+  - generic: "0"
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:33
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-297_A01 duplicate acknowledgment.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-297 synthetic assessment; Morgan recipient.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-297 acknowledge once; stale submission must not duplicate.
+  - paragraph: Acknowledged Dec 12 · 22:35
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:30
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-296_A01 designated recipient only.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-296 synthetic assessment; Morgan Taylor is recipient.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-296 unauthorized staff must not acknowledge.
+  - paragraph: Acknowledged Dec 12 · 22:34
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:26
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-295_A01 independent acknowledgment.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-295 synthetic assessment; recipient Morgan Taylor.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-295 review patient and acknowledge receipt.
+  - paragraph: Acknowledged Dec 12 · 22:28
+  - heading "Emily Carter · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:22
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-291_A01 synthetic handoff situation.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: CFR3-291 synthetic background; Penicillin allergy; Full code.
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-291 synthetic assessment for submission test.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-291 review pending synthetic tasks.
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 18 · 19:56
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Community-acquired pneumonia
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: 演示测试：本班护理记录已完成。
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: 下一班复核待办任务和最新观察记录。
+  - paragraph: Acknowledged Nov 18 · 19:59
+  - heading "Emily Carter · Awaiting acknowledgment" [level=2]
+  - paragraph: Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: Community-acquired pneumonia
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: Admitted for cough and shortness of breath
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: See latest observations; monitor symptoms.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: Review pending medications, specimens, and follow-up tasks.
+  - button "Acknowledge receipt"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

@@ -1,0 +1,126 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 4 unread":
+    - /url: /notifications
+    - generic: "4"
+  - generic: MT
+  - strong: Morgan Taylor
+  - generic: Charge Nurse
+  - generic: charge.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Shift handoffs" [level=1]
+  - paragraph: A shared understanding, from one shift to the next.
+  - strong: Saturday, Dec 12
+  - text: Day shift · 07:00 – 19:00
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:33
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-297_A01 duplicate acknowledgment.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-297 synthetic assessment; Morgan recipient.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-297 acknowledge once; stale submission must not duplicate.
+  - paragraph: Acknowledged Dec 12 · 22:35
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:30
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-296_A01 designated recipient only.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-296 synthetic assessment; Morgan Taylor is recipient.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-296 unauthorized staff must not acknowledge.
+  - paragraph: Acknowledged Dec 12 · 22:34
+  - heading "Emily Carter · Acknowledged" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:26
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-295_A01 independent acknowledgment.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: "Cough and shortness of breath. Allergies: Penicillin. Code status: Full code."
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-295 synthetic assessment; recipient Morgan Taylor.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-295 review patient and acknowledge receipt.
+  - paragraph: Acknowledged Dec 12 · 22:28
+  - heading "Emily Carter · Awaiting acknowledgment" [level=2]
+  - paragraph: Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:22
+  - generic: S
+  - paragraph:
+    - generic: SITUATION
+    - text: CFR3_20261210T210102Z-b897_CFR3-291_A01 synthetic handoff situation.
+  - generic: B
+  - paragraph:
+    - generic: BACKGROUND
+    - text: CFR3-291 synthetic background; Penicillin allergy; Full code.
+  - generic: A
+  - paragraph:
+    - generic: ASSESSMENT
+    - text: CFR3-291 synthetic assessment for submission test.
+  - generic: R
+  - paragraph:
+    - generic: RECOMMENDATION
+    - text: CFR3-291 review pending synthetic tasks.
+  - button "Acknowledge receipt"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

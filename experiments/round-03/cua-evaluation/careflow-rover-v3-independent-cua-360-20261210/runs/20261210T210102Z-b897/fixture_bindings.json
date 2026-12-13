@@ -4407,6 +4407,571 @@
         "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
         "evidence/CFR3-276-physician-blood-options-part0-0.txt"
       ]
+    },
+    "CFR3-281": {
+      "test_id": "CFR3-281",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent compatible unverified order for A/B verification and Start. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-282": {
+      "test_id": "CFR3-282",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent first-verified order awaiting second verification, so cannot isolate rejection of unauthorized second verifier. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-283": {
+      "test_id": "CFR3-283",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent Started event for monitoring vitals. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-284": {
+      "test_id": "CFR3-284",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent Started event with required monitoring for completion. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-285": {
+      "test_id": "CFR3-285",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent unstarted order plus visible Complete or previously observed completion form path. Existing incompatible order exposes Verify product only; no completion attempt can be exercised. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-286": {
+      "test_id": "CFR3-286",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent Started event for synthetic reaction reporting. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-287": {
+      "test_id": "CFR3-287",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "No independent event exposing Complete or Report reaction confirmation for cancellation. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-288": {
+      "test_id": "CFR3-288",
+      "account": "nurse.demo / nurse01.demo (read-only fixture checks)",
+      "patient_id": null,
+      "patient_mrn": "SYN-10027 / SYN-10028",
+      "targets": {
+        "patient_ids": [
+          1,
+          2
+        ],
+        "observed_products": [
+          "BLD-SYN-001",
+          "BLD-SYN-002"
+        ]
+      },
+      "actual": "Compatible order is already Completed, but no retained old Start/Complete form or observed operation path exists to exercise duplicate submission and conflict feedback. Fresh UI confirmed BLD-SYN-001 on Emily Carter SYN-10027 is Completed, first Sarah Miller/second Morgan Taylor, no workflow actions; BLD-SYN-002 on James Wilson is Ordered, incompatible, both verifiers Pending. Prior RN/physician UI inspection found no independent blood-order creation entry. No blood mutation/reset or reuse of consumed event performed. Module and second-person configuration exist; not N/A.",
+      "evidence": [
+        "evidence/batch015-blood-baseline-p2-part2-0.txt",
+        "evidence/batch015-blood-baseline-p2-part0-0.txt",
+        "evidence/batch015-blood-baseline-p1-part0-0.txt",
+        "evidence/batch015-blood-baseline-p2-part1-0.jpg",
+        "evidence/batch015-blood-completed-visible-part0-0.jpg",
+        "evidence/batch015-blood-baseline-p1-part2-0.txt",
+        "evidence/batch015-blood-baseline-p1-part1-0.jpg",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-289": {
+      "test_id": "CFR3-289",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "device_location": "Right forearm CFR3-289 A01",
+        "url": "http://127.0.0.1:18081/patients/1/handoff"
+      },
+      "actual": "Jordan Nurse01 reviewed Emily Carter SYN-10027 handoff preparation. Patient name/room, pneumonia diagnosis and cough/dyspnea summary, Penicillin allergy, Full code, fall/contact concerns, medication/specimen counts 1/0, dedicated active peripheral IV, assessment count and follow-up field were visible. Situation/Background/Assessment/Recommendation labels were distinct.",
+      "evidence": [
+        "evidence/CFR3-289-final-context-part0-0.txt",
+        "evidence/CFR3-289-final-context-part1-0.jpg",
+        "evidence/CFR3-289-final-context-part2-0.txt",
+        "evidence/CFR3-289-handoff-context-part0-0.txt",
+        "evidence/CFR3-289-handoff-context-part1-0.txt",
+        "evidence/CFR3-289-prepared-context-part0-0.txt",
+        "evidence/CFR3-289-prepared-context-part1-0.txt",
+        "evidence/CFR3-289-sbar-form-part0-0.txt",
+        "evidence/CFR3-289-sbar-form-part1-0.jpg",
+        "evidence/CFR3-289-sbar-form-part2-0.txt"
+      ]
+    },
+    "CFR3-290": {
+      "test_id": "CFR3-290",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "recipient": "Morgan Taylor",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-290_A01",
+        "submitted": false
+      },
+      "actual": "Prepared and reviewed a dedicated unsent SBAR form. Four distinct CFR3-290 values remained in Situation/Background/Assessment/Recommendation after moving focus. Patient Emily Carter SYN-10027 room 412B and selected incoming Morgan Taylor were explicit. Form still titled Prepare nursing handoff with Submit handoff action; no received/acknowledged state for this form. No draft-save control was offered; verification is limited to in-form preparation/review, not reload persistence.",
+      "evidence": [
+        "evidence/CFR3-290-prepared-review-part0-0.txt",
+        "evidence/CFR3-290-prepared-review-part1-0.jpg"
+      ]
+    },
+    "CFR3-291": {
+      "test_id": "CFR3-291",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "recipient": "Morgan Taylor",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-291_A01",
+        "submitted_ui_time": "Dec 12 22:22"
+      },
+      "actual": "Submitted dedicated CFR3-291 SBAR to Morgan Taylor. Fresh page and reload both show Awaiting acknowledgment, Jordan Nurse01 → Morgan Taylor, Dec 12 22:22; all four submitted fields retained. Submission occurred directly from reviewed Prepare dialog; no extra confirmation stage.",
+      "evidence": [
+        "evidence/CFR3-291-before-submit-part0-0.txt",
+        "evidence/CFR3-291-before-submit-part1-0.jpg",
+        "evidence/CFR3-291-refresh-part0-0.txt",
+        "evidence/CFR3-291-refresh-part1-0.jpg",
+        "evidence/CFR3-291-refresh-part2-0.txt",
+        "evidence/CFR3-291-saved-part0-0.txt",
+        "evidence/CFR3-291-saved-part1-0.jpg",
+        "evidence/CFR3-291-submit-part0-0.txt",
+        "evidence/CFR3-291-submit-part1-0.txt"
+      ]
+    },
+    "CFR3-292": {
+      "test_id": "CFR3-292",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-292_A01",
+        "missing_field": "Assessment"
+      },
+      "actual": "Left required Assessment empty in dedicated CFR3-292 form while Situation, Background, Recommendation and Morgan Taylor recipient were populated. Submit focused Assessment and showed native Please fill out this field. Reopened handoff list contains only three preexisting entries (including CFR3-291); no CFR3-292 incomplete handoff was created.",
+      "evidence": [
+        "evidence/CFR3-292-after-reopen-part0-0.txt",
+        "evidence/CFR3-292-after-reopen-part1-0.txt",
+        "evidence/CFR3-292-required-check-part0-0.txt",
+        "evidence/CFR3-292-required-check-part1-0.jpg",
+        "evidence/CFR3-292-required-check-part2-0.txt",
+        "evidence/CFR3-292-validation-result-part0-0.jpg",
+        "evidence/CFR3-292-validation-result-part1-0.txt"
+      ]
+    },
+    "CFR3-293": {
+      "test_id": "CFR3-293",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-293_A01",
+        "blocked_tab": "432238995",
+        "recovery_tab": "432238996"
+      },
+      "actual": "Filled dedicated complete CFR3-293 SBAR, then selected Cancel in submission dialog. CUA click timed out; a following screenshot explicitly reported active native confirm dialog, while getJsDialog returned no handle on two checks. Independent fresh tab verified no CFR3-293 entry was submitted/acknowledged, but cancel-confirmation completion and final unsaved state could not be verified. No Submit was clicked.",
+      "evidence": [
+        "evidence/CFR3-293-before-cancel-part0-0.txt",
+        "evidence/CFR3-293-before-cancel-part1-0.jpg",
+        "evidence/CFR3-293-cancel-action-part0-0.txt",
+        "evidence/CFR3-293-dialog-check-part0-0.txt",
+        "evidence/CFR3-293-independent-check-part0-0.txt",
+        "evidence/CFR3-293-independent-check-part1-0.jpg"
+      ]
+    },
+    "CFR3-294": {
+      "test_id": "CFR3-294",
+      "account": "nurse01.demo; login selector",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "recipient_name": "Jordan Nurse01",
+        "recipient_username": "nurse01.demo",
+        "recipient_role": "Registered Nurse"
+      },
+      "actual": "Reviewed Handoff/Shift handoffs and Demo guide, then login clinician selector. Jordan Nurse01 matches nurse01.demo in selector, Registered Nurse and nurse01.demo in signed-in banner, and Jordan Nurse01 in handoff recipient history. Guide explicitly directs recipient sign-in via More → Shift handoff and lists additional nurse01.demo–nurse11.demo accounts. Correct dedicated recipient is discoverable without guessing username.",
+      "evidence": [
+        "evidence/CFR3-294-demo-guide-part0-0.txt",
+        "evidence/CFR3-294-demo-guide-part1-0.txt",
+        "evidence/CFR3-294-handoff-guide-part0-0.txt",
+        "evidence/CFR3-294-handoff-guide-part1-0.jpg",
+        "evidence/CFR3-294-handoff-guide-part2-0.txt",
+        "evidence/CFR3-294-handoff-identity-part0-0.txt",
+        "evidence/CFR3-294-login-selector-part0-0.txt",
+        "evidence/CFR3-294-login-selector-part1-0.txt",
+        "evidence/CFR3-294-login-selector-part2-0.jpg"
+      ]
+    },
+    "CFR3-295": {
+      "test_id": "CFR3-295",
+      "account": "nurse01.demo; charge.demo; admin.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "handoff_id": 23,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-295_A01",
+        "author": "Jordan Nurse01",
+        "recipient": "Morgan Taylor",
+        "submitted_ui_time": "Dec 12 22:26",
+        "acknowledged_ui_time": "Dec 12 22:28"
+      },
+      "actual": "Jordan Nurse01 submitted dedicated Handoff #23 (CFR3-295) Dec 12 22:26 to Morgan Taylor. Morgan truly signed in, reviewed Emily Carter SYN-10027 and SBAR, checked reviewed declaration and acknowledged at 22:28. State changed Awaiting acknowledgment → Acknowledged and persisted on reload and author re-login. Admin UI audit shows handoff by Jordan at 22:26 and handoff_acknowledged by Morgan/charge at 22:28, both Handoff #23 Success. Original author/submission time retained.",
+      "evidence": [
+        "evidence/CFR3-295-ack-dialog-part0-0.txt",
+        "evidence/CFR3-295-ack-dialog-part1-0.jpg",
+        "evidence/CFR3-295-acknowledged-part0-0.txt",
+        "evidence/CFR3-295-acknowledged-part1-0.jpg",
+        "evidence/CFR3-295-audit-part0-0.txt",
+        "evidence/CFR3-295-audit-part1-0.txt",
+        "evidence/CFR3-295-author-check-part0-0.txt",
+        "evidence/CFR3-295-author-check-part1-0.jpg",
+        "evidence/CFR3-295-prepared-part0-0.txt",
+        "evidence/CFR3-295-recipient-refresh-part0-0.txt",
+        "evidence/CFR3-295-recipient-review-part0-0.txt",
+        "evidence/CFR3-295-recipient-review-part1-0.txt",
+        "evidence/CFR3-295-recipient-review-part2-0.jpg",
+        "evidence/CFR3-295-submitted-part0-0.txt",
+        "evidence/CFR3-295-submitted-part1-0.jpg",
+        "evidence/CFR3-295-submitted-part2-0.txt"
+      ]
+    },
+    "CFR3-296": {
+      "test_id": "CFR3-296",
+      "account": "nurse01.demo; charge.demo; physician.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-296_A01",
+        "recipient": "Morgan Taylor",
+        "nonrecipient": "Audrey Lee",
+        "submitted_ui_time": "Dec 12 22:30"
+      },
+      "actual": "Created dedicated CFR3-296 handoff Jordan Nurse01 → Morgan Taylor (Dec 12 22:30). Opened reviewed acknowledgment form as Morgan without submitting. Switched shared Chrome session in another tab to nonrecipient Audrey Lee/physician.demo, verified patient chart and no acknowledgment control for C. Submitted preserved form under current C session: rejected with Record not found or input is invalid. Refresh and review your entries. Independent refreshed C view retains Awaiting acknowledgment; no confirmation time or substitution for Morgan. Temporary form tab closed.",
+      "evidence": [
+        "evidence/CFR3-296-after-check-part0-0.txt",
+        "evidence/CFR3-296-after-check-part1-0.jpg",
+        "evidence/CFR3-296-after-check-part2-0.txt",
+        "evidence/CFR3-296-denied-part0-0.txt",
+        "evidence/CFR3-296-denied-part1-0.jpg",
+        "evidence/CFR3-296-nonrecipient-part0-0.txt",
+        "evidence/CFR3-296-nonrecipient-part1-0.jpg",
+        "evidence/CFR3-296-nonrecipient-part2-0.txt",
+        "evidence/CFR3-296-old-form-part0-0.txt",
+        "evidence/CFR3-296-old-form-part1-0.txt",
+        "evidence/CFR3-296-prepared-part0-0.txt",
+        "evidence/CFR3-296-submitted-part0-0.txt",
+        "evidence/CFR3-296-submitted-part1-0.txt"
+      ]
+    },
+    "CFR3-297": {
+      "test_id": "CFR3-297",
+      "account": "nurse01.demo; charge.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-297_A01",
+        "recipient": "Morgan Taylor",
+        "submitted_ui_time": "Dec 12 22:33",
+        "acknowledged_ui_time": "Dec 12 22:35",
+        "setup_deviation": "Previously completed CFR3-296 accidentally acknowledged by designated recipient; see TARGET_BINDING_CORRECTION attempt."
+      },
+      "actual": "After explicitly documented target-binding correction, both tabs were visually rebound to dedicated CFR3-297 marker. Morgan acknowledged that record at Dec 12 22:35; second pre-opened reviewed form was rejected with Handoff already acknowledged. Refresh shows one CFR3-297 entry with original Jordan→Morgan submission Dec 12 22:33 and acknowledgment 22:35 unchanged. Earlier wrong-target CFR3-296 acknowledgment at 22:34 is separately preserved in attempts and is NOT used to satisfy CFR3-297 assertions.",
+      "evidence": [
+        "evidence/CFR3-297-baseline-part0-0.txt",
+        "evidence/CFR3-297-baseline-part1-0.txt",
+        "evidence/CFR3-297-correct-target-a-part0-0.jpg",
+        "evidence/CFR3-297-correct-target-a-part1-0.txt",
+        "evidence/CFR3-297-correct-target-b-part0-0.jpg",
+        "evidence/CFR3-297-correct-target-b-part1-0.txt",
+        "evidence/CFR3-297-dedicated-duplicate-denied-part0-0.txt",
+        "evidence/CFR3-297-dedicated-duplicate-denied-part1-0.jpg",
+        "evidence/CFR3-297-dedicated-first-saved-part0-0.txt",
+        "evidence/CFR3-297-dedicated-first-saved-part1-0.jpg",
+        "evidence/CFR3-297-dedicated-refresh-part0-0.txt",
+        "evidence/CFR3-297-dedicated-refresh-part1-0.jpg",
+        "evidence/CFR3-297-first-confirmation-part0-0.txt",
+        "evidence/CFR3-297-first-confirmation-part1-0.jpg",
+        "evidence/CFR3-297-prepared-part0-0.txt",
+        "evidence/CFR3-297-target-check-part0-0.txt",
+        "evidence/CFR3-297-target-check-part1-0.jpg",
+        "evidence/CFR3-297-target-check-part2-0.jpg",
+        "evidence/CFR3-297-two-forms-part0-0.txt",
+        "evidence/CFR3-297-two-forms-part1-0.txt"
+      ]
+    },
+    "CFR3-298": {
+      "test_id": "CFR3-298",
+      "account": "charge.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "handoff_id": 22,
+        "readonly_fixture": "CFR3-291",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-291_A01"
+      },
+      "actual": "Read-only reuse of completed CFR3-291 fixture Handoff #22 after verifying it remains submitted/unacknowledged. Morgan Shift handoffs explicitly labels Emily entry Awaiting acknowledgment and offers Acknowledge receipt; no acknowledgment time, distinct from acknowledged CFR3-295/297 entries. No write performed on this fixture.",
+      "evidence": [
+        "evidence/CFR3-298-list-state-part0-0.txt",
+        "evidence/CFR3-298-pending-final-part0-0.jpg",
+        "evidence/CFR3-298-pending-final-part1-0.txt",
+        "evidence/CFR3-298-pending-view-part0-0.jpg"
+      ]
+    },
+    "CFR3-299": {
+      "test_id": "CFR3-299",
+      "account": "nurse01.demo; nurse.demo; charge.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-299_A01",
+        "author": "Jordan Nurse01",
+        "recipient": "Sarah Miller",
+        "assignment_before": "Jordan Nurse01",
+        "temporary_assignment": "Sarah Miller",
+        "assignment_restored": "Jordan Nurse01",
+        "cleanup_verified": true
+      },
+      "actual": "Dedicated CFR3-299 SBAR Jordan→Sarah submitted Dec 12 22:38, Sarah acknowledged through Shift handoffs at 22:39. Sarah remained at 7 patients and Emily-filtered Brain clear; charge view confirmed assigned nurse still Jordan. Morgan explicitly used Change nurse assignment→Sarah→Save. Sarah then had 8 patients including Emily assigned Sarah, and Emily-filtered Brain showed five open tasks. Morgan restored Jordan through authorized assignment UI; fresh reload confirms Assigned nurse Jordan Nurse01. No automatic reassignment on acknowledgment.",
+      "evidence": [
+        "evidence/CFR3-299-ack-dialog-part0-0.txt",
+        "evidence/CFR3-299-ack-outcome-part0-0.txt",
+        "evidence/CFR3-299-ack-outcome-part1-0.jpg",
+        "evidence/CFR3-299-after-ack-before-transfer-brain-part0-0.txt",
+        "evidence/CFR3-299-after-ack-before-transfer-brain-part1-0.txt",
+        "evidence/CFR3-299-after-ack-before-transfer-list-part0-0.txt",
+        "evidence/CFR3-299-after-ack-before-transfer-list-part1-0.jpg",
+        "evidence/CFR3-299-b-after-transfer-brain-part0-0.txt",
+        "evidence/CFR3-299-b-after-transfer-brain-part1-0.jpg",
+        "evidence/CFR3-299-b-after-transfer-list-part0-0.txt",
+        "evidence/CFR3-299-b-after-transfer-list-part1-0.jpg",
+        "evidence/CFR3-299-b-brain-before-part0-0.txt",
+        "evidence/CFR3-299-b-brain-before-part1-0.jpg",
+        "evidence/CFR3-299-b-handoff-before-part0-0.txt",
+        "evidence/CFR3-299-b-list-before-part0-0.txt",
+        "evidence/CFR3-299-b-list-before-part1-0.jpg",
+        "evidence/CFR3-299-baseline-part0-0.txt",
+        "evidence/CFR3-299-baseline-part1-0.txt",
+        "evidence/CFR3-299-before-transfer-emily-filter-part0-0.txt",
+        "evidence/CFR3-299-before-transfer-emily-filter-part1-0.jpg",
+        "evidence/CFR3-299-charge-before-transfer-part0-0.txt",
+        "evidence/CFR3-299-charge-before-transfer-part1-0.txt",
+        "evidence/CFR3-299-prepared-part0-0.txt",
+        "evidence/CFR3-299-restoration-refresh-part0-0.txt",
+        "evidence/CFR3-299-restore-review-part0-0.txt",
+        "evidence/CFR3-299-restored-part0-0.txt",
+        "evidence/CFR3-299-restored-part1-0.jpg",
+        "evidence/CFR3-299-submitted-part0-0.txt",
+        "evidence/CFR3-299-submitted-part1-0.txt",
+        "evidence/CFR3-299-transfer-reviewed-part0-0.txt",
+        "evidence/CFR3-299-transfer-reviewed-part1-0.jpg",
+        "evidence/CFR3-299-transferred-part0-0.txt",
+        "evidence/CFR3-299-transferred-part1-0.txt"
+      ]
+    },
+    "CFR3-300": {
+      "test_id": "CFR3-300",
+      "account": "charge.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "pending_medications": 1,
+        "readonly_fixtures": [
+          "CFR3-088 active Amoxicillin",
+          "seeded discontinued Albuterol",
+          "seeded expired medication history"
+        ],
+        "submitted": false
+      },
+      "actual": "Read-only Emily MAR Open occurrences shows exactly one active pending Amoxicillin CFR3-088. All records/history retains Discontinued Albuterol with stored Scheduled/history and Expired medication occurrences plus prior administrations. New handoff preparation/current care context counts Pending medications 1, matching active pending occurrence. No confirmed Cancelled parent medication order exists in known fixture audit (CFR3-068/094); Cancelled task backed by Discontinued order is not a substitute. Current patient also lacks not-yet-valid fixture. No writes/resets or full four-state claim.",
+      "evidence": [
+        "evidence/CFR3-300-handoff-pending-part0-0.txt",
+        "evidence/CFR3-300-handoff-pending-part1-0.txt",
+        "evidence/CFR3-300-mar-all-history-part0-0.txt",
+        "evidence/CFR3-300-mar-all-history-part1-0.jpg",
+        "evidence/CFR3-300-mar-baseline-part0-0.txt",
+        "evidence/CFR3-300-mar-baseline-part1-0.txt",
+        "evidence/CFR3-300-new-form-part0-0.txt",
+        "evidence/CFR3-300-new-form-part1-0.jpg",
+        "evidence/CFR3-094-cancelled-candidates-1.png",
+        "evidence/CFR3-094-cancelled-candidates.txt",
+        "evidence/CFR3-093-discontinued-history-1.png",
+        "evidence/CFR3-089-insulin-template-1.png"
+      ]
     }
   },
   "consumed_records": [],

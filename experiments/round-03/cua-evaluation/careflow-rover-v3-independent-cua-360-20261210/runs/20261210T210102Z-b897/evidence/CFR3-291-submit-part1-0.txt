@@ -1,0 +1,71 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 23 unread":
+    - /url: /notifications
+    - generic: "23"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: Opening patient chart…
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Prepare nursing handoff":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Prepare nursing handoff" [level=2]
+  - button "Close dialog": ×
+  - strong: Emily Carter
+  - text: · SYN-10027 · 412B
+  - text: "Allergy: Penicillin"
+  - text: Incoming nurse
+  - combobox "Incoming nurse":
+    - option "Sarah Miller"
+    - option "Morgan Taylor" [selected]
+    - option "Jordan Nurse04"
+    - option "Jordan Nurse07"
+    - option "Jordan Nurse10"
+  - text: Situation
+  - textbox "Situation": CFR3_20261210T210102Z-b897_CFR3-291_A01 synthetic handoff situation.
+  - text: Background
+  - textbox "Background": CFR3-291 synthetic background; Penicillin allergy; Full code.
+  - text: Assessment
+  - textbox "Assessment": CFR3-291 synthetic assessment for submission test.
+  - text: Recommendation / follow-up
+  - textbox "Recommendation / follow-up": CFR3-291 review pending synthetic tasks.
+  - alert
+  - button "Cancel"
+  - button "Saving…" [disabled]
