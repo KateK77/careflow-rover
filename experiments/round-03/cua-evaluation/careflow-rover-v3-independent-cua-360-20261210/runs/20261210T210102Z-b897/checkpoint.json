@@ -19,22 +19,20 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 85
   },
-  "last_saved_at": "2026-12-13T03:29:00.304252+00:00",
+  "last_saved_at": "2026-12-13T03:31:43.983340+00:00",
   "last_verified_upload": {
-    "batch": 13,
+    "batch": 14,
     "status": "VERIFIED",
-    "commit": "20dc55f5e91fa5e8cac6bfbedd1ced08ca8fab6b",
-    "tree": "f67414de7f37e9cb5ee109db6bda05e9e59587d7",
-    "files_verified": 47,
-    "verified_at": "2026-12-13T02:17:22.975511+00:00",
+    "commit": "abab61f05ee2f391c26ec0bfa6f36de967db30f8",
+    "tree": "c9d2aba2d915969431f49c4bd780ae5bd0498533",
+    "files_verified": 119,
+    "verified_at": "2026-12-13T03:31:43.983340+00:00",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897"
   },
-  "pending_upload_batches": [
-    14
-  ],
-  "notes": "Batch014 261..280 finalized13PASS7BLOCKED. Upload pending; resume281 after verification. Nurse.demo restored patient2 blood. BLD-SYN-002 incompatible/Ordered/both verifiers Pending; BLD-SYN-001 on patient1 already Completed before279. No blood event written. 267 and271 dirty Cancel caused browser native-dialog timeouts; independent reads show original device baselines only. Do not rerun finalized cases.148..152 recovery pending and prior original evidence gaps unchanged.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch014 261..280 finalized13PASS7BLOCKED. Upload verified. Resume281; do not rerun261..280. Nurse.demo restored patient2 blood. BLD-SYN-002 incompatible/Ordered/both verifiers Pending; BLD-SYN-001 on patient1 already Completed before279. No blood event written. 267 and271 dirty Cancel caused browser native-dialog timeouts; independent reads show original device baselines only. Do not rerun finalized cases.148..152 recovery pending and prior original evidence gaps unchanged.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 14,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
@@ -67,6 +65,7 @@
       "CFR3-267",
       "CFR3-271"
     ],
-    "interrupted_ui_note": "Dirty Cancel mouse-dispatch timeout; no usable JS dialog handle. Independent fresh histories confirm no new assessment/removal. Only continuation tab marked to persist."
+    "interrupted_ui_note": "Dirty Cancel mouse-dispatch timeout; no usable JS dialog handle. Independent fresh histories confirm no new assessment/removal. Only continuation tab marked to persist.",
+    "cleanup_status": "User requested closing old Rover tabs due lag. Requested removal of12 old tabs excluding432238974. Management close and subsequent inventory both timed out; final remaining tabs unconfirmed. Resume by current tab inventory, or reopen patient2 blood. No app submissions during cleanup."
   }
 }
