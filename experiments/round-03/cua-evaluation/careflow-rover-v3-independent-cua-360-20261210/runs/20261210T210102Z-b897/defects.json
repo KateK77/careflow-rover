@@ -1276,5 +1276,64 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T00:33:35.263679+00:00"
+  },
+  {
+    "test_id": "CFR3-247",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Both tabs held dedicated draft A. B opened old A signature confirmation; A saved VERSION B NEW CONTENT REQUIRES REVIEW. B submitted stale confirmation and silently signed current B, without conflict/review warning. Reload retained Signed B. Old A did not overwrite B, but changed content was signed without re-review.",
+    "assertions": [
+      {
+        "expected": "不能静默以旧内容覆盖新版本",
+        "status": "PASS",
+        "actual": "Old A did not overwrite newer B.",
+        "evidence": [
+          "evidence/CFR3-247-baseline-part0-0.txt",
+          "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+          "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+          "evidence/CFR3-247-persisted-part0-0.txt",
+          "evidence/CFR3-247-persisted-part1-0.txt",
+          "evidence/CFR3-247-stale-dialog-part0-0.txt",
+          "evidence/CFR3-247-stale-dialog-part1-0.txt",
+          "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+          "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "冲突或重新审核要求清楚",
+        "status": "FAIL",
+        "actual": "Old A signature confirmation silently signed unseen new B without conflict or renewed review.",
+        "evidence": [
+          "evidence/CFR3-247-baseline-part0-0.txt",
+          "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+          "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+          "evidence/CFR3-247-persisted-part0-0.txt",
+          "evidence/CFR3-247-persisted-part1-0.txt",
+          "evidence/CFR3-247-stale-dialog-part0-0.txt",
+          "evidence/CFR3-247-stale-dialog-part1-0.txt",
+          "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+          "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-247-baseline-part0-0.txt",
+      "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+      "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+      "evidence/CFR3-247-persisted-part0-0.txt",
+      "evidence/CFR3-247-persisted-part1-0.txt",
+      "evidence/CFR3-247-stale-dialog-part0-0.txt",
+      "evidence/CFR3-247-stale-dialog-part1-0.txt",
+      "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+      "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+    ],
+    "defects": [
+      "CFR3-247: Stale signature confirmation signs a changed draft without conflict detection or renewed review."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T01:12:28.632283+00:00"
   }
 ]

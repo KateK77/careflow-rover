@@ -3,25 +3,23 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-240",
-  "in_progress_test_id": null,
-  "next_test_id": "CFR3-241",
-  "last_action": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+  "last_finalized_test_id": "CFR3-250",
+  "in_progress_test_id": "CFR3-251",
+  "next_test_id": "CFR3-251",
+  "last_action": "Patient 2 documentation clearly distinguishes Draft, Signed, and addenda linked to original #53/#50. Opened signed note #57 Revision history, viewed versions A and B with Sarah Miller timestamps, closed and refreshed. All note content/status remained unchanged.",
   "last_target_ids": {
     "patient_id": 2,
-    "note_marker": "CFR3-240_A01",
-    "signature_display_time": "Dec12 18:39",
-    "final_status": "Signed"
+    "note_id": 57
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 149,
-    "FAIL": 26,
+    "PASS": 158,
+    "FAIL": 27,
     "BLOCKED": 58,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 125
+    "NOT_RUN": 115
   },
-  "last_saved_at": "2026-12-13T00:44:41.114412+00:00",
+  "last_saved_at": "2026-12-13T01:49:49.166355+00:00",
   "last_verified_upload": {
     "batch": 12,
     "status": "VERIFIED",
@@ -33,9 +31,11 @@
     "verification": "Fetched remote branch matched data commit and full local tree. All138changed files compared byte-for-byte and SHA256. Batch012 hash manifest describes data commit snapshot before later receipt/checkpoint update.",
     "files_verified": 138
   },
-  "pending_upload_batches": [],
-  "notes": "Batch012 221..240 finalized; remote data commit verified. Resume241. 148..152 recovery pending, batch008 partial; original evidence gaps21..37 and121..137 unchanged. Current nurse.demo patient2 Notes; note240 Signed. Patient2 assignment restored to Sarah(id1). Use live tab432238958; old tab432238950 unresponsive after native Cancel confirmation239 and close timeout. Do not retry239 or resubmit240.",
-  "run_status": "READY_TO_RESUME",
+  "pending_upload_batches": [
+    13
+  ],
+  "notes": "Batch013 remains partial:241..250 finalized9PASS1FAIL.251 file chooser timed out; recovered UI explicitly shows No file chosen, no images. No upload submitted. Await Chrome extension file URL access setup, then verify browser-visible fixture path and resume251.252..260 NOT_RUN.148..152 recovery pending unchanged. Do not repeat completed notes or infer image results.",
+  "run_status": "WAITING_FILE_UPLOAD_RECOVERY",
   "last_archived_batch": 12,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
@@ -65,8 +65,7 @@
   "browser_resume": {
     "tab_id": "432238958",
     "account": "nurse.demo",
-    "url": "http://127.0.0.1:18081/patients/2/notes",
-    "blocked_tab_id": "432238950",
-    "blocked_tab_reason": "CFR3-239 native confirmation caused focus emulation timeout; closing failed. New tab verified original A persists."
+    "url": "http://127.0.0.1:18081/patients/2/images",
+    "state": "Upload synthetic image dialog open; No file chosen; description blank; synthetic unchecked; no submit."
   }
 }

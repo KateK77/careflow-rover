@@ -1,0 +1,306 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Clinical timeline" [level=2]
+  - heading "Encounter events" [level=2]
+  - combobox "Filter timeline":
+    - option "All event types" [selected]
+    - option "note_sign"
+    - option "note"
+    - option "note_edit"
+    - option "assignment"
+    - option "assignment_history"
+    - option "order_lab"
+    - option "order_med"
+    - option "message_sent"
+    - option "conversation_created"
+    - option "task"
+    - option "administer"
+    - option "verify_med"
+    - option "admission"
+  - combobox "Sort timeline":
+    - option "Newest first" [selected]
+    - option "Oldest first"
+  - generic: 19:13
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #58"
+  - generic: Success
+  - generic: 19:12
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #58"
+  - generic: Success
+  - generic: 19:12
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #57"
+  - generic: Success
+  - generic: 19:11
+  - heading "note edit" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #57"
+  - generic: Success
+  - generic: 19:11
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #57"
+  - generic: Success
+  - generic: 19:09
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #56"
+  - generic: Success
+  - generic: 19:08
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #55"
+  - generic: Success
+  - generic: 19:07
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #54"
+  - generic: Success
+  - generic: 19:07
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #53"
+  - generic: Success
+  - generic: 19:07
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #53"
+  - generic: Success
+  - generic: 19:06
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #52"
+  - generic: Success
+  - generic: 19:05
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #52"
+  - generic: Success
+  - generic: 19:04
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #51"
+  - generic: Success
+  - generic: 19:00
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #50"
+  - generic: Success
+  - generic: 19:00
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #50"
+  - generic: Success
+  - generic: 18:59
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #49"
+  - generic: Success
+  - generic: 18:58
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #49"
+  - generic: Success
+  - generic: 18:56
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #48"
+  - generic: Success
+  - generic: 18:39
+  - heading "note sign" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #47"
+  - generic: Success
+  - generic: 18:39
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #47"
+  - generic: Success
+  - generic: 18:36
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #46"
+  - generic: Success
+  - generic: 18:35
+  - heading "note edit" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #45"
+  - generic: Success
+  - generic: 18:34
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #45"
+  - generic: Success
+  - generic: 18:34
+  - heading "note edit" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #44"
+  - generic: Success
+  - generic: 18:33
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #44"
+  - generic: Success
+  - generic: 18:32
+  - heading "note" [level=3]
+  - paragraph: "Dec 12 · Sarah Miller · Note #43"
+  - generic: Success
+  - generic: 18:30
+  - heading "assignment" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:30
+  - heading "assignment history" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:28
+  - heading "assignment" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:28
+  - heading "assignment history" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:26
+  - heading "order lab" [level=3]
+  - paragraph: "Dec 12 · Audrey Lee · LaboratoryOrder #84"
+  - generic: Success
+  - generic: 18:25
+  - heading "order med" [level=3]
+  - paragraph: "Dec 12 · Audrey Lee · MedicationOrder #223"
+  - generic: Success
+  - generic: 18:19
+  - heading "assignment" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:19
+  - heading "assignment history" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:17
+  - heading "assignment" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:17
+  - heading "assignment history" [level=3]
+  - paragraph: "Dec 12 · Morgan Taylor · Encounter #2"
+  - generic: Success
+  - generic: 18:12
+  - heading "message sent" [level=3]
+  - paragraph: "Dec 12 · Audrey Lee · Message #61"
+  - generic: Success
+  - generic: 18:12
+  - heading "conversation created" [level=3]
+  - paragraph: "Dec 12 · Audrey Lee · Conversation #18"
+  - generic: Success
+  - generic: 23:36
+  - heading "conversation created" [level=3]
+  - paragraph: "Dec 11 · Sarah Miller · Conversation #10"
+  - generic: Success
+  - generic: 23:15
+  - heading "task" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · Task #462"
+  - generic: Success
+  - generic: 23:14
+  - heading "administer" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · MedicationAdministration #309"
+  - generic: Success
+  - generic: 23:14
+  - heading "verify med" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · MedicationSchedule #520"
+  - generic: Success
+  - generic: 23:12
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #220"
+  - generic: Success
+  - generic: 23:07
+  - heading "administer" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · MedicationAdministration #308"
+  - generic: Success
+  - generic: 23:07
+  - heading "verify med" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · MedicationSchedule #518"
+  - generic: Success
+  - generic: 23:05
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #219"
+  - generic: Success
+  - generic: 23:03
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #218"
+  - generic: Success
+  - generic: 22:59
+  - heading "verify med" [level=3]
+  - paragraph: "Dec 10 · Sarah Miller · MedicationSchedule #517"
+  - generic: Success
+  - generic: 22:57
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #217"
+  - generic: Success
+  - generic: 17:24
+  - heading "order med" [level=3]
+  - paragraph: "Dec 10 · Audrey Lee · MedicationOrder #201"
+  - generic: Success
+  - generic: 19:12
+  - heading "admission" [level=3]
+  - paragraph: "Nov 16 · Sarah Miller · Encounter #2"
+  - paragraph: Type 2 diabetes management
+  - generic: Success
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

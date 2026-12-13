@@ -1,0 +1,91 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: OM
+  - heading "Olivia Martinez" [level=3]
+  - paragraph: 66 years · Female · DOB 1960-03-07 · SYN-10029
+  - generic: 414B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/3/summary
+    - link "MAR":
+      - /url: /patients/3/mar
+    - link "Flowsheets":
+      - /url: /patients/3/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/3/orders
+    - link "Notes":
+      - /url: /patients/3/notes
+    - link "Handoff":
+      - /url: /patients/3/handoff
+    - link "LDAs":
+      - /url: /patients/3/lda
+    - link "Images":
+      - /url: /patients/3/images
+    - link "Blood":
+      - /url: /patients/3/blood
+    - link "Timeline":
+      - /url: /patients/3/timeline
+    - link "Operations":
+      - /url: /patients/3/operations
+  - heading "Clinical notes" [level=2]
+  - paragraph: Signed documentation is preserved. Addenda remain linked.
+  - button "+ New note"
+  - heading "Documentation history" [level=2]
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Nov 16 · 19:12
+    - paragraph: Patient alert and oriented. Recovery after abdominal surgery. Plan reviewed; safety precautions maintained.
+    - button "Add addendum"
+    - button "Revision history"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

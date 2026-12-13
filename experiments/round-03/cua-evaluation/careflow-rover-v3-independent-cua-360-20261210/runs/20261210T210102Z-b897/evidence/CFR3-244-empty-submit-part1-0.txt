@@ -1,0 +1,174 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Clinical notes" [level=2]
+  - paragraph: Signed documentation is preserved. Addenda remain linked.
+  - button "+ New note"
+  - heading "Documentation history" [level=2]
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Dec 12 · 19:05
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-244_A01 ORIGINAL. Synthetic empty-addendum validation fixture; no clinical action requested.
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: "Nursing · Sarah Miller · Dec 12 · 19:04 · Addendum to #50"
+    - paragraph: "CFR3_20261210T210102Z-b897_CFR3-243_A01 ADDENDUM. Reason: synthetic clarification for test. This supplement is linked to the unchanged ORIGINAL; no clinical action requested."
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Dec 12 · 19:00
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-243_A01 ORIGINAL. Synthetic note for authorized addendum; original must remain unchanged.
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Dec 12 · 18:58
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-242_A01 ORIGINAL TO SIGN. Synthetic signed-note protection fixture; no clinical action requested.
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Nursing · Sarah Miller · Dec 12 · 18:56
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-241_A01 synthetic signature-cancel draft. This note must remain Draft; no clinical action requested.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Dec 12 · 18:39
+    - paragraph: "CFR3_20261210T210102Z-b897_CFR3-240_A01 FINAL REVIEW VERSION. Synthetic nursing documentation for James Wilson SYN-10028. Assessment: demonstration record only. Plan: no clinical action requested. Prepared for authorized demo signature verification."
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Nursing · Sarah Miller · Dec 12 · 18:36
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-239_A01 version A KEEP ORIGINAL. Synthetic cancel-edit fixture; no clinical action requested.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Nursing · Sarah Miller · Dec 12 · 18:34
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-237_A01 version B REVISED. Synthetic second saved version for history; no clinical action requested.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Nursing · Sarah Miller · Dec 12 · 18:33
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-236_A01 version B SAVED UPDATE. Synthetic nursing draft edited successfully; no clinical action requested.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Education · Sarah Miller · Dec 12 · 18:32
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-235_A01. Synthetic education note for James Wilson SYN-10028. Demonstration draft creation only; no clinical action requested.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Nov 16 · 19:12
+    - paragraph: Patient alert and oriented. Elevated glucose and fatigue. Plan reviewed; safety precautions maintained.
+    - button "Add addendum"
+    - button "Revision history"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Create addendum":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Create addendum" [level=2]
+  - button "Close dialog": ×
+  - strong: James Wilson
+  - text: · SYN-10028 · 413A
+  - text: No documented allergies
+  - text: Note type
+  - combobox "Note type":
+    - option "Nursing" [selected]
+    - option "Progress"
+    - option "Education"
+  - text: Note content
+  - textbox "Note content" [active]
+  - alert
+  - button "Cancel"
+  - button "Save draft"
