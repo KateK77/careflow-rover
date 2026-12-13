@@ -1095,5 +1095,186 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-12T05:37:05.919759+00:00"
+  },
+  {
+    "test_id": "CFR3-221",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Sarah's notification center shows type, full timestamp, Routine priority, read/Mark read state and destination links. However patient-linked order notices (links /patients/6/orders and /patients/2/orders) all use generic Simulated order updated with no visible patient name/MRN or specific originating workflow/order identity in the notification. No detail action exposes those properties; only Open and Mark read are provided. Multiple priority levels were not available in the inspected fixture, so that coverage remains unverified.",
+    "assertions": [
+      {
+        "expected": "类型、接收者、优先级、时间、读状态、相关患者和目的工作流可辨认",
+        "status": "FAIL",
+        "actual": "Sarah's notification center shows type, full timestamp, Routine priority, read/Mark read state and destination links. However patient-linked order notices (links /patients/6/orders and /patients/2/orders) all use generic Simulated order updated with no visible patient name/MRN or specific originating workflow/order identity in the notification. No detail action exposes those properties; only Open and Mark read are provided. Multiple priority levels were not available in the inspected fixture, so that coverage remains unverified.",
+        "evidence": [
+          "evidence/CFR3-221-properties-part0-0.txt",
+          "evidence/CFR3-221-properties-part1-0.jpg",
+          "evidence/CFR3-221-properties-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-221-properties-part0-0.txt",
+      "evidence/CFR3-221-properties-part1-0.jpg",
+      "evidence/CFR3-221-properties-part2-0.txt"
+    ],
+    "defects": [
+      "CFR3-221: Patient-linked order notifications omit visible patient identity and specific workflow/order context."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:09:13.726535+00:00"
+  },
+  {
+    "test_id": "CFR3-230",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "A dedicated Acetaminophen650mg order with CFR3-230 frequency/indication marker generated one new notification at18:25. Open reached correct James Wilson patient2 but only generic /patients/2/orders listing: no source order identifier, selection, focus, or task destination. Several same-name Acetaminophen orders were listed together, so the notification did not resolve the corresponding individual medication/task.",
+    "assertions": [
+      {
+        "expected": "到达同患者与对应药物/任务",
+        "status": "FAIL",
+        "actual": "Correct patient but generic full order list; no specific source medication/task target.",
+        "evidence": [
+          "evidence/CFR3-230-destination-part0-0.txt",
+          "evidence/CFR3-230-destination-part1-0.jpg",
+          "evidence/CFR3-230-destination-part2-0.txt",
+          "evidence/CFR3-230-notification-part0-0.txt",
+          "evidence/CFR3-230-notification-part1-0.txt",
+          "evidence/CFR3-230-order-config-part0-0.txt",
+          "evidence/CFR3-230-order-created-part0-0.txt",
+          "evidence/CFR3-230-order-created-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "不进入另一条同名订单",
+        "status": "BLOCKED",
+        "actual": "No individual order selected; same-name order disambiguation could not be established.",
+        "evidence": [
+          "evidence/CFR3-230-destination-part0-0.txt",
+          "evidence/CFR3-230-destination-part1-0.jpg",
+          "evidence/CFR3-230-destination-part2-0.txt",
+          "evidence/CFR3-230-notification-part0-0.txt",
+          "evidence/CFR3-230-notification-part1-0.txt",
+          "evidence/CFR3-230-order-config-part0-0.txt",
+          "evidence/CFR3-230-order-created-part0-0.txt",
+          "evidence/CFR3-230-order-created-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-230-destination-part0-0.txt",
+      "evidence/CFR3-230-destination-part1-0.jpg",
+      "evidence/CFR3-230-destination-part2-0.txt",
+      "evidence/CFR3-230-notification-part0-0.txt",
+      "evidence/CFR3-230-notification-part1-0.txt",
+      "evidence/CFR3-230-order-config-part0-0.txt",
+      "evidence/CFR3-230-order-created-part0-0.txt",
+      "evidence/CFR3-230-order-created-part1-0.txt"
+    ],
+    "defects": [
+      "CFR3-230: Medication notification resolves only patient order list, without identifying its source medication/task among same-name orders."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:26:10.432734+00:00"
+  },
+  {
+    "test_id": "CFR3-231",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Created exclusive lab order CFR3-231 A01 synthetic CBC notification target, specimen SPC-SYN-e625a01998df for James Wilson. Its18:26 notification Open reached generic /patients/2/orders rather than the specific specimen collection task; target appeared among multiple lab/medication rows without source selection, focus or identifier in notification.",
+    "assertions": [
+      {
+        "expected": "到达正确采样任务及患者",
+        "status": "FAIL",
+        "actual": "Created exclusive lab order CFR3-231 A01 synthetic CBC notification target, specimen SPC-SYN-e625a01998df for James Wilson. Its18:26 notification Open reached generic /patients/2/orders rather than the specific specimen collection task; target appeared among multiple lab/medication rows without source selection, focus or identifier in notification.",
+        "evidence": [
+          "evidence/CFR3-231-destination-part0-0.txt",
+          "evidence/CFR3-231-destination-part1-0.jpg",
+          "evidence/CFR3-231-destination-part2-0.txt",
+          "evidence/CFR3-231-notification-part0-0.txt",
+          "evidence/CFR3-231-notification-part1-0.txt",
+          "evidence/CFR3-231-order-config-part0-0.txt",
+          "evidence/CFR3-231-order-created-part0-0.txt",
+          "evidence/CFR3-231-order-created-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-231-destination-part0-0.txt",
+      "evidence/CFR3-231-destination-part1-0.jpg",
+      "evidence/CFR3-231-destination-part2-0.txt",
+      "evidence/CFR3-231-notification-part0-0.txt",
+      "evidence/CFR3-231-notification-part1-0.txt",
+      "evidence/CFR3-231-order-config-part0-0.txt",
+      "evidence/CFR3-231-order-created-part0-0.txt",
+      "evidence/CFR3-231-order-created-part1-0.txt"
+    ],
+    "defects": [
+      "CFR3-231: Laboratory notification opens generic patient orders list rather than its source collection task."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:27:43.715500+00:00"
+  },
+  {
+    "test_id": "CFR3-235",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Created dedicated Education note for James Wilson and saved Draft. Reload retained Draft, Education, Sarah Miller, Dec12 18:32 and exact content under current admission. Reopening Edit draft incorrectly selected Nursing instead of saved Education. Cancelled without saving this mismatch.",
+    "assertions": [
+      {
+        "expected": "保存为Draft",
+        "status": "PASS",
+        "actual": "Draft persisted after reload.",
+        "evidence": [
+          "evidence/CFR3-235-draft-input-part0-0.txt",
+          "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+          "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+          "evidence/CFR3-235-draft-reopened-part0-0.txt",
+          "evidence/CFR3-235-draft-reopened-part1-0.txt",
+          "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+          "evidence/CFR3-235-type-mismatch-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "患者/就诊/作者/时间/类型正确",
+        "status": "FAIL",
+        "actual": "Patient, author, time and content matched; reopened type did not match saved Education.",
+        "evidence": [
+          "evidence/CFR3-235-draft-input-part0-0.txt",
+          "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+          "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+          "evidence/CFR3-235-draft-reopened-part0-0.txt",
+          "evidence/CFR3-235-draft-reopened-part1-0.txt",
+          "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+          "evidence/CFR3-235-type-mismatch-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-235-draft-input-part0-0.txt",
+      "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+      "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+      "evidence/CFR3-235-draft-reopened-part0-0.txt",
+      "evidence/CFR3-235-draft-reopened-part1-0.txt",
+      "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+      "evidence/CFR3-235-type-mismatch-part1-0.txt"
+    ],
+    "defects": [
+      "CFR3-235: Edit draft resets saved Education note type to Nursing on reopen."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:33:35.263679+00:00"
   }
 ]

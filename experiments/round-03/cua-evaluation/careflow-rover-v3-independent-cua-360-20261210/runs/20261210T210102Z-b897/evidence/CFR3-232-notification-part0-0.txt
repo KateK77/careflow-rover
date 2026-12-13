@@ -1,0 +1,200 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 25 unread":
+    - /url: /notifications
+    - generic: "25"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Notifications" [level=1]
+  - paragraph: Stay connected to changes in your care workspace.
+  - button "Mark all as read"
+  - heading "Your updates" [level=2]
+  - heading "New patient assignment" [level=3]
+  - paragraph: Assignment · Dec 12, 2026 · 18:28
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/summary
+  - button "Mark read"
+  - heading "New patient assignment" [level=3]
+  - paragraph: Assignment · Dec 12, 2026 · 18:17
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/summary
+  - button "Mark read"
+  - heading "Observation outside demo warning thresholds" [level=3]
+  - paragraph: Observation · Dec 11, 2026 · 16:09
+  - generic: High
+  - link "Open":
+    - /url: /patients/1/flowsheets
+  - button "Mark read"
+  - heading "Observation outside demo warning thresholds" [level=3]
+  - paragraph: Observation · Dec 11, 2026 · 01:55
+  - generic: High
+  - link "Open":
+    - /url: /patients/14/flowsheets
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 11, 2026 · 01:15
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 23:31
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:53
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/1/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:44
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:38
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:33
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:29
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:25
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:22
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:14
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:06
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 21:54
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 21:49
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 21:48
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 21:47
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 20:32
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 20:22
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/orders
+  - button "Mark read"
+  - heading "New patient assignment" [level=3]
+  - paragraph: Assignment · Dec 10, 2026 · 20:05
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/14/summary
+  - button "Mark read"
+  - heading "Observation outside demo warning thresholds" [level=3]
+  - paragraph: Observation · Nov 30, 2026 · 22:06
+  - generic: High
+  - link "Open":
+    - /url: /patients/1/flowsheets
+  - button "Mark read"
+  - heading "New patient assignment" [level=3]
+  - paragraph: Assignment · Nov 18, 2026 · 21:06
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/1/summary
+  - button "Mark read"
+  - heading "Shift handoff awaiting acknowledgment" [level=3]
+  - paragraph: Handoff · Nov 18, 2026 · 19:56
+  - generic: Routine
+  - link "Open":
+    - /url: /handoffs
+  - button "Mark read"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

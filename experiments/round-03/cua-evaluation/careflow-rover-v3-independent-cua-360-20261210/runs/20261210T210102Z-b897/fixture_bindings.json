@@ -3218,6 +3218,420 @@
         "evidence/CFR3-220-read-all-part2-0.jpg",
         "evidence/CFR3-217-zero-initial-part0-0.txt"
       ]
+    },
+    "CFR3-221": {
+      "test_id": "CFR3-221",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "patient_link_ids": [
+          6,
+          2
+        ]
+      },
+      "actual": "Sarah's notification center shows type, full timestamp, Routine priority, read/Mark read state and destination links. However patient-linked order notices (links /patients/6/orders and /patients/2/orders) all use generic Simulated order updated with no visible patient name/MRN or specific originating workflow/order identity in the notification. No detail action exposes those properties; only Open and Mark read are provided. Multiple priority levels were not available in the inspected fixture, so that coverage remains unverified.",
+      "evidence": [
+        "evidence/CFR3-221-properties-part0-0.txt",
+        "evidence/CFR3-221-properties-part1-0.jpg",
+        "evidence/CFR3-221-properties-part2-0.txt"
+      ]
+    },
+    "CFR3-222": {
+      "test_id": "CFR3-222",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null,
+        "conversation_id": 9
+      },
+      "actual": "Opened the current-route New secure message notification titled CFR3-195 three-person synthetic team (Dec11 23:32). It navigated to /chat/9 with that exact title, three expected members and the original uniquely marked message. Refresh retained /chat/9 and the same title/content, rather than first-listed James Wilson. No new message was sent.",
+      "evidence": [
+        "evidence/CFR3-222-open-source-part0-0.txt",
+        "evidence/CFR3-222-open-source-part1-0.txt",
+        "evidence/CFR3-222-open-source-part2-0.txt",
+        "evidence/CFR3-222-refresh-loaded-part0-0.txt",
+        "evidence/CFR3-222-refresh-loaded-part1-0.jpg",
+        "evidence/CFR3-222-refreshed-part0-0.txt",
+        "evidence/CFR3-222-refreshed-part1-0.txt",
+        "evidence/CFR3-222-refreshed-part2-0.jpg"
+      ]
+    },
+    "CFR3-223": {
+      "test_id": "CFR3-223",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null
+      },
+      "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ]
+    },
+    "CFR3-224": {
+      "test_id": "CFR3-224",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null
+      },
+      "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ]
+    },
+    "CFR3-225": {
+      "test_id": "CFR3-225",
+      "account": "nurse.demo / Sarah Miller",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "patient_id": null
+      },
+      "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ]
+    },
+    "CFR3-226": {
+      "test_id": "CFR3-226",
+      "account": "nurse.demo / physician.demo / charge.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "conversation_id": 18,
+        "original_nurse_id": 1,
+        "temporary_nurse_id": 7,
+        "assignment_restored": true
+      },
+      "actual": "Dedicated James Wilson conversation18 notification was visible to Sarah before revocation. Charge nurse reassigned patient2 from Sarah(id1) to Jordan Nurse01(id7); Sarah notification center omitted the patient conversation and direct /chat/18 showed Conversation unavailable without selecting another thread. Original Sarah assignment was restored and UI verified; Sarah notification and exact source message became accessible again.",
+      "evidence": [
+        "evidence/CFR3-226-assignment-restored-part0-0.txt",
+        "evidence/CFR3-226-assignment-revoked-part0-0.txt",
+        "evidence/CFR3-226-conversation-config-part0-0.txt",
+        "evidence/CFR3-226-conversation-restored-part0-0.txt",
+        "evidence/CFR3-226-conversation-restored-part1-0.jpg",
+        "evidence/CFR3-226-conversation-restored-part2-0.txt",
+        "evidence/CFR3-226-message-sent-part0-0.txt",
+        "evidence/CFR3-226-message-sent-part1-0.txt",
+        "evidence/CFR3-226-notification-before-part0-0.txt",
+        "evidence/CFR3-226-notification-before-part1-0.jpg",
+        "evidence/CFR3-226-notification-before-part2-0.txt",
+        "evidence/CFR3-226-notification-restored-part0-0.txt",
+        "evidence/CFR3-226-notification-restored-part1-0.txt",
+        "evidence/CFR3-226-notification-revoked-part0-0.txt",
+        "evidence/CFR3-226-notification-revoked-part1-0.jpg",
+        "evidence/CFR3-226-old-link-denied-part0-0.txt",
+        "evidence/CFR3-226-old-link-denied-part1-0.jpg",
+        "evidence/CFR3-226-old-link-denied-part2-0.txt",
+        "evidence/CFR3-226-original-assignment-part0-0.txt",
+        "evidence/CFR3-226-original-assignment-part1-0.jpg",
+        "evidence/CFR3-226-original-assignment-part2-0.txt",
+        "evidence/CFR3-226-patient-baseline-part0-0.txt",
+        "evidence/CFR3-226-patient-baseline-part1-0.txt"
+      ]
+    },
+    "CFR3-227": {
+      "test_id": "CFR3-227",
+      "account": "nurse.demo -> nurse02.demo",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "account_a_conversation": 18,
+        "account_b_conversation": 17
+      },
+      "actual": "After Sarah logout, nurse02.demo displayed only its two authorized conversation17 notifications. Visiting Sarah old /chat/18 notification destination returned Conversation unavailable; Sarah patient conversation title/content was absent and no other thread selected.",
+      "evidence": [
+        "evidence/CFR3-227-account-b-notifications-part0-0.txt",
+        "evidence/CFR3-227-account-b-notifications-part1-0.jpg",
+        "evidence/CFR3-227-old-link-part0-0.txt",
+        "evidence/CFR3-227-old-link-part1-0.jpg",
+        "evidence/CFR3-227-old-link-part2-0.txt",
+        "evidence/CFR3-226-notification-restored-part0-0.txt"
+      ]
+    },
+    "CFR3-228": {
+      "test_id": "CFR3-228",
+      "account": "nurse02.demo -> nurse.demo",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "conversation_id": 19,
+        "notification_count_before": 12,
+        "notification_count_after": 11
+      },
+      "actual": "Dedicated conversation19 message sent once by nurse02.demo to Sarah showed Delivered. Sarah only marked its notification read without opening the thread; reload preserved notification Read and unread count12->11. Sender reopened conversation19 and exact message remained Delivered, not Read.",
+      "evidence": [
+        "evidence/CFR3-228-delivered-baseline-part0-0.txt",
+        "evidence/CFR3-228-delivered-baseline-part1-0.txt",
+        "evidence/CFR3-228-message-after-part0-0.txt",
+        "evidence/CFR3-228-message-after-part1-0.jpg",
+        "evidence/CFR3-228-message-after-part2-0.txt",
+        "evidence/CFR3-228-notification-before-part0-0.txt",
+        "evidence/CFR3-228-notification-before-part1-0.txt",
+        "evidence/CFR3-228-notification-read-part0-0.txt",
+        "evidence/CFR3-228-notification-read-part1-0.jpg",
+        "evidence/CFR3-228-notification-read-part2-0.txt"
+      ]
+    },
+    "CFR3-229": {
+      "test_id": "CFR3-229",
+      "account": "nurse02.demo -> nurse.demo",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "conversation_id": 20,
+        "notification_unread_before": 12,
+        "notification_unread_after": 12
+      },
+      "actual": "Dedicated conversation20 message was Delivered and Sarah corresponding notification unread (12 total). Sarah directly opened /chat/20 and exact message became Read. Returning to notification center retained Mark read for conversation20 and12 unread; read states remained independent.",
+      "evidence": [
+        "evidence/CFR3-229-message-read-part0-0.txt",
+        "evidence/CFR3-229-message-read-part1-0.jpg",
+        "evidence/CFR3-229-notification-after-part0-0.txt",
+        "evidence/CFR3-229-notification-after-part1-0.jpg",
+        "evidence/CFR3-229-notification-after-part2-0.txt",
+        "evidence/CFR3-229-notification-before-part0-0.txt",
+        "evidence/CFR3-229-sent-part0-0.txt",
+        "evidence/CFR3-229-sent-part1-0.txt"
+      ]
+    },
+    "CFR3-230": {
+      "test_id": "CFR3-230",
+      "account": "physician.demo -> nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "order_marker": "CFR3-230 A01 synthetic notification target",
+        "notification_time": "Dec12 18:25",
+        "destination": "/patients/2/orders"
+      },
+      "actual": "A dedicated Acetaminophen650mg order with CFR3-230 frequency/indication marker generated one new notification at18:25. Open reached correct James Wilson patient2 but only generic /patients/2/orders listing: no source order identifier, selection, focus, or task destination. Several same-name Acetaminophen orders were listed together, so the notification did not resolve the corresponding individual medication/task.",
+      "evidence": [
+        "evidence/CFR3-230-destination-part0-0.txt",
+        "evidence/CFR3-230-destination-part1-0.jpg",
+        "evidence/CFR3-230-destination-part2-0.txt",
+        "evidence/CFR3-230-notification-part0-0.txt",
+        "evidence/CFR3-230-notification-part1-0.txt",
+        "evidence/CFR3-230-order-config-part0-0.txt",
+        "evidence/CFR3-230-order-created-part0-0.txt",
+        "evidence/CFR3-230-order-created-part1-0.txt"
+      ]
+    },
+    "CFR3-231": {
+      "test_id": "CFR3-231",
+      "account": "physician.demo -> nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "specimen_code": "SPC-SYN-e625a01998df",
+        "destination": "/patients/2/orders"
+      },
+      "actual": "Created exclusive lab order CFR3-231 A01 synthetic CBC notification target, specimen SPC-SYN-e625a01998df for James Wilson. Its18:26 notification Open reached generic /patients/2/orders rather than the specific specimen collection task; target appeared among multiple lab/medication rows without source selection, focus or identifier in notification.",
+      "evidence": [
+        "evidence/CFR3-231-destination-part0-0.txt",
+        "evidence/CFR3-231-destination-part1-0.jpg",
+        "evidence/CFR3-231-destination-part2-0.txt",
+        "evidence/CFR3-231-notification-part0-0.txt",
+        "evidence/CFR3-231-notification-part1-0.txt",
+        "evidence/CFR3-231-order-config-part0-0.txt",
+        "evidence/CFR3-231-order-created-part0-0.txt",
+        "evidence/CFR3-231-order-created-part1-0.txt"
+      ]
+    },
+    "CFR3-232": {
+      "test_id": "CFR3-232",
+      "account": "charge.demo -> nurse01.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "original_nurse_id": 1,
+        "temporary_nurse_id": 7,
+        "notification_time": "Dec12 18:28",
+        "assignment_restored": true
+      },
+      "actual": "A new dedicated patient2 reassignment from Sarah to Jordan Nurse01 generated a New patient assignment notification at18:28 in nurse01.demo. Its Open reached James Wilson SYN-10028 summary showing RN Jordan Nurse01, consistent with actual assignment and documented relevant-assignment notifications. Charge restored original Sarah assignment and verified UI afterward.",
+      "evidence": [
+        "evidence/CFR3-232-assignment-before-part0-0.txt",
+        "evidence/CFR3-232-assignment-changed-part0-0.txt",
+        "evidence/CFR3-232-assignment-restored-part0-0.txt",
+        "evidence/CFR3-232-destination-part0-0.txt",
+        "evidence/CFR3-232-destination-part1-0.jpg",
+        "evidence/CFR3-232-destination-part2-0.txt",
+        "evidence/CFR3-232-notification-part0-0.txt",
+        "evidence/CFR3-232-notification-part1-0.txt"
+      ]
+    },
+    "CFR3-233": {
+      "test_id": "CFR3-233",
+      "account": "charge.demo -> nurse.demo",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "conversation_id": 21,
+        "source_reloads": 2,
+        "notification_reloads": 2,
+        "matching_notifications": 1
+      },
+      "actual": "One dedicated message was sent to conversation21. Source page reloaded twice retained exactly one message. Sarah notification center initially and after two reloads contained exactly one matching CFR3-233 notification, with unchanged16 unread total.",
+      "evidence": [
+        "evidence/CFR3-233-notifications-initial-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh1-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part1-0.jpg",
+        "evidence/CFR3-233-source-initial-part0-0.txt",
+        "evidence/CFR3-233-source-refresh1-part0-0.txt",
+        "evidence/CFR3-233-source-refresh2-part0-0.txt",
+        "evidence/CFR3-233-source-refresh2-part1-0.txt"
+      ]
+    },
+    "CFR3-234": {
+      "test_id": "CFR3-234",
+      "account": "nurse.demo",
+      "patient_id": null,
+      "patient_mrn": null,
+      "targets": {
+        "browser_id": "0",
+        "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3"
+      },
+      "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+      "evidence": [
+        "evidence/CFR3-204-session-capabilities-part1-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+      ]
+    },
+    "CFR3-235": {
+      "test_id": "CFR3-235",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_marker": "CFR3-235_A01",
+        "saved_type": "Education",
+        "reopened_type": "Nursing"
+      },
+      "actual": "Created dedicated Education note for James Wilson and saved Draft. Reload retained Draft, Education, Sarah Miller, Dec12 18:32 and exact content under current admission. Reopening Edit draft incorrectly selected Nursing instead of saved Education. Cancelled without saving this mismatch.",
+      "evidence": [
+        "evidence/CFR3-235-draft-input-part0-0.txt",
+        "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+        "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+        "evidence/CFR3-235-draft-reopened-part0-0.txt",
+        "evidence/CFR3-235-draft-reopened-part1-0.txt",
+        "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+        "evidence/CFR3-235-type-mismatch-part1-0.txt"
+      ]
+    },
+    "CFR3-236": {
+      "test_id": "CFR3-236",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_marker": "CFR3-236_A01",
+        "final_version": "B"
+      },
+      "actual": "Created independent Nursing draft version A for James Wilson. Edit draft saved version B SAVED UPDATE. Reload retained exact version B content and Draft status with Sarah author; no signature was applied.",
+      "evidence": [
+        "evidence/CFR3-236-baseline-part0-0.txt",
+        "evidence/CFR3-236-baseline-part1-0.txt",
+        "evidence/CFR3-236-reloaded-part0-0.txt",
+        "evidence/CFR3-236-reloaded-part1-0.jpg",
+        "evidence/CFR3-236-reloaded-part2-0.txt"
+      ]
+    },
+    "CFR3-237": {
+      "test_id": "CFR3-237",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_marker": "CFR3-237_A01",
+        "history_entries": 1,
+        "current_version": "B"
+      },
+      "actual": "Created independent version A ORIGINAL at18:34, saved version B REVISED at18:35, then opened Revision history. History showed exact prior A text with Sarah Miller and18:35 revision time; current note retained exact B text with author/time. One actual edit produced one prior-version entry, with no invented additional versions.",
+      "evidence": [
+        "evidence/CFR3-237-revision-history-part0-0.txt",
+        "evidence/CFR3-237-revision-history-part1-0.jpg",
+        "evidence/CFR3-237-revision-history-part2-0.txt",
+        "evidence/CFR3-237-version-a-part0-0.txt",
+        "evidence/CFR3-237-version-b-part0-0.txt",
+        "evidence/CFR3-237-version-b-part1-0.txt"
+      ]
+    },
+    "CFR3-238": {
+      "test_id": "CFR3-238",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_count_before": 4,
+        "note_count_after": 4
+      },
+      "actual": "Attempted Save draft with empty required content. Form remained open and focused content; no in-page validation message or native validation text was captured in screenshot/DOM. Cancelled and reloaded: same four nonempty notes, no empty record. Explicit validation wording could not be verified through available UI evidence.",
+      "evidence": [
+        "evidence/CFR3-238-empty-validation-part0-0.jpg",
+        "evidence/CFR3-238-empty-validation-part1-0.txt",
+        "evidence/CFR3-238-list-after-part0-0.txt",
+        "evidence/CFR3-238-list-after-part1-0.txt"
+      ]
+    },
+    "CFR3-239": {
+      "test_id": "CFR3-239",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_marker": "CFR3-239_A01",
+        "persisted_version": "A"
+      },
+      "actual": "Saved independent draft A, entered unsaved B, clicked Cancel. Native confirm was reported; accepting it timed out in browser focus emulation and original tab became unresponsive. A new tab reopened notes and confirmed exact A remains and B absent. Final cancellation-dialog completion could not be verified, so no PASS claimed.",
+      "evidence": [
+        "evidence/CFR3-239-baseline-part0-0.txt",
+        "evidence/CFR3-239-cancel-action-part0-0.txt",
+        "evidence/CFR3-239-cancel-action-part1-0.txt",
+        "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+        "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+        "evidence/CFR3-239-recovery-read-part0-0.txt",
+        "evidence/CFR3-239-recovery-read-part1-0.txt"
+      ]
+    },
+    "CFR3-240": {
+      "test_id": "CFR3-240",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "note_marker": "CFR3-240_A01",
+        "signature_display_time": "Dec12 18:39",
+        "final_status": "Signed"
+      },
+      "actual": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+      "evidence": [
+        "evidence/CFR3-240-draft-review-part0-0.txt",
+        "evidence/CFR3-240-sign-review-part0-0.txt",
+        "evidence/CFR3-240-sign-review-part1-0.jpg",
+        "evidence/CFR3-240-signed-history-part0-0.txt",
+        "evidence/CFR3-240-signed-history-part1-0.txt",
+        "evidence/CFR3-240-signed-reload-part0-0.txt",
+        "evidence/CFR3-240-signed-visible-part0-0.jpg",
+        "evidence/CFR3-240-signed-visible-part1-0.txt"
+      ]
     }
   },
   "consumed_records": [],

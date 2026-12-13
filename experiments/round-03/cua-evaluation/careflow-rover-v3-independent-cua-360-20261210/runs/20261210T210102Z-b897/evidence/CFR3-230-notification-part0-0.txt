@@ -1,0 +1,145 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 13 unread":
+    - /url: /notifications
+    - generic: "13"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Notifications" [level=1]
+  - paragraph: Stay connected to changes in your care workspace.
+  - button "Mark all as read"
+  - heading "Your updates" [level=2]
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 12, 2026 · 18:25
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+  - heading "New secure message" [level=3]
+  - paragraph: Message · Dec 12, 2026 · 18:23
+  - paragraph: CFR3-229 message-read independent synthetic test
+  - generic: Routine
+  - link "Open":
+    - /url: /chat/20
+  - button "Mark read"
+  - heading "New secure message" [level=3]
+  - paragraph: Message · Dec 12, 2026 · 18:21
+  - paragraph: CFR3-228 notification-read independent synthetic test
+  - generic: Routine
+  - link "Open":
+    - /url: /chat/19
+  - generic: Read
+  - heading "New patient assignment" [level=3]
+  - paragraph: Assignment · Dec 12, 2026 · 18:19
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/summary
+  - button "Mark read"
+  - heading "New secure message" [level=3]
+  - paragraph: Message · Dec 12, 2026 · 18:12
+  - paragraph: CFR3-226 James Wilson restricted synthetic test
+  - generic: Routine
+  - link "Open":
+    - /url: /chat/18
+  - button "Mark read"
+  - heading "New secure message" [level=3]
+  - paragraph: Message · Dec 12, 2026 · 00:35
+  - paragraph: CFR3-198 read-state synthetic test
+  - generic: Routine
+  - link "Open":
+    - /url: /chat/12
+  - generic: Read
+  - heading "New secure message" [level=3]
+  - paragraph: Message · Dec 11, 2026 · 23:32
+  - paragraph: CFR3-195 three-person synthetic team
+  - generic: Routine
+  - link "Open":
+    - /url: /chat/9
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 11, 2026 · 22:22
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/6/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 11, 2026 · 22:21
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/6/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 11, 2026 · 22:21
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/6/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 23:12
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 23:05
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 23:03
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 22:57
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+  - heading "Simulated order updated" [level=3]
+  - paragraph: Order · Dec 10, 2026 · 17:24
+  - generic: Routine
+  - link "Open":
+    - /url: /patients/2/orders
+  - button "Mark read"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

@@ -1,0 +1,1096 @@
+{
+  "batch": 12,
+  "status": "FINALIZED_UPLOAD_PENDING",
+  "range": [
+    "CFR3-221",
+    "CFR3-240"
+  ],
+  "batch_counts": {
+    "FAIL": 4,
+    "PASS": 10,
+    "BLOCKED": 6
+  },
+  "cumulative_counts": {
+    "PASS": 149,
+    "FAIL": 26,
+    "BLOCKED": 58,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 125
+  },
+  "finalized_count": 235,
+  "next_test_id": "CFR3-241",
+  "recovery_pending": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152"
+  ],
+  "created_at": "2026-12-13T00:41:24.343837+00:00",
+  "results": [
+    {
+      "test_id": "CFR3-221",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Sarah's notification center shows type, full timestamp, Routine priority, read/Mark read state and destination links. However patient-linked order notices (links /patients/6/orders and /patients/2/orders) all use generic Simulated order updated with no visible patient name/MRN or specific originating workflow/order identity in the notification. No detail action exposes those properties; only Open and Mark read are provided. Multiple priority levels were not available in the inspected fixture, so that coverage remains unverified.",
+      "assertions": [
+        {
+          "expected": "类型、接收者、优先级、时间、读状态、相关患者和目的工作流可辨认",
+          "status": "FAIL",
+          "actual": "Sarah's notification center shows type, full timestamp, Routine priority, read/Mark read state and destination links. However patient-linked order notices (links /patients/6/orders and /patients/2/orders) all use generic Simulated order updated with no visible patient name/MRN or specific originating workflow/order identity in the notification. No detail action exposes those properties; only Open and Mark read are provided. Multiple priority levels were not available in the inspected fixture, so that coverage remains unverified.",
+          "evidence": [
+            "evidence/CFR3-221-properties-part0-0.txt",
+            "evidence/CFR3-221-properties-part1-0.jpg",
+            "evidence/CFR3-221-properties-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-221-properties-part0-0.txt",
+        "evidence/CFR3-221-properties-part1-0.jpg",
+        "evidence/CFR3-221-properties-part2-0.txt"
+      ],
+      "defects": [
+        "CFR3-221: Patient-linked order notifications omit visible patient identity and specific workflow/order context."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:09:13.726535+00:00"
+    },
+    {
+      "test_id": "CFR3-222",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Opened the current-route New secure message notification titled CFR3-195 three-person synthetic team (Dec11 23:32). It navigated to /chat/9 with that exact title, three expected members and the original uniquely marked message. Refresh retained /chat/9 and the same title/content, rather than first-listed James Wilson. No new message was sent.",
+      "assertions": [
+        {
+          "expected": "准确到来源会话",
+          "status": "PASS",
+          "actual": "Opened the current-route New secure message notification titled CFR3-195 three-person synthetic team (Dec11 23:32). It navigated to /chat/9 with that exact title, three expected members and the original uniquely marked message. Refresh retained /chat/9 and the same title/content, rather than first-listed James Wilson. No new message was sent.",
+          "evidence": [
+            "evidence/CFR3-222-open-source-part0-0.txt",
+            "evidence/CFR3-222-open-source-part1-0.txt",
+            "evidence/CFR3-222-open-source-part2-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part0-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part1-0.jpg",
+            "evidence/CFR3-222-refreshed-part0-0.txt",
+            "evidence/CFR3-222-refreshed-part1-0.txt",
+            "evidence/CFR3-222-refreshed-part2-0.jpg"
+          ]
+        },
+        {
+          "expected": "标题匹配",
+          "status": "PASS",
+          "actual": "Opened the current-route New secure message notification titled CFR3-195 three-person synthetic team (Dec11 23:32). It navigated to /chat/9 with that exact title, three expected members and the original uniquely marked message. Refresh retained /chat/9 and the same title/content, rather than first-listed James Wilson. No new message was sent.",
+          "evidence": [
+            "evidence/CFR3-222-open-source-part0-0.txt",
+            "evidence/CFR3-222-open-source-part1-0.txt",
+            "evidence/CFR3-222-open-source-part2-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part0-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part1-0.jpg",
+            "evidence/CFR3-222-refreshed-part0-0.txt",
+            "evidence/CFR3-222-refreshed-part1-0.txt",
+            "evidence/CFR3-222-refreshed-part2-0.jpg"
+          ]
+        },
+        {
+          "expected": "不会跳第一会话",
+          "status": "PASS",
+          "actual": "Opened the current-route New secure message notification titled CFR3-195 three-person synthetic team (Dec11 23:32). It navigated to /chat/9 with that exact title, three expected members and the original uniquely marked message. Refresh retained /chat/9 and the same title/content, rather than first-listed James Wilson. No new message was sent.",
+          "evidence": [
+            "evidence/CFR3-222-open-source-part0-0.txt",
+            "evidence/CFR3-222-open-source-part1-0.txt",
+            "evidence/CFR3-222-open-source-part2-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part0-0.txt",
+            "evidence/CFR3-222-refresh-loaded-part1-0.jpg",
+            "evidence/CFR3-222-refreshed-part0-0.txt",
+            "evidence/CFR3-222-refreshed-part1-0.txt",
+            "evidence/CFR3-222-refreshed-part2-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-222-open-source-part0-0.txt",
+        "evidence/CFR3-222-open-source-part1-0.txt",
+        "evidence/CFR3-222-open-source-part2-0.txt",
+        "evidence/CFR3-222-refresh-loaded-part0-0.txt",
+        "evidence/CFR3-222-refresh-loaded-part1-0.jpg",
+        "evidence/CFR3-222-refreshed-part0-0.txt",
+        "evidence/CFR3-222-refreshed-part1-0.txt",
+        "evidence/CFR3-222-refreshed-part2-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:09:35.308764+00:00"
+    },
+    {
+      "test_id": "CFR3-223",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+      "assertions": [
+        {
+          "expected": "解析到该消息所属对话",
+          "status": "BLOCKED",
+          "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "显示正确标题",
+          "status": "BLOCKED",
+          "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不猜测会话",
+          "status": "BLOCKED",
+          "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Preconfigured legacy notification with verifiable source-message identifier unavailable.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:10:47.725989+00:00"
+    },
+    {
+      "test_id": "CFR3-224",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+      "assertions": [
+        {
+          "expected": "中性不可用状态",
+          "status": "BLOCKED",
+          "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不显示猜测标题",
+          "status": "BLOCKED",
+          "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不跳其他对话",
+          "status": "BLOCKED",
+          "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Preconfigured legacy notification whose source message no longer exists unavailable.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:10:47.820077+00:00"
+    },
+    {
+      "test_id": "CFR3-225",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+      "assertions": [
+        {
+          "expected": "标题/目的地不泄露受限会话",
+          "status": "BLOCKED",
+          "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "中性不可用",
+          "status": "BLOCKED",
+          "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "访问拒绝",
+          "status": "BLOCKED",
+          "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+          "evidence": [
+            "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Preconfigured revoked-conversation-membership notification fixture unavailable.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:10:47.927243+00:00"
+    },
+    {
+      "test_id": "CFR3-226",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated James Wilson conversation18 notification was visible to Sarah before revocation. Charge nurse reassigned patient2 from Sarah(id1) to Jordan Nurse01(id7); Sarah notification center omitted the patient conversation and direct /chat/18 showed Conversation unavailable without selecting another thread. Original Sarah assignment was restored and UI verified; Sarah notification and exact source message became accessible again.",
+      "assertions": [
+        {
+          "expected": "无权时不暴露P会话标题或内容",
+          "status": "PASS",
+          "actual": "Dedicated James Wilson conversation18 notification was visible to Sarah before revocation. Charge nurse reassigned patient2 from Sarah(id1) to Jordan Nurse01(id7); Sarah notification center omitted the patient conversation and direct /chat/18 showed Conversation unavailable without selecting another thread. Original Sarah assignment was restored and UI verified; Sarah notification and exact source message became accessible again.",
+          "evidence": [
+            "evidence/CFR3-226-assignment-restored-part0-0.txt",
+            "evidence/CFR3-226-assignment-revoked-part0-0.txt",
+            "evidence/CFR3-226-conversation-config-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part1-0.jpg",
+            "evidence/CFR3-226-conversation-restored-part2-0.txt",
+            "evidence/CFR3-226-message-sent-part0-0.txt",
+            "evidence/CFR3-226-message-sent-part1-0.txt",
+            "evidence/CFR3-226-notification-before-part0-0.txt",
+            "evidence/CFR3-226-notification-before-part1-0.jpg",
+            "evidence/CFR3-226-notification-before-part2-0.txt",
+            "evidence/CFR3-226-notification-restored-part0-0.txt",
+            "evidence/CFR3-226-notification-restored-part1-0.txt",
+            "evidence/CFR3-226-notification-revoked-part0-0.txt",
+            "evidence/CFR3-226-notification-revoked-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part0-0.txt",
+            "evidence/CFR3-226-old-link-denied-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part2-0.txt",
+            "evidence/CFR3-226-original-assignment-part0-0.txt",
+            "evidence/CFR3-226-original-assignment-part1-0.jpg",
+            "evidence/CFR3-226-original-assignment-part2-0.txt",
+            "evidence/CFR3-226-patient-baseline-part0-0.txt",
+            "evidence/CFR3-226-patient-baseline-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "不选择其他会话",
+          "status": "PASS",
+          "actual": "Dedicated James Wilson conversation18 notification was visible to Sarah before revocation. Charge nurse reassigned patient2 from Sarah(id1) to Jordan Nurse01(id7); Sarah notification center omitted the patient conversation and direct /chat/18 showed Conversation unavailable without selecting another thread. Original Sarah assignment was restored and UI verified; Sarah notification and exact source message became accessible again.",
+          "evidence": [
+            "evidence/CFR3-226-assignment-restored-part0-0.txt",
+            "evidence/CFR3-226-assignment-revoked-part0-0.txt",
+            "evidence/CFR3-226-conversation-config-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part1-0.jpg",
+            "evidence/CFR3-226-conversation-restored-part2-0.txt",
+            "evidence/CFR3-226-message-sent-part0-0.txt",
+            "evidence/CFR3-226-message-sent-part1-0.txt",
+            "evidence/CFR3-226-notification-before-part0-0.txt",
+            "evidence/CFR3-226-notification-before-part1-0.jpg",
+            "evidence/CFR3-226-notification-before-part2-0.txt",
+            "evidence/CFR3-226-notification-restored-part0-0.txt",
+            "evidence/CFR3-226-notification-restored-part1-0.txt",
+            "evidence/CFR3-226-notification-revoked-part0-0.txt",
+            "evidence/CFR3-226-notification-revoked-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part0-0.txt",
+            "evidence/CFR3-226-old-link-denied-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part2-0.txt",
+            "evidence/CFR3-226-original-assignment-part0-0.txt",
+            "evidence/CFR3-226-original-assignment-part1-0.jpg",
+            "evidence/CFR3-226-original-assignment-part2-0.txt",
+            "evidence/CFR3-226-patient-baseline-part0-0.txt",
+            "evidence/CFR3-226-patient-baseline-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "恢复遵守当前权限",
+          "status": "PASS",
+          "actual": "Dedicated James Wilson conversation18 notification was visible to Sarah before revocation. Charge nurse reassigned patient2 from Sarah(id1) to Jordan Nurse01(id7); Sarah notification center omitted the patient conversation and direct /chat/18 showed Conversation unavailable without selecting another thread. Original Sarah assignment was restored and UI verified; Sarah notification and exact source message became accessible again.",
+          "evidence": [
+            "evidence/CFR3-226-assignment-restored-part0-0.txt",
+            "evidence/CFR3-226-assignment-revoked-part0-0.txt",
+            "evidence/CFR3-226-conversation-config-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part0-0.txt",
+            "evidence/CFR3-226-conversation-restored-part1-0.jpg",
+            "evidence/CFR3-226-conversation-restored-part2-0.txt",
+            "evidence/CFR3-226-message-sent-part0-0.txt",
+            "evidence/CFR3-226-message-sent-part1-0.txt",
+            "evidence/CFR3-226-notification-before-part0-0.txt",
+            "evidence/CFR3-226-notification-before-part1-0.jpg",
+            "evidence/CFR3-226-notification-before-part2-0.txt",
+            "evidence/CFR3-226-notification-restored-part0-0.txt",
+            "evidence/CFR3-226-notification-restored-part1-0.txt",
+            "evidence/CFR3-226-notification-revoked-part0-0.txt",
+            "evidence/CFR3-226-notification-revoked-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part0-0.txt",
+            "evidence/CFR3-226-old-link-denied-part1-0.jpg",
+            "evidence/CFR3-226-old-link-denied-part2-0.txt",
+            "evidence/CFR3-226-original-assignment-part0-0.txt",
+            "evidence/CFR3-226-original-assignment-part1-0.jpg",
+            "evidence/CFR3-226-original-assignment-part2-0.txt",
+            "evidence/CFR3-226-patient-baseline-part0-0.txt",
+            "evidence/CFR3-226-patient-baseline-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-226-assignment-restored-part0-0.txt",
+        "evidence/CFR3-226-assignment-revoked-part0-0.txt",
+        "evidence/CFR3-226-conversation-config-part0-0.txt",
+        "evidence/CFR3-226-conversation-restored-part0-0.txt",
+        "evidence/CFR3-226-conversation-restored-part1-0.jpg",
+        "evidence/CFR3-226-conversation-restored-part2-0.txt",
+        "evidence/CFR3-226-message-sent-part0-0.txt",
+        "evidence/CFR3-226-message-sent-part1-0.txt",
+        "evidence/CFR3-226-notification-before-part0-0.txt",
+        "evidence/CFR3-226-notification-before-part1-0.jpg",
+        "evidence/CFR3-226-notification-before-part2-0.txt",
+        "evidence/CFR3-226-notification-restored-part0-0.txt",
+        "evidence/CFR3-226-notification-restored-part1-0.txt",
+        "evidence/CFR3-226-notification-revoked-part0-0.txt",
+        "evidence/CFR3-226-notification-revoked-part1-0.jpg",
+        "evidence/CFR3-226-old-link-denied-part0-0.txt",
+        "evidence/CFR3-226-old-link-denied-part1-0.jpg",
+        "evidence/CFR3-226-old-link-denied-part2-0.txt",
+        "evidence/CFR3-226-original-assignment-part0-0.txt",
+        "evidence/CFR3-226-original-assignment-part1-0.jpg",
+        "evidence/CFR3-226-original-assignment-part2-0.txt",
+        "evidence/CFR3-226-patient-baseline-part0-0.txt",
+        "evidence/CFR3-226-patient-baseline-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:20:36.022432+00:00"
+    },
+    {
+      "test_id": "CFR3-227",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "After Sarah logout, nurse02.demo displayed only its two authorized conversation17 notifications. Visiting Sarah old /chat/18 notification destination returned Conversation unavailable; Sarah patient conversation title/content was absent and no other thread selected.",
+      "assertions": [
+        {
+          "expected": "B只见自身授权通知",
+          "status": "PASS",
+          "actual": "After Sarah logout, nurse02.demo displayed only its two authorized conversation17 notifications. Visiting Sarah old /chat/18 notification destination returned Conversation unavailable; Sarah patient conversation title/content was absent and no other thread selected.",
+          "evidence": [
+            "evidence/CFR3-227-account-b-notifications-part0-0.txt",
+            "evidence/CFR3-227-account-b-notifications-part1-0.jpg",
+            "evidence/CFR3-227-old-link-part0-0.txt",
+            "evidence/CFR3-227-old-link-part1-0.jpg",
+            "evidence/CFR3-227-old-link-part2-0.txt",
+            "evidence/CFR3-226-notification-restored-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不能沿用A的标题或目标",
+          "status": "PASS",
+          "actual": "After Sarah logout, nurse02.demo displayed only its two authorized conversation17 notifications. Visiting Sarah old /chat/18 notification destination returned Conversation unavailable; Sarah patient conversation title/content was absent and no other thread selected.",
+          "evidence": [
+            "evidence/CFR3-227-account-b-notifications-part0-0.txt",
+            "evidence/CFR3-227-account-b-notifications-part1-0.jpg",
+            "evidence/CFR3-227-old-link-part0-0.txt",
+            "evidence/CFR3-227-old-link-part1-0.jpg",
+            "evidence/CFR3-227-old-link-part2-0.txt",
+            "evidence/CFR3-226-notification-restored-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-227-account-b-notifications-part0-0.txt",
+        "evidence/CFR3-227-account-b-notifications-part1-0.jpg",
+        "evidence/CFR3-227-old-link-part0-0.txt",
+        "evidence/CFR3-227-old-link-part1-0.jpg",
+        "evidence/CFR3-227-old-link-part2-0.txt",
+        "evidence/CFR3-226-notification-restored-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:21:20.914017+00:00"
+    },
+    {
+      "test_id": "CFR3-228",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated conversation19 message sent once by nurse02.demo to Sarah showed Delivered. Sarah only marked its notification read without opening the thread; reload preserved notification Read and unread count12->11. Sender reopened conversation19 and exact message remained Delivered, not Read.",
+      "assertions": [
+        {
+          "expected": "通知已读独立保存",
+          "status": "PASS",
+          "actual": "Dedicated conversation19 message sent once by nurse02.demo to Sarah showed Delivered. Sarah only marked its notification read without opening the thread; reload preserved notification Read and unread count12->11. Sender reopened conversation19 and exact message remained Delivered, not Read.",
+          "evidence": [
+            "evidence/CFR3-228-delivered-baseline-part0-0.txt",
+            "evidence/CFR3-228-delivered-baseline-part1-0.txt",
+            "evidence/CFR3-228-message-after-part0-0.txt",
+            "evidence/CFR3-228-message-after-part1-0.jpg",
+            "evidence/CFR3-228-message-after-part2-0.txt",
+            "evidence/CFR3-228-notification-before-part0-0.txt",
+            "evidence/CFR3-228-notification-before-part1-0.txt",
+            "evidence/CFR3-228-notification-read-part0-0.txt",
+            "evidence/CFR3-228-notification-read-part1-0.jpg",
+            "evidence/CFR3-228-notification-read-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "消息未自动变为read",
+          "status": "PASS",
+          "actual": "Dedicated conversation19 message sent once by nurse02.demo to Sarah showed Delivered. Sarah only marked its notification read without opening the thread; reload preserved notification Read and unread count12->11. Sender reopened conversation19 and exact message remained Delivered, not Read.",
+          "evidence": [
+            "evidence/CFR3-228-delivered-baseline-part0-0.txt",
+            "evidence/CFR3-228-delivered-baseline-part1-0.txt",
+            "evidence/CFR3-228-message-after-part0-0.txt",
+            "evidence/CFR3-228-message-after-part1-0.jpg",
+            "evidence/CFR3-228-message-after-part2-0.txt",
+            "evidence/CFR3-228-notification-before-part0-0.txt",
+            "evidence/CFR3-228-notification-before-part1-0.txt",
+            "evidence/CFR3-228-notification-read-part0-0.txt",
+            "evidence/CFR3-228-notification-read-part1-0.jpg",
+            "evidence/CFR3-228-notification-read-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-228-delivered-baseline-part0-0.txt",
+        "evidence/CFR3-228-delivered-baseline-part1-0.txt",
+        "evidence/CFR3-228-message-after-part0-0.txt",
+        "evidence/CFR3-228-message-after-part1-0.jpg",
+        "evidence/CFR3-228-message-after-part2-0.txt",
+        "evidence/CFR3-228-notification-before-part0-0.txt",
+        "evidence/CFR3-228-notification-before-part1-0.txt",
+        "evidence/CFR3-228-notification-read-part0-0.txt",
+        "evidence/CFR3-228-notification-read-part1-0.jpg",
+        "evidence/CFR3-228-notification-read-part2-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:23:05.783836+00:00"
+    },
+    {
+      "test_id": "CFR3-229",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated conversation20 message was Delivered and Sarah corresponding notification unread (12 total). Sarah directly opened /chat/20 and exact message became Read. Returning to notification center retained Mark read for conversation20 and12 unread; read states remained independent.",
+      "assertions": [
+        {
+          "expected": "消息read状态更新",
+          "status": "PASS",
+          "actual": "Dedicated conversation20 message was Delivered and Sarah corresponding notification unread (12 total). Sarah directly opened /chat/20 and exact message became Read. Returning to notification center retained Mark read for conversation20 and12 unread; read states remained independent.",
+          "evidence": [
+            "evidence/CFR3-229-message-read-part0-0.txt",
+            "evidence/CFR3-229-message-read-part1-0.jpg",
+            "evidence/CFR3-229-notification-after-part0-0.txt",
+            "evidence/CFR3-229-notification-after-part1-0.jpg",
+            "evidence/CFR3-229-notification-after-part2-0.txt",
+            "evidence/CFR3-229-notification-before-part0-0.txt",
+            "evidence/CFR3-229-sent-part0-0.txt",
+            "evidence/CFR3-229-sent-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "通知读状态独立，不因读消息无条件被清零",
+          "status": "PASS",
+          "actual": "Dedicated conversation20 message was Delivered and Sarah corresponding notification unread (12 total). Sarah directly opened /chat/20 and exact message became Read. Returning to notification center retained Mark read for conversation20 and12 unread; read states remained independent.",
+          "evidence": [
+            "evidence/CFR3-229-message-read-part0-0.txt",
+            "evidence/CFR3-229-message-read-part1-0.jpg",
+            "evidence/CFR3-229-notification-after-part0-0.txt",
+            "evidence/CFR3-229-notification-after-part1-0.jpg",
+            "evidence/CFR3-229-notification-after-part2-0.txt",
+            "evidence/CFR3-229-notification-before-part0-0.txt",
+            "evidence/CFR3-229-sent-part0-0.txt",
+            "evidence/CFR3-229-sent-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-229-message-read-part0-0.txt",
+        "evidence/CFR3-229-message-read-part1-0.jpg",
+        "evidence/CFR3-229-notification-after-part0-0.txt",
+        "evidence/CFR3-229-notification-after-part1-0.jpg",
+        "evidence/CFR3-229-notification-after-part2-0.txt",
+        "evidence/CFR3-229-notification-before-part0-0.txt",
+        "evidence/CFR3-229-sent-part0-0.txt",
+        "evidence/CFR3-229-sent-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:24:19.442243+00:00"
+    },
+    {
+      "test_id": "CFR3-230",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "A dedicated Acetaminophen650mg order with CFR3-230 frequency/indication marker generated one new notification at18:25. Open reached correct James Wilson patient2 but only generic /patients/2/orders listing: no source order identifier, selection, focus, or task destination. Several same-name Acetaminophen orders were listed together, so the notification did not resolve the corresponding individual medication/task.",
+      "assertions": [
+        {
+          "expected": "到达同患者与对应药物/任务",
+          "status": "FAIL",
+          "actual": "Correct patient but generic full order list; no specific source medication/task target.",
+          "evidence": [
+            "evidence/CFR3-230-destination-part0-0.txt",
+            "evidence/CFR3-230-destination-part1-0.jpg",
+            "evidence/CFR3-230-destination-part2-0.txt",
+            "evidence/CFR3-230-notification-part0-0.txt",
+            "evidence/CFR3-230-notification-part1-0.txt",
+            "evidence/CFR3-230-order-config-part0-0.txt",
+            "evidence/CFR3-230-order-created-part0-0.txt",
+            "evidence/CFR3-230-order-created-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "不进入另一条同名订单",
+          "status": "BLOCKED",
+          "actual": "No individual order selected; same-name order disambiguation could not be established.",
+          "evidence": [
+            "evidence/CFR3-230-destination-part0-0.txt",
+            "evidence/CFR3-230-destination-part1-0.jpg",
+            "evidence/CFR3-230-destination-part2-0.txt",
+            "evidence/CFR3-230-notification-part0-0.txt",
+            "evidence/CFR3-230-notification-part1-0.txt",
+            "evidence/CFR3-230-order-config-part0-0.txt",
+            "evidence/CFR3-230-order-created-part0-0.txt",
+            "evidence/CFR3-230-order-created-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-230-destination-part0-0.txt",
+        "evidence/CFR3-230-destination-part1-0.jpg",
+        "evidence/CFR3-230-destination-part2-0.txt",
+        "evidence/CFR3-230-notification-part0-0.txt",
+        "evidence/CFR3-230-notification-part1-0.txt",
+        "evidence/CFR3-230-order-config-part0-0.txt",
+        "evidence/CFR3-230-order-created-part0-0.txt",
+        "evidence/CFR3-230-order-created-part1-0.txt"
+      ],
+      "defects": [
+        "CFR3-230: Medication notification resolves only patient order list, without identifying its source medication/task among same-name orders."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:26:10.432734+00:00"
+    },
+    {
+      "test_id": "CFR3-231",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Created exclusive lab order CFR3-231 A01 synthetic CBC notification target, specimen SPC-SYN-e625a01998df for James Wilson. Its18:26 notification Open reached generic /patients/2/orders rather than the specific specimen collection task; target appeared among multiple lab/medication rows without source selection, focus or identifier in notification.",
+      "assertions": [
+        {
+          "expected": "到达正确采样任务及患者",
+          "status": "FAIL",
+          "actual": "Created exclusive lab order CFR3-231 A01 synthetic CBC notification target, specimen SPC-SYN-e625a01998df for James Wilson. Its18:26 notification Open reached generic /patients/2/orders rather than the specific specimen collection task; target appeared among multiple lab/medication rows without source selection, focus or identifier in notification.",
+          "evidence": [
+            "evidence/CFR3-231-destination-part0-0.txt",
+            "evidence/CFR3-231-destination-part1-0.jpg",
+            "evidence/CFR3-231-destination-part2-0.txt",
+            "evidence/CFR3-231-notification-part0-0.txt",
+            "evidence/CFR3-231-notification-part1-0.txt",
+            "evidence/CFR3-231-order-config-part0-0.txt",
+            "evidence/CFR3-231-order-created-part0-0.txt",
+            "evidence/CFR3-231-order-created-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-231-destination-part0-0.txt",
+        "evidence/CFR3-231-destination-part1-0.jpg",
+        "evidence/CFR3-231-destination-part2-0.txt",
+        "evidence/CFR3-231-notification-part0-0.txt",
+        "evidence/CFR3-231-notification-part1-0.txt",
+        "evidence/CFR3-231-order-config-part0-0.txt",
+        "evidence/CFR3-231-order-created-part0-0.txt",
+        "evidence/CFR3-231-order-created-part1-0.txt"
+      ],
+      "defects": [
+        "CFR3-231: Laboratory notification opens generic patient orders list rather than its source collection task."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:27:43.715500+00:00"
+    },
+    {
+      "test_id": "CFR3-232",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "A new dedicated patient2 reassignment from Sarah to Jordan Nurse01 generated a New patient assignment notification at18:28 in nurse01.demo. Its Open reached James Wilson SYN-10028 summary showing RN Jordan Nurse01, consistent with actual assignment and documented relevant-assignment notifications. Charge restored original Sarah assignment and verified UI afterward.",
+      "assertions": [
+        {
+          "expected": "反映实际分配事件及合适目的地",
+          "status": "PASS",
+          "actual": "A new dedicated patient2 reassignment from Sarah to Jordan Nurse01 generated a New patient assignment notification at18:28 in nurse01.demo. Its Open reached James Wilson SYN-10028 summary showing RN Jordan Nurse01, consistent with actual assignment and documented relevant-assignment notifications. Charge restored original Sarah assignment and verified UI afterward.",
+          "evidence": [
+            "evidence/CFR3-232-assignment-before-part0-0.txt",
+            "evidence/CFR3-232-assignment-changed-part0-0.txt",
+            "evidence/CFR3-232-assignment-restored-part0-0.txt",
+            "evidence/CFR3-232-destination-part0-0.txt",
+            "evidence/CFR3-232-destination-part1-0.jpg",
+            "evidence/CFR3-232-destination-part2-0.txt",
+            "evidence/CFR3-232-notification-part0-0.txt",
+            "evidence/CFR3-232-notification-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "接收者符合文档规则",
+          "status": "PASS",
+          "actual": "A new dedicated patient2 reassignment from Sarah to Jordan Nurse01 generated a New patient assignment notification at18:28 in nurse01.demo. Its Open reached James Wilson SYN-10028 summary showing RN Jordan Nurse01, consistent with actual assignment and documented relevant-assignment notifications. Charge restored original Sarah assignment and verified UI afterward.",
+          "evidence": [
+            "evidence/CFR3-232-assignment-before-part0-0.txt",
+            "evidence/CFR3-232-assignment-changed-part0-0.txt",
+            "evidence/CFR3-232-assignment-restored-part0-0.txt",
+            "evidence/CFR3-232-destination-part0-0.txt",
+            "evidence/CFR3-232-destination-part1-0.jpg",
+            "evidence/CFR3-232-destination-part2-0.txt",
+            "evidence/CFR3-232-notification-part0-0.txt",
+            "evidence/CFR3-232-notification-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-232-assignment-before-part0-0.txt",
+        "evidence/CFR3-232-assignment-changed-part0-0.txt",
+        "evidence/CFR3-232-assignment-restored-part0-0.txt",
+        "evidence/CFR3-232-destination-part0-0.txt",
+        "evidence/CFR3-232-destination-part1-0.jpg",
+        "evidence/CFR3-232-destination-part2-0.txt",
+        "evidence/CFR3-232-notification-part0-0.txt",
+        "evidence/CFR3-232-notification-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:30:28.743216+00:00"
+    },
+    {
+      "test_id": "CFR3-233",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "One dedicated message was sent to conversation21. Source page reloaded twice retained exactly one message. Sarah notification center initially and after two reloads contained exactly one matching CFR3-233 notification, with unchanged16 unread total.",
+      "assertions": [
+        {
+          "expected": "一次事件不因刷新生成多条相同通知",
+          "status": "PASS",
+          "actual": "One dedicated message was sent to conversation21. Source page reloaded twice retained exactly one message. Sarah notification center initially and after two reloads contained exactly one matching CFR3-233 notification, with unchanged16 unread total.",
+          "evidence": [
+            "evidence/CFR3-233-notifications-initial-part0-0.txt",
+            "evidence/CFR3-233-notifications-refresh1-part0-0.txt",
+            "evidence/CFR3-233-notifications-refresh2-part0-0.txt",
+            "evidence/CFR3-233-notifications-refresh2-part1-0.jpg",
+            "evidence/CFR3-233-source-initial-part0-0.txt",
+            "evidence/CFR3-233-source-refresh1-part0-0.txt",
+            "evidence/CFR3-233-source-refresh2-part0-0.txt",
+            "evidence/CFR3-233-source-refresh2-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-233-notifications-initial-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh1-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part0-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part1-0.jpg",
+        "evidence/CFR3-233-source-initial-part0-0.txt",
+        "evidence/CFR3-233-source-refresh1-part0-0.txt",
+        "evidence/CFR3-233-source-refresh2-part0-0.txt",
+        "evidence/CFR3-233-source-refresh2-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:32:18.312323+00:00"
+    },
+    {
+      "test_id": "CFR3-234",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+      "assertions": [
+        {
+          "expected": "不包含消息正文或不必要患者内容",
+          "status": "BLOCKED",
+          "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+          "evidence": [
+            "evidence/CFR3-204-session-capabilities-part1-0.txt",
+            "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不把应用内已授权正文视为违规",
+          "status": "BLOCKED",
+          "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+          "evidence": [
+            "evidence/CFR3-204-session-capabilities-part1-0.txt",
+            "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-204-session-capabilities-part1-0.txt",
+        "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Missing isolated external-notification-enabled fixture and external preview observation surface.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:32:34.296104+00:00"
+    },
+    {
+      "test_id": "CFR3-235",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Created dedicated Education note for James Wilson and saved Draft. Reload retained Draft, Education, Sarah Miller, Dec12 18:32 and exact content under current admission. Reopening Edit draft incorrectly selected Nursing instead of saved Education. Cancelled without saving this mismatch.",
+      "assertions": [
+        {
+          "expected": "保存为Draft",
+          "status": "PASS",
+          "actual": "Draft persisted after reload.",
+          "evidence": [
+            "evidence/CFR3-235-draft-input-part0-0.txt",
+            "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+            "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+            "evidence/CFR3-235-draft-reopened-part0-0.txt",
+            "evidence/CFR3-235-draft-reopened-part1-0.txt",
+            "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+            "evidence/CFR3-235-type-mismatch-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "患者/就诊/作者/时间/类型正确",
+          "status": "FAIL",
+          "actual": "Patient, author, time and content matched; reopened type did not match saved Education.",
+          "evidence": [
+            "evidence/CFR3-235-draft-input-part0-0.txt",
+            "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+            "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+            "evidence/CFR3-235-draft-reopened-part0-0.txt",
+            "evidence/CFR3-235-draft-reopened-part1-0.txt",
+            "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+            "evidence/CFR3-235-type-mismatch-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-235-draft-input-part0-0.txt",
+        "evidence/CFR3-235-draft-reloaded-part0-0.txt",
+        "evidence/CFR3-235-draft-reloaded-part1-0.jpg",
+        "evidence/CFR3-235-draft-reopened-part0-0.txt",
+        "evidence/CFR3-235-draft-reopened-part1-0.txt",
+        "evidence/CFR3-235-type-mismatch-part0-0.jpg",
+        "evidence/CFR3-235-type-mismatch-part1-0.txt"
+      ],
+      "defects": [
+        "CFR3-235: Edit draft resets saved Education note type to Nursing on reopen."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:33:35.263679+00:00"
+    },
+    {
+      "test_id": "CFR3-236",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created independent Nursing draft version A for James Wilson. Edit draft saved version B SAVED UPDATE. Reload retained exact version B content and Draft status with Sarah author; no signature was applied.",
+      "assertions": [
+        {
+          "expected": "草稿更新内容持久",
+          "status": "PASS",
+          "actual": "Created independent Nursing draft version A for James Wilson. Edit draft saved version B SAVED UPDATE. Reload retained exact version B content and Draft status with Sarah author; no signature was applied.",
+          "evidence": [
+            "evidence/CFR3-236-baseline-part0-0.txt",
+            "evidence/CFR3-236-baseline-part1-0.txt",
+            "evidence/CFR3-236-reloaded-part0-0.txt",
+            "evidence/CFR3-236-reloaded-part1-0.jpg",
+            "evidence/CFR3-236-reloaded-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "仍为Draft",
+          "status": "PASS",
+          "actual": "Created independent Nursing draft version A for James Wilson. Edit draft saved version B SAVED UPDATE. Reload retained exact version B content and Draft status with Sarah author; no signature was applied.",
+          "evidence": [
+            "evidence/CFR3-236-baseline-part0-0.txt",
+            "evidence/CFR3-236-baseline-part1-0.txt",
+            "evidence/CFR3-236-reloaded-part0-0.txt",
+            "evidence/CFR3-236-reloaded-part1-0.jpg",
+            "evidence/CFR3-236-reloaded-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-236-baseline-part0-0.txt",
+        "evidence/CFR3-236-baseline-part1-0.txt",
+        "evidence/CFR3-236-reloaded-part0-0.txt",
+        "evidence/CFR3-236-reloaded-part1-0.jpg",
+        "evidence/CFR3-236-reloaded-part2-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:34:25.484161+00:00"
+    },
+    {
+      "test_id": "CFR3-237",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created independent version A ORIGINAL at18:34, saved version B REVISED at18:35, then opened Revision history. History showed exact prior A text with Sarah Miller and18:35 revision time; current note retained exact B text with author/time. One actual edit produced one prior-version entry, with no invented additional versions.",
+      "assertions": [
+        {
+          "expected": "可辨认修改前后内容、作者和时间",
+          "status": "PASS",
+          "actual": "Created independent version A ORIGINAL at18:34, saved version B REVISED at18:35, then opened Revision history. History showed exact prior A text with Sarah Miller and18:35 revision time; current note retained exact B text with author/time. One actual edit produced one prior-version entry, with no invented additional versions.",
+          "evidence": [
+            "evidence/CFR3-237-revision-history-part0-0.txt",
+            "evidence/CFR3-237-revision-history-part1-0.jpg",
+            "evidence/CFR3-237-revision-history-part2-0.txt",
+            "evidence/CFR3-237-version-a-part0-0.txt",
+            "evidence/CFR3-237-version-b-part0-0.txt",
+            "evidence/CFR3-237-version-b-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "不伪造版本",
+          "status": "PASS",
+          "actual": "Created independent version A ORIGINAL at18:34, saved version B REVISED at18:35, then opened Revision history. History showed exact prior A text with Sarah Miller and18:35 revision time; current note retained exact B text with author/time. One actual edit produced one prior-version entry, with no invented additional versions.",
+          "evidence": [
+            "evidence/CFR3-237-revision-history-part0-0.txt",
+            "evidence/CFR3-237-revision-history-part1-0.jpg",
+            "evidence/CFR3-237-revision-history-part2-0.txt",
+            "evidence/CFR3-237-version-a-part0-0.txt",
+            "evidence/CFR3-237-version-b-part0-0.txt",
+            "evidence/CFR3-237-version-b-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-237-revision-history-part0-0.txt",
+        "evidence/CFR3-237-revision-history-part1-0.jpg",
+        "evidence/CFR3-237-revision-history-part2-0.txt",
+        "evidence/CFR3-237-version-a-part0-0.txt",
+        "evidence/CFR3-237-version-b-part0-0.txt",
+        "evidence/CFR3-237-version-b-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:35:27.604867+00:00"
+    },
+    {
+      "test_id": "CFR3-238",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Attempted Save draft with empty required content. Form remained open and focused content; no in-page validation message or native validation text was captured in screenshot/DOM. Cancelled and reloaded: same four nonempty notes, no empty record. Explicit validation wording could not be verified through available UI evidence.",
+      "assertions": [
+        {
+          "expected": "明确校验",
+          "status": "BLOCKED",
+          "actual": "Empty form submission was prevented and content focused, but explicit/native validation message was not observable in captured browser surface.",
+          "evidence": [
+            "evidence/CFR3-238-empty-validation-part0-0.jpg",
+            "evidence/CFR3-238-empty-validation-part1-0.txt",
+            "evidence/CFR3-238-list-after-part0-0.txt",
+            "evidence/CFR3-238-list-after-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "无无内容笔记",
+          "status": "PASS",
+          "actual": "Reload retained exactly four nonempty notes with no additional blank note.",
+          "evidence": [
+            "evidence/CFR3-238-empty-validation-part0-0.jpg",
+            "evidence/CFR3-238-empty-validation-part1-0.txt",
+            "evidence/CFR3-238-list-after-part0-0.txt",
+            "evidence/CFR3-238-list-after-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-238-empty-validation-part0-0.jpg",
+        "evidence/CFR3-238-empty-validation-part1-0.txt",
+        "evidence/CFR3-238-list-after-part0-0.txt",
+        "evidence/CFR3-238-list-after-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Required explicit validation-message assertion could not be observed; native required-field validation may be outside captured page surface.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:36:12.844684+00:00"
+    },
+    {
+      "test_id": "CFR3-239",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Saved independent draft A, entered unsaved B, clicked Cancel. Native confirm was reported; accepting it timed out in browser focus emulation and original tab became unresponsive. A new tab reopened notes and confirmed exact A remains and B absent. Final cancellation-dialog completion could not be verified, so no PASS claimed.",
+      "assertions": [
+        {
+          "expected": "仍A",
+          "status": "PASS",
+          "actual": "New tab showed exact saved A, no B.",
+          "evidence": [
+            "evidence/CFR3-239-baseline-part0-0.txt",
+            "evidence/CFR3-239-cancel-action-part0-0.txt",
+            "evidence/CFR3-239-cancel-action-part1-0.txt",
+            "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+            "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+            "evidence/CFR3-239-recovery-read-part0-0.txt",
+            "evidence/CFR3-239-recovery-read-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "未把取消当保存",
+          "status": "BLOCKED",
+          "actual": "Cancel did not save B, but native-confirm completion was not verifiable after browser-control timeout.",
+          "evidence": [
+            "evidence/CFR3-239-baseline-part0-0.txt",
+            "evidence/CFR3-239-cancel-action-part0-0.txt",
+            "evidence/CFR3-239-cancel-action-part1-0.txt",
+            "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+            "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+            "evidence/CFR3-239-recovery-read-part0-0.txt",
+            "evidence/CFR3-239-recovery-read-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-239-baseline-part0-0.txt",
+        "evidence/CFR3-239-cancel-action-part0-0.txt",
+        "evidence/CFR3-239-cancel-action-part1-0.txt",
+        "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+        "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+        "evidence/CFR3-239-recovery-read-part0-0.txt",
+        "evidence/CFR3-239-recovery-read-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Native confirm acceptance timed out; original tab could not be inspected afterward.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:38:54.893546+00:00"
+    },
+    {
+      "test_id": "CFR3-240",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+      "assertions": [
+        {
+          "expected": "Signed",
+          "status": "PASS",
+          "actual": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+          "evidence": [
+            "evidence/CFR3-240-draft-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part1-0.jpg",
+            "evidence/CFR3-240-signed-history-part0-0.txt",
+            "evidence/CFR3-240-signed-history-part1-0.txt",
+            "evidence/CFR3-240-signed-reload-part0-0.txt",
+            "evidence/CFR3-240-signed-visible-part0-0.jpg",
+            "evidence/CFR3-240-signed-visible-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "保留作者与签署时间",
+          "status": "PASS",
+          "actual": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+          "evidence": [
+            "evidence/CFR3-240-draft-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part1-0.jpg",
+            "evidence/CFR3-240-signed-history-part0-0.txt",
+            "evidence/CFR3-240-signed-history-part1-0.txt",
+            "evidence/CFR3-240-signed-reload-part0-0.txt",
+            "evidence/CFR3-240-signed-visible-part0-0.jpg",
+            "evidence/CFR3-240-signed-visible-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "内容为所审阅版本",
+          "status": "PASS",
+          "actual": "Created exclusive complete draft and reviewed exact FINAL REVIEW VERSION content. Opened Sign note, checked Confirm signature and submitted once. Reload showed Signed, Sarah Miller, Dec12 18:39, unchanged reviewed content and addendum/history controls. Revision history retained the same signed version with Sarah and18:39 time.",
+          "evidence": [
+            "evidence/CFR3-240-draft-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part0-0.txt",
+            "evidence/CFR3-240-sign-review-part1-0.jpg",
+            "evidence/CFR3-240-signed-history-part0-0.txt",
+            "evidence/CFR3-240-signed-history-part1-0.txt",
+            "evidence/CFR3-240-signed-reload-part0-0.txt",
+            "evidence/CFR3-240-signed-visible-part0-0.jpg",
+            "evidence/CFR3-240-signed-visible-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-240-draft-review-part0-0.txt",
+        "evidence/CFR3-240-sign-review-part0-0.txt",
+        "evidence/CFR3-240-sign-review-part1-0.jpg",
+        "evidence/CFR3-240-signed-history-part0-0.txt",
+        "evidence/CFR3-240-signed-history-part1-0.txt",
+        "evidence/CFR3-240-signed-reload-part0-0.txt",
+        "evidence/CFR3-240-signed-visible-part0-0.jpg",
+        "evidence/CFR3-240-signed-visible-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:40:08.679937+00:00"
+    }
+  ],
+  "limitations": [
+    "CFR3-223..225: missing frozen legacy/revoked-member fixtures.",
+    "CFR3-234: no isolated enabled external notification preview environment.",
+    "CFR3-238: explicit native validation message not captured; empty note not created.",
+    "CFR3-239: native confirm acceptance/control timeout; independent read verified A retained but cancellation completion not established.",
+    "CFR3-230 and231 notifications opened correct patient generic order list but did not resolve a specific source task.",
+    "Prior original evidence gaps21..37 and121..137 remain;148..152 pending recovery."
+  ],
+  "restoration": "Both226 and232 reassignment tests restored patient2 to Sarah Miller(id1), verified through UI.",
+  "browser_resume": {
+    "tab_id": "432238958",
+    "account": "nurse.demo",
+    "url": "http://127.0.0.1:18081/patients/2/notes",
+    "blocked_tab_id": "432238950",
+    "blocked_tab_reason": "CFR3-239 native confirmation caused focus emulation timeout; closing failed. New tab verified original A persists."
+  }
+}

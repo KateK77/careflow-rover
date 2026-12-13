@@ -1,0 +1,183 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 3 unread":
+    - /url: /notifications
+    - generic: "3"
+  - generic: AL
+  - strong: Audrey Lee
+  - generic: Physician
+  - generic: physician.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - button "+ Medication"
+  - button "+ Lab order"
+  - heading "Laboratory orders" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10028-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10028-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN once CFR3-091 exclusive closed-loop · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN CFR3-090 A01 missing assessment · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN CFR3-090 A01 missing indication · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Insulin lispro · 4 units" [level=3]
+  - paragraph: Subcutaneous · once - CFR3-089 exclusive required assessment fixture · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Insulin glargine · 12 units" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Metformin · 500 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+  - heading "Insulin lispro · 4 units" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - button "Discontinue"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Create simulated medication order":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Create simulated medication order" [level=2]
+  - button "Close dialog": ×
+  - strong: James Wilson
+  - text: · SYN-10028 · 413A
+  - text: No documented allergies
+  - text: Medication product
+  - combobox "Medication product":
+    - option "Azithromycin · PO · mg"
+    - option "Guaifenesin · PO · mg"
+    - option "Albuterol · Inhaled · mg"
+    - option "Acetaminophen · PO · mg" [selected]
+    - option "Enoxaparin · Subcutaneous · mg"
+    - option "Insulin lispro · Subcutaneous · units"
+    - option "Insulin glargine · Subcutaneous · units"
+    - option "Metformin · PO · mg"
+    - option "Cefazolin · IV · mg"
+    - option "Ondansetron · IV · mg"
+    - option "Docusate · PO · mg"
+    - option "Furosemide · IV · mg"
+    - option "Metoprolol · PO · mg"
+    - option "Lisinopril · PO · mg"
+    - option "Amlodipine · PO · mg"
+    - option "Sodium bicarbonate · PO · mg"
+    - option "Sevelamer · PO · mg"
+    - option "Heparin · Subcutaneous · units"
+    - option "Ceftriaxone · IV · mg"
+    - option "Prednisone · PO · mg"
+    - option "Sodium chloride infusion · IV · mL/h"
+    - option "Multivitamin · PO · tablet"
+    - option "Pantoprazole · PO · mg"
+    - option "Amoxicillin · PO · mg"
+    - option "Hydrocortisone cream · Topical · application"
+    - option "Vitamin B12 · Intramuscular · mcg"
+  - text: Dose
+  - spinbutton "Dose": "650"
+  - text: Frequency
+  - textbox "Frequency": Once - CFR3-230 A01 synthetic notification target
+  - text: Indication
+  - textbox "Indication" [active]: CFR3_20261210T210102Z-b897_CFR3-230_A01 synthetic notification routing only
+  - checkbox "As needed (PRN)"
+  - text: As needed (PRN)
+  - alert
+  - button "Cancel"
+  - button "Create simulated order"

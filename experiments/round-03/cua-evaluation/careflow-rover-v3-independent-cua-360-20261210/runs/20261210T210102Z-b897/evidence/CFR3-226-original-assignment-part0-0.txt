@@ -1,0 +1,149 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 9 unread":
+    - /url: /notifications
+    - generic: "9"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Patient overview" [level=2]
+  - paragraph: Connected information for thoughtful bedside care.
+  - button "+ Record vitals"
+  - generic: Heart rate
+  - strong: "93"
+  - text: bpm
+  - generic: Blood pressure
+  - strong: 119/73
+  - text: mmHg
+  - generic: Temperature
+  - strong: "37.1"
+  - text: °C
+  - generic: Oxygen saturation
+  - strong: "96"
+  - text: "%"
+  - paragraph: Latest observations · Nov 16 · 19:12 · Demonstration thresholds only
+  - heading "Clinical summary" [level=2]
+  - generic: Admission diagnosis
+  - generic: Type 2 diabetes management
+  - generic: Chief complaint
+  - generic: Elevated glucose and fatigue
+  - generic: Active problems
+  - generic: Type 2 diabetes, Hyperglycemia
+  - generic: Medical history
+  - generic: "Synthetic history: Type 2 diabetes, Hyperglycemia"
+  - generic: Surgical history
+  - generic: No major prior surgery in this synthetic record.
+  - heading "Active medications" [level=2]
+  - link "Open MAR →":
+    - /url: /patients/2/mar
+  - heading "Acetaminophen" [level=3]
+  - paragraph: 650 mg · PO · PRN CFR3-090 A01 missing assessment
+  - generic: Overdue
+  - heading "Insulin lispro" [level=3]
+  - paragraph: 4 units · Subcutaneous · once - CFR3-089 exclusive required assessment fixture
+  - generic: Overdue
+  - heading "Acetaminophen" [level=3]
+  - paragraph: 650 mg · PO · Every 6 hours as needed
+  - generic: Overdue
+  - heading "Recent nursing note" [level=2]
+  - paragraph: Patient alert and oriented. Elevated glucose and fatigue. Plan reviewed; safety precautions maintained.
+  - heading "Care team" [level=2]
+  - generic: Attending
+  - generic: Audrey Lee
+  - generic: Assigned nurse
+  - generic: Sarah Miller
+  - generic: Registered Nurse
+  - generic: Sarah Miller
+  - generic: Patient Care Technician
+  - generic: Alex Rivera
+  - generic: Charge Nurse
+  - generic: Morgan Taylor
+  - generic: Phlebotomist
+  - generic: Jamie Woods
+  - generic: Physician
+  - generic: Audrey Lee
+  - generic: Patient Care Technician
+  - generic: Casey Tech3
+  - heading "Fluid balance · past 24 hours" [level=2]
+  - generic: Intake
+  - generic: 0 mL
+  - generic: Output
+  - generic: 0 mL
+  - generic: Net balance
+  - generic: 0 mL
+  - heading "Recent laboratory results" [level=2]
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: "Synthetic result: within demonstration range"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

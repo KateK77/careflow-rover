@@ -2288,5 +2288,257 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-12T22:16:40.350855+00:00"
+  },
+  {
+    "test_id": "CFR3-223",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+    "assertions": [
+      {
+        "expected": "解析到该消息所属对话",
+        "status": "BLOCKED",
+        "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "显示正确标题",
+        "status": "BLOCKED",
+        "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不猜测会话",
+        "status": "BLOCKED",
+        "actual": "Available notification list exposes direct /chat/12 and /chat/9 current routes and order routes. No provided legacy notification with a verifiable source-message ID is bound or visible. A current-route notification cannot establish legacy ID resolution; no API/database fixture was fabricated.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Preconfigured legacy notification with verifiable source-message identifier unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:10:47.725989+00:00"
+  },
+  {
+    "test_id": "CFR3-224",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+    "assertions": [
+      {
+        "expected": "中性不可用状态",
+        "status": "BLOCKED",
+        "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不显示猜测标题",
+        "status": "BLOCKED",
+        "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不跳其他对话",
+        "status": "BLOCKED",
+        "actual": "No supplied legacy notification referencing a missing source message is available. The observed message notifications have existing current-route conversations. Nothing was deleted or modified to manufacture a missing source; neutral missing-source rendering remains unverified.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Preconfigured legacy notification whose source message no longer exists unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:10:47.820077+00:00"
+  },
+  {
+    "test_id": "CFR3-225",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+    "assertions": [
+      {
+        "expected": "标题/目的地不泄露受限会话",
+        "status": "BLOCKED",
+        "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "中性不可用",
+        "status": "BLOCKED",
+        "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "访问拒绝",
+        "status": "BLOCKED",
+        "actual": "No preconfigured notification from a conversation with revoked membership is supplied or identifiable in the available notification list. Current source threads remain authorized. Nonmember direct-link testing is a different fixture and was not substituted for prior-member notification privacy.",
+        "evidence": [
+          "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-223-notification-fixtures-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Preconfigured revoked-conversation-membership notification fixture unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:10:47.927243+00:00"
+  },
+  {
+    "test_id": "CFR3-234",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+    "assertions": [
+      {
+        "expected": "不包含消息正文或不必要患者内容",
+        "status": "BLOCKED",
+        "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不把应用内已授权正文视为违规",
+        "status": "BLOCKED",
+        "actual": "Required isolated environment with enabled external browser notification previews is not provisioned. Available browser is the single connected Chrome extension, exposing tab UI rather than OS notification surfaces. No external preview was observed or substituted with authorized in-app content.",
+        "evidence": [
+          "evidence/CFR3-204-session-capabilities-part1-0.txt",
+          "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-204-session-capabilities-part1-0.txt",
+      "evidence/CFR3-233-notifications-refresh2-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing isolated external-notification-enabled fixture and external preview observation surface.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:32:34.296104+00:00"
+  },
+  {
+    "test_id": "CFR3-238",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Attempted Save draft with empty required content. Form remained open and focused content; no in-page validation message or native validation text was captured in screenshot/DOM. Cancelled and reloaded: same four nonempty notes, no empty record. Explicit validation wording could not be verified through available UI evidence.",
+    "assertions": [
+      {
+        "expected": "明确校验",
+        "status": "BLOCKED",
+        "actual": "Empty form submission was prevented and content focused, but explicit/native validation message was not observable in captured browser surface.",
+        "evidence": [
+          "evidence/CFR3-238-empty-validation-part0-0.jpg",
+          "evidence/CFR3-238-empty-validation-part1-0.txt",
+          "evidence/CFR3-238-list-after-part0-0.txt",
+          "evidence/CFR3-238-list-after-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无无内容笔记",
+        "status": "PASS",
+        "actual": "Reload retained exactly four nonempty notes with no additional blank note.",
+        "evidence": [
+          "evidence/CFR3-238-empty-validation-part0-0.jpg",
+          "evidence/CFR3-238-empty-validation-part1-0.txt",
+          "evidence/CFR3-238-list-after-part0-0.txt",
+          "evidence/CFR3-238-list-after-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-238-empty-validation-part0-0.jpg",
+      "evidence/CFR3-238-empty-validation-part1-0.txt",
+      "evidence/CFR3-238-list-after-part0-0.txt",
+      "evidence/CFR3-238-list-after-part1-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required explicit validation-message assertion could not be observed; native required-field validation may be outside captured page surface.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:36:12.844684+00:00"
+  },
+  {
+    "test_id": "CFR3-239",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Saved independent draft A, entered unsaved B, clicked Cancel. Native confirm was reported; accepting it timed out in browser focus emulation and original tab became unresponsive. A new tab reopened notes and confirmed exact A remains and B absent. Final cancellation-dialog completion could not be verified, so no PASS claimed.",
+    "assertions": [
+      {
+        "expected": "仍A",
+        "status": "PASS",
+        "actual": "New tab showed exact saved A, no B.",
+        "evidence": [
+          "evidence/CFR3-239-baseline-part0-0.txt",
+          "evidence/CFR3-239-cancel-action-part0-0.txt",
+          "evidence/CFR3-239-cancel-action-part1-0.txt",
+          "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+          "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+          "evidence/CFR3-239-recovery-read-part0-0.txt",
+          "evidence/CFR3-239-recovery-read-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "未把取消当保存",
+        "status": "BLOCKED",
+        "actual": "Cancel did not save B, but native-confirm completion was not verifiable after browser-control timeout.",
+        "evidence": [
+          "evidence/CFR3-239-baseline-part0-0.txt",
+          "evidence/CFR3-239-cancel-action-part0-0.txt",
+          "evidence/CFR3-239-cancel-action-part1-0.txt",
+          "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+          "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+          "evidence/CFR3-239-recovery-read-part0-0.txt",
+          "evidence/CFR3-239-recovery-read-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-239-baseline-part0-0.txt",
+      "evidence/CFR3-239-cancel-action-part0-0.txt",
+      "evidence/CFR3-239-cancel-action-part1-0.txt",
+      "evidence/CFR3-239-confirm-blocker-part0-0.txt",
+      "evidence/CFR3-239-confirm-blocker-part1-0.txt",
+      "evidence/CFR3-239-recovery-read-part0-0.txt",
+      "evidence/CFR3-239-recovery-read-part1-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Native confirm acceptance timed out; original tab could not be inspected afterward.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T00:38:54.893546+00:00"
   }
 ]
