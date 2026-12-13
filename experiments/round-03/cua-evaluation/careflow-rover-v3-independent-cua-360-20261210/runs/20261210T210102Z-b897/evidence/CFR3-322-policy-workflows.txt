@@ -1,0 +1,4 @@
+Read-only published documentation at application commit fd57a4ee4d2afee56e2722deb23660f43d254c0c
+docs/workflows.md
+## Operational workflows
+Transport/cleaning: `Requested → Assigned → In Progress → Completed`, with cancellation before completion. The staff member advancing the request is recorded; pickup/completion timestamps are retained. Separate dispatcher/EVS staff roles, dispatch optimization, and external notifications are not implemented.

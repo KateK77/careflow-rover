@@ -1,0 +1,7 @@
+Read-only published documentation at application commit fd57a4ee4d2afee56e2722deb23660f43d254c0c
+docs/architecture.md
+| RN | Current encounter nurse assignment | Medication, vitals, assessments, specimens, notes, LDAs, images, handoff, blood, care tasks |
+| Technician | Explicit care-team membership | Vitals, I/O, permitted care tasks, specimens |
+| Physician | Explicit care-team membership | Review, notes, messaging, simulated medication/lab orders |
+| Administrator | All encounters | Demo accounts, assignment, audit/reset, operational requests; no medication/vitals/assessment rights |
+## Operational limits

@@ -4972,6 +4972,56 @@
         "evidence/CFR3-093-discontinued-history-1.png",
         "evidence/CFR3-089-insulin-template-1.png"
       ]
+    },
+    "CFR3-319": {
+      "patient_id": 1,
+      "targets": {
+        "request_id": 8,
+        "state": "Requested"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-320": {
+      "patient_id": 1,
+      "targets": {
+        "request_id": 9,
+        "state": "Completed"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-327": {
+      "patient_id": 1,
+      "targets": {
+        "medication": "Guaifenesin600mg",
+        "source_marker": "CFR3-304",
+        "action": "validation rejected; cancelled; no administration"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-332": {
+      "patient_id": 1,
+      "targets": {
+        "note_id": 60,
+        "state": "Draft"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-334": {
+      "patient_id": 1,
+      "targets": {
+        "image_url": "/api/images/1/",
+        "authorized_account": "nurse01.demo",
+        "denied_account": "nurse02.demo"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-336": {
+      "patient_id": 1,
+      "targets": {
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-336_A01",
+        "state": "Signed; stale second form rejected"
+      },
+      "evidence_scope": "Observed in current browser session; see per-case evidence."
     }
   },
   "consumed_records": [],

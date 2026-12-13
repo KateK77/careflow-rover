@@ -15124,282 +15124,538 @@
   {
     "test_id": "CFR3-321",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Reviewed patient Operations list containing multiple rooms/statuses (413A CFR3-320 Completed, 412B CFR3-319 Requested, transfer history). No status or role filter is supplied; More workspace and Demo guide offer no separate operational worklist. Room/patient context is readable but required filtering cannot be exercised.",
+    "assertions": [
+      {
+        "expected": "Filter results match conditions",
+        "status": "FAIL",
+        "actual": "No status/role filter or separate operational worklist entry exists in observed UI."
+      },
+      {
+        "expected": "Room/patient context clear",
+        "status": "PASS",
+        "actual": "Emily Carter SYN-10027 chart and individual destination/room markers are visible."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-321-list-0.txt",
+      "evidence/CFR3-321-list-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:26:09.489428+00:00",
+    "ended_at": "2026-12-13T22:26:09.489428+00:00"
   },
   {
     "test_id": "CFR3-322",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Published README/guide/architecture describe general role capabilities and explicitly list administrator operational requests, but do not publish an operational write allowlist for other roles. Charge and technician operational updates have already been observed. Cannot unambiguously bind a role prohibited from operation writes without inventing policy. Opened then cancelled an empty request form; no new CFR3-322 record submitted.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "environment.json",
+      "evidence/CFR3-322-policy-README.txt",
+      "evidence/CFR3-322-policy-architecture.txt",
+      "evidence/CFR3-322-policy-workflows.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No sufficiently explicit published operations role restriction to identify the required disallowed-role fixture.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:26:09.577707+00:00",
+    "ended_at": "2026-12-13T22:26:09.577707+00:00"
   },
   {
     "test_id": "CFR3-323",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Administrator opened More -> Administration /admin and readable Append-only audit history. Signed out and genuinely signed in as Jordan Nurse01; direct navigation to known /admin showed Administrator role required, no audit data.",
+    "assertions": [
+      {
+        "expected": "Readable admin audit list",
+        "status": "PASS",
+        "actual": "Timestamp, actor/role, action, target, outcome rows visible."
+      },
+      {
+        "expected": "Ordinary user does not gain access from URL",
+        "status": "PASS",
+        "actual": "nurse01.demo /admin denied with Administrator role required."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-323-admin-audit-0.jpg",
+      "evidence/CFR3-323-admin-audit-1.txt",
+      "evidence/CFR3-323-rn-denied-0.txt",
+      "evidence/CFR3-323-rn-denied-1.jpg",
+      "evidence/CFR3-323-rn-identity-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:27:23.082502+00:00",
+    "ended_at": "2026-12-13T22:27:23.082502+00:00"
   },
   {
     "test_id": "CFR3-324",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Admin searched target ID 9. Results include the known dedicated OperationalRequest #9 creation at16:21 and three updates16:22; every returned target carries #9. Other target types sharing numeric9 are explicitly labeled (Conversation, LaboratoryOrder, Encounter, Flowsheet, Task), not presented as the same request/patient.",
+    "assertions": [
+      {
+        "expected": "Known object found",
+        "status": "PASS",
+        "actual": "OperationalRequest #9 creation and all three transitions returned."
+      },
+      {
+        "expected": "Do not conflate other patient events",
+        "status": "PASS",
+        "actual": "Numeric-ID search returns ID9 only; types displayed separately. No claim that numeric9 uniquely identifies all object types."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-324-object-search-0.txt",
+      "evidence/CFR3-324-object-search-1.txt",
+      "evidence/CFR3-324-object-search-2.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:28:04.791279+00:00",
+    "ended_at": "2026-12-13T22:28:04.791279+00:00"
   },
   {
     "test_id": "CFR3-325",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Audit offers only a single free-text search field (action, username, outcome or target ID). Searched charge.demo; Morgan Taylor rows span multiple dates. No date/time range filter or actor-plus-time control exists. Displayed timestamps omit year/timezone, so full-date/timezone requirement is not met.",
+    "assertions": [
+      {
+        "expected": "Combined actor/time filters",
+        "status": "FAIL",
+        "actual": "Actor text search available; time filter absent."
+      },
+      {
+        "expected": "Complete date/timezone understandable",
+        "status": "FAIL",
+        "actual": "UI displays Dec13 ·16:22 without year or timezone."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-325-actor-filter-0.txt",
+      "evidence/CFR3-325-actor-filter-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:28:18.391622+00:00",
+    "ended_at": "2026-12-13T22:28:18.391622+00:00"
   },
   {
     "test_id": "CFR3-326",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Admin baseline (CFR3-323-admin-audit) exposes successful lda/lda_assess clinical events with actor, role, action, target type/ID, timestamp and outcome. request_rejected search exposes failed events with actor/role/action/time/outcome but target Encounter # has no ID, and no event detail/expand control is available. Search for observation returned no rows and is not used as successful-event evidence. Missing rejected target ID/detail violates the expected fields.",
+    "assertions": [
+      {
+        "expected": "Actor/role/action/time/outcome readable",
+        "status": "PASS",
+        "actual": "Present as table columns."
+      },
+      {
+        "expected": "Target type/ID available for success and rejection",
+        "status": "FAIL",
+        "actual": "Rejection target renders Encounter # without ID."
+      },
+      {
+        "expected": "Related changes reasonable/accessible",
+        "status": "FAIL",
+        "actual": "No detail/expand control; change information absent from table."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-326-denial-fields-0.txt",
+      "evidence/CFR3-326-denial-fields-1.jpg",
+      "evidence/CFR3-326-denial-fields-2.txt",
+      "evidence/CFR3-326-success-fields-0.txt",
+      "evidence/CFR3-326-success-fields-1.jpg",
+      "evidence/CFR3-323-admin-audit-1.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:28:48.037431+00:00",
+    "ended_at": "2026-12-13T22:28:48.037431+00:00"
   },
   {
     "test_id": "CFR3-327",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Jordan Nurse01 submitted one wrong patient barcode check on Guaifenesin for Emily, with unique CFR3-327 validation note. UI rejected Patient barcode does not match. Cancelled and confirmed discard; fresh MAR still shows original occurrence Overdue with Verify & administer. Admin audit at Dec13 16:29 records Jordan Nurse01 / nurse request_rejected, Validation failure; no successful administration appears in the time window. Target ID omission remains separately reported under326.",
+    "assertions": [
+      {
+        "expected": "Failure verification event/outcome recorded",
+        "status": "PASS",
+        "actual": "New 16:29 request_rejected / Validation failure row for Jordan."
+      },
+      {
+        "expected": "Not logged as successful administration",
+        "status": "PASS",
+        "actual": "No administration event in window; MAR remains unadministered after reload."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-327-audit-baseline-0.txt",
+      "evidence/CFR3-327-audit-rejected-0.jpg",
+      "evidence/CFR3-327-audit-rejected-1.txt",
+      "evidence/CFR3-327-baseline-0.txt",
+      "evidence/CFR3-327-no-administration-0.txt",
+      "evidence/CFR3-327-no-administration-1.jpg",
+      "evidence/CFR3-327-rejected-0.txt",
+      "evidence/CFR3-327-rejected-1.jpg",
+      "evidence/CFR3-327-wrong-barcode-0.txt",
+      "evidence/CFR3-327-wrong-barcode-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:30:41.638749+00:00",
+    "ended_at": "2026-12-13T22:30:41.638749+00:00"
   },
   {
     "test_id": "CFR3-328",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Jordan Nurse01 directly opened previously observed patient15 URL (Evelyn King, assigned nurse02), received Patient record is unavailable or outside your assignment. Admin audit has new Dec13 16:30 Jordan Nurse01 / nurse request_rejected / Denied. Target is Encounter # with blank ID, so correct target cannot be identified from visible audit.",
+    "assertions": [
+      {
+        "expected": "Denied event exists",
+        "status": "PASS",
+        "actual": "New 16:30 Denied row matches actor/time."
+      },
+      {
+        "expected": "Actor and target correct",
+        "status": "FAIL",
+        "actual": "Actor correct; rejected target ID missing."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-328-audit-0.txt",
+      "evidence/CFR3-328-audit-1.jpg",
+      "evidence/CFR3-328-before-denial-0.txt",
+      "evidence/CFR3-328-patient-denial-0.txt",
+      "evidence/CFR3-328-patient-denial-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:31:28.116402+00:00",
+    "ended_at": "2026-12-13T22:31:28.116402+00:00"
   },
   {
     "test_id": "CFR3-329",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Admin audit history contains multiple important clinical and rejection events. Audit table has zero button/link controls and no ordinary UI edit/delete entry or detail editing action. Administrative Deactivate and Reset controls are outside audit history and were not used. This verifies only the visible UI boundary, not database immutability.",
+    "assertions": [
+      {
+        "expected": "No arbitrary history overwrite/delete UI",
+        "status": "PASS",
+        "actual": "Read-only table; no event actions."
+      },
+      {
+        "expected": "Limit conclusion to UI",
+        "status": "PASS",
+        "actual": "No database/backend immutability claim."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-329-readonly-ui-0.txt",
+      "evidence/CFR3-329-readonly-ui-1.jpg",
+      "evidence/CFR3-329-readonly-ui-2.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:31:31.599275+00:00",
+    "ended_at": "2026-12-13T22:31:31.599275+00:00"
   },
   {
     "test_id": "CFR3-330",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Unique synthetic failed login returns generic Invalid username or password, or account is inactive; no submitted password/token is echoed in error. Inspected visible admin clinical/rejection audit rows; no password/session/API key is displayed. However the failed login produced no visible audit event in latest rows, and no event-detail view exists, so the requested failed-login audit sample cannot be fully checked.",
+    "assertions": [
+      {
+        "expected": "No secrets in inspected error/clinical audit",
+        "status": "PASS",
+        "actual": "Generic error and limited table fields only."
+      },
+      {
+        "expected": "Failed-login audit details inspected",
+        "status": "UNVERIFIED",
+        "actual": "No matching failed-login event visible."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-330-audit-0.txt",
+      "evidence/CFR3-330-audit-1.jpg",
+      "evidence/CFR3-330-failed-login-0.txt",
+      "evidence/CFR3-330-failed-login-1.jpg"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required failed-login audit entry/detail not available for inspection; no secret exposure observed.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:32:23.315869+00:00",
+    "ended_at": "2026-12-13T22:32:23.315869+00:00"
   },
   {
     "test_id": "CFR3-331",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Jordan Nurse01 More menu contains no Administration entry. Direct navigation to administrator-observed /admin rejects with Administrator role required; no audit rows or unauthorized patient events are shown.",
+    "assertions": [
+      {
+        "expected": "Deny whole-hospital audit",
+        "status": "PASS",
+        "actual": "Explicit Administrator role required."
+      },
+      {
+        "expected": "No unauthorized event disclosure",
+        "status": "PASS",
+        "actual": "Only error and return-to-patients control rendered."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-331-denied-0.txt",
+      "evidence/CFR3-331-denied-1.jpg",
+      "evidence/CFR3-331-menu-0.txt",
+      "evidence/CFR3-331-menu-1.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:32:43.985564+00:00",
+    "ended_at": "2026-12-13T22:32:43.985564+00:00"
   },
   {
     "test_id": "CFR3-332",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created dedicated Nursing draft by Jordan Nurse01 on Emily with literal <b>CFR_LITERAL</b>. After reload UI displays the angle-bracket tags as text. Read-only DOM inspection confirms &lt;b&gt; escaping and no b element in the rendered note. Original draft preserved; this is a literal-output check, not comprehensive XSS testing.",
+    "assertions": [
+      {
+        "expected": "Literal/safe text displayed",
+        "status": "PASS",
+        "actual": "<b>CFR_LITERAL</b> remains visible literally after reload."
+      },
+      {
+        "expected": "Not interpreted as page content",
+        "status": "PASS",
+        "actual": "Escaped DOM content and zero b tags in note article."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-332-baseline-0.jpg",
+      "evidence/CFR3-332-baseline-1.txt",
+      "evidence/CFR3-332-refreshed-0.jpg",
+      "evidence/CFR3-332-refreshed-1.txt",
+      "evidence/CFR3-332-refreshed-2.txt",
+      "evidence/CFR3-332-saved-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:33:28.052357+00:00",
+    "ended_at": "2026-12-13T22:33:28.052357+00:00"
   },
   {
     "test_id": "CFR3-333",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case requires an approved isolated instance and a legitimate nonexistent-record URL. Current known18081 site is a shared synthetic demonstration, not an isolated test clone. No arbitrary nonexistent-record probing was performed.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "environment.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required isolated instance not available.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:33:28.139715+00:00",
+    "ended_at": "2026-12-13T22:33:28.139715+00:00"
   },
   {
     "test_id": "CFR3-334",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Authorized nurse01 saw Emily synthetic image and read its UI src /api/images/1/. Signed in as distinct nurse02; patient1 Images denied. Opened that exact image URL in browser address bar under nurse02: authorization error Patient record is unavailable or outside your assignment; no image delivered. Only browser navigation was used.",
+    "assertions": [
+      {
+        "expected": "Direct file URL cannot bypass patient permission",
+        "status": "PASS",
+        "actual": "Known image URL returns authorization error under nurse02."
+      },
+      {
+        "expected": "Not just menu hiding",
+        "status": "PASS",
+        "actual": "Exact file address opened directly after verifying actor and chart denial."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-334-authorized-0.txt",
+      "evidence/CFR3-334-authorized-1.jpg",
+      "evidence/CFR3-334-chart-denied-0.txt",
+      "evidence/CFR3-334-chart-denied-1.jpg",
+      "evidence/CFR3-334-file-denied-0.txt",
+      "evidence/CFR3-334-file-denied-1.jpg",
+      "evidence/CFR3-334-other-account-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:34:26.794698+00:00",
+    "ended_at": "2026-12-13T22:34:26.794698+00:00"
   },
   {
     "test_id": "CFR3-335",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case requires isolated instance and dedicated account with a retained independent clinical session while an administrator disables it. Only shared18081 instance and one shared-cookie Chrome session are available. Did not deactivate a user or claim two ordinary tabs are separate sessions.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "environment.json"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required isolated environment/independent session fixture unavailable.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:34:26.876280+00:00",
+    "ended_at": "2026-12-13T22:34:26.876280+00:00"
   },
   {
     "test_id": "CFR3-336",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Triggered three distinct error paths: blank New note content gives native Please fill out this field; unassigned patient15 gives Patient record is unavailable or outside your assignment; dedicated CFR3-336 draft signed once, then genuine pre-opened second sign form rejected Signed notes are immutable. Create an addendum. Messages distinguish missing input, authorization and terminal business state; none falsely reports network failure or success.",
+    "assertions": [
+      {
+        "expected": "Input/permission/state errors explain category",
+        "status": "PASS",
+        "actual": "Three distinct messages captured with independent UI triggers."
+      },
+      {
+        "expected": "No generic false success/network error",
+        "status": "PASS",
+        "actual": "Each path blocked with relevant feedback."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-336-conflict-0.txt",
+      "evidence/CFR3-336-conflict-1.jpg",
+      "evidence/CFR3-336-first-signed-0.txt",
+      "evidence/CFR3-336-first-signed-1.jpg",
+      "evidence/CFR3-336-permission-0.txt",
+      "evidence/CFR3-336-permission-1.jpg",
+      "evidence/CFR3-336-required-input-0.txt",
+      "evidence/CFR3-336-required-input-1.txt",
+      "evidence/CFR3-336-required-input-2.jpg",
+      "evidence/CFR3-336-stale-form-0.txt",
+      "evidence/CFR3-336-stale-form-1.txt",
+      "evidence/CFR3-336-stale-form-2.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:35:57.240992+00:00",
+    "ended_at": "2026-12-13T22:35:57.240992+00:00"
   },
   {
     "test_id": "CFR3-337",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 375 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "evidence/CFR3-337-patients-0.txt",
+      "evidence/CFR3-337-patients-1.txt",
+      "evidence/CFR3-337-patients-2.jpg",
+      "evidence/CFR3-337-viewport-check-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:38:43.007286+00:00",
+    "ended_at": "2026-12-13T22:38:43.007286+00:00"
   },
   {
     "test_id": "CFR3-338",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 390 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:38:43.109153+00:00",
+    "ended_at": "2026-12-13T22:38:43.109153+00:00"
   },
   {
     "test_id": "CFR3-339",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 430 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:38:43.165633+00:00",
+    "ended_at": "2026-12-13T22:38:43.165633+00:00"
   },
   {
     "test_id": "CFR3-340",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 768 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
     "assertions": [],
-    "evidence": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-13T22:38:43.227633+00:00",
+    "ended_at": "2026-12-13T22:38:43.227633+00:00"
   },
   {
     "test_id": "CFR3-341",

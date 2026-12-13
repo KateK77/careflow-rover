@@ -1,0 +1,478 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: DA
+  - strong: Demo Administrator
+  - generic: Administrator
+  - generic: admin.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Demo administration" [level=1]
+  - paragraph: Inspect the simulation. Preserve accountability.
+  - button "Reset synthetic data"
+  - heading "Dedicated demo accounts" [level=2]
+  - table:
+    - rowgroup:
+      - row "User Role Status Action":
+        - columnheader "User"
+        - columnheader "Role"
+        - columnheader "Status"
+        - columnheader "Action"
+    - rowgroup:
+      - row "nurse.demo Registered Nurse Active Deactivate":
+        - cell "nurse.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant.demo Patient Care Technician Active Deactivate":
+        - cell "assistant.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge.demo Charge Nurse Active Deactivate":
+        - cell "charge.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician.demo Physician Active Deactivate":
+        - cell "physician.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "admin.demo Administrator Active Current account":
+        - cell "admin.demo"
+        - cell "Administrator"
+        - cell "Active"
+        - cell "Current account"
+      - row "nurse01.demo Registered Nurse Active Deactivate":
+        - cell "nurse01.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse02.demo Registered Nurse Active Deactivate":
+        - cell "nurse02.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse03.demo Registered Nurse Active Deactivate":
+        - cell "nurse03.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse04.demo Registered Nurse Active Deactivate":
+        - cell "nurse04.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse05.demo Registered Nurse Active Deactivate":
+        - cell "nurse05.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse06.demo Registered Nurse Active Deactivate":
+        - cell "nurse06.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse07.demo Registered Nurse Active Deactivate":
+        - cell "nurse07.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse08.demo Registered Nurse Active Deactivate":
+        - cell "nurse08.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse09.demo Registered Nurse Active Deactivate":
+        - cell "nurse09.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse10.demo Registered Nurse Active Deactivate":
+        - cell "nurse10.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "nurse11.demo Registered Nurse Active Deactivate":
+        - cell "nurse11.demo"
+        - cell "Registered Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant1.demo Patient Care Technician Active Deactivate":
+        - cell "assistant1.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant2.demo Patient Care Technician Active Deactivate":
+        - cell "assistant2.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "assistant3.demo Patient Care Technician Active Deactivate":
+        - cell "assistant3.demo"
+        - cell "Patient Care Technician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician1.demo Physician Active Deactivate":
+        - cell "physician1.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "physician2.demo Physician Active Deactivate":
+        - cell "physician2.demo"
+        - cell "Physician"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "phlebotomist1.demo Phlebotomist Active Deactivate":
+        - cell "phlebotomist1.demo"
+        - cell "Phlebotomist"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+      - row "charge1.demo Charge Nurse Active Deactivate":
+        - cell "charge1.demo"
+        - cell "Charge Nurse"
+        - cell "Active"
+        - cell "Deactivate":
+          - button "Deactivate"
+  - heading "Append-only audit history" [level=2]
+  - textbox "Search audit history":
+    - /placeholder: Action, username, outcome, or target ID
+    - text: <redacted>
+  - button "Search" [active]
+  - table:
+    - rowgroup:
+      - row "Timestamp Actor / role Action Target Outcome":
+        - columnheader "Timestamp"
+        - columnheader "Actor / role"
+        - columnheader "Action"
+        - columnheader "Target"
+        - columnheader "Outcome"
+    - rowgroup:
+      - 'row "Dec 13 · 01:17 Morgan Taylor / charge request_rejected Encounter # Validation failure"':
+        - cell "Dec 13 · 01:17"
+        - cell "Morgan Taylor / charge"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 13 · 01:09 Jordan Nurse02 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 13 · 01:09"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 13 · 01:04 Alex Rivera / assistant request_rejected Encounter # Denied"':
+        - cell "Dec 13 · 01:04"
+        - cell "Alex Rivera / assistant"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 12 · 22:36 Morgan Taylor / charge request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 22:36"
+        - cell "Morgan Taylor / charge"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 22:34 Morgan Taylor / charge request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 22:34"
+        - cell "Morgan Taylor / charge"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 21:25 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 21:25"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 21:20 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 21:20"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:14 Jordan Nurse02 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 12 · 20:14"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 12 · 20:14 Jordan Nurse02 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 12 · 20:14"
+        - cell "Jordan Nurse02 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 12 · 20:11 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:11"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:10 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:10"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 20:09 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 20:09"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 18:59 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 18:59"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 12 · 16:07 Taylor Physician1 / physician request_rejected Encounter # Validation failure"':
+        - cell "Dec 12 · 16:07"
+        - cell "Taylor Physician1 / physician"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 23:28 Robin Wells / phlebotomist request_rejected Encounter # Denied"':
+        - cell "Dec 11 · 23:28"
+        - cell "Robin Wells / phlebotomist"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 11 · 22:36 Jamie Woods / phlebotomist request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 22:36"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 22:35 Jamie Woods / phlebotomist request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 22:35"
+        - cell "Jamie Woods / phlebotomist"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 16:13 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 16:13"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 16:00 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 16:00"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 15:49 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 15:49"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 01:37 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 01:37"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 01:33 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 01:33"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 01:27 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 01:27"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 01:25 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 01:25"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 11 · 01:24 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 11 · 01:24"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 23:03 Audrey Lee / physician request_rejected Encounter # Validation failure"':
+        - cell "Dec 10 · 23:03"
+        - cell "Audrey Lee / physician"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 22:55 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 10 · 22:55"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 22:46 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 10 · 22:46"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 22:42 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 10 · 22:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 20:42 Jordan Nurse01 / nurse request_rejected Encounter # Validation failure"':
+        - cell "Dec 10 · 20:42"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Dec 10 · 20:09 Sarah Miller / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 10 · 20:09"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 10 · 20:03 Jordan Nurse01 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 10 · 20:03"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 10 · 19:57 Sarah Miller / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 10 · 19:57"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Dec 10 · 17:18 Jordan Nurse01 / nurse request_rejected Encounter # Denied"':
+        - cell "Dec 10 · 17:18"
+        - cell "Jordan Nurse01 / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Nov 18 · 22:03 Sarah Miller / nurse request_rejected Encounter # Denied"':
+        - cell "Nov 18 · 22:03"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Nov 18 · 21:44 Sarah Miller / nurse request_rejected Encounter # Denied"':
+        - cell "Nov 18 · 21:44"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Nov 18 · 20:11 Sarah Miller / nurse request_rejected Encounter # Denied"':
+        - cell "Nov 18 · 20:11"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Denied"
+      - 'row "Nov 18 · 19:46 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:46"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:34 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:34"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:34 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:34"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:31 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:31"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:26 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:26"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:22 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:22"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+      - 'row "Nov 18 · 19:21 Sarah Miller / nurse request_rejected Encounter # Validation failure"':
+        - cell "Nov 18 · 19:21"
+        - cell "Sarah Miller / nurse"
+        - cell "request_rejected"
+        - 'cell "Encounter #"'
+        - cell "Validation failure"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

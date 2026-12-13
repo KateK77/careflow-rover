@@ -3,40 +3,37 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-320",
+  "last_finalized_test_id": "CFR3-340",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-321",
-  "last_action": "CFR3-320 finalized FAIL: cleaning lifecycle persisted; completion timestamp missing.",
+  "next_test_id": "CFR3-341",
+  "last_action": "Browser viewport capability was requested for 768 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
   "last_target_ids": {
-    "request_id": 9,
     "patient_id": 1,
-    "status": "Completed"
+    "note332_id": 60,
+    "note336_marker": "CFR3_20261210T210102Z-b897_CFR3-336_A01",
+    "note336_status": "Signed"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 199,
-    "FAIL": 34,
-    "BLOCKED": 79,
+    "PASS": 207,
+    "FAIL": 38,
+    "BLOCKED": 87,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 46
+    "NOT_RUN": 26
   },
-  "last_saved_at": "2026-12-13T22:23:42.311719+00:00",
+  "last_saved_at": "2026-12-13T22:38:43.227633+00:00",
   "last_verified_upload": {
-    "batch": 15,
-    "commit": "acae1ed2ecf5795d4f4b999d2bff140c276bae1b",
-    "tree": "177fee22b86d92198da5671b6588486d6e157b2a",
-    "files_verified": 156,
-    "verified_at": "2026-12-13T04:48:31.009469+00:00",
-    "status": "VERIFIED",
-    "repository": "KateK77/careflow-rover",
-    "branch": "evaluation/rover-v3-360-20261210T210102Z-b897"
+    "batch": 16,
+    "commit": "90c24d7419ab23385ad7bee6d40f682c5e177428",
+    "files_verified": 25,
+    "status": "VERIFIED_PARTIAL"
   },
   "pending_upload_batches": [
-    16
+    17
   ],
-  "notes": "Recovered 301-317 except311 from prior conversation; original evidence unavailable.318 blocked after read-only completed-fixture check.319 PASS;320 FAIL. No previous finalized tests rerun. Next321.",
+  "notes": "Adjudicated through340; six earlier recovery gaps retained NOT_RUN. No finalized tests repeated.337-340 blocked: viewport request did not change actual1280px width.",
   "run_status": "IN_PROGRESS",
-  "last_archived_batch": 15,
+  "last_archived_batch": 17,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [
@@ -62,9 +59,9 @@
   ],
   "pending_restoration": null,
   "browser_resume": {
-    "account": "charge.demo",
-    "url": "http://127.0.0.1:18081/patients/1/operations",
-    "state": "No modal. CFR3-319 Requested, CFR3-320 Completed. Old unrelated CFR3-293 tab remains untouched."
+    "account": "nurse01.demo",
+    "url": "http://127.0.0.1:18081/patients",
+    "state": "No modal. Viewport reset. Dedicated332 draft and336 signed note preserved. Old293 handoff tab untouched."
   },
   "cleanup_required": null,
   "cleanup_verified": {

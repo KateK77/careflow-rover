@@ -1,0 +1,46 @@
+Timestamp	Actor / role	Action	Target	Outcome
+Dec 13 · 16:29	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 13 · 01:17	Morgan Taylor / charge	request_rejected	Encounter #	Validation failure
+Dec 13 · 01:09	Jordan Nurse02 / nurse	request_rejected	Encounter #	Denied
+Dec 13 · 01:04	Alex Rivera / assistant	request_rejected	Encounter #	Denied
+Dec 12 · 22:36	Morgan Taylor / charge	request_rejected	Encounter #	Validation failure
+Dec 12 · 22:34	Morgan Taylor / charge	request_rejected	Encounter #	Validation failure
+Dec 12 · 21:25	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 21:20	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 20:14	Jordan Nurse02 / nurse	request_rejected	Encounter #	Denied
+Dec 12 · 20:14	Jordan Nurse02 / nurse	request_rejected	Encounter #	Denied
+Dec 12 · 20:11	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 20:10	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 20:09	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 18:59	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Dec 12 · 16:07	Taylor Physician1 / physician	request_rejected	Encounter #	Validation failure
+Dec 11 · 23:28	Robin Wells / phlebotomist	request_rejected	Encounter #	Denied
+Dec 11 · 22:36	Jamie Woods / phlebotomist	request_rejected	Encounter #	Validation failure
+Dec 11 · 22:35	Jamie Woods / phlebotomist	request_rejected	Encounter #	Validation failure
+Dec 11 · 16:13	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 16:00	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 15:49	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 01:37	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 01:33	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 01:27	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 01:25	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 11 · 01:24	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 10 · 23:03	Audrey Lee / physician	request_rejected	Encounter #	Validation failure
+Dec 10 · 22:55	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 10 · 22:46	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 10 · 22:42	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 10 · 20:42	Jordan Nurse01 / nurse	request_rejected	Encounter #	Validation failure
+Dec 10 · 20:09	Sarah Miller / nurse	request_rejected	Encounter #	Denied
+Dec 10 · 20:03	Jordan Nurse01 / nurse	request_rejected	Encounter #	Denied
+Dec 10 · 19:57	Sarah Miller / nurse	request_rejected	Encounter #	Denied
+Dec 10 · 17:18	Jordan Nurse01 / nurse	request_rejected	Encounter #	Denied
+Nov 18 · 22:03	Sarah Miller / nurse	request_rejected	Encounter #	Denied
+Nov 18 · 21:44	Sarah Miller / nurse	request_rejected	Encounter #	Denied
+Nov 18 · 20:11	Sarah Miller / nurse	request_rejected	Encounter #	Denied
+Nov 18 · 19:46	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:34	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:34	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:31	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:26	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:22	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure
+Nov 18 · 19:21	Sarah Miller / nurse	request_rejected	Encounter #	Validation failure

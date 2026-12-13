@@ -1,0 +1,81 @@
+- main:
+  - link "+ CareFlow ROVER":
+    - /url: /login/
+    - generic: +
+    - text: CareFlow
+    - generic: ROVER
+  - generic: CONNECTED CARE. AT THE BEDSIDE.
+  - heading "More presence. Better flow." [level=1]:
+    - text: More presence.
+    - text: Better flow.
+  - paragraph:
+    - text: Your patients, your priorities, and your care team.
+    - text: One thoughtfully connected clinical workspace.
+  - strong: Every action tells a story.
+  - paragraph: Review. Verify. Document. Stay connected.
+  - generic: Independent educational simulation. No Epic affiliation.
+  - generic: SYNTHETIC DEMONSTRATION
+  - heading "Welcome to your shift." [level=2]
+  - paragraph: Sign in to CareFlow Rover to get started.
+  - alert: Invalid username or password, or account is inactive.
+  - text: Username
+  - textbox "Username":
+    - /placeholder: nurse.demo
+  - text: Password
+  - textbox "Password":
+    - /placeholder: Enter your password
+  - button "Sign in":
+    - text: Sign in
+    - generic: →
+  - generic "Explore a demo role"
+  - paragraph:
+    - text: "Password for dedicated demo accounts:"
+    - code: CareFlow-Demo!2026
+  - button "Registered Nurse nurse.demo":
+    - strong: Registered Nurse
+    - generic: nurse.demo
+  - button "Patient Care Technician assistant.demo":
+    - strong: Patient Care Technician
+    - generic: assistant.demo
+  - button "Charge Nurse charge.demo":
+    - strong: Charge Nurse
+    - generic: charge.demo
+  - button "Phlebotomist phlebotomist.demo":
+    - strong: Phlebotomist
+    - generic: phlebotomist.demo
+  - button "Physician physician.demo":
+    - strong: Physician
+    - generic: physician.demo
+  - button "Administrator admin.demo":
+    - strong: Administrator
+    - generic: admin.demo
+  - text: Choose a demo clinician
+  - combobox "Choose a demo clinician":
+    - option "Select a person within a role" [selected]
+    - option "Jordan Nurse01 · nurse01.demo"
+    - option "Jordan Nurse02 · nurse02.demo"
+    - option "Jordan Nurse03 · nurse03.demo"
+    - option "Jordan Nurse04 · nurse04.demo"
+    - option "Jordan Nurse05 · nurse05.demo"
+    - option "Jordan Nurse06 · nurse06.demo"
+    - option "Jordan Nurse07 · nurse07.demo"
+    - option "Jordan Nurse08 · nurse08.demo"
+    - option "Jordan Nurse09 · nurse09.demo"
+    - option "Jordan Nurse10 · nurse10.demo"
+    - option "Jordan Nurse11 · nurse11.demo"
+    - option "Sarah Miller · nurse.demo"
+    - option "Alex Rivera · assistant.demo"
+    - option "Casey Tech1 · assistant1.demo"
+    - option "Casey Tech2 · assistant2.demo"
+    - option "Casey Tech3 · assistant3.demo"
+    - option "Drew Foster · charge1.demo"
+    - option "Morgan Taylor · charge.demo"
+    - option "Jamie Woods · phlebotomist.demo"
+    - option "Robin Wells · phlebotomist1.demo"
+    - option "Audrey Lee · physician.demo"
+    - option "Taylor Physician1 · physician1.demo"
+    - option "Taylor Physician2 · physician2.demo"
+    - option "Demo Administrator · admin.demo"
+  - paragraph: Select a role or clinician to fill credentials, then choose Sign in.
+  - paragraph: "Nurse: bedside care · Technician: vitals and care tasks · Charge: unit assignments · Phlebotomist: specimens · Physician: review and orders · Administrator: demo management"
+  - paragraph: Educational demonstration — synthetic patient data only. Not for clinical use.

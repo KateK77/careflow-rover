@@ -1,0 +1,1 @@
+{"clientWidth":1265,"innerHeight":529,"innerWidth":1280,"scrollWidth":1265}

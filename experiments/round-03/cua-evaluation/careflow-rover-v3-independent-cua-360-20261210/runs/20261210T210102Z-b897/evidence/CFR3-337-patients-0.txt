@@ -1,0 +1,179 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 33 unread":
+    - /url: /notifications
+    - generic: "33"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My patients" [level=1]
+  - paragraph: A clear picture of your patients. A confident start to your shift.
+  - button "Refresh":
+    - text: Refresh
+  - text: Assigned patients
+  - strong: "7"
+  - text: In your care
+  - text: Due this hour
+  - strong: "0"
+  - text: Upcoming tasks
+  - text: Needs attention
+  - strong: "42"
+  - text: Overdue tasks
+  - text: Completed
+  - strong: "26"
+  - text: Documented tasks
+  - heading "Your patient list 7" [level=2]
+  - generic: Medical-Surgical
+  - textbox "Search patients":
+    - /placeholder: Search name, MRN, or room
+  - combobox "Filter by unit":
+    - option "All units" [selected]
+    - option "Medical-Surgical"
+    - option "Cardiology"
+    - option "Orthopedics"
+  - combobox "Filter by nurse":
+    - option "All nurses" [selected]
+    - option "Unassigned"
+    - option "Sarah Miller"
+    - option "Morgan Taylor"
+    - option "Jordan Nurse01"
+    - option "Jordan Nurse02"
+    - option "Jordan Nurse03"
+    - option "Jordan Nurse04"
+    - option "Jordan Nurse05"
+    - option "Jordan Nurse06"
+    - option "Jordan Nurse07"
+    - option "Jordan Nurse08"
+    - option "Jordan Nurse09"
+    - option "Jordan Nurse10"
+    - option "Jordan Nurse11"
+    - option "Drew Foster"
+  - combobox "Sort patients":
+    - option "Room ↑" [selected]
+    - option "Name A–Z"
+  - link "EC Emily Carter 68 years · Female · SYN-10027 412B Community-acquired pneumonia Penicillin allergy Fall risk Contact precautions 11 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/1/summary
+    - generic: EC
+    - heading "Emily Carter" [level=3]
+    - paragraph: 68 years · Female · SYN-10027
+    - generic: 412B
+    - paragraph: Community-acquired pneumonia
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 11 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "IN Isabella Nguyen 60 years · Female · SYN-10035 420B Sepsis evaluation Penicillin allergy Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/9/summary
+    - generic: IN
+    - heading "Isabella Nguyen" [level=3]
+    - paragraph: 60 years · Female · SYN-10035
+    - generic: 420B
+    - paragraph: Sepsis evaluation
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "HL Henry Lewis 59 years · Male · SYN-10036 421A General medical admission Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/10/summary
+    - generic: HL
+    - heading "Henry Lewis" [level=3]
+    - paragraph: 59 years · Male · SYN-10036
+    - generic: 421A
+    - paragraph: General medical admission
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "AS Amelia Scott 58 years · Female · SYN-10037 422B Community-acquired pneumonia Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/11/summary
+    - generic: AS
+    - heading "Amelia Scott" [level=3]
+    - paragraph: 58 years · Female · SYN-10037
+    - generic: 422B
+    - paragraph: Community-acquired pneumonia
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "BH Benjamin Hall 56 years · Male · SYN-10038 423A Type 2 diabetes management Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/12/summary
+    - generic: BH
+    - heading "Benjamin Hall" [level=3]
+    - paragraph: 56 years · Male · SYN-10038
+    - generic: 423A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "CY Charlotte Young 56 years · Female · SYN-10039 424B Postoperative recovery Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/13/summary
+    - generic: CY
+    - heading "Charlotte Young" [level=3]
+    - paragraph: 56 years · Female · SYN-10039
+    - generic: 424B
+    - paragraph: Postoperative recovery
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "DA Daniel Allen 55 years · Male · SYN-10040 425A Acute heart failure Fall risk 12 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/14/summary
+    - generic: DA
+    - heading "Daniel Allen" [level=3]
+    - paragraph: 55 years · Male · SYN-10040
+    - generic: 425A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 12 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

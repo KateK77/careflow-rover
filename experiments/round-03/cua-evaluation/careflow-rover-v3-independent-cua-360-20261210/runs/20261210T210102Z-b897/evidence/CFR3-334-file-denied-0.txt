@@ -1,0 +1,1 @@
+- generic: "{\"error\": \"Patient record is unavailable or outside your assignment.\", \"kind\": \"authorization\"}"
