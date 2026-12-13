@@ -1,0 +1,11 @@
+CAREFLOW WORKFLOW
+Sign clinical note
+×
+Emily Carter · SYN-10027 · 412B
+Allergy: Penicillin
+
+Signing preserves this note. Future changes must be addenda.
+
+ Confirm signature.
+Cancel
+Sign note

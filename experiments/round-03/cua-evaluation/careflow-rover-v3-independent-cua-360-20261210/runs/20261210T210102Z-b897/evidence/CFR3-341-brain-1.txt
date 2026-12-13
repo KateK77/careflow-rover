@@ -1,0 +1,439 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 33 unread":
+    - /url: /notifications
+    - generic: "33"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "My Brain" [level=1]
+  - paragraph: One worklist. Every patient. Your next best step.
+  - strong: Sunday, Dec 13
+  - text: Day shift · 07:00 – 19:00
+  - heading "Shift worklist" [level=2]
+  - combobox "Filter tasks by patient"
+  - combobox "Filter tasks by status":
+    - option "Open tasks" [selected]
+    - option "All statuses"
+    - option "Scheduled"
+    - option "Due Soon"
+    - option "Due"
+    - option "Overdue"
+    - option "In Progress"
+    - option "Completed"
+    - option "Deferred"
+    - option "Cancelled"
+    - option "Discontinued"
+    - option "Expired"
+    - option "Not started"
+  - combobox "Filter tasks by priority":
+    - option "All priorities" [selected]
+    - option "High"
+    - option "Routine"
+  - combobox "Filter tasks by category":
+    - option "All categories" [selected]
+    - option "Medication"
+    - option "Vitals"
+    - option "Assessment"
+    - option "Intake / output"
+    - option "Care"
+    - option "Specimen"
+    - option "Reassessment"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Emily Carter · 412 · Care
+  - generic: Deferred
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Vitals
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/9/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/9/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/9/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Isabella Nguyen · 420 · Care
+  - generic: Deferred
+  - link "Document":
+    - /url: /patients/9/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Henry Lewis · 421 · Vitals
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/10/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Henry Lewis · 421 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/10/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Henry Lewis · 421 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/10/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Amelia Scott · 422 · Vitals
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/11/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Amelia Scott · 422 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/11/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Amelia Scott · 422 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/11/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Amelia Scott · 422 · Care
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/11/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Benjamin Hall · 423 · Vitals
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/12/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Benjamin Hall · 423 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/12/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Benjamin Hall · 423 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/12/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Record vital signs" [level=3]
+  - paragraph: Charlotte Young · 424 · Vitals
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/13/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Charlotte Young · 424 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/13/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Charlotte Young · 424 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/13/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Charlotte Young · 424 · Care
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/13/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Head-to-toe assessment" [level=3]
+  - paragraph: Daniel Allen · 425 · Assessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Document fluid balance" [level=3]
+  - paragraph: Daniel Allen · 425 · Intake / output
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/flowsheets
+  - button "Manage task"
+  - button "History"
+  - generic: 19:27
+  - heading "Safety rounds" [level=3]
+  - paragraph: Daniel Allen · 425 · Care
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Henry Lewis · 421 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/10/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Amelia Scott · 422 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/11/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Benjamin Hall · 423 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/12/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Charlotte Young · 424 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/13/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 19:42
+  - heading "Complete blood count" [level=3]
+  - paragraph: Daniel Allen · 425 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 20:22
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 20:32
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: In Progress
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 21:47
+  - heading "Sodium chloride infusion" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 21:48
+  - heading "Hydrocortisone cream" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 21:49
+  - heading "Vitamin B12" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 22:33
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 22:38
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 22:44
+  - heading "Acetaminophen" [level=3]
+  - paragraph: Daniel Allen · 425 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/14/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 22:53
+  - heading "Amoxicillin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 17:22
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 17:23
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 18:42
+  - heading "Pain reassessment" [level=3]
+  - paragraph: Emily Carter · 412 · Reassessment
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/summary
+  - button "Manage task"
+  - button "History"
+  - generic: 00:43
+  - heading "Complete blood count CFR3-301 A01" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 00:49
+  - heading "Guaifenesin" [level=3]
+  - paragraph: Emily Carter · 412 · Medication
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/mar
+  - button "Manage task"
+  - button "History"
+  - generic: 00:51
+  - heading "Complete blood count CFR3-305 A01" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 00:54
+  - heading "Complete blood count CFR3-308 A01" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 01:00
+  - heading "Complete blood count CFR3-310 A01" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "Manage task"
+  - button "History"
+  - generic: 01:01
+  - heading "Complete blood count CFR3-311 A01" [level=3]
+  - paragraph: Emily Carter · 412 · Specimen
+  - generic: Overdue
+  - link "Document":
+    - /url: /patients/1/orders
+  - button "Manage task"
+  - button "History"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

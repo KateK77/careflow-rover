@@ -1,0 +1,27 @@
+CAREFLOW WORKFLOW
+Document nursing assessment
+×
+Emily Carter · SYN-10027 · 412B
+Allergy: Penicillin
+Category
+Neurological
+Cardiovascular
+Respiratory
+Gastrointestinal
+Genitourinary
+Skin
+Mobility
+Fall risk
+Wound
+Pain
+Education
+IV assessment
+Finding
+Within demonstration limits
+Requires follow-up
+Intervention completed
+Education understood
+Reassessment completed
+Findings / follow-up
+Cancel
+Save documentation

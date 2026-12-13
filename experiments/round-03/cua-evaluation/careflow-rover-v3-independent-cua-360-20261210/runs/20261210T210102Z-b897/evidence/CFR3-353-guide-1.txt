@@ -1,0 +1,586 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications":
+    - /url: /notifications
+  - generic: DA
+  - strong: Demo Administrator
+  - generic: Administrator
+  - generic: admin.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Unit patients" [level=1]
+  - paragraph: A clear picture of your patients. A confident start to your shift.
+  - button "Refresh":
+    - text: Refresh
+  - text: Assigned patients
+  - strong: "40"
+  - text: In your care
+  - text: Due this hour
+  - strong: "0"
+  - text: Upcoming tasks
+  - text: Needs attention
+  - strong: "210"
+  - text: Overdue tasks
+  - text: Completed
+  - strong: "68"
+  - text: Documented tasks
+  - heading "Patient worklist 40" [level=2]
+  - generic: Medical-Surgical
+  - textbox "Search patients":
+    - /placeholder: Search name, MRN, or room
+  - combobox "Filter by unit":
+    - option "All units" [selected]
+    - option "Medical-Surgical"
+    - option "Cardiology"
+    - option "Orthopedics"
+  - combobox "Filter by nurse":
+    - option "All nurses" [selected]
+    - option "Unassigned"
+    - option "Sarah Miller"
+    - option "Morgan Taylor"
+    - option "Jordan Nurse01"
+    - option "Jordan Nurse02"
+    - option "Jordan Nurse03"
+    - option "Jordan Nurse04"
+    - option "Jordan Nurse05"
+    - option "Jordan Nurse06"
+    - option "Jordan Nurse07"
+    - option "Jordan Nurse08"
+    - option "Jordan Nurse09"
+    - option "Jordan Nurse10"
+    - option "Jordan Nurse11"
+    - option "Drew Foster"
+  - combobox "Sort patients":
+    - option "Room ↑" [selected]
+    - option "Name A–Z"
+  - link "EC Emily Carter 68 years · Female · SYN-10027 412B Community-acquired pneumonia Penicillin allergy Fall risk Contact precautions 11 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/1/summary
+    - generic: EC
+    - heading "Emily Carter" [level=3]
+    - paragraph: 68 years · Female · SYN-10027
+    - generic: 412B
+    - paragraph: Community-acquired pneumonia
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 11 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "JW James Wilson 67 years · Male · SYN-10028 413A Type 2 diabetes management Fall risk 11 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/2/summary
+    - generic: JW
+    - heading "James Wilson" [level=3]
+    - paragraph: 67 years · Male · SYN-10028
+    - generic: 413A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: 11 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "OM Olivia Martinez 66 years · Female · SYN-10029 414B Postoperative recovery Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/3/summary
+    - generic: OM
+    - heading "Olivia Martinez" [level=3]
+    - paragraph: 66 years · Female · SYN-10029
+    - generic: 414B
+    - paragraph: Postoperative recovery
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "RC Robert Chen 65 years · Male · SYN-10030 415A Acute heart failure Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/4/summary
+    - generic: RC
+    - heading "Robert Chen" [level=3]
+    - paragraph: 65 years · Male · SYN-10030
+    - generic: 415A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "MD Margaret Davis 64 years · Female · SYN-10031 416B Chronic kidney disease Penicillin allergy Fall risk 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/5/summary
+    - generic: MD
+    - heading "Margaret Davis" [level=3]
+    - paragraph: 64 years · Female · SYN-10031
+    - generic: 416B
+    - paragraph: Chronic kidney disease
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "DT David Thompson 63 years · Male · SYN-10032 417A Urinary tract infection Fall risk 5 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/6/summary
+    - generic: DT
+    - heading "David Thompson" [level=3]
+    - paragraph: 63 years · Male · SYN-10032
+    - generic: 417A
+    - paragraph: Urinary tract infection
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "SP Sophia Patel 62 years · Female · SYN-10033 418B COPD exacerbation Fall risk 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/7/summary
+    - generic: SP
+    - heading "Sophia Patel" [level=3]
+    - paragraph: 62 years · Female · SYN-10033
+    - generic: 418B
+    - paragraph: COPD exacerbation
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "WB William Brooks 61 years · Male · SYN-10034 419A Orthopedic injury Fall risk Contact precautions 4 pending tasks → RN Sarah Miller Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/8/summary
+    - generic: WB
+    - heading "William Brooks" [level=3]
+    - paragraph: 61 years · Male · SYN-10034
+    - generic: 419A
+    - paragraph: Orthopedic injury
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 4 pending tasks →
+    - generic: RN Sarah Miller
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "IN Isabella Nguyen 60 years · Female · SYN-10035 420B Sepsis evaluation Penicillin allergy Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/9/summary
+    - generic: IN
+    - heading "Isabella Nguyen" [level=3]
+    - paragraph: 60 years · Female · SYN-10035
+    - generic: 420B
+    - paragraph: Sepsis evaluation
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "HL Henry Lewis 59 years · Male · SYN-10036 421A General medical admission Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/10/summary
+    - generic: HL
+    - heading "Henry Lewis" [level=3]
+    - paragraph: 59 years · Male · SYN-10036
+    - generic: 421A
+    - paragraph: General medical admission
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "AS Amelia Scott 58 years · Female · SYN-10037 422B Community-acquired pneumonia Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/11/summary
+    - generic: AS
+    - heading "Amelia Scott" [level=3]
+    - paragraph: 58 years · Female · SYN-10037
+    - generic: 422B
+    - paragraph: Community-acquired pneumonia
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "BH Benjamin Hall 56 years · Male · SYN-10038 423A Type 2 diabetes management Fall risk 4 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/12/summary
+    - generic: BH
+    - heading "Benjamin Hall" [level=3]
+    - paragraph: 56 years · Male · SYN-10038
+    - generic: 423A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: 4 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "CY Charlotte Young 56 years · Female · SYN-10039 424B Postoperative recovery Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/13/summary
+    - generic: CY
+    - heading "Charlotte Young" [level=3]
+    - paragraph: 56 years · Female · SYN-10039
+    - generic: 424B
+    - paragraph: Postoperative recovery
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "DA Daniel Allen 55 years · Male · SYN-10040 425A Acute heart failure Fall risk 12 pending tasks → RN Jordan Nurse01 Dr. Audrey Lee Medical-Surgical · Admitted Nov 13":
+    - /url: /patients/14/summary
+    - generic: DA
+    - heading "Daniel Allen" [level=3]
+    - paragraph: 55 years · Male · SYN-10040
+    - generic: 425A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 12 pending tasks →
+    - generic: RN Jordan Nurse01
+    - generic: Dr. Audrey Lee
+    - generic: Medical-Surgical · Admitted Nov 13
+  - link "EK Evelyn King 54 years · Female · SYN-10041 426B Chronic kidney disease Fall risk Contact precautions 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/15/summary
+    - generic: EK
+    - heading "Evelyn King" [level=3]
+    - paragraph: 54 years · Female · SYN-10041
+    - generic: 426B
+    - paragraph: Chronic kidney disease
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "MW Michael Wright 53 years · Male · SYN-10042 427A Urinary tract infection Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/16/summary
+    - generic: MW
+    - heading "Michael Wright" [level=3]
+    - paragraph: 53 years · Male · SYN-10042
+    - generic: 427A
+    - paragraph: Urinary tract infection
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "HG Harper Green 52 years · Female · SYN-10043 428B COPD exacerbation Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/17/summary
+    - generic: HG
+    - heading "Harper Green" [level=3]
+    - paragraph: 52 years · Female · SYN-10043
+    - generic: 428B
+    - paragraph: COPD exacerbation
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "AB Alexander Baker 51 years · Male · SYN-10044 429A Orthopedic injury Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/18/summary
+    - generic: AB
+    - heading "Alexander Baker" [level=3]
+    - paragraph: 51 years · Male · SYN-10044
+    - generic: 429A
+    - paragraph: Orthopedic injury
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "AA Abigail Adams 50 years · Female · SYN-10045 430B Sepsis evaluation Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/19/summary
+    - generic: AA
+    - heading "Abigail Adams" [level=3]
+    - paragraph: 50 years · Female · SYN-10045
+    - generic: 430B
+    - paragraph: Sepsis evaluation
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "SN Samuel Nelson 49 years · Male · SYN-10046 431A General medical admission Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/20/summary
+    - generic: SN
+    - heading "Samuel Nelson" [level=3]
+    - paragraph: 49 years · Male · SYN-10046
+    - generic: 431A
+    - paragraph: General medical admission
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "EH Elizabeth Hill 48 years · Female · SYN-10047 432B Community-acquired pneumonia Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/21/summary
+    - generic: EH
+    - heading "Elizabeth Hill" [level=3]
+    - paragraph: 48 years · Female · SYN-10047
+    - generic: 432B
+    - paragraph: Community-acquired pneumonia
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "JC Joseph Campbell 47 years · Male · SYN-10048 433A Type 2 diabetes management Fall risk Contact precautions 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/22/summary
+    - generic: JC
+    - heading "Joseph Campbell" [level=3]
+    - paragraph: 47 years · Male · SYN-10048
+    - generic: 433A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "SM Sofia Mitchell 46 years · Female · SYN-10049 434B Postoperative recovery Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/23/summary
+    - generic: SM
+    - heading "Sofia Mitchell" [level=3]
+    - paragraph: 46 years · Female · SYN-10049
+    - generic: 434B
+    - paragraph: Postoperative recovery
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "MR Matthew Roberts 45 years · Male · SYN-10050 435A Acute heart failure Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/24/summary
+    - generic: MR
+    - heading "Matthew Roberts" [level=3]
+    - paragraph: 45 years · Male · SYN-10050
+    - generic: 435A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "AT Avery Turner 44 years · Female · SYN-10051 436B Chronic kidney disease Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/25/summary
+    - generic: AT
+    - heading "Avery Turner" [level=3]
+    - paragraph: 44 years · Female · SYN-10051
+    - generic: 436B
+    - paragraph: Chronic kidney disease
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "AP Andrew Phillips 43 years · Male · SYN-10052 437A Urinary tract infection Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/26/summary
+    - generic: AP
+    - heading "Andrew Phillips" [level=3]
+    - paragraph: 43 years · Male · SYN-10052
+    - generic: 437A
+    - paragraph: Urinary tract infection
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "EP Ella Parker 42 years · Female · SYN-10053 438B COPD exacerbation Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/27/summary
+    - generic: EP
+    - heading "Ella Parker" [level=3]
+    - paragraph: 42 years · Female · SYN-10053
+    - generic: 438B
+    - paragraph: COPD exacerbation
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "JE Joshua Evans 41 years · Male · SYN-10054 439A Orthopedic injury Fall risk 5 pending tasks → RN Jordan Nurse02 Dr. Taylor Physician1 Cardiology · Admitted Nov 13":
+    - /url: /patients/28/summary
+    - generic: JE
+    - heading "Joshua Evans" [level=3]
+    - paragraph: 41 years · Male · SYN-10054
+    - generic: 439A
+    - paragraph: Orthopedic injury
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse02
+    - generic: Dr. Taylor Physician1
+    - generic: Cardiology · Admitted Nov 13
+  - link "GE Grace Edwards 40 years · Female · SYN-10055 440B Sepsis evaluation Penicillin allergy Fall risk Contact precautions 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/29/summary
+    - generic: GE
+    - heading "Grace Edwards" [level=3]
+    - paragraph: 40 years · Female · SYN-10055
+    - generic: 440B
+    - paragraph: Sepsis evaluation
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "CC Christopher Collins 39 years · Male · SYN-10056 441A General medical admission Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/30/summary
+    - generic: CC
+    - heading "Christopher Collins" [level=3]
+    - paragraph: 39 years · Male · SYN-10056
+    - generic: 441A
+    - paragraph: General medical admission
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "CS Chloe Stewart 38 years · Female · SYN-10057 442B Community-acquired pneumonia Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/31/summary
+    - generic: CS
+    - heading "Chloe Stewart" [level=3]
+    - paragraph: 38 years · Female · SYN-10057
+    - generic: 442B
+    - paragraph: Community-acquired pneumonia
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "NM Nathan Morris 37 years · Male · SYN-10058 443A Type 2 diabetes management Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/32/summary
+    - generic: NM
+    - heading "Nathan Morris" [level=3]
+    - paragraph: 37 years · Male · SYN-10058
+    - generic: 443A
+    - paragraph: Type 2 diabetes management
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "VR Victoria Rogers 36 years · Female · SYN-10059 444B Postoperative recovery Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/33/summary
+    - generic: VR
+    - heading "Victoria Rogers" [level=3]
+    - paragraph: 36 years · Female · SYN-10059
+    - generic: 444B
+    - paragraph: Postoperative recovery
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "RR Ryan Reed 35 years · Male · SYN-10060 445A Acute heart failure Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/34/summary
+    - generic: RR
+    - heading "Ryan Reed" [level=3]
+    - paragraph: 35 years · Male · SYN-10060
+    - generic: 445A
+    - paragraph: Acute heart failure
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "LC Lily Cook 34 years · Female · SYN-10061 446B Chronic kidney disease Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/35/summary
+    - generic: LC
+    - heading "Lily Cook" [level=3]
+    - paragraph: 34 years · Female · SYN-10061
+    - generic: 446B
+    - paragraph: Chronic kidney disease
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "TM Thomas Morgan 67 years · Male · SYN-10062 447A Urinary tract infection Fall risk Contact precautions 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/36/summary
+    - generic: TM
+    - heading "Thomas Morgan" [level=3]
+    - paragraph: 67 years · Male · SYN-10062
+    - generic: 447A
+    - paragraph: Urinary tract infection
+    - generic: Fall risk
+    - generic: Contact precautions
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "NB Nora Bell 67 years · Female · SYN-10063 448B COPD exacerbation Penicillin allergy Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/37/summary
+    - generic: NB
+    - heading "Nora Bell" [level=3]
+    - paragraph: 67 years · Female · SYN-10063
+    - generic: 448B
+    - paragraph: COPD exacerbation
+    - generic: Penicillin allergy
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "CM Charles Murphy 66 years · Male · SYN-10064 449A Orthopedic injury Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/38/summary
+    - generic: CM
+    - heading "Charles Murphy" [level=3]
+    - paragraph: 66 years · Male · SYN-10064
+    - generic: 449A
+    - paragraph: Orthopedic injury
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "HB Hannah Bailey 65 years · Female · SYN-10065 450B Sepsis evaluation Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/39/summary
+    - generic: HB
+    - heading "Hannah Bailey" [level=3]
+    - paragraph: 65 years · Female · SYN-10065
+    - generic: 450B
+    - paragraph: Sepsis evaluation
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+  - link "JR Jack Rivera 64 years · Male · SYN-10066 451A General medical admission Fall risk 5 pending tasks → RN Jordan Nurse03 Dr. Taylor Physician2 Orthopedics · Admitted Nov 13":
+    - /url: /patients/40/summary
+    - generic: JR
+    - heading "Jack Rivera" [level=3]
+    - paragraph: 64 years · Male · SYN-10066
+    - generic: 451A
+    - paragraph: General medical admission
+    - generic: Fall risk
+    - generic: 5 pending tasks →
+    - generic: RN Jordan Nurse03
+    - generic: Dr. Taylor Physician2
+    - generic: Orthopedics · Admitted Nov 13
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

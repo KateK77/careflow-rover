@@ -1,0 +1,201 @@
+← Patient list
+JW
+James Wilson
+
+67 years · Male · DOB 1959-02-06 · SYN-10028
+
+413A
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Sarah Miller
+No documented allergies
+Fall risk
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Viewing as Administrator. Documentation actions on this page require Registered Nurse or Charge Nurse.
+Medication administration record
+
+Verify at the bedside. Document with confidence.
+
+All administrations are simulations. Patient and medication verification are required.
+Scheduled medications
+Open occurrences
+All records & history
+PRN medications
+Acetaminophen
+
+650 mg · PO · Once - CFR3-230 A01 synthetic notification target
+
+Dec 12 · 18:25 · Order: Active
+
+Overdue
+Acetaminophen PRN
+
+650 mg · PO · PRN once CFR3-091 exclusive closed-loop
+
+Dec 10 · 23:12 · Order: Active
+
+Administered by Sarah Miller · Dec 10 · 23:14
+
+Administered
+Acetaminophen PRN
+
+650 mg · PO · PRN CFR3-090 A01 missing assessment
+
+Dec 10 · 23:05 · Order: Active
+
+Overdue
+Acetaminophen PRN
+
+650 mg · PO · PRN CFR3-090 A01 missing indication
+
+Dec 10 · 23:03 · Order: Active
+
+Administered by Sarah Miller · Dec 10 · 23:07
+
+Administered
+Insulin lispro
+
+4 units · Subcutaneous · once - CFR3-089 exclusive required assessment fixture
+
+Dec 10 · 22:57 · Order: Active
+
+Overdue
+Acetaminophen
+
+650 mg · PO · Every 6 hours as needed
+
+Dec 10 · 17:24 · Order: Active
+
+Overdue
+Acetaminophen PRN
+
+650 mg · PO · Every 6 hours as needed
+
+Nov 16 · 19:42 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Enoxaparin
+
+40 mg · Subcutaneous · Per simulation schedule
+
+Nov 16 · 19:42 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Insulin glargine
+
+12 units · Subcutaneous · Per simulation schedule
+
+Nov 16 · 19:02 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Metformin
+
+500 mg · PO · Per simulation schedule
+
+Nov 16 · 19:02 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Insulin lispro
+
+4 units · Subcutaneous · Per simulation schedule
+
+Nov 16 · 17:42 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Insulin lispro
+
+4 units · Subcutaneous · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Insulin glargine
+
+12 units · Subcutaneous · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Metformin
+
+500 mg · PO · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Acetaminophen PRN
+
+650 mg · PO · Every 6 hours as needed
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Enoxaparin
+
+40 mg · Subcutaneous · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Insulin glargine
+
+12 units · Subcutaneous · Per simulation schedule
+
+Nov 15 · 07:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 07:12
+
+Administered
+Acetaminophen PRN
+
+650 mg · PO · Every 6 hours as needed
+
+Nov 15 · 07:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 07:12
+
+Administered
+Insulin lispro
+
+4 units · Subcutaneous · Per simulation schedule
+
+Nov 14 · 07:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 14 · 07:12
+
+Administered
+Insulin lispro
+
+4 units · Subcutaneous · Per simulation schedule
+
+Nov 13 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 13 · 19:12
+
+Administered

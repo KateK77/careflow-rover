@@ -1,0 +1,152 @@
+← Patient list
+EC
+Emily Carter
+
+68 years · Female · DOB 1958-01-05 · SYN-10027
+
+412B
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Jordan Nurse01
+Allergy: Penicillin · Rash
+Fall risk
+Contact precautions
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Viewing as Administrator. Documentation actions on this page require Registered Nurse or Charge Nurse.
+Medication administration record
+
+Verify at the bedside. Document with confidence.
+
+All administrations are simulations. Patient and medication verification are required.
+Scheduled medications
+Open occurrences
+All records & history
+PRN medications
+Azithromycin
+
+500 mg · PO · Once - CFR3-309 A01 history preservation
+
+Dec 13 · 00:55 · Order: Discontinued
+
+Administered by Jordan Nurse01 · Dec 13 · 00:57
+
+Administered
+Guaifenesin
+
+600 mg · PO · Once - CFR3-304 A01 scheduled synthetic test
+
+Dec 13 · 00:49 · Order: Active
+
+Overdue
+Amoxicillin
+
+500 mg · PO · once - CFR3-088 exclusive allergy conflict fixture
+
+Dec 10 · 22:53 · Order: Active
+
+Overdue
+Acetaminophen PRN
+
+650 mg · PO · Every 6 hours as needed
+
+Nov 16 · 19:42 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Amoxicillin
+
+500 mg · PO · Per simulation schedule
+
+Nov 16 · 19:42 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Guaifenesin
+
+600 mg · PO · Per simulation schedule
+
+Nov 16 · 19:02 · Order: Expired
+
+Stored occurrence: Scheduled
+
+Expired
+Albuterol
+
+2.5 mg · Inhaled · Per simulation schedule
+
+Nov 16 · 19:02 · Order: Discontinued
+
+Stored occurrence: Scheduled
+
+Discontinued
+Azithromycin
+
+500 mg · PO · Per simulation schedule
+
+Nov 16 · 17:42 · Order: Expired
+
+Administered by Sarah Miller · Nov 18 · 19:23
+
+Administered
+Azithromycin
+
+500 mg · PO · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Guaifenesin
+
+600 mg · PO · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Albuterol
+
+2.5 mg · Inhaled · Per simulation schedule
+
+Nov 15 · 19:12 · Order: Discontinued
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Acetaminophen PRN
+
+650 mg · PO · Every 6 hours as needed
+
+Nov 15 · 19:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 19:12
+
+Administered
+Azithromycin
+
+500 mg · PO · Per simulation schedule
+
+Nov 15 · 07:12 · Order: Expired
+
+Administered by Sarah Miller · Nov 15 · 07:12
+
+Administered
+Albuterol
+
+2.5 mg · Inhaled · Per simulation schedule
+
+Nov 15 · 07:12 · Order: Discontinued
+
+Administered by Sarah Miller · Nov 15 · 07:12
+
+Administered

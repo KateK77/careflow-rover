@@ -1,0 +1,264 @@
+← Patient list
+EC
+Emily Carter
+
+68 years · Female · DOB 1958-01-05 · SYN-10027
+
+412B
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Jordan Nurse01
+Allergy: Penicillin · Rash
+Fall risk
+Contact precautions
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Nursing handoff
+
+Carry the patient’s story forward with structured SBAR.
+
+Current care context
+Allergies
+Penicillin
+Code status
+Full code
+Pending medications
+2
+Pending specimens
+5
+Active lines / drains
+Peripheral IV · Right forearm CFR3-289 A01
+Outstanding assessments
+0
+Emily Carter · Awaiting acknowledgment
+
+Morgan Taylor → Jordan Nurse01 · Dec 13 · 00:47
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-302_A01 SECOND synthetic situation.
+
+B
+
+BACKGROUND
+CFR3-302 SECOND background; preserve FIRST acknowledged handoff.
+
+A
+
+ASSESSMENT
+CFR3-302 SECOND assessment; separate later record.
+
+R
+
+RECOMMENDATION
+CFR3-302 SECOND recommendation; Jordan reviews later handoff.
+
+Emily Carter · Acknowledged
+
+Jordan Nurse01 → Morgan Taylor · Dec 13 · 00:45
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-302_A01 FIRST synthetic situation.
+
+B
+
+BACKGROUND
+CFR3-302 FIRST background; synthetic history persistence.
+
+A
+
+ASSESSMENT
+CFR3-302 FIRST assessment; review pending synthetic tasks.
+
+R
+
+RECOMMENDATION
+CFR3-302 FIRST recommendation; Morgan acknowledges receipt.
+
+Acknowledged Dec 13 · 00:46
+
+Emily Carter · Acknowledged
+
+Jordan Nurse01 → Sarah Miller · Dec 12 · 22:38
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-299_A01 acknowledgment separate from assignment.
+
+B
+
+BACKGROUND
+Cough and shortness of breath. Allergies: Penicillin. Code status: Full code.
+
+A
+
+ASSESSMENT
+CFR3-299 synthetic assessment; responsible nurse remains Jordan.
+
+R
+
+RECOMMENDATION
+CFR3-299 Sarah acknowledges; charge nurse separately transfers assignment.
+
+Acknowledged Dec 12 · 22:39
+
+Emily Carter · Acknowledged
+
+Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:33
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-297_A01 duplicate acknowledgment.
+
+B
+
+BACKGROUND
+Cough and shortness of breath. Allergies: Penicillin. Code status: Full code.
+
+A
+
+ASSESSMENT
+CFR3-297 synthetic assessment; Morgan recipient.
+
+R
+
+RECOMMENDATION
+CFR3-297 acknowledge once; stale submission must not duplicate.
+
+Acknowledged Dec 12 · 22:35
+
+Emily Carter · Acknowledged
+
+Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:30
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-296_A01 designated recipient only.
+
+B
+
+BACKGROUND
+Cough and shortness of breath. Allergies: Penicillin. Code status: Full code.
+
+A
+
+ASSESSMENT
+CFR3-296 synthetic assessment; Morgan Taylor is recipient.
+
+R
+
+RECOMMENDATION
+CFR3-296 unauthorized staff must not acknowledge.
+
+Acknowledged Dec 12 · 22:34
+
+Emily Carter · Acknowledged
+
+Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:26
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-295_A01 independent acknowledgment.
+
+B
+
+BACKGROUND
+Cough and shortness of breath. Allergies: Penicillin. Code status: Full code.
+
+A
+
+ASSESSMENT
+CFR3-295 synthetic assessment; recipient Morgan Taylor.
+
+R
+
+RECOMMENDATION
+CFR3-295 review patient and acknowledge receipt.
+
+Acknowledged Dec 12 · 22:28
+
+Emily Carter · Awaiting acknowledgment
+
+Jordan Nurse01 → Morgan Taylor · Dec 12 · 22:22
+
+S
+
+SITUATION
+CFR3_20261210T210102Z-b897_CFR3-291_A01 synthetic handoff situation.
+
+B
+
+BACKGROUND
+CFR3-291 synthetic background; Penicillin allergy; Full code.
+
+A
+
+ASSESSMENT
+CFR3-291 synthetic assessment for submission test.
+
+R
+
+RECOMMENDATION
+CFR3-291 review pending synthetic tasks.
+
+Emily Carter · Acknowledged
+
+Sarah Miller → Jordan Nurse01 · Nov 18 · 19:56
+
+S
+
+SITUATION
+Community-acquired pneumonia
+
+B
+
+BACKGROUND
+Cough and shortness of breath. Allergies: Penicillin. Code status: Full code.
+
+A
+
+ASSESSMENT
+演示测试：本班护理记录已完成。
+
+R
+
+RECOMMENDATION
+下一班复核待办任务和最新观察记录。
+
+Acknowledged Nov 18 · 19:59
+
+Emily Carter · Awaiting acknowledgment
+
+Sarah Miller → Jordan Nurse01 · Nov 16 · 19:12
+
+S
+
+SITUATION
+Community-acquired pneumonia
+
+B
+
+BACKGROUND
+Admitted for cough and shortness of breath
+
+A
+
+ASSESSMENT
+See latest observations; monitor symptoms.
+
+R
+
+RECOMMENDATION
+Review pending medications, specimens, and follow-up tasks.

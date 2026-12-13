@@ -1,0 +1,122 @@
+← Patient list
+EC
+Emily Carter
+
+68 years · Female · DOB 1958-01-05 · SYN-10027
+
+412B
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Jordan Nurse01
+Allergy: Penicillin · Rash
+Fall risk
+Contact precautions
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Orders & specimen collection
+
+Every collection starts with positive patient identification.
+
+Laboratory orders
+Complete blood count CFR3-311 A01
+
+Blood · Routine · SPC-SYN-b2855ab0ec9a
+
+CFR3_20261210T210102Z-b897_CFR3-311_A01 synthetic same-transaction retry fixture.
+
+Awaiting Collection
+Print label
+Complete blood count CFR3-310 A01
+
+Blood · Routine · SPC-SYN-c32a707b9704
+
+CFR3_20261210T210102Z-b897_CFR3-310_A01 synthetic cancellation fixture; do not collect.
+
+Awaiting Collection
+Print label
+Complete blood count CFR3-308 A01
+
+Blood · Routine · SPC-SYN-c87d9c4629e2
+
+CFR3_20261210T210102Z-b897_CFR3-308_A01 ORIGINAL synthetic collection instructions.
+
+Awaiting Collection
+Print label
+Complete blood count CFR3-305 A01
+
+Blood · Routine · SPC-SYN-48bcc944b9d0
+
+CFR3_20261210T210102Z-b897_CFR3-305_A01 synthetic order. Verify wristband and synthetic label. Use the indicated collection container.
+
+Awaiting Collection
+Print label
+Complete blood count CFR3-301 A01
+
+Blood · Routine · SPC-SYN-6877d7be2a44
+
+CFR3_20261210T210102Z-b897_CFR3-301_A01 synthetic handoff context. Verify wristband and synthetic label. Use the indicated collection container.
+
+Awaiting Collection
+Print label
+Basic metabolic panel
+
+Blood · Routine · SPC-SYN-10027-2
+
+Synthetic result: within demonstration range
+
+Resulted
+Print label
+Complete blood count
+
+Blood · Routine · SPC-SYN-10027-1
+
+Verify wristband and synthetic label. Use the indicated collection container.
+
+Collected
+Print label
+Medication orders
+Azithromycin · 500 mg
+
+PO · Once - CFR3-309 A01 history preservation · Audrey Lee
+
+Discontinued
+Guaifenesin · 600 mg
+
+PO · Once - CFR3-304 A01 scheduled synthetic test · Audrey Lee
+
+Active
+Amoxicillin · 500 mg
+
+PO · once - CFR3-088 exclusive allergy conflict fixture · Audrey Lee
+
+Active
+Acetaminophen · 650 mg
+
+PO · Every 6 hours as needed · Audrey Lee
+
+Active
+Amoxicillin · 500 mg
+
+PO · Per simulation schedule · Audrey Lee
+
+Active
+Guaifenesin · 600 mg
+
+PO · Per simulation schedule · Audrey Lee
+
+Active
+Albuterol · 2.5 mg
+
+Inhaled · Per simulation schedule · Audrey Lee
+
+Discontinued
+Azithromycin · 500 mg
+
+PO · Per simulation schedule · Audrey Lee
+
+Active

@@ -1,0 +1,23 @@
+CAREFLOW WORKFLOW
+Verify medication
+×
+Emily Carter · SYN-10027 · 412B
+Allergy: Penicillin
+STEP 1 OF 2 · BEDSIDE VERIFICATION
+Guaifenesin · 600 mg · PO
+Scheduled Dec 13 · 00:49 · Active
+Patient wristband
+Use correct demo barcode
+Try wrong barcode
+Camera
+Medication barcode
+Use correct demo barcode
+Try wrong barcode
+Camera
+Actual dose (mg)
+Route
+Assessment (optional)
+Administration notes (optional)
+Patient barcode does not match the selected patient. Scan the correct wristband.
+Cancel
+Verify safety checks

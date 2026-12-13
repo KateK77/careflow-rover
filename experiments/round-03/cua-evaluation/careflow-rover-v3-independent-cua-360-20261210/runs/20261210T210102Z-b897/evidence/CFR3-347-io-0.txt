@@ -1,0 +1,16 @@
+CAREFLOW WORKFLOW
+Document intake / output
+×
+Emily Carter · SYN-10027 · 412B
+Allergy: Penicillin
+Direction
+Intake
+Output
+Type
+Oral fluids
+IV fluids
+Enteral feeding
+Other intake
+Volume · mL
+Cancel
+Save documentation

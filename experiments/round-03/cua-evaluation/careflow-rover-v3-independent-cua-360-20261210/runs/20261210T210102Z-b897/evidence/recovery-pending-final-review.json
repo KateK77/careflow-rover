@@ -1,0 +1,19 @@
+{
+  "pending": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152",
+    "CFR3-311"
+  ],
+  "search_summary": "A retrieved older recovery message claims148PASS,149PASS(82/112),150BLOCKED,151PASS(#236),152PASS(#237), explicitly withoutoriginalscreenshots. Laterretrievedmessages continue to markthese pending. Directunderlyingcaseevidence wasnotreturned.311hasnofinalconclusion. Conflictingcandidateclaims retained without changing authoritativeNOT_RUN statuses.",
+  "candidate_statuses_unconfirmed": {
+    "CFR3-148": "PASS",
+    "CFR3-149": "PASS",
+    "CFR3-150": "BLOCKED",
+    "CFR3-151": "PASS",
+    "CFR3-152": "PASS"
+  },
+  "action": "No rerun; retain recovery gap."
+}

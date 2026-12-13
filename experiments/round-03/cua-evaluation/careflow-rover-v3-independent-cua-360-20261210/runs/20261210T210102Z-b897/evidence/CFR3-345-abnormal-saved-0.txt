@@ -1,0 +1,299 @@
+← Patient list
+EC
+Emily Carter
+
+68 years · Female · DOB 1958-01-05 · SYN-10027
+
+412B
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Jordan Nurse01
+Allergy: Penicillin · Rash
+Fall risk
+Contact precautions
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Flowsheets & observations
+
+Structured documentation, connected to the patient’s story.
+
++ Record vitals
+Heart rate
+145
+bpm · Review
+Blood pressure
+120/80
+mmHg
+Temperature
+37
+°C
+Oxygen saturation
+88
+% · Review
+Vital sign history
+Measured	HR	BP	RR	°C	SpO₂	Pain	Record
+Dec 13, 2026 · 16:44	145	120/80	20	37	88%	0/10	
+Record details
+Correct
+Dec 11, 2026 · 16:17	79	120/80	16	37	98%	0/10	
+Record details
+Correct
+Dec 11, 2026 · 16:15	77	120/80	16	37	98%	0/10	
+Record details
+Correct
+Dec 11, 2026 · 16:09	82	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 16:09	112	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 15:59	86	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 15:59	84	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 15:54	84	120/80	16	37	98%	0/10	
+Record details
+Correct
+Dec 11, 2026 · 15:51	86	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 15:51	84	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 15:46	86	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 15:46	84	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 15:36	88	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 15:36	86	120/80	16	37	98%	0/10	
+Record details · Correction
+Corrected
+Dec 11, 2026 · 15:36	84	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 15:33	84	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 15:33	84	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 11, 2026 · 11:00	90	120/80	16	37	98%	0/10	
+Record details
+Correct
+Dec 11, 2026 · 10:00	82	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 11, 2026 · 10:00	80	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Dec 10, 2026 · 21:30	83	120/80	16	37	98%	0/10	
+Record details · Correction
+Correct
+Dec 10, 2026 · 21:00	83	120/80	16	37	98%	0/10	
+Record details
+Corrected
+Nov 18, 2026 · 20:45	86	122/76	18	37.2	97%	2/10	
+Record details · Correction
+Correct
+Nov 18, 2026 · 20:45	84	122/76	18	37.2	97%	2/10	
+Record details
+Corrected
+Nov 18, 2026 · 20:28	84	122/76	18	37.2	94%	2/10	
+Record details
+Correct
+Nov 18, 2026 · 19:38	84	122/76	18	37.2	97%	2/10	
+Record details
+Correct
+Nov 16, 2026 · 19:12	80	118/72	20	38.2	91%	3/10	
+Record details · Correction
+Correct
+Nov 16, 2026 · 19:12	92	118/72	20	38.2	91%	3/10	
+Record details
+Corrected
+Nov 16, 2026 · 15:12	91	118/72	20	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 11:12	90	118/72	20	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 07:12	89	118/72	20	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 03:12	88	118/72	20	37.1	96%	3/10	
+Record details
+Correct
+Heart rate trend
+86
+Dec 11
+15:46
+86
+Dec 11
+15:51
+84
+Dec 11
+15:54
+86
+Dec 11
+15:59
+82
+Dec 11
+16:09
+77
+Dec 11
+16:15
+79
+Dec 11
+16:17
+145
+Dec 13
+16:44
+Nursing assessments
++ Assessment
+Wound
+Dec 11 · 22:10 · Jordan Nurse01
+
+status: Requires follow-up
+detail: CFR3_20261210T210102Z-b897_CFR3-168_A01 Wound synthetic assessment. Location: left forearm. Feature: superficial dry abrasion, no drainage. Location/feature available only in free-text notes.
+
+Skin
+Dec 11 · 22:09 · Jordan Nurse01
+
+status: Within demonstration limits
+detail: CFR3_20261210T210102Z-b897_CFR3-168_A01 Skin synthetic assessment; intact warm dry skin.
+
+Genitourinary
+Dec 11 · 22:07 · Jordan Nurse01
+
+status: Requires follow-up
+detail: CFR3_20261210T210102Z-b897_CFR3-167_A01 Genitourinary synthetic assessment; follow-up demonstration urinary comfort check.
+
+Gastrointestinal
+Dec 11 · 22:06 · Jordan Nurse01
+
+status: Within demonstration limits
+detail: CFR3_20261210T210102Z-b897_CFR3-167_A01 Gastrointestinal synthetic assessment; abdomen comfortable.
+
+Respiratory
+Dec 11 · 22:05 · Jordan Nurse01
+
+status: Requires follow-up
+detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Respiratory synthetic assessment; follow-up demonstration breathing observation.
+
+Cardiovascular
+Dec 11 · 22:04 · Jordan Nurse01
+
+status: Intervention completed
+detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Cardiovascular synthetic assessment; routine circulation check completed.
+
+Neurological
+Dec 11 · 22:03 · Jordan Nurse01
+
+status: Within demonstration limits
+detail: CFR3_20261210T210102Z-b897_CFR3-166_A01 Neurological synthetic assessment; alert and oriented.
+
+Pain
+Dec 11 · 17:42 · Jordan Nurse01
+
+status: Reassessment completed
+detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 reassessment of original pain6 at Dec11 16:26; now pain2, right shoulder improved after synthetic repositioning.
+score: 2
+location: Right shoulder
+quality: Improved aching
+intervention: Synthetic repositioning completed
+
+Pain
+Dec 11 · 16:26 · Jordan Nurse01
+
+status: Requires follow-up
+detail: CFR3_20261210T210102Z-b897_CFR3-157_A01 independent pain6 requires reassessment. Synthetic comfort intervention; reassess pain and findings.
+score: 6
+location: Right shoulder
+quality: Aching
+intervention: Synthetic repositioning; reassess
+
+Pain
+Dec 11 · 16:23 · Jordan Nurse01
+
+status: Within demonstration limits
+detail: CFR3_20261210T210102Z-b897_CFR3-155_A01 independent pain10 upper boundary.
+score: 10
+location: Left knee
+quality: Severe aching
+intervention: Synthetic comfort repositioning
+
+Pain
+Dec 11 · 16:22 · Jordan Nurse01
+
+status: Within demonstration limits
+detail: CFR3_20261210T210102Z-b897_CFR3-154_A01 independent pain0 lower boundary.
+score: 0
+location: No painful site
+quality: No pain
+intervention: Routine comfort assessment
+
+Respiratory
+Nov 18 · 19:45 · Sarah Miller
+
+status: Requires follow-up
+detail: 演示测试：记录呼吸评估，下一班复核。
+
+Intake & output
+12-hour rolling shift intake / output
+0 / 0 mL
+24-hour intake
+0 mL
+24-hour output
+0 mL
+24-hour net balance
+0 mL
++ Document I/O
+Oral fluids · 165 mL
+
+Intake · Dec 11 · 22:00
+
+Urine · 150 mL
+
+Output · Dec 11 · 21:55
+
+Oral fluids · 400 mL
+
+Intake · Dec 11 · 21:54
+
+Other output · 10 mL
+
+Output · Dec 11 · 21:53
+
+Drain output · 30 mL
+
+Output · Dec 11 · 21:52
+
+Emesis · 20 mL
+
+Output · Dec 11 · 21:52
+
+Urine · 300 mL
+
+Output · Dec 11 · 17:46
+
+Other intake · 25 mL
+
+Intake · Dec 11 · 17:45
+
+Enteral feeding · 50 mL
+
+Intake · Dec 11 · 17:45
+
+IV fluids · 100 mL
+
+Intake · Dec 11 · 17:44

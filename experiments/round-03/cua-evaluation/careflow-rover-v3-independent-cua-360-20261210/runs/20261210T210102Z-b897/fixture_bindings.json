@@ -5019,9 +5019,39 @@
       "patient_id": 1,
       "targets": {
         "marker": "CFR3_20261210T210102Z-b897_CFR3-336_A01",
-        "state": "Signed; stale second form rejected"
+        "state": "Signed; stale second form rejected",
+        "note_id": 61
       },
       "evidence_scope": "Observed in current browser session; see per-case evidence."
+    },
+    "CFR3-345": {
+      "patient_id": 1,
+      "account": "nurse01.demo",
+      "observation_id": 238,
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-345_A01",
+      "values": {
+        "HR": 145,
+        "BP": "120/80",
+        "RR": 20,
+        "temperature_C": 37,
+        "SpO2": 88,
+        "pain": 0
+      },
+      "state": "saved;reloadconfirmed"
+    },
+    "CFR3-349": {
+      "patient_id": 1,
+      "account": "nurse01.demo",
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-349_A01",
+      "state": "unsaved1272characters;nativeconfirmdismiss timeout;freshnotespage0matches;oldtabpreserved"
+    },
+    "CFR3-360": {
+      "patient_id": 1,
+      "setup_account": "nurse01.demo",
+      "test_account": "admin.demo",
+      "note_id": 62,
+      "marker": "CFR3_20261210T210102Z-b897_CFR3-360_A01",
+      "state": "Draft;navigationrefreshreloginpersistedonce"
     }
   },
   "consumed_records": [],

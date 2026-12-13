@@ -1,0 +1,76 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 33 unread":
+    - /url: /notifications
+    - generic: "33"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - generic: ROVER · BEDSIDE WORKSPACE
+  - heading "Your workspace" [level=1]
+  - paragraph: Everything you need to keep care moving.
+  - strong: Sunday, Dec 13
+  - text: Day shift · 07:00 – 19:00
+  - link "Shift handoff Review and acknowledge incoming SBAR.":
+    - /url: /handoffs
+    - heading "Shift handoff" [level=3]
+    - paragraph: Review and acknowledge incoming SBAR.
+  - link "Notifications Changes that need your attention.":
+    - /url: /notifications
+    - heading "Notifications" [level=3]
+    - paragraph: Changes that need your attention.
+  - link "Demo guide Workflows, roles, and safety scenarios.":
+    - /url: /guide
+    - heading "Demo guide" [level=3]
+    - paragraph: Workflows, roles, and safety scenarios.
+  - link "My worklist Organize the next steps in your shift.":
+    - /url: /brain
+    - heading "My worklist" [level=3]
+    - paragraph: Organize the next steps in your shift.
+  - link "Bedside verification Synthetic barcode identification.":
+    - /url: /scan
+    - heading "Bedside verification" [level=3]
+    - paragraph: Synthetic barcode identification.
+  - link "Care team Connect with your clinical colleagues.":
+    - /url: /chat
+    - heading "Care team" [level=3]
+    - paragraph: Connect with your clinical colleagues.
+  - button "Change availability"
+  - button "Mobile Preview"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

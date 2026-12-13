@@ -1,0 +1,1 @@
+[{"height":44,"label":"Close dialog","text":"×","width":44},{"height":44,"label":null,"text":"Cancel","width":73.28125},{"height":44,"label":null,"text":"Save documentation","width":154.39584350585938}]

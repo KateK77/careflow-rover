@@ -1,0 +1,847 @@
+[
+  {
+    "path": "evidence/CFR3-321-list-0.txt",
+    "sha256": "c6c3735e5e502951d55d1451ba8e8139c993f08359daa153f5af5c752770dd5c",
+    "bytes": 3868
+  },
+  {
+    "path": "evidence/CFR3-321-list-1.jpg",
+    "sha256": "626d042bd458f4ebd703d942ba133a12cded52d4b8979883f4feb12e670109cc",
+    "bytes": 50411
+  },
+  {
+    "path": "evidence/CFR3-322-policy-README.txt",
+    "sha256": "73e56088a58c1e9185dd9e7261e6a28ed6372bbea9c0ad88c3f5617de13bbb46",
+    "bytes": 361
+  },
+  {
+    "path": "evidence/CFR3-322-policy-architecture.txt",
+    "sha256": "0556ff1b5f580d54ecd6f3e6e26e50c0f0ecc080e7fc70d41613bd9cdc169885",
+    "bytes": 616
+  },
+  {
+    "path": "evidence/CFR3-322-policy-workflows.txt",
+    "sha256": "801f9f066d84f88dd0d537bb157e50842e0a3963354cc0fb2b6513708b353b59",
+    "bytes": 456
+  },
+  {
+    "path": "evidence/CFR3-323-admin-audit-0.jpg",
+    "sha256": "ec3e405a0316db981468ce04ae513555fa44793bf19c3de45f42487f962f2c33",
+    "bytes": 55969
+  },
+  {
+    "path": "evidence/CFR3-323-admin-audit-1.txt",
+    "sha256": "46ae5b6008a919a1d3ebf1e85b524f99b18e25c09d30df202b971b02c987c0c9",
+    "bytes": 81702
+  },
+  {
+    "path": "evidence/CFR3-323-rn-denied-0.txt",
+    "sha256": "76a0498bab687cf073ee61d694211d8b1d1f77e566039a75bebc0de8548daf55",
+    "bytes": 1215
+  },
+  {
+    "path": "evidence/CFR3-323-rn-denied-1.jpg",
+    "sha256": "71c2f8548b01517fe342296b07e9666e28ef30237a9d5ec4baf41f71aabc0fd0",
+    "bytes": 30337
+  },
+  {
+    "path": "evidence/CFR3-323-rn-identity-0.txt",
+    "sha256": "e0c3c56f5c9959ee2a55123f863798c575ceeeb3b8842f59ad211ad328327418",
+    "bytes": 111
+  },
+  {
+    "path": "evidence/CFR3-324-object-search-0.txt",
+    "sha256": "d056c8351316ceaf2b468727c963ba164cd46c92bc675963be590f1b6ecf4a4b",
+    "bytes": 2134
+  },
+  {
+    "path": "evidence/CFR3-324-object-search-1.txt",
+    "sha256": "2ce3ccd09103440ca923db507d9eb9312056e464c71b4b2fca1936ba234a6a06",
+    "bytes": 14053
+  },
+  {
+    "path": "evidence/CFR3-324-object-search-2.jpg",
+    "sha256": "2df8cbbbf1b4913190c42d672c1327434b8b06a1d75961f38771c987d9af4808",
+    "bytes": 57605
+  },
+  {
+    "path": "evidence/CFR3-325-actor-filter-0.txt",
+    "sha256": "18426418b8a95cf507dd23c34ca4a2cfdcd37538fdf9fe84c3a5bf9c8f23f764",
+    "bytes": 58387
+  },
+  {
+    "path": "evidence/CFR3-325-actor-filter-1.jpg",
+    "sha256": "15842a4cf5ae326b27963991d363aab3869d8aa2b0a7f1c432185e810c886667",
+    "bytes": 55908
+  },
+  {
+    "path": "evidence/CFR3-326-denial-fields-0.txt",
+    "sha256": "7f319bbabd6c9df8d11343985f448a4dcc5d3c000d4e8a921f5b9d11e2feae47",
+    "bytes": 18979
+  },
+  {
+    "path": "evidence/CFR3-326-denial-fields-1.jpg",
+    "sha256": "7f9465888b2bde80d4aa1dcb67dbf9c6c253d90a7fcab5f3f44c15abf94b27bf",
+    "bytes": 57406
+  },
+  {
+    "path": "evidence/CFR3-326-denial-fields-2.txt",
+    "sha256": "aceeb9fc43d235a102824c64aaf3781afb85ad66ac5f6da8e235aed8fbd5e62f",
+    "bytes": 3625
+  },
+  {
+    "path": "evidence/CFR3-326-success-fields-0.txt",
+    "sha256": "51b4369d42738947bd4cab7586ac39152b8786a2f468df4d23d98230290e8ef6",
+    "bytes": 45
+  },
+  {
+    "path": "evidence/CFR3-326-success-fields-1.jpg",
+    "sha256": "da15c245d6d67f52b5eb2375409d5d13434d6f57554e10c151997d370d5d3122",
+    "bytes": 42225
+  },
+  {
+    "path": "evidence/CFR3-327-audit-baseline-0.txt",
+    "sha256": "89fbcecf17e3ba837a9f40dac2779962c0b2b21c09be5a4cf9a4a0db019a9bba",
+    "bytes": 21200
+  },
+  {
+    "path": "evidence/CFR3-327-audit-rejected-0.jpg",
+    "sha256": "e377256fa456b2e28ba0dda5b26be85b72df0aa8fa8bdc74cea7995b012c8226",
+    "bytes": 57409
+  },
+  {
+    "path": "evidence/CFR3-327-audit-rejected-1.txt",
+    "sha256": "334236a9408aa9ed324a96cdb4640bc4b4028009618a89beb47f6e442a23e467",
+    "bytes": 3800
+  },
+  {
+    "path": "evidence/CFR3-327-baseline-0.txt",
+    "sha256": "5ad44935483013f4a558d4120d1c02ec57b140d1d688c9adcc5180ae5d507b09",
+    "bytes": 4163
+  },
+  {
+    "path": "evidence/CFR3-327-no-administration-0.txt",
+    "sha256": "51100612812e7551f91f06f8425a85a1845dd6d49af518cba6e3192f8045b780",
+    "bytes": 3086
+  },
+  {
+    "path": "evidence/CFR3-327-no-administration-1.jpg",
+    "sha256": "573a255f6387ec7569027f837444560b842ac0b2564bb3878547ed7c04d25412",
+    "bytes": 49295
+  },
+  {
+    "path": "evidence/CFR3-327-rejected-0.txt",
+    "sha256": "b607882d4ae390caec1f886b04e59ce5cb5b3297ac87fbcc07aa402a5db5ab24",
+    "bytes": 4389
+  },
+  {
+    "path": "evidence/CFR3-327-rejected-1.jpg",
+    "sha256": "6ab51c8607090335774c0e3d22bcc62b0276f18054b01d66c23e5371cc3211b3",
+    "bytes": 44197
+  },
+  {
+    "path": "evidence/CFR3-327-wrong-barcode-0.txt",
+    "sha256": "5886c899dbf0b6e3b2e7a73292951c5e123df1e5815f01d7fcaaa83bec009e03",
+    "bytes": 4301
+  },
+  {
+    "path": "evidence/CFR3-327-wrong-barcode-1.jpg",
+    "sha256": "34027f860e8241a875c446f2805dc015eaedd20e4683d7d914ecda504b69ec18",
+    "bytes": 42799
+  },
+  {
+    "path": "evidence/CFR3-328-audit-0.txt",
+    "sha256": "ef907f762435c07671351f61fca46eb07a3dc19552ab47c866a2b587bfee4644",
+    "bytes": 21202
+  },
+  {
+    "path": "evidence/CFR3-328-audit-1.jpg",
+    "sha256": "d056f948f10473ab6d0c3b6f9e63883368e64fc79caabc32c87e4773dac1a97e",
+    "bytes": 55429
+  },
+  {
+    "path": "evidence/CFR3-328-before-denial-0.txt",
+    "sha256": "e0c3c56f5c9959ee2a55123f863798c575ceeeb3b8842f59ad211ad328327418",
+    "bytes": 111
+  },
+  {
+    "path": "evidence/CFR3-328-patient-denial-0.txt",
+    "sha256": "5c69f454b801f6b4717927091e8c7d9f6a37dfce87bd3abda45c0657f501dc1c",
+    "bytes": 1244
+  },
+  {
+    "path": "evidence/CFR3-328-patient-denial-1.jpg",
+    "sha256": "b55cb80d1d6eda3ab2854e190658431fdb82ac3fd2070f4cf943f284aea6ddb5",
+    "bytes": 31001
+  },
+  {
+    "path": "evidence/CFR3-329-readonly-ui-0.txt",
+    "sha256": "77ac51ef6c4c825bdfc5a688ed3d313da817663b4502560ee90e420dad751803",
+    "bytes": 34
+  },
+  {
+    "path": "evidence/CFR3-329-readonly-ui-1.jpg",
+    "sha256": "d056f948f10473ab6d0c3b6f9e63883368e64fc79caabc32c87e4773dac1a97e",
+    "bytes": 55429
+  },
+  {
+    "path": "evidence/CFR3-329-readonly-ui-2.txt",
+    "sha256": "9b13c264be75bda3494e7be9e8a2bbec4be6db3761c05e710f312ffaabf0daf0",
+    "bytes": 81758
+  },
+  {
+    "path": "evidence/CFR3-330-audit-0.txt",
+    "sha256": "d498d4a99de690c7a954174dc2bdd433178e537fab8a561fbdb14ad4a8eda902",
+    "bytes": 21205
+  },
+  {
+    "path": "evidence/CFR3-330-audit-1.jpg",
+    "sha256": "10418599224d7df4ddd9d1b65218bf6a1a4fefa4f85759692d2115545675c65b",
+    "bytes": 55694
+  },
+  {
+    "path": "evidence/CFR3-330-failed-login-0.txt",
+    "sha256": "d384ecd7d37b1b282902c69f24b8b4ff83e73f2aa61c8d2822784e42ec36cf59",
+    "bytes": 3347
+  },
+  {
+    "path": "evidence/CFR3-330-failed-login-1.jpg",
+    "sha256": "89c7407971df0c2e3afda55834057bf3877e83df763989563af97d005a19dc14",
+    "bytes": 37596
+  },
+  {
+    "path": "evidence/CFR3-331-denied-0.txt",
+    "sha256": "76a0498bab687cf073ee61d694211d8b1d1f77e566039a75bebc0de8548daf55",
+    "bytes": 1215
+  },
+  {
+    "path": "evidence/CFR3-331-denied-1.jpg",
+    "sha256": "71c2f8548b01517fe342296b07e9666e28ef30237a9d5ec4baf41f71aabc0fd0",
+    "bytes": 30337
+  },
+  {
+    "path": "evidence/CFR3-331-menu-0.txt",
+    "sha256": "05478bb190475253aa87e84d1b9c73fa6bf6a9cd4099e282ac3464e7fafe2d6d",
+    "bytes": 2428
+  },
+  {
+    "path": "evidence/CFR3-331-menu-1.jpg",
+    "sha256": "1f9409b78a3b779d3506fa6956c0cf1100ff5d778f0e0cf22e3bf57f640c50cb",
+    "bytes": 54147
+  },
+  {
+    "path": "evidence/CFR3-332-baseline-0.jpg",
+    "sha256": "6c3440479553fa2b96f16f0859d245d50544452286bc670185236023a37ccb79",
+    "bytes": 42616
+  },
+  {
+    "path": "evidence/CFR3-332-baseline-1.txt",
+    "sha256": "3546cc9988685c61640d584e20958d9cabe6ea3773cc1b385c156a0a18ee9664",
+    "bytes": 3636
+  },
+  {
+    "path": "evidence/CFR3-332-refreshed-0.jpg",
+    "sha256": "009099797e8bf50e761454cdf831b8cbf353f7d188c51ce3b51bffc78cb16482",
+    "bytes": 45372
+  },
+  {
+    "path": "evidence/CFR3-332-refreshed-1.txt",
+    "sha256": "f3e7c1714eee53194355a2c8fb68f58c291f48ce077431f062abb6c85a0737fd",
+    "bytes": 184
+  },
+  {
+    "path": "evidence/CFR3-332-refreshed-2.txt",
+    "sha256": "6b415a02bf97b1d18bce7e3e3694fc0341371111c988f286479cbf2e24ac50f2",
+    "bytes": 639
+  },
+  {
+    "path": "evidence/CFR3-332-saved-0.txt",
+    "sha256": "4058169d226ae04d4188efd7c1ed664b907f9b29e5155dc489df232e5e8b10db",
+    "bytes": 3393
+  },
+  {
+    "path": "evidence/CFR3-334-authorized-0.txt",
+    "sha256": "02597e4ac6f0cb5d5d8bd0f8a3e7acc3c43173b06e737e1cd42c326f17cc5ca5",
+    "bytes": 157
+  },
+  {
+    "path": "evidence/CFR3-334-authorized-1.jpg",
+    "sha256": "f40ae77e91abbfab9ecf25f16521f0d09b6882693887fd7e98eca50d0b406171",
+    "bytes": 52294
+  },
+  {
+    "path": "evidence/CFR3-334-chart-denied-0.txt",
+    "sha256": "c1e2fb30d816df5644aa72d849aef0f25a0e2ee8821ea691a1e0588bcc02b699",
+    "bytes": 1207
+  },
+  {
+    "path": "evidence/CFR3-334-chart-denied-1.jpg",
+    "sha256": "4634233bd37e5f8373bf6c53a5150ccfde063d51ff9b5fc4edb8dcc036ad32df",
+    "bytes": 30588
+  },
+  {
+    "path": "evidence/CFR3-334-file-denied-0.txt",
+    "sha256": "0d676921cfa5cdba8156e47854313ccfe8059bdee85decb5f271f725f0ec99c4",
+    "bytes": 117
+  },
+  {
+    "path": "evidence/CFR3-334-file-denied-1.jpg",
+    "sha256": "47df5b353e012ca6e78c344fd579efc5644976d21699fbb3f64cee7490815533",
+    "bytes": 12955
+  },
+  {
+    "path": "evidence/CFR3-334-other-account-0.txt",
+    "sha256": "a21161128570813213e104ff07cdb84bffc9ee9bf876888c98c6ae9dc346eb8b",
+    "bytes": 102
+  },
+  {
+    "path": "evidence/CFR3-336-conflict-0.txt",
+    "sha256": "1251452bf791f723c3a1eff3ccfebe3c9188e77ea6e56812b941396c323732bf",
+    "bytes": 4132
+  },
+  {
+    "path": "evidence/CFR3-336-conflict-1.jpg",
+    "sha256": "ee764bd06a4be95e1c4c207a04846264ab49e17daf9f93574ce5eca90c9b4f7b",
+    "bytes": 36360
+  },
+  {
+    "path": "evidence/CFR3-336-first-signed-0.txt",
+    "sha256": "8836ed8412c89530306ad2b77f9545ab8e01379b12ff4463b4272a42f00e21f1",
+    "bytes": 173
+  },
+  {
+    "path": "evidence/CFR3-336-first-signed-1.jpg",
+    "sha256": "225edd2277973bd6c7c2455b970d1459b6ac4151421bcae12a7515f970f08f8d",
+    "bytes": 48770
+  },
+  {
+    "path": "evidence/CFR3-336-permission-0.txt",
+    "sha256": "5c69f454b801f6b4717927091e8c7d9f6a37dfce87bd3abda45c0657f501dc1c",
+    "bytes": 1244
+  },
+  {
+    "path": "evidence/CFR3-336-permission-1.jpg",
+    "sha256": "b55cb80d1d6eda3ab2854e190658431fdb82ac3fd2070f4cf943f284aea6ddb5",
+    "bytes": 31001
+  },
+  {
+    "path": "evidence/CFR3-336-required-input-0.txt",
+    "sha256": "97912abcdc79a68b4407bac30408d1ea1595c7f3be918fd1a1f3021919cba685",
+    "bytes": 3826
+  },
+  {
+    "path": "evidence/CFR3-336-required-input-1.txt",
+    "sha256": "33ce13418b856ce8d2b5a0ca64ffaf595900b2e908b026af7b4bf13b1eb6e258",
+    "bytes": 66
+  },
+  {
+    "path": "evidence/CFR3-336-required-input-2.jpg",
+    "sha256": "6a726ee352d631061a62e48cb4183a4cbe12b98e5c5fc878085a5eca9997ffb1",
+    "bytes": 34095
+  },
+  {
+    "path": "evidence/CFR3-336-stale-form-0.txt",
+    "sha256": "f7c93f07e29311bcebc6386d642969b7a8b86149e79c14b43523b88eb9f9cbb0",
+    "bytes": 180
+  },
+  {
+    "path": "evidence/CFR3-336-stale-form-1.txt",
+    "sha256": "d0294bf705c803d1882a30047ca65ced32c589e47c5022ba72409a6bf17432fb",
+    "bytes": 4077
+  },
+  {
+    "path": "evidence/CFR3-336-stale-form-2.jpg",
+    "sha256": "1a46203356c16d131dbac2d41ea032f13d336e2d147b7508acb514c97667f291",
+    "bytes": 33954
+  },
+  {
+    "path": "evidence/CFR3-337-patients-0.txt",
+    "sha256": "a1bb606cacdab90d4759e26272e44aba5ab9f670971c31c8864b56431bfe7985",
+    "bytes": 6625
+  },
+  {
+    "path": "evidence/CFR3-337-patients-1.txt",
+    "sha256": "09974a8d8a63e58a4abeb573b4201f0167b2b6d5a57f11e8add4e6ab8e9b715e",
+    "bytes": 47
+  },
+  {
+    "path": "evidence/CFR3-337-patients-2.jpg",
+    "sha256": "10bc765e097850d4f7666b56d4e3b88c0c115c2c8f01cd6bdef27e42507e0d78",
+    "bytes": 53810
+  },
+  {
+    "path": "evidence/CFR3-337-viewport-check-0.txt",
+    "sha256": "cfcf6c397a9fc6f1caf3155a8dbaabe699f8ba26dffc9a987876f4f166b5d9b5",
+    "bytes": 76
+  },
+  {
+    "path": "evidence/CFR3-338-340-viewport-check-0.txt",
+    "sha256": "505fed859beb7e9d2b807035f34d048b3d02dafeeb2c4d07bd28fd116195eb43",
+    "bytes": 60
+  },
+  {
+    "path": "evidence/CFR3-338-340-viewport-check-1.txt",
+    "sha256": "3ed5b4cc8c99b7f1a3405dad7d256d6340bbb7c72c9f148c90df49541f654596",
+    "bytes": 60
+  },
+  {
+    "path": "evidence/CFR3-338-340-viewport-check-2.txt",
+    "sha256": "b7a18bd5d5eff3f95de14147aa4b323ca8cc6f79e4a6588d7fba2d1d32a8871d",
+    "bytes": 60
+  },
+  {
+    "path": "evidence/CFR3-341-brain-0.txt",
+    "sha256": "1dc8bc1906be171493d0037ed94173f91fccb3657cff0041bea004e6ea8699b2",
+    "bytes": 28
+  },
+  {
+    "path": "evidence/CFR3-341-brain-1.txt",
+    "sha256": "47a820e8fd9cdee42629d8dd6ad09a77522a70af2addbaaa01a35fd82744f1a4",
+    "bytes": 12615
+  },
+  {
+    "path": "evidence/CFR3-341-brain-2.jpg",
+    "sha256": "fcf1851a4eff1985055bcc2ee8b4775a3bcb746cf107d16b836a6c4f37601dcd",
+    "bytes": 52561
+  },
+  {
+    "path": "evidence/CFR3-341-chart-0.txt",
+    "sha256": "6ac256a2d107aaea8fc560e3a8515bccd231669a6e26bb7cdfe2b399f33b1956",
+    "bytes": 4411
+  },
+  {
+    "path": "evidence/CFR3-341-chart-1.jpg",
+    "sha256": "1acb2be057e00d000d2389c6b9ee64e81a233de5be79f18756c9e0ba1365b8ab",
+    "bytes": 49360
+  },
+  {
+    "path": "evidence/CFR3-341-chat-0.txt",
+    "sha256": "84b30cf3d3420b7d3b5ba21b87f6b10826fc5700d02236e9e5cf67dba060e76a",
+    "bytes": 1522
+  },
+  {
+    "path": "evidence/CFR3-341-chat-1.jpg",
+    "sha256": "7a2ecf5ffde50de7b7caab657ee41a46e51784e156d1b4b5b0aae18cb5614f77",
+    "bytes": 47502
+  },
+  {
+    "path": "evidence/CFR3-342-preview-0.txt",
+    "sha256": "a2e34d511403a6a8aa59205d0cb4f246d7a5562c9b8864cdd20a4b777c6916e8",
+    "bytes": 3651
+  },
+  {
+    "path": "evidence/CFR3-342-preview-1.jpg",
+    "sha256": "7c5d2e6cd36bef0369967d71f75dd145d4677a2c9d59199df87e428e08df73e1",
+    "bytes": 34021
+  },
+  {
+    "path": "evidence/CFR3-342-restored-0.txt",
+    "sha256": "b0be2e4bfe81613ad738cf0b506cf07a6f6e468aa61d6a9617418ad1850870aa",
+    "bytes": 42
+  },
+  {
+    "path": "evidence/CFR3-342-restored-1.txt",
+    "sha256": "e0c3c56f5c9959ee2a55123f863798c575ceeeb3b8842f59ad211ad328327418",
+    "bytes": 111
+  },
+  {
+    "path": "evidence/CFR3-342-restored-2.jpg",
+    "sha256": "1acb2be057e00d000d2389c6b9ee64e81a233de5be79f18756c9e0ba1365b8ab",
+    "bytes": 49360
+  },
+  {
+    "path": "evidence/CFR3-344-confirm-cancelled-0.txt",
+    "sha256": "516560aacbebcb1bc90ba6d200dbc205a2f6f2e2950259e816d18625e018531f",
+    "bytes": 406
+  },
+  {
+    "path": "evidence/CFR3-344-confirm-cancelled-resumed-0.txt",
+    "sha256": "d92f467748967c35f35f997ba29ce67729b833a844b3e00836136203b0664519",
+    "bytes": 34
+  },
+  {
+    "path": "evidence/CFR3-344-confirm-cancelled-resumed-1.jpg",
+    "sha256": "be1bc9e3fffbf4bd2b7f896cb74355a8df58caf6eb22d3481c6b696445acebe6",
+    "bytes": 33638
+  },
+  {
+    "path": "evidence/CFR3-344-confirm-cancelled-resumed-2.txt",
+    "sha256": "3c7de1f313b85a66070088ddc645a5d3b4494301367eba0b661191cb6b785072",
+    "bytes": 214
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-0.txt",
+    "sha256": "961bd58fd7046cdc059cfe5f956f1b1894aec010ee1acc36da58f94fdf933695",
+    "bytes": 31
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-1.txt",
+    "sha256": "f1984cd10d9ac1896f1a5932d335117e1a5c1fa75943c568dd6ea440df35d30c",
+    "bytes": 36
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-2.txt",
+    "sha256": "274abb6e9f4a183c21677a8567b64fb8ea729e8d7ae53fbf578f7630dd785e10",
+    "bytes": 18
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-3.jpg",
+    "sha256": "ea892eb3514a89dbe23256958929e687820127997384c35a826023d91992f593",
+    "bytes": 34188
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-4.txt",
+    "sha256": "0023411bf76c8ae14e31489378635118834b73d667dcf5630530432a0bba8d47",
+    "bytes": 14
+  },
+  {
+    "path": "evidence/CFR3-344-dialog-keys-5.txt",
+    "sha256": "7aa506b4d35f6d244347563e1e79b3effcfd7333e24651f905f617e97cfe9f2b",
+    "bytes": 194
+  },
+  {
+    "path": "evidence/CFR3-344-login-keyboard-0.txt",
+    "sha256": "83f5bfa6ad310613ba6cdb716dc7ab94742e00ec5478b6b2dcef7f5dd3706995",
+    "bytes": 37
+  },
+  {
+    "path": "evidence/CFR3-344-login-keyboard-1.jpg",
+    "sha256": "5b6386b2a55d2facb989040aaf6893acc2989054c450c72fda2ba331ba77d12b",
+    "bytes": 42385
+  },
+  {
+    "path": "evidence/CFR3-344-login-keyboard-2.txt",
+    "sha256": "367d8abe325aa25996044b60bfc6968aebbabc127189560b1b0ac70cb753b25b",
+    "bytes": 23
+  },
+  {
+    "path": "evidence/CFR3-344-login-keyboard-3.txt",
+    "sha256": "cabffd6b939dff686e565349052187d0c9659bae5a7865b26c79879303847149",
+    "bytes": 26
+  },
+  {
+    "path": "evidence/CFR3-344-nav-keyboard-0.txt",
+    "sha256": "3594b360ae06966f63d83b5ed357131fd08803ab5e0be53613d16e4da6313a34",
+    "bytes": 20
+  },
+  {
+    "path": "evidence/CFR3-344-nav-keyboard-1.jpg",
+    "sha256": "9babab691944956d6146f45fb5047b2ba7b76b9f56f200101359837c96bad1d3",
+    "bytes": 54698
+  },
+  {
+    "path": "evidence/CFR3-344-nav-keyboard-2.txt",
+    "sha256": "05478bb190475253aa87e84d1b9c73fa6bf6a9cd4099e282ac3464e7fafe2d6d",
+    "bytes": 2428
+  },
+  {
+    "path": "evidence/CFR3-344-note-dialog-0.txt",
+    "sha256": "99ef07afdb1999cf1e8f1abc2db6e7de605c3e807b554709e252c6433e9a941c",
+    "bytes": 4084
+  },
+  {
+    "path": "evidence/CFR3-344-note-dialog-1.jpg",
+    "sha256": "58d219def550104edf78164a02c9418bbe1941b89faf08dd0eec691ed355c392",
+    "bytes": 34115
+  },
+  {
+    "path": "evidence/CFR3-345-abnormal-history-0.txt",
+    "sha256": "399a193c5ac958111823b528fc1ad7465476689133b58dbf27aec4d7470ec484",
+    "bytes": 20019
+  },
+  {
+    "path": "evidence/CFR3-345-abnormal-input-0.txt",
+    "sha256": "5f0a3b455a65ebcb6b653d2070ef5caedeb87f62315e51fcfe20a0afa25e12f6",
+    "bytes": 405
+  },
+  {
+    "path": "evidence/CFR3-345-abnormal-saved-0.txt",
+    "sha256": "55890486e84d8614684b73e270fa0f19627df39005d9832468714a814f054e8b",
+    "bytes": 6605
+  },
+  {
+    "path": "evidence/CFR3-345-abnormal-saved-1.jpg",
+    "sha256": "7b4ca0809868c35fa4884000a3d8c913534c6b3e14645c110e87b5a7fb191252",
+    "bytes": 47322
+  },
+  {
+    "path": "evidence/CFR3-345-barcode-warning-0.txt",
+    "sha256": "f65d6eb06197b605fa865b5a3592932759994120d30e684f1fe0bb098a8f8d4b",
+    "bytes": 516
+  },
+  {
+    "path": "evidence/CFR3-345-barcode-warning-1.jpg",
+    "sha256": "4c43b2a417068c49cbd1c798de3a31c4c3ae96682ed5bb40e3a036d920a0a6b4",
+    "bytes": 37913
+  },
+  {
+    "path": "evidence/CFR3-345-persisted-0.jpg",
+    "sha256": "4648c2b61dcd2046d4bd0b830485b843fdfa7452df077b3af4dae0238fcdb6a4",
+    "bytes": 51383
+  },
+  {
+    "path": "evidence/CFR3-345-persisted-1.txt",
+    "sha256": "c2315ba158f7384f93fa21da4bb91d4fdb559dad58beab4e9a798d87dce3d736",
+    "bytes": 72
+  },
+  {
+    "path": "evidence/CFR3-345-persisted-2.txt",
+    "sha256": "65cb692d55100061116c7749d158b97a58e3199bd4e0a2f5805764103890776d",
+    "bytes": 525
+  },
+  {
+    "path": "evidence/CFR3-345-vitals-form-0.jpg",
+    "sha256": "bb30ff6703c2a1aca5489a92e4d7792f9d6c6065a2a26547d283546ea170fa24",
+    "bytes": 39573
+  },
+  {
+    "path": "evidence/CFR3-345-vitals-form-1.txt",
+    "sha256": "ddddac74a99b63a35fae85a01a3cee92d295c196c3c2ccdc847ba6dfbf39f660",
+    "bytes": 8
+  },
+  {
+    "path": "evidence/CFR3-345-vitals-form-2.txt",
+    "sha256": "e902e6ba1b8d7c08c06358a92a8811b1a00c3216897ac1a0f4cf75c4cfa8a694",
+    "bytes": 5647
+  },
+  {
+    "path": "evidence/CFR3-346-dialog-mar-dimensions-0.txt",
+    "sha256": "da3ca17c61440b5937e754a6a19c829400e95815dc35de66f0c7173023d9d18a",
+    "bytes": 204
+  },
+  {
+    "path": "evidence/CFR3-346-dialog-mar-dimensions-1.txt",
+    "sha256": "1942692dc1b43188b352d5dbf7f31045947dd474f23df6c59f949d8a3f1eb044",
+    "bytes": 35
+  },
+  {
+    "path": "evidence/CFR3-346-flowsheet-dimensions-0.txt",
+    "sha256": "870d4ec5b5b57205a1a0b8a0f44b02c1c2ea7b88294ae513d005cd87d80e50c6",
+    "bytes": 1894
+  },
+  {
+    "path": "evidence/CFR3-346-mar-dimensions-0.txt",
+    "sha256": "8ac72d4338f77b4faf291d46c0f60bab25cf5311e2c420277427dab387173f58",
+    "bytes": 419
+  },
+  {
+    "path": "evidence/CFR3-347-actions-visible-0.jpg",
+    "sha256": "16cf65e525b12211500ceba9e890a341b0cd01d078f30cb33ab8609793cad7a0",
+    "bytes": 49555
+  },
+  {
+    "path": "evidence/CFR3-347-actions-visible-1.txt",
+    "sha256": "0023411bf76c8ae14e31489378635118834b73d667dcf5630530432a0bba8d47",
+    "bytes": 14
+  },
+  {
+    "path": "evidence/CFR3-347-addendum-0.jpg",
+    "sha256": "a23b9ebaec27b64b596707a979e8014f6085ac5d17bf6e1866c83e45324b31ec",
+    "bytes": 28225
+  },
+  {
+    "path": "evidence/CFR3-347-addendum-1.txt",
+    "sha256": "e67a1150fcf6ec36d41839bd0580e0b0c9004474d6c2668ebfd77b2dd6346c2c",
+    "bytes": 159
+  },
+  {
+    "path": "evidence/CFR3-347-assessment-0.jpg",
+    "sha256": "f04a2123757d3960508beb85c6394af3e5cbfd3a46ba8f748ac2e3c2479b62d9",
+    "bytes": 34370
+  },
+  {
+    "path": "evidence/CFR3-347-assessment-1.txt",
+    "sha256": "23703c1ecc1679b8838e5cd8c02b65da4330e8b105798c6e9bc92baabef1547c",
+    "bytes": 411
+  },
+  {
+    "path": "evidence/CFR3-347-edit-history-0.txt",
+    "sha256": "6b18769bda4ebe61cad229f954ec4bcdf0dba3e76f9ccc91472d34640c66490f",
+    "bytes": 154
+  },
+  {
+    "path": "evidence/CFR3-347-edit-history-1.txt",
+    "sha256": "55cb1f717cb179e2c6ef8d430d06fdc19084a8f915fe261ffb79104c3a9b09db",
+    "bytes": 151
+  },
+  {
+    "path": "evidence/CFR3-347-io-0.txt",
+    "sha256": "2fcfe58a076327444ad99d8ebe253b5e0eba8bedcc2750ed26a0b1b9ea8ca456",
+    "bytes": 219
+  },
+  {
+    "path": "evidence/CFR3-347-io-1.jpg",
+    "sha256": "3c5f783e6f21a55452819d3c6da66679c89d8919f1b0caac78538cc3575a0572",
+    "bytes": 52295
+  },
+  {
+    "path": "evidence/CFR3-348-blood-baseline-0.txt",
+    "sha256": "df80ad5c8a9c153264f2ba5b2514f137cfa1ec0409d89db25148422eadbe1cf1",
+    "bytes": 2650
+  },
+  {
+    "path": "evidence/CFR3-349-current-screen-0.txt",
+    "sha256": "023f654694af2cf719d3863a9ab29bdf1b2de3b35286b6b951eb1ccf4bf7ba79",
+    "bytes": 91
+  },
+  {
+    "path": "evidence/CFR3-349-no-saved-record-0.txt",
+    "sha256": "e17d871dc34ef85e008a462e64b115d51d041a220f66e93bf6707f68a7d7d267",
+    "bytes": 154
+  },
+  {
+    "path": "evidence/CFR3-349-retain-discard-0.txt",
+    "sha256": "023f654694af2cf719d3863a9ab29bdf1b2de3b35286b6b951eb1ccf4bf7ba79",
+    "bytes": 91
+  },
+  {
+    "path": "evidence/CFR3-349-retained-0.txt",
+    "sha256": "8c46015c19763d27741e4c439171e2d53de676ca935c1b9ca346d44148ba2991",
+    "bytes": 155
+  },
+  {
+    "path": "evidence/CFR3-349-unsaved-confirm-0.jpg",
+    "sha256": "9dcb10164e1d538f55977e89b479e8369be443bb5d349f8eb52e87cc5a91e7a5",
+    "bytes": 52809
+  },
+  {
+    "path": "evidence/CFR3-349-unsaved-confirm-1.txt",
+    "sha256": "213f4cc10cbce5148b5501a14f4748f20796076d016305e028860a90ae73c1be",
+    "bytes": 128
+  },
+  {
+    "path": "evidence/CFR3-349-unsaved-confirm-2.txt",
+    "sha256": "ddddac74a99b63a35fae85a01a3cee92d295c196c3c2ccdc847ba6dfbf39f660",
+    "bytes": 8
+  },
+  {
+    "path": "evidence/CFR3-353-guide-0.txt",
+    "sha256": "0538b201e26d36ed992a6a265a93fefa8a4f9e05bbea85b4f53c988630dc2118",
+    "bytes": 107
+  },
+  {
+    "path": "evidence/CFR3-353-guide-1.txt",
+    "sha256": "4701f402eaff04b1502ef879def89188161e4a2581643cc91a4c160ca4393c37",
+    "bytes": 25710
+  },
+  {
+    "path": "evidence/CFR3-353-guide-2.jpg",
+    "sha256": "3b247194b0075373dbb57e5bb2eab794d3a4063bc3b03616c48debf3932ee149",
+    "bytes": 53799
+  },
+  {
+    "path": "evidence/CFR3-353-guide-content-0.txt",
+    "sha256": "8063edef9425ea04b424c2903d5dc90bb6a15c3cdcdae496aa8d7ee488f40303",
+    "bytes": 5199
+  },
+  {
+    "path": "evidence/CFR3-353-guide-content-1.jpg",
+    "sha256": "3547a4a75432cfea84d4f4f2013678f02ce99cd83961202168c58cae2b30d460",
+    "bytes": 56640
+  },
+  {
+    "path": "evidence/CFR3-354-README-reference.txt",
+    "sha256": "019911fbba6509902b36c391ca4122cbdcd77d9832335354631982a59d04ec8a",
+    "bytes": 15375
+  },
+  {
+    "path": "evidence/CFR3-354-insulin-mapping-0.txt",
+    "sha256": "d8c884b71ec1b4a1d87497adba870d6a7be05569f71630426970d021d63e57fe",
+    "bytes": 3581
+  },
+  {
+    "path": "evidence/CFR3-354-lab-handoff-mapping-0.txt",
+    "sha256": "4d42c84e0582099936d299a34421f72420b83c8f8d2f8baf62f4c447af942981",
+    "bytes": 2495
+  },
+  {
+    "path": "evidence/CFR3-354-lab-handoff-mapping-1.txt",
+    "sha256": "c3d9669fb1290432323c0e18932353db533e122c562045fae839cfb7e662eb06",
+    "bytes": 4262
+  },
+  {
+    "path": "evidence/CFR3-354-mar-mapping-0.txt",
+    "sha256": "29878a596cffd1f76ae77103ef6740bf5413919511dde68f30450e38c79a0e38",
+    "bytes": 2687
+  },
+  {
+    "path": "evidence/CFR3-354-scenario-bindings.json",
+    "sha256": "aaabf256c36506747130c185e3a464e9bda76450e853efb11c7ee79ba8639ba9",
+    "bytes": 2461
+  },
+  {
+    "path": "evidence/CFR3-356-admin-navigation-0.jpg",
+    "sha256": "1a3a179a3b67f0d5f3ce7efeab4d994d7cb50dbf5494307a0db68c9aa58ed3af",
+    "bytes": 48535
+  },
+  {
+    "path": "evidence/CFR3-356-admin-navigation-1.txt",
+    "sha256": "bcebe59891748c7d82875468631cce555699fbbbd8bde629c7123ad912adba61",
+    "bytes": 78
+  },
+  {
+    "path": "evidence/CFR3-356-admin-navigation-2.txt",
+    "sha256": "c6ae55e4010e2a05baa2b947f57eac072266f1fd7e5c95d270e824be60c05f50",
+    "bytes": 536
+  },
+  {
+    "path": "evidence/CFR3-356-admin-settings-0.txt",
+    "sha256": "6ca58fba0c0ba6db7b9fafef7d59d473c9ad2aa1fd94e968957ae30fbd3a9adc",
+    "bytes": 81855
+  },
+  {
+    "path": "evidence/CFR3-360-after-navigation-0.txt",
+    "sha256": "591c6b46a261a878effaca547787c8aa89e793e28691e2c593cc2dd514ba4db6",
+    "bytes": 415
+  },
+  {
+    "path": "evidence/CFR3-360-after-refresh-0.txt",
+    "sha256": "3d79b951c2ae643f97b415e6d8fe9ed48f5c8750027117a6f5331c7ae65381b9",
+    "bytes": 196
+  },
+  {
+    "path": "evidence/CFR3-360-after-relogin-0.txt",
+    "sha256": "72367c9f544977929b0fadc5d46fb9aff441dfde2bede6be8c89be041f9e31a3",
+    "bytes": 582
+  },
+  {
+    "path": "evidence/CFR3-360-after-relogin-1.jpg",
+    "sha256": "4a41e24220eacb102f28a3f09dd5f59c299ad444d46a20469cfd7f08bace09c3",
+    "bytes": 45376
+  },
+  {
+    "path": "evidence/CFR3-360-created-0.txt",
+    "sha256": "8ee6358ee12c53d61b0356f36497750d55cc4e032212865614504c3fa2c0c802",
+    "bytes": 148
+  },
+  {
+    "path": "evidence/CFR3-360-created-1.txt",
+    "sha256": "27a84e99ab1929648ef79f3bbbe48d1d2ca9c24ffce21a1c17ede0627d4cbf8f",
+    "bytes": 604
+  },
+  {
+    "path": "evidence/CFR3-360-navigation-0.txt",
+    "sha256": "3d79b951c2ae643f97b415e6d8fe9ed48f5c8750027117a6f5331c7ae65381b9",
+    "bytes": 196
+  },
+  {
+    "path": "evidence/CFR3-360-navigation-1.txt",
+    "sha256": "b0be2e4bfe81613ad738cf0b506cf07a6f6e468aa61d6a9617418ad1850870aa",
+    "bytes": 42
+  },
+  {
+    "path": "evidence/CFR3-360-navigation-2.txt",
+    "sha256": "70b925bba435fea746e9739b49667efba7eba7d1e968f5509204a8f4218feaf5",
+    "bytes": 29
+  },
+  {
+    "path": "evidence/CFR3-360-navigation-3.txt",
+    "sha256": "b1185b102d347315d17196a6a2f5ba40d6bfd571a56ec46d1b722d38f3c71ea2",
+    "bytes": 28
+  },
+  {
+    "path": "evidence/CFR3-360-setup-complete-0.jpg",
+    "sha256": "dd2cef2c0296fd88d1bacc4804a99eb1a0c18be2edfcf14dc0ec4fe9abc062c7",
+    "bytes": 49123
+  }
+]

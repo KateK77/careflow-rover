@@ -1,0 +1,133 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 33 unread":
+    - /url: /notifications
+    - generic: "33"
+  - generic: JN
+  - strong: Jordan Nurse01
+  - generic: Registered Nurse
+  - generic: nurse01.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: EC
+  - heading "Emily Carter" [level=3]
+  - paragraph: 68 years · Female · DOB 1958-01-05 · SYN-10027
+  - generic: 412B
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Jordan Nurse01
+  - generic: "Allergy: Penicillin · Rash"
+  - generic: Fall risk
+  - generic: Contact precautions
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/1/summary
+    - link "MAR":
+      - /url: /patients/1/mar
+    - link "Flowsheets":
+      - /url: /patients/1/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/1/orders
+    - link "Notes":
+      - /url: /patients/1/notes
+    - link "Handoff":
+      - /url: /patients/1/handoff
+    - link "LDAs":
+      - /url: /patients/1/lda
+    - link "Images":
+      - /url: /patients/1/images
+    - link "Blood":
+      - /url: /patients/1/blood
+    - link "Timeline":
+      - /url: /patients/1/timeline
+    - link "Operations":
+      - /url: /patients/1/operations
+  - heading "Clinical notes" [level=2]
+  - paragraph: Signed documentation is preserved. Addenda remain linked.
+  - button "+ New note"
+  - heading "Documentation history" [level=2]
+  - article:
+    - generic: Signed
+    - text: Nursing · Jordan Nurse01 · Dec 13 · 16:35
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-336_A01 synthetic note for state-conflict feedback only.
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: Nursing · Jordan Nurse01 · Dec 13 · 16:33
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-332_A01 <b>CFR_LITERAL</b> synthetic plain-text output test.
+    - button "Edit draft"
+    - button "Sign note"
+    - button "Revision history"
+  - article:
+    - generic: Draft
+    - text: "Nursing · Sarah Miller · Nov 18 · 19:55 · Addendum to #41"
+    - paragraph: 演示测试：补充交班注意事项，原签署记录保持不变
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Nov 18 · 19:51
+    - paragraph: 演示测试：护理观察已复核，准备签署。
+    - button "Add addendum"
+    - button "Revision history"
+  - article:
+    - generic: Signed
+    - text: Nursing · Sarah Miller · Nov 16 · 19:12
+    - paragraph: Patient alert and oriented. Cough and shortness of breath. Plan reviewed; safety precautions maintained.
+    - button "Add addendum"
+    - button "Revision history"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "New clinical note":
+  - generic: CAREFLOW WORKFLOW
+  - heading "New clinical note" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: Emily Carter
+  - text: · SYN-10027 · 412B
+  - text: "Allergy: Penicillin"
+  - text: Note type
+  - combobox "Note type":
+    - option "Nursing" [selected]
+    - option "Progress"
+    - option "Education"
+  - text: Note content
+  - textbox "Note content"
+  - alert
+  - button "Cancel"
+  - button "Save draft"

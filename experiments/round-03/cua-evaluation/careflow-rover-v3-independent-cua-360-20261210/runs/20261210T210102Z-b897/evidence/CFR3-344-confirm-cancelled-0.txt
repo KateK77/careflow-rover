@@ -1,0 +1,3 @@
+Error: Chat API request timed out.
+locator.press failed for selector internal:role=button[name="Close dialog"s]
+Locator diagnostics: {"kind":"action_failed","action":"press","locator":"internal:role=button[name=\"Close dialog\"s]","matchCount":1,"matches":[{"ariaLabel":"Close dialog","disabled":false,"role":null,"tag":"button","text":"×","type":null,"visible":true}],"visibleCount":1,"truncated":false}

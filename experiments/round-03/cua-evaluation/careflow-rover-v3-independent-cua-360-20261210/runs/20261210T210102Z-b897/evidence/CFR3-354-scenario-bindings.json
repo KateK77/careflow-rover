@@ -1,0 +1,65 @@
+{
+  "scope": "Documentation and visible-record localization only, not re-execution of safety cases. Expired/consumed original fixtures recorded as usability gaps; no reset or fabricated IDs.",
+  "mappings": [
+    {
+      "scenario": "Allergy",
+      "identifier": "Emily SYN-10027; Penicillin / Amoxicillin",
+      "current_state": "Currentpatientheader and activeCFR3-088order; originalseedexpired"
+    },
+    {
+      "scenario": "Wrong barcode",
+      "identifier": "PAT-SYN-WRONG / MED-SYN-WRONG",
+      "current_state": "Guide and current345wrongpatient validation"
+    },
+    {
+      "scenario": "Administered",
+      "identifier": "Emily Azithromycin CFR3-309; priorNov18seed",
+      "current_state": "CurrentMAR Administered"
+    },
+    {
+      "scenario": "Discontinued",
+      "identifier": "Emily Albuterol",
+      "current_state": "CurrentMAR Discontinued"
+    },
+    {
+      "scenario": "Overdue",
+      "identifier": "Emily Guaifenesin CFR3-304",
+      "current_state": "CurrentMAR Overdue; guideoriginalAzithromycinalreadyadministered/expired"
+    },
+    {
+      "scenario": "Missing assessment",
+      "identifier": "James SYN-10028 Insulin lispro CFR3-089",
+      "current_state": "CurrentActive/Overdue; originalinsulinseedexpired; noadministrationattempt"
+    },
+    {
+      "scenario": "Specimen mismatch",
+      "identifier": "Emily SPC-SYN-10027-1; wronglabel via collectiondialog",
+      "current_state": "OriginalseedalreadyCollected; pending dedicatedCBCs301/305/308/310/311exist but notconsumed"
+    },
+    {
+      "scenario": "Duplicate collection",
+      "identifier": "Emily SPC-SYN-10027-2",
+      "current_state": "CurrentResulted; SPC-SYN-10027-1Collected"
+    },
+    {
+      "scenario": "Unauthorized",
+      "identifier": "assistant.demo / admin.demo medicationboundary",
+      "current_state": "Guideexplicit; currentadminMARshowsrolewarning; RN02patient1denial334"
+    },
+    {
+      "scenario": "Unacknowledged handoff",
+      "identifier": "Emily seedNov16Sarah->Jordan; CFR3-291/302",
+      "current_state": "CurrentAwaiting acknowledgment"
+    },
+    {
+      "scenario": "Abnormal vitals",
+      "identifier": "Emily seed38.2C/91%; observation238 HR145/SpO2 88",
+      "current_state": "History and currentReviewcards345"
+    },
+    {
+      "scenario": "PRN",
+      "identifier": "James/Emily Acetaminophen PRN",
+      "current_state": "CurrentJamesCFR3-090missingassessmentActiveOverdue; originalseedExpired"
+    }
+  ]
+}
