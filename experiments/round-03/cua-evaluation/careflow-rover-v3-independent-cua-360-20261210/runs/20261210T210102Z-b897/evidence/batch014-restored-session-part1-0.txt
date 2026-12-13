@@ -1,0 +1,1 @@
+{"resume_tab":"432238974","account":"nurse.demo","url":"http://127.0.0.1:18081/patients/2/blood"}

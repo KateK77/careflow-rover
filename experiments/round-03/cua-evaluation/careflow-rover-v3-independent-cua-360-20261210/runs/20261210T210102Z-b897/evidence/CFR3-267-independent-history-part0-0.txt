@@ -1,0 +1,175 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Lines, drains & airways" [level=2]
+  - paragraph: Placement, maintenance, and removal in one place.
+  - button "+ Add device"
+  - heading "Device history" [level=2]
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Right forearm CFR3-267 A01 · Placed Dec 12 · 21:12
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-267_A01 initial baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Right forearm CFR3-266 A01 · Placed Dec 12 · 21:11
+  - paragraph: "CFR3_20261210T210102Z-b897_CFR3-266_A01 ASSESSMENT TWO: synthetic dressing maintenance completed; active."
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Right forearm CFR3-265 A01 · Placed Dec 12 · 21:09
+  - paragraph: "CFR3_20261210T210102Z-b897_CFR3-265_A01 assessment: site clean. Maintenance: synthetic dressing inspection only; device retained."
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Right forearm CFR3-264 A01 · Placed Dec 12 · 21:09
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-264_A01 synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Airway device" [level=3]
+  - paragraph: Oral CFR3-262 airway · Placed Dec 12 · 21:04
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-262_A01 airway device synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Oxygen device" [level=3]
+  - paragraph: Nasal CFR3-262 oxygen · Placed Dec 12 · 21:04
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-262_A01 oxygen device synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Surgical drain" [level=3]
+  - paragraph: Abdominal CFR3-262 drain · Placed Dec 12 · 21:03
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-262_A01 surgical drain synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Urinary catheter" [level=3]
+  - paragraph: Urethral CFR3-262 urinary · Placed Dec 12 · 21:03
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-262_A01 urinary catheter synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Central venous catheter" [level=3]
+  - paragraph: Right neck CFR3-262 CVC · Placed Dec 12 · 21:03
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-262_A01 central venous catheter synthetic baseline.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Right forearm CFR3-261 A01 · Placed Dec 12 · 21:02
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-261_A01 synthetic placement assessment. Site clean; no clinical action requested.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+  - heading "Peripheral IV" [level=3]
+  - paragraph: Left forearm · Placed Nov 16 · 19:12
+  - paragraph: Site clean and dry; dressing intact.
+  - generic: Active
+  - button "Assess device"
+  - button "Remove device"
+  - button "Device history"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Device history":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Device history" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: James Wilson
+  - text: · SYN-10028 · 413A
+  - text: No documented allergies
+  - heading "Peripheral IV · Right forearm CFR3-267 A01" [level=3]
+  - paragraph: Placed Dec 12 · 21:12 · Active
+  - article:
+    - generic: Placed
+    - text: · Dec 12 · 21:12 · Sarah Miller
+    - paragraph: CFR3_20261210T210102Z-b897_CFR3-267_A01 initial baseline.

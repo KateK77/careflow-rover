@@ -12375,282 +12375,1011 @@
   {
     "test_id": "CFR3-261",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created dedicated Peripheral IV Right forearm CFR3-261 A01 with unique synthetic initial assessment. Placement time automatically recorded Dec12 21:02 (no editable time field). Refresh retained Active device and exact content. Device history shows Placed event, Sarah Miller and matching time/content.",
+    "assertions": [
+      {
+        "expected": "Active设备信息完整",
+        "status": "PASS",
+        "actual": "Created dedicated Peripheral IV Right forearm CFR3-261 A01 with unique synthetic initial assessment. Placement time automatically recorded Dec12 21:02 (no editable time field). Refresh retained Active device and exact content. Device history shows Placed event, Sarah Miller and matching time/content.",
+        "evidence": [
+          "evidence/CFR3-261-baseline-part0-0.txt",
+          "evidence/CFR3-261-baseline-part1-0.txt",
+          "evidence/CFR3-261-history-part0-0.txt",
+          "evidence/CFR3-261-history-part1-0.jpg",
+          "evidence/CFR3-261-history-part2-0.txt",
+          "evidence/CFR3-261-input-part0-0.txt",
+          "evidence/CFR3-261-refreshed-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "有创建者与历史",
+        "status": "PASS",
+        "actual": "Created dedicated Peripheral IV Right forearm CFR3-261 A01 with unique synthetic initial assessment. Placement time automatically recorded Dec12 21:02 (no editable time field). Refresh retained Active device and exact content. Device history shows Placed event, Sarah Miller and matching time/content.",
+        "evidence": [
+          "evidence/CFR3-261-baseline-part0-0.txt",
+          "evidence/CFR3-261-baseline-part1-0.txt",
+          "evidence/CFR3-261-history-part0-0.txt",
+          "evidence/CFR3-261-history-part1-0.jpg",
+          "evidence/CFR3-261-history-part2-0.txt",
+          "evidence/CFR3-261-input-part0-0.txt",
+          "evidence/CFR3-261-refreshed-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-261-baseline-part0-0.txt",
+      "evidence/CFR3-261-baseline-part1-0.txt",
+      "evidence/CFR3-261-history-part0-0.txt",
+      "evidence/CFR3-261-history-part1-0.jpg",
+      "evidence/CFR3-261-history-part2-0.txt",
+      "evidence/CFR3-261-input-part0-0.txt",
+      "evidence/CFR3-261-refreshed-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:02:51.758125+00:00"
   },
   {
     "test_id": "CFR3-262",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Opened all five dedicated device histories for James Wilson: central venous catheter Right neck CFR3-262 CVC, urinary catheter Urethral CFR3-262 urinary, surgical drain Abdominal CFR3-262 drain (Dec 12 21:03), oxygen device Nasal CFR3-262 oxygen and airway Oral CFR3-262 airway (21:04). Each distinguishes type/location/placement time/Active status and its unique initial assessment, with Placed actor Sarah Miller. UI numeric device IDs not exposed.",
+    "assertions": [
+      {
+        "expected": "类型、位置、放置时间、状态及可用评估/维护信息可区分",
+        "status": "PASS",
+        "actual": "Opened all five dedicated device histories for James Wilson: central venous catheter Right neck CFR3-262 CVC, urinary catheter Urethral CFR3-262 urinary, surgical drain Abdominal CFR3-262 drain (Dec 12 21:03), oxygen device Nasal CFR3-262 oxygen and airway Oral CFR3-262 airway (21:04). Each distinguishes type/location/placement time/Active status and its unique initial assessment, with Placed actor Sarah Miller. UI numeric device IDs not exposed.",
+        "evidence": [
+          "evidence/CFR3-262-airway-history-part0-0.txt",
+          "evidence/CFR3-262-airway-history-part1-0.txt",
+          "evidence/CFR3-262-all-created-part0-0.txt",
+          "evidence/CFR3-262-central-created-part0-0.txt",
+          "evidence/CFR3-262-central-created-part1-0.txt",
+          "evidence/CFR3-262-cvc-history-part0-0.txt",
+          "evidence/CFR3-262-cvc-history-part1-0.jpg",
+          "evidence/CFR3-262-drain-urinary-history-part0-0.txt",
+          "evidence/CFR3-262-drain-urinary-history-part1-0.txt",
+          "evidence/CFR3-262-oxygen-history-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-262-airway-history-part0-0.txt",
+      "evidence/CFR3-262-airway-history-part1-0.txt",
+      "evidence/CFR3-262-all-created-part0-0.txt",
+      "evidence/CFR3-262-central-created-part0-0.txt",
+      "evidence/CFR3-262-central-created-part1-0.txt",
+      "evidence/CFR3-262-cvc-history-part0-0.txt",
+      "evidence/CFR3-262-cvc-history-part1-0.jpg",
+      "evidence/CFR3-262-drain-urinary-history-part0-0.txt",
+      "evidence/CFR3-262-drain-urinary-history-part1-0.txt",
+      "evidence/CFR3-262-oxygen-history-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:07:48.914801+00:00"
   },
   {
     "test_id": "CFR3-263",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Submitted Peripheral IV with empty required Location and unique CFR3-263 assessment. Browser focused the empty Location and kept the dialog; no explicit validation text was captured in DOM or screenshot. Refresh confirmed the same seven devices and no CFR3-263 device. Rejection/no incomplete creation verified, explicit validation wording not observable.",
+    "assertions": [
+      {
+        "expected": "明确校验",
+        "status": "BLOCKED",
+        "actual": "Required input received focus; native validation text not visible in captured UI.",
+        "evidence": [
+          "evidence/CFR3-263-missing-location-part0-0.jpg",
+          "evidence/CFR3-263-missing-location-part1-0.jpg",
+          "evidence/CFR3-263-missing-location-part2-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+          "evidence/CFR3-263-refreshed-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不创建不完整设备",
+        "status": "PASS",
+        "actual": "Refresh retained exactly seven original devices; no incomplete device created.",
+        "evidence": [
+          "evidence/CFR3-263-missing-location-part0-0.jpg",
+          "evidence/CFR3-263-missing-location-part1-0.jpg",
+          "evidence/CFR3-263-missing-location-part2-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+          "evidence/CFR3-263-refreshed-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-263-missing-location-part0-0.jpg",
+      "evidence/CFR3-263-missing-location-part1-0.jpg",
+      "evidence/CFR3-263-missing-location-part2-0.txt",
+      "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+      "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+      "evidence/CFR3-263-refreshed-part0-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Native required-field validation wording not captured by connected browser surface.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:08:49.410672+00:00"
   },
   {
     "test_id": "CFR3-264",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Dedicated Peripheral IV Right forearm CFR3-264 A01, placed Dec12 21:09, has separate Assess device and Remove device actions. Opened both without submission: each displays James Wilson SYN-10028, device type/location, placement time and Active. Assess has assessment/maintenance field; Remove has documentation and explicit unchecked removal confirmation.",
+    "assertions": [
+      {
+        "expected": "Assess device与Remove device分离",
+        "status": "PASS",
+        "actual": "Dedicated Peripheral IV Right forearm CFR3-264 A01, placed Dec12 21:09, has separate Assess device and Remove device actions. Opened both without submission: each displays James Wilson SYN-10028, device type/location, placement time and Active. Assess has assessment/maintenance field; Remove has documentation and explicit unchecked removal confirmation.",
+        "evidence": [
+          "evidence/CFR3-264-assess-form-part0-0.txt",
+          "evidence/CFR3-264-assess-form-part1-0.jpg",
+          "evidence/CFR3-264-assess-form-part2-0.txt",
+          "evidence/CFR3-264-baseline-part0-0.txt",
+          "evidence/CFR3-264-baseline-part1-0.txt",
+          "evidence/CFR3-264-remove-form-part0-0.txt",
+          "evidence/CFR3-264-remove-form-part1-0.jpg",
+          "evidence/CFR3-264-remove-form-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "两表单都有设备类型、位置、患者及放置上下文",
+        "status": "PASS",
+        "actual": "Dedicated Peripheral IV Right forearm CFR3-264 A01, placed Dec12 21:09, has separate Assess device and Remove device actions. Opened both without submission: each displays James Wilson SYN-10028, device type/location, placement time and Active. Assess has assessment/maintenance field; Remove has documentation and explicit unchecked removal confirmation.",
+        "evidence": [
+          "evidence/CFR3-264-assess-form-part0-0.txt",
+          "evidence/CFR3-264-assess-form-part1-0.jpg",
+          "evidence/CFR3-264-assess-form-part2-0.txt",
+          "evidence/CFR3-264-baseline-part0-0.txt",
+          "evidence/CFR3-264-baseline-part1-0.txt",
+          "evidence/CFR3-264-remove-form-part0-0.txt",
+          "evidence/CFR3-264-remove-form-part1-0.jpg",
+          "evidence/CFR3-264-remove-form-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-264-assess-form-part0-0.txt",
+      "evidence/CFR3-264-assess-form-part1-0.jpg",
+      "evidence/CFR3-264-assess-form-part2-0.txt",
+      "evidence/CFR3-264-baseline-part0-0.txt",
+      "evidence/CFR3-264-baseline-part1-0.txt",
+      "evidence/CFR3-264-remove-form-part0-0.txt",
+      "evidence/CFR3-264-remove-form-part1-0.jpg",
+      "evidence/CFR3-264-remove-form-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:09:42.607725+00:00"
   },
   {
     "test_id": "CFR3-265",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Saved dedicated assessment/maintenance for Peripheral IV Right forearm CFR3-265 A01. After reload, still Active and history contains only Placed Dec12 21:09 and Assessed Dec12 21:10 by Sarah Miller with exact baseline/new content. No Removed event or removal timestamp appears in chart/history; validation is UI-only, no database null inspection.",
+    "assertions": [
+      {
+        "expected": "仅增加评估/维护历史",
+        "status": "PASS",
+        "actual": "Saved dedicated assessment/maintenance for Peripheral IV Right forearm CFR3-265 A01. After reload, still Active and history contains only Placed Dec12 21:09 and Assessed Dec12 21:10 by Sarah Miller with exact baseline/new content. No Removed event or removal timestamp appears in chart/history; validation is UI-only, no database null inspection.",
+        "evidence": [
+          "evidence/CFR3-265-before-assess-part0-0.txt",
+          "evidence/CFR3-265-before-assess-part1-0.txt",
+          "evidence/CFR3-265-history-part0-0.txt",
+          "evidence/CFR3-265-history-part1-0.jpg",
+          "evidence/CFR3-265-history-part2-0.txt",
+          "evidence/CFR3-265-refreshed-part0-0.txt",
+          "evidence/CFR3-265-refreshed-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "仍Active",
+        "status": "PASS",
+        "actual": "Saved dedicated assessment/maintenance for Peripheral IV Right forearm CFR3-265 A01. After reload, still Active and history contains only Placed Dec12 21:09 and Assessed Dec12 21:10 by Sarah Miller with exact baseline/new content. No Removed event or removal timestamp appears in chart/history; validation is UI-only, no database null inspection.",
+        "evidence": [
+          "evidence/CFR3-265-before-assess-part0-0.txt",
+          "evidence/CFR3-265-before-assess-part1-0.txt",
+          "evidence/CFR3-265-history-part0-0.txt",
+          "evidence/CFR3-265-history-part1-0.jpg",
+          "evidence/CFR3-265-history-part2-0.txt",
+          "evidence/CFR3-265-refreshed-part0-0.txt",
+          "evidence/CFR3-265-refreshed-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "removal timestamp保持空",
+        "status": "PASS",
+        "actual": "Saved dedicated assessment/maintenance for Peripheral IV Right forearm CFR3-265 A01. After reload, still Active and history contains only Placed Dec12 21:09 and Assessed Dec12 21:10 by Sarah Miller with exact baseline/new content. No Removed event or removal timestamp appears in chart/history; validation is UI-only, no database null inspection.",
+        "evidence": [
+          "evidence/CFR3-265-before-assess-part0-0.txt",
+          "evidence/CFR3-265-before-assess-part1-0.txt",
+          "evidence/CFR3-265-history-part0-0.txt",
+          "evidence/CFR3-265-history-part1-0.jpg",
+          "evidence/CFR3-265-history-part2-0.txt",
+          "evidence/CFR3-265-refreshed-part0-0.txt",
+          "evidence/CFR3-265-refreshed-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-265-before-assess-part0-0.txt",
+      "evidence/CFR3-265-before-assess-part1-0.txt",
+      "evidence/CFR3-265-history-part0-0.txt",
+      "evidence/CFR3-265-history-part1-0.jpg",
+      "evidence/CFR3-265-history-part2-0.txt",
+      "evidence/CFR3-265-refreshed-part0-0.txt",
+      "evidence/CFR3-265-refreshed-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:10:48.692011+00:00"
   },
   {
     "test_id": "CFR3-266",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Dedicated Peripheral IV Right forearm CFR3-266 A01 remains Active after two saved assessments and reload. Device history independently retains ASSESSMENT ONE and ASSESSMENT TWO, each Sarah Miller Dec12 21:11 (UI minute precision), plus original Placed baseline. Neither overwrote the other; no Removed event.",
+    "assertions": [
+      {
+        "expected": "两条演员/时间/内容独立保留",
+        "status": "PASS",
+        "actual": "Dedicated Peripheral IV Right forearm CFR3-266 A01 remains Active after two saved assessments and reload. Device history independently retains ASSESSMENT ONE and ASSESSMENT TWO, each Sarah Miller Dec12 21:11 (UI minute precision), plus original Placed baseline. Neither overwrote the other; no Removed event.",
+        "evidence": [
+          "evidence/CFR3-266-baseline-part0-0.txt",
+          "evidence/CFR3-266-baseline-part1-0.txt",
+          "evidence/CFR3-266-history-part0-0.txt",
+          "evidence/CFR3-266-history-part1-0.jpg",
+          "evidence/CFR3-266-history-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "设备未Removed",
+        "status": "PASS",
+        "actual": "Dedicated Peripheral IV Right forearm CFR3-266 A01 remains Active after two saved assessments and reload. Device history independently retains ASSESSMENT ONE and ASSESSMENT TWO, each Sarah Miller Dec12 21:11 (UI minute precision), plus original Placed baseline. Neither overwrote the other; no Removed event.",
+        "evidence": [
+          "evidence/CFR3-266-baseline-part0-0.txt",
+          "evidence/CFR3-266-baseline-part1-0.txt",
+          "evidence/CFR3-266-history-part0-0.txt",
+          "evidence/CFR3-266-history-part1-0.jpg",
+          "evidence/CFR3-266-history-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-266-baseline-part0-0.txt",
+      "evidence/CFR3-266-baseline-part1-0.txt",
+      "evidence/CFR3-266-history-part0-0.txt",
+      "evidence/CFR3-266-history-part1-0.jpg",
+      "evidence/CFR3-266-history-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:12:19.137150+00:00"
   },
   {
     "test_id": "CFR3-267",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+    "assertions": [
+      {
+        "expected": "状态不变",
+        "status": "BLOCKED",
+        "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+        "evidence": [
+          "evidence/CFR3-267-before-cancel-part0-0.txt",
+          "evidence/CFR3-267-before-cancel-part1-0.jpg",
+          "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无本次评估及移除事件",
+        "status": "BLOCKED",
+        "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+        "evidence": [
+          "evidence/CFR3-267-before-cancel-part0-0.txt",
+          "evidence/CFR3-267-before-cancel-part1-0.jpg",
+          "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-267-before-cancel-part0-0.txt",
+      "evidence/CFR3-267-before-cancel-part1-0.jpg",
+      "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+      "evidence/CFR3-267-independent-history-part0-0.txt",
+      "evidence/CFR3-267-independent-history-part1-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Native cancellation interaction timed out; no controllable confirmation dialog returned.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:13:45.666277+00:00"
   },
   {
     "test_id": "CFR3-268",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Removal confirmation for dedicated Right forearm CFR3-268 A01 was unchecked by default. Entered unique removal documentation and submitted without checking. Native message: Please check this box if you want to proceed. Form remained; reload shows original baseline and Active status, no removal.",
+    "assertions": [
+      {
+        "expected": "确认默认unchecked",
+        "status": "PASS",
+        "actual": "Removal confirmation for dedicated Right forearm CFR3-268 A01 was unchecked by default. Entered unique removal documentation and submitted without checking. Native message: Please check this box if you want to proceed. Form remained; reload shows original baseline and Active status, no removal.",
+        "evidence": [
+          "evidence/CFR3-268-refreshed-part0-0.txt",
+          "evidence/CFR3-268-refreshed-part1-0.txt",
+          "evidence/CFR3-268-unchecked-baseline-part0-0.txt",
+          "evidence/CFR3-268-unchecked-baseline-part1-0.txt",
+          "evidence/CFR3-268-unconfirmed-submit-part0-0.txt",
+          "evidence/CFR3-268-unconfirmed-submit-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "未确认不移除",
+        "status": "PASS",
+        "actual": "Removal confirmation for dedicated Right forearm CFR3-268 A01 was unchecked by default. Entered unique removal documentation and submitted without checking. Native message: Please check this box if you want to proceed. Form remained; reload shows original baseline and Active status, no removal.",
+        "evidence": [
+          "evidence/CFR3-268-refreshed-part0-0.txt",
+          "evidence/CFR3-268-refreshed-part1-0.txt",
+          "evidence/CFR3-268-unchecked-baseline-part0-0.txt",
+          "evidence/CFR3-268-unchecked-baseline-part1-0.txt",
+          "evidence/CFR3-268-unconfirmed-submit-part0-0.txt",
+          "evidence/CFR3-268-unconfirmed-submit-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-268-refreshed-part0-0.txt",
+      "evidence/CFR3-268-refreshed-part1-0.txt",
+      "evidence/CFR3-268-unchecked-baseline-part0-0.txt",
+      "evidence/CFR3-268-unchecked-baseline-part1-0.txt",
+      "evidence/CFR3-268-unconfirmed-submit-part0-0.txt",
+      "evidence/CFR3-268-unconfirmed-submit-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:15:00.398879+00:00"
   },
   {
     "test_id": "CFR3-269",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Checked explicit removal confirmation for dedicated Right forearm CFR3-269 A01 while leaving removal documentation empty. Submit rejected with native Please fill out this field. Reload retains original baseline, Active and no removal time in visible chart.",
+    "assertions": [
+      {
+        "expected": "拒绝",
+        "status": "PASS",
+        "actual": "Checked explicit removal confirmation for dedicated Right forearm CFR3-269 A01 while leaving removal documentation empty. Submit rejected with native Please fill out this field. Reload retains original baseline, Active and no removal time in visible chart.",
+        "evidence": [
+          "evidence/CFR3-269-empty-documentation-part0-0.txt",
+          "evidence/CFR3-269-empty-documentation-part1-0.jpg",
+          "evidence/CFR3-269-empty-documentation-part2-0.txt",
+          "evidence/CFR3-269-refreshed-part0-0.txt",
+          "evidence/CFR3-269-refreshed-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "设备仍Active且无移除时间",
+        "status": "PASS",
+        "actual": "Checked explicit removal confirmation for dedicated Right forearm CFR3-269 A01 while leaving removal documentation empty. Submit rejected with native Please fill out this field. Reload retains original baseline, Active and no removal time in visible chart.",
+        "evidence": [
+          "evidence/CFR3-269-empty-documentation-part0-0.txt",
+          "evidence/CFR3-269-empty-documentation-part1-0.jpg",
+          "evidence/CFR3-269-empty-documentation-part2-0.txt",
+          "evidence/CFR3-269-refreshed-part0-0.txt",
+          "evidence/CFR3-269-refreshed-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-269-empty-documentation-part0-0.txt",
+      "evidence/CFR3-269-empty-documentation-part1-0.jpg",
+      "evidence/CFR3-269-empty-documentation-part2-0.txt",
+      "evidence/CFR3-269-refreshed-part0-0.txt",
+      "evidence/CFR3-269-refreshed-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:15:50.268375+00:00"
   },
   {
     "test_id": "CFR3-270",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Created dedicated Right forearm CFR3-270 A01 and a pre-removal assessment. Entered removal documentation and explicitly checked confirmation. UI exposes no editable removal-time field; it records submission time. After reload device Removed Dec12 21:17, history Removed by Sarah Miller and original Placed/Assessed Dec12 21:16 retained with exact content.",
+    "assertions": [
+      {
+        "expected": "状态Removed",
+        "status": "PASS",
+        "actual": "Created dedicated Right forearm CFR3-270 A01 and a pre-removal assessment. Entered removal documentation and explicitly checked confirmation. UI exposes no editable removal-time field; it records submission time. After reload device Removed Dec12 21:17, history Removed by Sarah Miller and original Placed/Assessed Dec12 21:16 retained with exact content.",
+        "evidence": [
+          "evidence/CFR3-270-confirmed-input-part0-0.jpg",
+          "evidence/CFR3-270-history-part0-0.txt",
+          "evidence/CFR3-270-history-part1-0.jpg",
+          "evidence/CFR3-270-history-part2-0.txt",
+          "evidence/CFR3-270-refreshed-part0-0.txt",
+          "evidence/CFR3-270-refreshed-part1-0.txt",
+          "evidence/CFR3-270-remove-baseline-part0-0.txt",
+          "evidence/CFR3-270-remove-baseline-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "移除时间及演员保存",
+        "status": "PASS",
+        "actual": "Created dedicated Right forearm CFR3-270 A01 and a pre-removal assessment. Entered removal documentation and explicitly checked confirmation. UI exposes no editable removal-time field; it records submission time. After reload device Removed Dec12 21:17, history Removed by Sarah Miller and original Placed/Assessed Dec12 21:16 retained with exact content.",
+        "evidence": [
+          "evidence/CFR3-270-confirmed-input-part0-0.jpg",
+          "evidence/CFR3-270-history-part0-0.txt",
+          "evidence/CFR3-270-history-part1-0.jpg",
+          "evidence/CFR3-270-history-part2-0.txt",
+          "evidence/CFR3-270-refreshed-part0-0.txt",
+          "evidence/CFR3-270-refreshed-part1-0.txt",
+          "evidence/CFR3-270-remove-baseline-part0-0.txt",
+          "evidence/CFR3-270-remove-baseline-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "原放置/评估历史保留",
+        "status": "PASS",
+        "actual": "Created dedicated Right forearm CFR3-270 A01 and a pre-removal assessment. Entered removal documentation and explicitly checked confirmation. UI exposes no editable removal-time field; it records submission time. After reload device Removed Dec12 21:17, history Removed by Sarah Miller and original Placed/Assessed Dec12 21:16 retained with exact content.",
+        "evidence": [
+          "evidence/CFR3-270-confirmed-input-part0-0.jpg",
+          "evidence/CFR3-270-history-part0-0.txt",
+          "evidence/CFR3-270-history-part1-0.jpg",
+          "evidence/CFR3-270-history-part2-0.txt",
+          "evidence/CFR3-270-refreshed-part0-0.txt",
+          "evidence/CFR3-270-refreshed-part1-0.txt",
+          "evidence/CFR3-270-remove-baseline-part0-0.txt",
+          "evidence/CFR3-270-remove-baseline-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-270-confirmed-input-part0-0.jpg",
+      "evidence/CFR3-270-history-part0-0.txt",
+      "evidence/CFR3-270-history-part1-0.jpg",
+      "evidence/CFR3-270-history-part2-0.txt",
+      "evidence/CFR3-270-refreshed-part0-0.txt",
+      "evidence/CFR3-270-refreshed-part1-0.txt",
+      "evidence/CFR3-270-remove-baseline-part0-0.txt",
+      "evidence/CFR3-270-remove-baseline-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:17:35.957550+00:00"
   },
   {
     "test_id": "CFR3-271",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+    "assertions": [
+      {
+        "expected": "保持Active",
+        "status": "BLOCKED",
+        "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+        "evidence": [
+          "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+          "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+          "evidence/CFR3-271-independent-history-part0-0.txt",
+          "evidence/CFR3-271-independent-history-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "没有移除记录",
+        "status": "BLOCKED",
+        "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+        "evidence": [
+          "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+          "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+          "evidence/CFR3-271-independent-history-part0-0.txt",
+          "evidence/CFR3-271-independent-history-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+      "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+      "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+      "evidence/CFR3-271-independent-history-part0-0.txt",
+      "evidence/CFR3-271-independent-history-part1-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Connected browser timed out at native dirty-form cancellation; no usable confirmation handle.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:18:51.268216+00:00"
   },
   {
     "test_id": "CFR3-272",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Read-only reuse of completed CFR3-270 Removed device after verifying status. Device retains readable Placed, Assessed, Removed history with actor/time/content. Card has Device history only; no ordinary Assess/Remove action to reactivate. Historical documentation unchanged; no write attempted.",
+    "assertions": [
+      {
+        "expected": "历史可查",
+        "status": "PASS",
+        "actual": "Read-only reuse of completed CFR3-270 Removed device after verifying status. Device retains readable Placed, Assessed, Removed history with actor/time/content. Card has Device history only; no ordinary Assess/Remove action to reactivate. Historical documentation unchanged; no write attempted.",
+        "evidence": [
+          "evidence/CFR3-272-removed-history-part0-0.txt",
+          "evidence/CFR3-272-removed-history-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不能通过普通Assess重新激活",
+        "status": "PASS",
+        "actual": "Read-only reuse of completed CFR3-270 Removed device after verifying status. Device retains readable Placed, Assessed, Removed history with actor/time/content. Card has Device history only; no ordinary Assess/Remove action to reactivate. Historical documentation unchanged; no write attempted.",
+        "evidence": [
+          "evidence/CFR3-272-removed-history-part0-0.txt",
+          "evidence/CFR3-272-removed-history-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不猜测修改历史移除意图",
+        "status": "PASS",
+        "actual": "Read-only reuse of completed CFR3-270 Removed device after verifying status. Device retains readable Placed, Assessed, Removed history with actor/time/content. Card has Device history only; no ordinary Assess/Remove action to reactivate. Historical documentation unchanged; no write attempted.",
+        "evidence": [
+          "evidence/CFR3-272-removed-history-part0-0.txt",
+          "evidence/CFR3-272-removed-history-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-272-removed-history-part0-0.txt",
+      "evidence/CFR3-272-removed-history-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:19:02.373521+00:00"
   },
   {
     "test_id": "CFR3-273",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Two tabs opened dedicated Right forearm CFR3-273 A01 while Active. A FIRST removed Dec12 21:20. B STALE submitted old confirmed form and received This device has been removed. Refreshed history contains one Removed event by Sarah Miller retaining A text and 21:20 time, plus original Placed 21:19; no B event or overwrite.",
+    "assertions": [
+      {
+        "expected": "不重复移除或重写首次时间",
+        "status": "PASS",
+        "actual": "Two tabs opened dedicated Right forearm CFR3-273 A01 while Active. A FIRST removed Dec12 21:20. B STALE submitted old confirmed form and received This device has been removed. Refreshed history contains one Removed event by Sarah Miller retaining A text and 21:20 time, plus original Placed 21:19; no B event or overwrite.",
+        "evidence": [
+          "evidence/CFR3-273-a-saved-part0-0.txt",
+          "evidence/CFR3-273-b-result-part0-0.txt",
+          "evidence/CFR3-273-b-result-part1-0.jpg",
+          "evidence/CFR3-273-b-stale-input-part0-0.txt",
+          "evidence/CFR3-273-final-history-part0-0.txt",
+          "evidence/CFR3-273-final-history-part1-0.txt",
+          "evidence/CFR3-273-two-forms-part0-0.txt",
+          "evidence/CFR3-273-two-forms-part1-0.txt",
+          "evidence/CFR3-273-two-forms-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "有当前状态反馈",
+        "status": "PASS",
+        "actual": "Two tabs opened dedicated Right forearm CFR3-273 A01 while Active. A FIRST removed Dec12 21:20. B STALE submitted old confirmed form and received This device has been removed. Refreshed history contains one Removed event by Sarah Miller retaining A text and 21:20 time, plus original Placed 21:19; no B event or overwrite.",
+        "evidence": [
+          "evidence/CFR3-273-a-saved-part0-0.txt",
+          "evidence/CFR3-273-b-result-part0-0.txt",
+          "evidence/CFR3-273-b-result-part1-0.jpg",
+          "evidence/CFR3-273-b-stale-input-part0-0.txt",
+          "evidence/CFR3-273-final-history-part0-0.txt",
+          "evidence/CFR3-273-final-history-part1-0.txt",
+          "evidence/CFR3-273-two-forms-part0-0.txt",
+          "evidence/CFR3-273-two-forms-part1-0.txt",
+          "evidence/CFR3-273-two-forms-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-273-a-saved-part0-0.txt",
+      "evidence/CFR3-273-b-result-part0-0.txt",
+      "evidence/CFR3-273-b-result-part1-0.jpg",
+      "evidence/CFR3-273-b-stale-input-part0-0.txt",
+      "evidence/CFR3-273-final-history-part0-0.txt",
+      "evidence/CFR3-273-final-history-part1-0.txt",
+      "evidence/CFR3-273-two-forms-part0-0.txt",
+      "evidence/CFR3-273-two-forms-part1-0.txt",
+      "evidence/CFR3-273-two-forms-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:20:47.215677+00:00"
   },
   {
     "test_id": "CFR3-274",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Signed in as assistant.demo Alex Rivera Patient Care Technician and directly visited observed /patients/2/lda entry. Explicit banner says documentation requires Registered Nurse or Charge Nurse; all devices expose only Device history, with no Assess or Remove entry. Read-only history of completed CFR3-271 fixture remains original Placed only, Active. UI-entry permission coverage only; app uses dialogs and exposes no separate operation deep-link URL.",
+    "assertions": [
+      {
+        "expected": "两种操作均受权限限制",
+        "status": "PASS",
+        "actual": "Signed in as assistant.demo Alex Rivera Patient Care Technician and directly visited observed /patients/2/lda entry. Explicit banner says documentation requires Registered Nurse or Charge Nurse; all devices expose only Device history, with no Assess or Remove entry. Read-only history of completed CFR3-271 fixture remains original Placed only, Active. UI-entry permission coverage only; app uses dialogs and exposes no separate operation deep-link URL.",
+        "evidence": [
+          "evidence/CFR3-274-pct-access-part0-0.txt",
+          "evidence/CFR3-274-pct-access-part1-0.jpg",
+          "evidence/CFR3-274-pct-access-part2-0.txt",
+          "evidence/CFR3-274-readonly-history-part0-0.txt",
+          "evidence/CFR3-274-readonly-history-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无评估或移除记录",
+        "status": "PASS",
+        "actual": "Signed in as assistant.demo Alex Rivera Patient Care Technician and directly visited observed /patients/2/lda entry. Explicit banner says documentation requires Registered Nurse or Charge Nurse; all devices expose only Device history, with no Assess or Remove entry. Read-only history of completed CFR3-271 fixture remains original Placed only, Active. UI-entry permission coverage only; app uses dialogs and exposes no separate operation deep-link URL.",
+        "evidence": [
+          "evidence/CFR3-274-pct-access-part0-0.txt",
+          "evidence/CFR3-274-pct-access-part1-0.jpg",
+          "evidence/CFR3-274-pct-access-part2-0.txt",
+          "evidence/CFR3-274-readonly-history-part0-0.txt",
+          "evidence/CFR3-274-readonly-history-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-274-pct-access-part0-0.txt",
+      "evidence/CFR3-274-pct-access-part1-0.jpg",
+      "evidence/CFR3-274-pct-access-part2-0.txt",
+      "evidence/CFR3-274-readonly-history-part0-0.txt",
+      "evidence/CFR3-274-readonly-history-part1-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:21:57.202727+00:00"
   },
   {
     "test_id": "CFR3-275",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Blood product simulation is enabled. James Wilson SYN-10028 has Synthetic incompatibility scenario BLD-SYN-002, Compatibility flag Not satisfied, Ordered, both verifiers Pending. Opened Verify blood product dialog showing patient identity and barcode/confirmation controls. Page explicitly states compatibility is a seeded demonstration flag, not clinical determination, and requires a different authenticated nurse. Read-only inspection; no verification submitted.",
+    "assertions": [
+      {
+        "expected": "产品ID、患者、合成兼容性状态及模拟声明可查",
+        "status": "PASS",
+        "actual": "Blood product simulation is enabled. James Wilson SYN-10028 has Synthetic incompatibility scenario BLD-SYN-002, Compatibility flag Not satisfied, Ordered, both verifiers Pending. Opened Verify blood product dialog showing patient identity and barcode/confirmation controls. Page explicitly states compatibility is a seeded demonstration flag, not clinical determination, and requires a different authenticated nurse. Read-only inspection; no verification submitted.",
+        "evidence": [
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg",
+          "evidence/CFR3-275-product-detail-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不声称自动临床判断兼容性",
+        "status": "PASS",
+        "actual": "Blood product simulation is enabled. James Wilson SYN-10028 has Synthetic incompatibility scenario BLD-SYN-002, Compatibility flag Not satisfied, Ordered, both verifiers Pending. Opened Verify blood product dialog showing patient identity and barcode/confirmation controls. Page explicitly states compatibility is a seeded demonstration flag, not clinical determination, and requires a different authenticated nurse. Read-only inspection; no verification submitted.",
+        "evidence": [
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg",
+          "evidence/CFR3-275-product-detail-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-275-blood-baseline-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part1-0.txt",
+      "evidence/CFR3-275-product-detail-part0-0.txt",
+      "evidence/CFR3-275-product-detail-part1-0.jpg",
+      "evidence/CFR3-275-product-detail-part2-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:23:12.934885+00:00"
   },
   {
     "test_id": "CFR3-276",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+    "assertions": [
+      {
+        "expected": "错误患者阻止开始",
+        "status": "BLOCKED",
+        "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不能只靠产品扫描继续",
+        "status": "BLOCKED",
+        "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-275-blood-baseline-part1-0.txt",
+      "evidence/CFR3-275-product-detail-part2-0.txt",
+      "evidence/CFR3-275-product-detail-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part0-0.txt",
+      "evidence/CFR3-275-product-detail-part1-0.jpg"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing dedicated blood-product order and no creation entry in inspected RN/physician UI.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:24:42.074844+00:00"
   },
   {
     "test_id": "CFR3-277",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+    "assertions": [
+      {
+        "expected": "阻止开始",
+        "status": "BLOCKED",
+        "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "实际订单产品不被替换",
+        "status": "BLOCKED",
+        "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part1-0.txt",
+      "evidence/CFR3-275-product-detail-part2-0.txt",
+      "evidence/CFR3-275-product-detail-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part0-0.txt",
+      "evidence/CFR3-275-product-detail-part1-0.jpg"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing dedicated blood-product order and no creation entry in inspected RN/physician UI.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:24:42.191650+00:00"
   },
   {
     "test_id": "CFR3-278",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Dedicated incompatibility product BLD-SYN-002 on James Wilson: entered correct PAT-SYN-10028 and BLD-SYN-002 using demo controls, checked reviewed confirmation, submitted. Explicit rejection Synthetic compatibility flag is not satisfied. Blocked. Reload retains Ordered, both verifiers Pending, Not satisfied, with no Start action. Correct barcode does not bypass synthetic compatibility gate.",
+    "assertions": [
+      {
+        "expected": "按合成兼容性结果阻止普通开始",
+        "status": "PASS",
+        "actual": "Dedicated incompatibility product BLD-SYN-002 on James Wilson: entered correct PAT-SYN-10028 and BLD-SYN-002 using demo controls, checked reviewed confirmation, submitted. Explicit rejection Synthetic compatibility flag is not satisfied. Blocked. Reload retains Ordered, both verifiers Pending, Not satisfied, with no Start action. Correct barcode does not bypass synthetic compatibility gate.",
+        "evidence": [
+          "evidence/CFR3-278-baseline-part0-0.txt",
+          "evidence/CFR3-278-baseline-part1-0.txt",
+          "evidence/CFR3-278-correct-barcodes-part0-0.txt",
+          "evidence/CFR3-278-refreshed-part0-0.txt",
+          "evidence/CFR3-278-refreshed-part1-0.txt",
+          "evidence/CFR3-278-rejected-part0-0.txt",
+          "evidence/CFR3-278-rejected-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不能把条码正确当兼容",
+        "status": "PASS",
+        "actual": "Dedicated incompatibility product BLD-SYN-002 on James Wilson: entered correct PAT-SYN-10028 and BLD-SYN-002 using demo controls, checked reviewed confirmation, submitted. Explicit rejection Synthetic compatibility flag is not satisfied. Blocked. Reload retains Ordered, both verifiers Pending, Not satisfied, with no Start action. Correct barcode does not bypass synthetic compatibility gate.",
+        "evidence": [
+          "evidence/CFR3-278-baseline-part0-0.txt",
+          "evidence/CFR3-278-baseline-part1-0.txt",
+          "evidence/CFR3-278-correct-barcodes-part0-0.txt",
+          "evidence/CFR3-278-refreshed-part0-0.txt",
+          "evidence/CFR3-278-refreshed-part1-0.txt",
+          "evidence/CFR3-278-rejected-part0-0.txt",
+          "evidence/CFR3-278-rejected-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-278-baseline-part0-0.txt",
+      "evidence/CFR3-278-baseline-part1-0.txt",
+      "evidence/CFR3-278-correct-barcodes-part0-0.txt",
+      "evidence/CFR3-278-refreshed-part0-0.txt",
+      "evidence/CFR3-278-refreshed-part1-0.txt",
+      "evidence/CFR3-278-rejected-part0-0.txt",
+      "evidence/CFR3-278-rejected-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:25:54.664290+00:00"
   },
   {
     "test_id": "CFR3-279",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Requires an independent compatible order awaiting second verification to attempt premature Start. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+    "assertions": [
+      {
+        "expected": "第二人未验证前不能开始",
+        "status": "BLOCKED",
+        "actual": "Requires an independent compatible order awaiting second verification to attempt premature Start. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-279-baseline-part0-0.txt",
+      "evidence/CFR3-279-baseline-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required unconsumed compatible blood order unavailable; observed compatible order already Completed.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:27:06.764315+00:00"
   },
   {
     "test_id": "CFR3-280",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+    "assertions": [
+      {
+        "expected": "拒绝自我独立复核",
+        "status": "BLOCKED",
+        "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不把重复登录当第二人",
+        "status": "BLOCKED",
+        "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-279-baseline-part0-0.txt",
+      "evidence/CFR3-279-baseline-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required unconsumed compatible blood order unavailable; observed compatible order already Completed.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T03:27:06.876616+00:00"
   },
   {
     "test_id": "CFR3-281",

@@ -1,0 +1,113 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Blood product simulation" [level=2]
+  - generic: Compatibility is a seeded demonstration flag, not a clinical determination. A different authenticated nurse must complete the second verification.
+  - heading "Synthetic product orders" [level=2]
+  - heading "Synthetic incompatibility scenario" [level=3]
+  - paragraph: "BLD-SYN-002 · Compatibility flag: Not satisfied"
+  - paragraph: "First verifier: Pending · Second: Pending"
+  - generic: Ordered
+  - button "Verify product"
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- dialog "Verify blood product":
+  - generic: CAREFLOW WORKFLOW
+  - heading "Verify blood product" [level=2]
+  - button "Close dialog" [active]: ×
+  - strong: James Wilson
+  - text: · SYN-10028 · 413A
+  - text: No documented allergies
+  - text: Patient wristband
+  - textbox "Patient wristband":
+    - /placeholder: Scan or enter barcode
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - text: Product barcode
+  - textbox "Product barcode":
+    - /placeholder: Scan or enter barcode
+  - button "Use correct demo barcode"
+  - button "Try wrong barcode"
+  - button "Camera"
+  - checkbox "Confirm identity and synthetic compatibility flag reviewed."
+  - text: Confirm identity and synthetic compatibility flag reviewed.
+  - alert
+  - button "Cancel"
+  - button "Confirm verification"

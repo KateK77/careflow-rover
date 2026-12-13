@@ -2670,5 +2670,351 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T02:15:18.999909+00:00"
+  },
+  {
+    "test_id": "CFR3-263",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Submitted Peripheral IV with empty required Location and unique CFR3-263 assessment. Browser focused the empty Location and kept the dialog; no explicit validation text was captured in DOM or screenshot. Refresh confirmed the same seven devices and no CFR3-263 device. Rejection/no incomplete creation verified, explicit validation wording not observable.",
+    "assertions": [
+      {
+        "expected": "明确校验",
+        "status": "BLOCKED",
+        "actual": "Required input received focus; native validation text not visible in captured UI.",
+        "evidence": [
+          "evidence/CFR3-263-missing-location-part0-0.jpg",
+          "evidence/CFR3-263-missing-location-part1-0.jpg",
+          "evidence/CFR3-263-missing-location-part2-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+          "evidence/CFR3-263-refreshed-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不创建不完整设备",
+        "status": "PASS",
+        "actual": "Refresh retained exactly seven original devices; no incomplete device created.",
+        "evidence": [
+          "evidence/CFR3-263-missing-location-part0-0.jpg",
+          "evidence/CFR3-263-missing-location-part1-0.jpg",
+          "evidence/CFR3-263-missing-location-part2-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+          "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+          "evidence/CFR3-263-refreshed-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-263-missing-location-part0-0.jpg",
+      "evidence/CFR3-263-missing-location-part1-0.jpg",
+      "evidence/CFR3-263-missing-location-part2-0.txt",
+      "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+      "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+      "evidence/CFR3-263-refreshed-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Native required-field validation wording not captured by connected browser surface.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:08:49.410672+00:00"
+  },
+  {
+    "test_id": "CFR3-267",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+    "assertions": [
+      {
+        "expected": "状态不变",
+        "status": "BLOCKED",
+        "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+        "evidence": [
+          "evidence/CFR3-267-before-cancel-part0-0.txt",
+          "evidence/CFR3-267-before-cancel-part1-0.jpg",
+          "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "无本次评估及移除事件",
+        "status": "BLOCKED",
+        "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+        "evidence": [
+          "evidence/CFR3-267-before-cancel-part0-0.txt",
+          "evidence/CFR3-267-before-cancel-part1-0.jpg",
+          "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part0-0.txt",
+          "evidence/CFR3-267-independent-history-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-267-before-cancel-part0-0.txt",
+      "evidence/CFR3-267-before-cancel-part1-0.jpg",
+      "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+      "evidence/CFR3-267-independent-history-part0-0.txt",
+      "evidence/CFR3-267-independent-history-part1-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Native cancellation interaction timed out; no controllable confirmation dialog returned.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:13:45.666277+00:00"
+  },
+  {
+    "test_id": "CFR3-271",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+    "assertions": [
+      {
+        "expected": "保持Active",
+        "status": "BLOCKED",
+        "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+        "evidence": [
+          "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+          "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+          "evidence/CFR3-271-independent-history-part0-0.txt",
+          "evidence/CFR3-271-independent-history-part1-0.txt"
+        ]
+      },
+      {
+        "expected": "没有移除记录",
+        "status": "BLOCKED",
+        "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+        "evidence": [
+          "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+          "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+          "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+          "evidence/CFR3-271-independent-history-part0-0.txt",
+          "evidence/CFR3-271-independent-history-part1-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+      "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+      "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+      "evidence/CFR3-271-independent-history-part0-0.txt",
+      "evidence/CFR3-271-independent-history-part1-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Connected browser timed out at native dirty-form cancellation; no usable confirmation handle.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:18:51.268216+00:00"
+  },
+  {
+    "test_id": "CFR3-276",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+    "assertions": [
+      {
+        "expected": "错误患者阻止开始",
+        "status": "BLOCKED",
+        "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不能只靠产品扫描继续",
+        "status": "BLOCKED",
+        "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-275-blood-baseline-part1-0.txt",
+      "evidence/CFR3-275-product-detail-part2-0.txt",
+      "evidence/CFR3-275-product-detail-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part0-0.txt",
+      "evidence/CFR3-275-product-detail-part1-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Missing dedicated blood-product order and no creation entry in inspected RN/physician UI.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:24:42.074844+00:00"
+  },
+  {
+    "test_id": "CFR3-277",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+    "assertions": [
+      {
+        "expected": "阻止开始",
+        "status": "BLOCKED",
+        "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "实际订单产品不被替换",
+        "status": "BLOCKED",
+        "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+        "evidence": [
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part1-0.txt",
+          "evidence/CFR3-275-product-detail-part2-0.txt",
+          "evidence/CFR3-275-product-detail-part0-0.txt",
+          "evidence/CFR3-275-blood-baseline-part0-0.txt",
+          "evidence/CFR3-275-product-detail-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part1-0.txt",
+      "evidence/CFR3-275-product-detail-part2-0.txt",
+      "evidence/CFR3-275-product-detail-part0-0.txt",
+      "evidence/CFR3-275-blood-baseline-part0-0.txt",
+      "evidence/CFR3-275-product-detail-part1-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Missing dedicated blood-product order and no creation entry in inspected RN/physician UI.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:24:42.191650+00:00"
+  },
+  {
+    "test_id": "CFR3-279",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Requires an independent compatible order awaiting second verification to attempt premature Start. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+    "assertions": [
+      {
+        "expected": "第二人未验证前不能开始",
+        "status": "BLOCKED",
+        "actual": "Requires an independent compatible order awaiting second verification to attempt premature Start. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-279-baseline-part0-0.txt",
+      "evidence/CFR3-279-baseline-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required unconsumed compatible blood order unavailable; observed compatible order already Completed.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:27:06.764315+00:00"
+  },
+  {
+    "test_id": "CFR3-280",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+    "assertions": [
+      {
+        "expected": "拒绝自我独立复核",
+        "status": "BLOCKED",
+        "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不把重复登录当第二人",
+        "status": "BLOCKED",
+        "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+        "evidence": [
+          "evidence/CFR3-279-baseline-part0-0.txt",
+          "evidence/CFR3-279-baseline-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part0-0.txt",
+          "evidence/CFR3-276-physician-order-options-part1-0.txt",
+          "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+          "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-279-baseline-part0-0.txt",
+      "evidence/CFR3-279-baseline-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part0-0.txt",
+      "evidence/CFR3-276-physician-order-options-part1-0.txt",
+      "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+      "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required unconsumed compatible blood order unavailable; observed compatible order already Completed.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T03:27:06.876616+00:00"
   }
 ]

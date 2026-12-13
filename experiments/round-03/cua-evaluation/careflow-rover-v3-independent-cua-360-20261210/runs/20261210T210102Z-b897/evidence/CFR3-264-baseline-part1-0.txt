@@ -1,0 +1,19 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=30 href="/patients">Patients 7</a>
+<a node_id=31 href="/brain">Brain</a>
+<a node_id=32 href="/scan">Scan</a>
+<a node_id=33 href="/chat">Chat</a>
+<a node_id=34 href="/more">More</a>
+<button node_id=35 type="button">+ Add device</button>
+<button node_id=36 type="button">Assess device</button>
+<button node_id=37 type="button">Remove device</button>
+<button node_id=38 type="button">Device history</button>
+<button node_id=39 type="button">Assess device</button>
+<button node_id=40 type="button">Remove device</button>
+<button node_id=41 type="button">Device history</button>
+<button node_id=42 type="button">Assess device</button>
+<button node_id=43 type="button">Remove device</button>
+<button node_id=44 type="button">Device history</button>
+<button node_id=45 type="button">Assess device</button>
+<button node_id=46 type="button">Remove device</button>
+<button node_id=47 type="button">Device history</button>

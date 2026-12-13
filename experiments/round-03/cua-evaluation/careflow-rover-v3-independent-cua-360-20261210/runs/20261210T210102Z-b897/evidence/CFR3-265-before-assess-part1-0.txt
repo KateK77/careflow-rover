@@ -1,0 +1,23 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=60 href="/patients">Patients 7</a>
+<a node_id=61 href="/brain">Brain</a>
+<a node_id=62 href="/scan">Scan</a>
+<a node_id=63 href="/chat">Chat</a>
+<a node_id=64 href="/more">More</a>
+<button node_id=65 type="button">+ Add device</button>
+<button node_id=66 type="button">Assess device</button>
+<button node_id=67 type="button">Remove device</button>
+<button node_id=68 type="button">Device history</button>
+<button node_id=69 type="button">Assess device</button>
+<button node_id=70 type="button">Remove device</button>
+<button node_id=71 type="button">Device history</button>
+<button node_id=72 type="button">Assess device</button>
+<button node_id=73 type="button">Remove device</button>
+<button node_id=74 type="button">Device history</button>
+<button node_id=75 type="button">Assess device</button>
+<button node_id=76 type="button">Remove device</button>
+<button node_id=77 type="button">Device history</button>
+<button node_id=24 aria-label="Close dialog">×</button>
+<textarea node_id=78 name="assessment" required="true" />
+<button node_id=79 type="button">Cancel</button>
+<button node_id=80 type="submit">Save assessment</button>

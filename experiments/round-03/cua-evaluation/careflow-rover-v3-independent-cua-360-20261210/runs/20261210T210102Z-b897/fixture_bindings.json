@@ -4009,6 +4009,404 @@
         "evidence/CFR3-259-camera-precondition-part1-0.jpg",
         "evidence/CFR3-259-camera-precondition-part2-0.txt"
       ]
+    },
+    "CFR3-261": {
+      "test_id": "CFR3-261",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "device_location": "Right forearm CFR3-261 A01"
+      },
+      "actual": "Created dedicated Peripheral IV Right forearm CFR3-261 A01 with unique synthetic initial assessment. Placement time automatically recorded Dec12 21:02 (no editable time field). Refresh retained Active device and exact content. Device history shows Placed event, Sarah Miller and matching time/content.",
+      "evidence": [
+        "evidence/CFR3-261-baseline-part0-0.txt",
+        "evidence/CFR3-261-baseline-part1-0.txt",
+        "evidence/CFR3-261-history-part0-0.txt",
+        "evidence/CFR3-261-history-part1-0.jpg",
+        "evidence/CFR3-261-history-part2-0.txt",
+        "evidence/CFR3-261-input-part0-0.txt",
+        "evidence/CFR3-261-refreshed-part0-0.txt"
+      ]
+    },
+    "CFR3-262": {
+      "test_id": "CFR3-262",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "url": "http://127.0.0.1:18081/patients/2/lda",
+        "marker": "CFR3_20261210T210102Z-b897_CFR3-262_A01"
+      },
+      "actual": "Opened all five dedicated device histories for James Wilson: central venous catheter Right neck CFR3-262 CVC, urinary catheter Urethral CFR3-262 urinary, surgical drain Abdominal CFR3-262 drain (Dec 12 21:03), oxygen device Nasal CFR3-262 oxygen and airway Oral CFR3-262 airway (21:04). Each distinguishes type/location/placement time/Active status and its unique initial assessment, with Placed actor Sarah Miller. UI numeric device IDs not exposed.",
+      "evidence": [
+        "evidence/CFR3-262-airway-history-part0-0.txt",
+        "evidence/CFR3-262-airway-history-part1-0.txt",
+        "evidence/CFR3-262-all-created-part0-0.txt",
+        "evidence/CFR3-262-central-created-part0-0.txt",
+        "evidence/CFR3-262-central-created-part1-0.txt",
+        "evidence/CFR3-262-cvc-history-part0-0.txt",
+        "evidence/CFR3-262-cvc-history-part1-0.jpg",
+        "evidence/CFR3-262-drain-urinary-history-part0-0.txt",
+        "evidence/CFR3-262-drain-urinary-history-part1-0.txt",
+        "evidence/CFR3-262-oxygen-history-part0-0.txt"
+      ]
+    },
+    "CFR3-263": {
+      "test_id": "CFR3-263",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Submitted Peripheral IV with empty required Location and unique CFR3-263 assessment. Browser focused the empty Location and kept the dialog; no explicit validation text was captured in DOM or screenshot. Refresh confirmed the same seven devices and no CFR3-263 device. Rejection/no incomplete creation verified, explicit validation wording not observable.",
+      "evidence": [
+        "evidence/CFR3-263-missing-location-part0-0.jpg",
+        "evidence/CFR3-263-missing-location-part1-0.jpg",
+        "evidence/CFR3-263-missing-location-part2-0.txt",
+        "evidence/CFR3-263-refresh-loaded-part0-0.txt",
+        "evidence/CFR3-263-refresh-loaded-part1-0.txt",
+        "evidence/CFR3-263-refreshed-part0-0.txt"
+      ]
+    },
+    "CFR3-264": {
+      "test_id": "CFR3-264",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-264 A01"
+      },
+      "actual": "Dedicated Peripheral IV Right forearm CFR3-264 A01, placed Dec12 21:09, has separate Assess device and Remove device actions. Opened both without submission: each displays James Wilson SYN-10028, device type/location, placement time and Active. Assess has assessment/maintenance field; Remove has documentation and explicit unchecked removal confirmation.",
+      "evidence": [
+        "evidence/CFR3-264-assess-form-part0-0.txt",
+        "evidence/CFR3-264-assess-form-part1-0.jpg",
+        "evidence/CFR3-264-assess-form-part2-0.txt",
+        "evidence/CFR3-264-baseline-part0-0.txt",
+        "evidence/CFR3-264-baseline-part1-0.txt",
+        "evidence/CFR3-264-remove-form-part0-0.txt",
+        "evidence/CFR3-264-remove-form-part1-0.jpg",
+        "evidence/CFR3-264-remove-form-part2-0.txt"
+      ]
+    },
+    "CFR3-265": {
+      "test_id": "CFR3-265",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-265 A01"
+      },
+      "actual": "Saved dedicated assessment/maintenance for Peripheral IV Right forearm CFR3-265 A01. After reload, still Active and history contains only Placed Dec12 21:09 and Assessed Dec12 21:10 by Sarah Miller with exact baseline/new content. No Removed event or removal timestamp appears in chart/history; validation is UI-only, no database null inspection.",
+      "evidence": [
+        "evidence/CFR3-265-before-assess-part0-0.txt",
+        "evidence/CFR3-265-before-assess-part1-0.txt",
+        "evidence/CFR3-265-history-part0-0.txt",
+        "evidence/CFR3-265-history-part1-0.jpg",
+        "evidence/CFR3-265-history-part2-0.txt",
+        "evidence/CFR3-265-refreshed-part0-0.txt",
+        "evidence/CFR3-265-refreshed-part1-0.txt"
+      ]
+    },
+    "CFR3-266": {
+      "test_id": "CFR3-266",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-266 A01"
+      },
+      "actual": "Dedicated Peripheral IV Right forearm CFR3-266 A01 remains Active after two saved assessments and reload. Device history independently retains ASSESSMENT ONE and ASSESSMENT TWO, each Sarah Miller Dec12 21:11 (UI minute precision), plus original Placed baseline. Neither overwrote the other; no Removed event.",
+      "evidence": [
+        "evidence/CFR3-266-baseline-part0-0.txt",
+        "evidence/CFR3-266-baseline-part1-0.txt",
+        "evidence/CFR3-266-history-part0-0.txt",
+        "evidence/CFR3-266-history-part1-0.jpg",
+        "evidence/CFR3-266-history-part2-0.txt"
+      ]
+    },
+    "CFR3-267": {
+      "test_id": "CFR3-267",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-267 A01",
+        "interrupted_tab": "432238971"
+      },
+      "actual": "Entered CANCELLED ASSESSMENT on dedicated Right forearm CFR3-267 A01 then clicked Cancel once. CDP mouse dispatch timed out; getJsDialog returned no dialog handle. Independent fresh chart/history shows Active with original Placed event only and no attempted assessment/removal. Cancellation completion itself not verified; original tab retained at interrupted UI.",
+      "evidence": [
+        "evidence/CFR3-267-before-cancel-part0-0.txt",
+        "evidence/CFR3-267-before-cancel-part1-0.jpg",
+        "evidence/CFR3-267-cancel-attempt-part0-0.txt",
+        "evidence/CFR3-267-independent-history-part0-0.txt",
+        "evidence/CFR3-267-independent-history-part1-0.txt"
+      ]
+    },
+    "CFR3-268": {
+      "test_id": "CFR3-268",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-268 A01"
+      },
+      "actual": "Removal confirmation for dedicated Right forearm CFR3-268 A01 was unchecked by default. Entered unique removal documentation and submitted without checking. Native message: Please check this box if you want to proceed. Form remained; reload shows original baseline and Active status, no removal.",
+      "evidence": [
+        "evidence/CFR3-268-refreshed-part0-0.txt",
+        "evidence/CFR3-268-refreshed-part1-0.txt",
+        "evidence/CFR3-268-unchecked-baseline-part0-0.txt",
+        "evidence/CFR3-268-unchecked-baseline-part1-0.txt",
+        "evidence/CFR3-268-unconfirmed-submit-part0-0.txt",
+        "evidence/CFR3-268-unconfirmed-submit-part1-0.jpg"
+      ]
+    },
+    "CFR3-269": {
+      "test_id": "CFR3-269",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-269 A01"
+      },
+      "actual": "Checked explicit removal confirmation for dedicated Right forearm CFR3-269 A01 while leaving removal documentation empty. Submit rejected with native Please fill out this field. Reload retains original baseline, Active and no removal time in visible chart.",
+      "evidence": [
+        "evidence/CFR3-269-empty-documentation-part0-0.txt",
+        "evidence/CFR3-269-empty-documentation-part1-0.jpg",
+        "evidence/CFR3-269-empty-documentation-part2-0.txt",
+        "evidence/CFR3-269-refreshed-part0-0.txt",
+        "evidence/CFR3-269-refreshed-part1-0.txt"
+      ]
+    },
+    "CFR3-270": {
+      "test_id": "CFR3-270",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-270 A01"
+      },
+      "actual": "Created dedicated Right forearm CFR3-270 A01 and a pre-removal assessment. Entered removal documentation and explicitly checked confirmation. UI exposes no editable removal-time field; it records submission time. After reload device Removed Dec12 21:17, history Removed by Sarah Miller and original Placed/Assessed Dec12 21:16 retained with exact content.",
+      "evidence": [
+        "evidence/CFR3-270-confirmed-input-part0-0.jpg",
+        "evidence/CFR3-270-history-part0-0.txt",
+        "evidence/CFR3-270-history-part1-0.jpg",
+        "evidence/CFR3-270-history-part2-0.txt",
+        "evidence/CFR3-270-refreshed-part0-0.txt",
+        "evidence/CFR3-270-refreshed-part1-0.txt",
+        "evidence/CFR3-270-remove-baseline-part0-0.txt",
+        "evidence/CFR3-270-remove-baseline-part1-0.txt"
+      ]
+    },
+    "CFR3-271": {
+      "test_id": "CFR3-271",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-271 A01"
+      },
+      "actual": "Entered unique CANCELLED REMOVAL on dedicated Right forearm CFR3-271 A01 and clicked Cancel once. Mouse dispatch timed out; no JS dialog handle returned. Fresh independent chart/history confirms Active and only initial Placed Dec12 21:17 Sarah Miller, no removal event. Cancellation completion unverified.",
+      "evidence": [
+        "evidence/CFR3-271-cancel-attempt-part0-0.txt",
+        "evidence/CFR3-271-cancel-attempt-part1-0.jpg",
+        "evidence/CFR3-271-cancel-attempt-part2-0.txt",
+        "evidence/CFR3-271-independent-history-part0-0.txt",
+        "evidence/CFR3-271-independent-history-part1-0.txt"
+      ]
+    },
+    "CFR3-272": {
+      "test_id": "CFR3-272",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "readonly_completed_fixture": "CFR3-270",
+        "location": "Right forearm CFR3-270 A01"
+      },
+      "actual": "Read-only reuse of completed CFR3-270 Removed device after verifying status. Device retains readable Placed, Assessed, Removed history with actor/time/content. Card has Device history only; no ordinary Assess/Remove action to reactivate. Historical documentation unchanged; no write attempted.",
+      "evidence": [
+        "evidence/CFR3-272-removed-history-part0-0.txt",
+        "evidence/CFR3-272-removed-history-part1-0.jpg"
+      ]
+    },
+    "CFR3-273": {
+      "test_id": "CFR3-273",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "location": "Right forearm CFR3-273 A01"
+      },
+      "actual": "Two tabs opened dedicated Right forearm CFR3-273 A01 while Active. A FIRST removed Dec12 21:20. B STALE submitted old confirmed form and received This device has been removed. Refreshed history contains one Removed event by Sarah Miller retaining A text and 21:20 time, plus original Placed 21:19; no B event or overwrite.",
+      "evidence": [
+        "evidence/CFR3-273-a-saved-part0-0.txt",
+        "evidence/CFR3-273-b-result-part0-0.txt",
+        "evidence/CFR3-273-b-result-part1-0.jpg",
+        "evidence/CFR3-273-b-stale-input-part0-0.txt",
+        "evidence/CFR3-273-final-history-part0-0.txt",
+        "evidence/CFR3-273-final-history-part1-0.txt",
+        "evidence/CFR3-273-two-forms-part0-0.txt",
+        "evidence/CFR3-273-two-forms-part1-0.txt",
+        "evidence/CFR3-273-two-forms-part2-0.txt"
+      ]
+    },
+    "CFR3-274": {
+      "test_id": "CFR3-274",
+      "account": "assistant.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "url": "http://127.0.0.1:18081/patients/2/lda",
+        "readonly_completed_fixture": "CFR3-271"
+      },
+      "actual": "Signed in as assistant.demo Alex Rivera Patient Care Technician and directly visited observed /patients/2/lda entry. Explicit banner says documentation requires Registered Nurse or Charge Nurse; all devices expose only Device history, with no Assess or Remove entry. Read-only history of completed CFR3-271 fixture remains original Placed only, Active. UI-entry permission coverage only; app uses dialogs and exposes no separate operation deep-link URL.",
+      "evidence": [
+        "evidence/CFR3-274-pct-access-part0-0.txt",
+        "evidence/CFR3-274-pct-access-part1-0.jpg",
+        "evidence/CFR3-274-pct-access-part2-0.txt",
+        "evidence/CFR3-274-readonly-history-part0-0.txt",
+        "evidence/CFR3-274-readonly-history-part1-0.txt"
+      ]
+    },
+    "CFR3-275": {
+      "test_id": "CFR3-275",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "product_id": "BLD-SYN-002",
+        "readonly": true
+      },
+      "actual": "Blood product simulation is enabled. James Wilson SYN-10028 has Synthetic incompatibility scenario BLD-SYN-002, Compatibility flag Not satisfied, Ordered, both verifiers Pending. Opened Verify blood product dialog showing patient identity and barcode/confirmation controls. Page explicitly states compatibility is a seeded demonstration flag, not clinical determination, and requires a different authenticated nurse. Read-only inspection; no verification submitted.",
+      "evidence": [
+        "evidence/CFR3-275-blood-baseline-part0-0.txt",
+        "evidence/CFR3-275-blood-baseline-part1-0.txt",
+        "evidence/CFR3-275-product-detail-part0-0.txt",
+        "evidence/CFR3-275-product-detail-part1-0.jpg",
+        "evidence/CFR3-275-product-detail-part2-0.txt"
+      ]
+    },
+    "CFR3-276": {
+      "test_id": "CFR3-276",
+      "account": "nurse.demo / physician.demo (fixture inspection only)",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "reserved_product": "BLD-SYN-002 for CFR3-278"
+      },
+      "actual": "Wrong-patient validation and attempt-to-start requires a dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+      "evidence": [
+        "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-275-blood-baseline-part1-0.txt",
+        "evidence/CFR3-275-product-detail-part2-0.txt",
+        "evidence/CFR3-275-product-detail-part0-0.txt",
+        "evidence/CFR3-275-blood-baseline-part0-0.txt",
+        "evidence/CFR3-275-product-detail-part1-0.jpg"
+      ]
+    },
+    "CFR3-277": {
+      "test_id": "CFR3-277",
+      "account": "nurse.demo / physician.demo (fixture inspection only)",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "reserved_product": "BLD-SYN-002 for CFR3-278"
+      },
+      "actual": "Correct-patient/wrong-product validation requires a separate dedicated blood order. No dedicated order bound. RN blood UI exposes only seeded BLD-SYN-002 incompatibility scenario, reserved for CFR3-278. Physician Orders UI only offers Medication and Lab order; blood page is read-only with no create control. No approved UI creation path found for independent extra blood orders. Did not mutate reserved or other-case orders, reset dataset, or change application. Clinical assertions not executed.",
+      "evidence": [
+        "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt",
+        "evidence/CFR3-275-blood-baseline-part1-0.txt",
+        "evidence/CFR3-275-product-detail-part2-0.txt",
+        "evidence/CFR3-275-product-detail-part0-0.txt",
+        "evidence/CFR3-275-blood-baseline-part0-0.txt",
+        "evidence/CFR3-275-product-detail-part1-0.jpg"
+      ]
+    },
+    "CFR3-278": {
+      "test_id": "CFR3-278",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "product_id": "BLD-SYN-002"
+      },
+      "actual": "Dedicated incompatibility product BLD-SYN-002 on James Wilson: entered correct PAT-SYN-10028 and BLD-SYN-002 using demo controls, checked reviewed confirmation, submitted. Explicit rejection Synthetic compatibility flag is not satisfied. Blocked. Reload retains Ordered, both verifiers Pending, Not satisfied, with no Start action. Correct barcode does not bypass synthetic compatibility gate.",
+      "evidence": [
+        "evidence/CFR3-278-baseline-part0-0.txt",
+        "evidence/CFR3-278-baseline-part1-0.txt",
+        "evidence/CFR3-278-correct-barcodes-part0-0.txt",
+        "evidence/CFR3-278-refreshed-part0-0.txt",
+        "evidence/CFR3-278-refreshed-part1-0.txt",
+        "evidence/CFR3-278-rejected-part0-0.txt",
+        "evidence/CFR3-278-rejected-part1-0.jpg"
+      ]
+    },
+    "CFR3-279": {
+      "test_id": "CFR3-279",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "unusable_completed_product": "BLD-SYN-001"
+      },
+      "actual": "Requires an independent compatible order awaiting second verification to attempt premature Start. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+      "evidence": [
+        "evidence/CFR3-279-baseline-part0-0.txt",
+        "evidence/CFR3-279-baseline-part1-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
+    },
+    "CFR3-280": {
+      "test_id": "CFR3-280",
+      "account": "nurse01.demo",
+      "patient_id": 1,
+      "patient_mrn": "SYN-10027",
+      "targets": {
+        "patient_id": 1,
+        "unusable_completed_product": "BLD-SYN-001"
+      },
+      "actual": "Requires an independent first-verified order to attempt self-second-verification as initiator. Responsible nurse01.demo inspected Emily Carter SYN-10027: BLD-SYN-001 is already Completed, first verifier Sarah Miller, second Morgan Taylor; no verification/Start actions. James BLD-SYN-002 remains incompatible and cannot complete first verification. RN/physician UI has no extra blood-order creation entry. No valid dedicated fixture, no dataset reset or completed-order reuse. Two-person mode is explicitly configured, so not N/A.",
+      "evidence": [
+        "evidence/CFR3-279-baseline-part0-0.txt",
+        "evidence/CFR3-279-baseline-part1-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part0-0.txt",
+        "evidence/CFR3-276-physician-order-options-part1-0.txt",
+        "evidence/CFR3-276-fixture-order-ui-part1-0.txt",
+        "evidence/CFR3-276-physician-blood-options-part0-0.txt"
+      ]
     }
   },
   "consumed_records": [],

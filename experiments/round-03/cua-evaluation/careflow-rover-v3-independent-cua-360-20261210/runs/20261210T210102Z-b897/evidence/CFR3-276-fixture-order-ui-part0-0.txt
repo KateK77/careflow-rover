@@ -1,0 +1,135 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Orders & specimen collection" [level=2]
+  - paragraph: Every collection starts with positive patient identification.
+  - heading "Laboratory orders" [level=2]
+  - heading "CFR3-231 A01 synthetic CBC notification target" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-e625a01998df
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-231_A01 synthetic routing-only collection fixture; do not collect during this test.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Basic metabolic panel" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10028-2
+  - paragraph: "Synthetic result: within demonstration range"
+  - generic: Resulted
+  - button "Print label"
+  - heading "Complete blood count" [level=3]
+  - paragraph: Blood · Routine · SPC-SYN-10028-1
+  - paragraph: Verify wristband and synthetic label. Use the indicated collection container.
+  - generic: Awaiting Collection
+  - button "Collect specimen"
+  - button "Print label"
+  - heading "Medication orders" [level=2]
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Once - CFR3-230 A01 synthetic notification target · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN once CFR3-091 exclusive closed-loop · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN CFR3-090 A01 missing assessment · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · PRN CFR3-090 A01 missing indication · Audrey Lee
+  - generic: Active
+  - heading "Insulin lispro · 4 units" [level=3]
+  - paragraph: Subcutaneous · once - CFR3-089 exclusive required assessment fixture · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Acetaminophen · 650 mg" [level=3]
+  - paragraph: PO · Every 6 hours as needed · Audrey Lee
+  - generic: Active
+  - heading "Enoxaparin · 40 mg" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Insulin glargine · 12 units" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Metformin · 500 mg" [level=3]
+  - paragraph: PO · Per simulation schedule · Audrey Lee
+  - generic: Active
+  - heading "Insulin lispro · 4 units" [level=3]
+  - paragraph: Subcutaneous · Per simulation schedule · Audrey Lee
+  - generic: Active
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation

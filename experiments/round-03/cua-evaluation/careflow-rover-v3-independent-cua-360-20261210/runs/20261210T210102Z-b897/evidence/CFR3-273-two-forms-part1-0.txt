@@ -1,0 +1,25 @@
+<a node_id=1 href="/patients">+ CareFlow ROVER</a>
+<a node_id=44 href="/patients">Patients 7</a>
+<a node_id=45 href="/brain">Brain</a>
+<a node_id=46 href="/scan">Scan</a>
+<a node_id=47 href="/chat">Chat</a>
+<a node_id=48 href="/more">More</a>
+<a node_id=7 href="/guide">Demo guide ↗</a>
+<button node_id=63 type="button">Assess device</button>
+<button node_id=64 type="button">Remove device</button>
+<button node_id=65 type="button">Device history</button>
+<button node_id=66 type="button">Assess device</button>
+<button node_id=67 type="button">Remove device</button>
+<button node_id=68 type="button">Device history</button>
+<button node_id=69 type="button">Device history</button>
+<button node_id=70 type="button">Assess device</button>
+<button node_id=71 type="button">Remove device</button>
+<button node_id=72 type="button">Device history</button>
+<button node_id=73 type="button">Assess device</button>
+<button node_id=74 type="button">Remove device</button>
+<button node_id=75 type="button">Device history</button>
+<button node_id=21 aria-label="Close dialog">×</button>
+<textarea node_id=76 name="assessment" required="true" />
+<input node_id=77 name="confirm_removal" type="checkbox" required="true" />
+<button node_id=78 type="button">Cancel</button>
+<button node_id=79 type="submit">Confirm removal</button>
