@@ -3832,6 +3832,32 @@
         "evidence/CFR3-250-returned-part1-0.jpg",
         "evidence/CFR3-249-p-retained-part0-0.txt"
       ]
+    },
+    "CFR3-251": {
+      "test_id": "CFR3-251",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "After browser permission/path recovery, selected C:\\Users\\jiawe\\Downloads\\synthetic_image.png (frozen fixture downloaded from GitHub), entered unique CFR3-251 description and synthetic declaration, submitted once. UI confirmed Synthetic image saved and displayed the image/description under James Wilson SYN-10028 current encounter at Dec12 19:58.",
+      "evidence": [
+        "evidence/CFR3-251-baseline-part0-0.txt",
+        "evidence/CFR3-251-baseline-part1-0.txt",
+        "evidence/CFR3-251-filechooser-part0-0.txt",
+        "evidence/CFR3-251-local-ready-part0-0.jpg",
+        "evidence/CFR3-251-local-submit-part0-0.txt",
+        "evidence/CFR3-251-permission-retry-part0-0.txt",
+        "evidence/CFR3-251-preview-part0-0.jpg",
+        "evidence/CFR3-251-recovered-part0-0.txt",
+        "evidence/CFR3-251-recovered-part1-0.txt",
+        "evidence/CFR3-251-relogin-baseline-part0-0.txt",
+        "evidence/CFR3-251-relogin-baseline-part1-0.txt",
+        "evidence/CFR3-251-upload-dialog-part0-0.jpg",
+        "evidence/CFR3-251-upload-submit-part0-0.jpg",
+        "evidence/CFR3-251-upload-submit-part1-0.txt"
+      ]
     }
   },
   "consumed_records": [],

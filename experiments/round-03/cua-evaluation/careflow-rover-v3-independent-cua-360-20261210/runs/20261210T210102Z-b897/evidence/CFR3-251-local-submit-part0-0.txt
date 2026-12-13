@@ -1,0 +1,88 @@
+- link "Skip to main content":
+  - /url: "#main"
+- complementary:
+  - link "CareFlow ROVER":
+    - /url: /patients
+    - text: CareFlow
+    - generic: ROVER
+  - navigation "Main navigation":
+    - link "Patients":
+      - /url: /patients
+      - text: Patients
+    - link "Brain":
+      - /url: /brain
+      - text: Brain
+    - link "Scan":
+      - /url: /scan
+      - text: Scan
+    - link "Chat":
+      - /url: /chat
+      - text: Chat
+    - link "More":
+      - /url: /more
+      - text: More
+  - link "Demo guide ↗":
+    - /url: /guide
+    - text: Demo guide
+    - generic: ↗
+- generic: Educational demonstration — synthetic patient data only. Not for clinical use.
+- banner:
+  - generic: ✚
+  - strong: CareFlow Rover
+  - generic: Medical-Surgical
+  - button "Mobile Preview"
+  - link "Notifications, 16 unread":
+    - /url: /notifications
+    - generic: "16"
+  - generic: SM
+  - strong: Sarah Miller
+  - generic: Registered Nurse
+  - generic: nurse.demo
+  - button "Sign out"
+- main:
+  - link "← Patient list":
+    - /url: /patients
+  - generic: JW
+  - heading "James Wilson" [level=3]
+  - paragraph: 67 years · Male · DOB 1959-02-06 · SYN-10028
+  - generic: 413A
+  - generic: Medical-Surgical
+  - generic: Admitted · Nov 13
+  - generic: Full code
+  - generic: RN Sarah Miller
+  - generic: No documented allergies
+  - generic: Fall risk
+  - button "Print wristband"
+  - navigation "Patient chart":
+    - link "Summary":
+      - /url: /patients/2/summary
+    - link "MAR":
+      - /url: /patients/2/mar
+    - link "Flowsheets":
+      - /url: /patients/2/flowsheets
+    - link "Orders & labs":
+      - /url: /patients/2/orders
+    - link "Notes":
+      - /url: /patients/2/notes
+    - link "Handoff":
+      - /url: /patients/2/handoff
+    - link "LDAs":
+      - /url: /patients/2/lda
+    - link "Images":
+      - /url: /patients/2/images
+    - link "Blood":
+      - /url: /patients/2/blood
+    - link "Timeline":
+      - /url: /patients/2/timeline
+    - link "Operations":
+      - /url: /patients/2/operations
+  - heading "Clinical image simulation" [level=2]
+  - paragraph: Upload only synthetic images. Stored behind patient authorization.
+  - button "+ Add image"
+  - img "CFR3_20261210T210102Z-b897_CFR3-251_A01 synthetic geometric image for James Wilson SYN-10028."
+  - paragraph: CFR3_20261210T210102Z-b897_CFR3-251_A01 synthetic geometric image for James Wilson SYN-10028.
+  - text: Dec 12 · 19:58
+- contentinfo:
+  - text: CareFlow Rover · V3
+  - generic: Independent clinical workflow simulation
+- status: Synthetic image saved.
