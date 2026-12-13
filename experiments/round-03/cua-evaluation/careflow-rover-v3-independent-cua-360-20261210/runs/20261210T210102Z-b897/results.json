@@ -11970,128 +11970,407 @@
   {
     "test_id": "CFR3-252",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
-    "defects": [],
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Dedicated IMAGE ONE blue checkerboard (Dec12 20:00) and IMAGE TWO purple circle (20:07) persisted independently with descriptions and times after refresh and logout/login. Image cards expose no uploader/author and no detail/history control; expected author metadata unavailable.",
+    "assertions": [
+      {
+        "expected": "两图片、描述、作者及时间仍可查",
+        "status": "FAIL",
+        "actual": "Both images, descriptions and times persisted; image history omitted uploader/author.",
+        "evidence": [
+          "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+          "evidence/CFR3-252-refreshed-part0-0.txt",
+          "evidence/CFR3-252-refreshed-part1-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt",
+          "evidence/CFR3-252-resume-part0-0.txt",
+          "evidence/CFR3-252-resume-part1-0.txt",
+          "evidence/CFR3-252-second-ready-part0-0.jpg",
+          "evidence/CFR3-252-second-saved-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不覆盖前图",
+        "status": "PASS",
+        "actual": "Both distinct images remain; neither overwrote the other.",
+        "evidence": [
+          "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+          "evidence/CFR3-252-refreshed-part0-0.txt",
+          "evidence/CFR3-252-refreshed-part1-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt",
+          "evidence/CFR3-252-resume-part0-0.txt",
+          "evidence/CFR3-252-resume-part1-0.txt",
+          "evidence/CFR3-252-second-ready-part0-0.jpg",
+          "evidence/CFR3-252-second-saved-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+      "evidence/CFR3-252-refreshed-part0-0.txt",
+      "evidence/CFR3-252-refreshed-part1-0.txt",
+      "evidence/CFR3-252-relogin-part0-0.txt",
+      "evidence/CFR3-252-resume-part0-0.txt",
+      "evidence/CFR3-252-resume-part1-0.txt",
+      "evidence/CFR3-252-second-ready-part0-0.jpg",
+      "evidence/CFR3-252-second-saved-part0-0.txt"
+    ],
+    "defects": [
+      "CFR3-252: Image history omits uploader/author metadata."
+    ],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:08:37.100354+00:00"
   },
   {
     "test_id": "CFR3-253",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+    "assertions": [
+      {
+        "expected": "P图不混入Q",
+        "status": "PASS",
+        "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+        "evidence": [
+          "evidence/CFR3-253-other-patient-part0-0.txt",
+          "evidence/CFR3-253-other-patient-part1-0.jpg",
+          "evidence/CFR3-253-returned-part0-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "P仍可访问",
+        "status": "PASS",
+        "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+        "evidence": [
+          "evidence/CFR3-253-other-patient-part0-0.txt",
+          "evidence/CFR3-253-other-patient-part1-0.jpg",
+          "evidence/CFR3-253-returned-part0-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-253-other-patient-part0-0.txt",
+      "evidence/CFR3-253-other-patient-part1-0.jpg",
+      "evidence/CFR3-253-returned-part0-0.txt",
+      "evidence/CFR3-252-relogin-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:09:01.251331+00:00"
   },
   {
     "test_id": "CFR3-254",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Selected frozen not_an_image.txt through file chooser, entered unique description and synthetic declaration, submitted. UI rejected: Invalid image. Use a valid PNG or JPEG, up to16megapixels. Refresh retained only three existing images, no254 record or success.",
+    "assertions": [
+      {
+        "expected": "类型拒绝且无成功图片记录",
+        "status": "PASS",
+        "actual": "Selected frozen not_an_image.txt through file chooser, entered unique description and synthetic declaration, submitted. UI rejected: Invalid image. Use a valid PNG or JPEG, up to16megapixels. Refresh retained only three existing images, no254 record or success.",
+        "evidence": [
+          "evidence/CFR3-254-final-response-part0-0.txt",
+          "evidence/CFR3-254-final-response-part1-0.txt",
+          "evidence/CFR3-254-history-after-part0-0.txt",
+          "evidence/CFR3-254-rejection-part0-0.txt",
+          "evidence/CFR3-254-rejection-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-254-final-response-part0-0.txt",
+      "evidence/CFR3-254-final-response-part1-0.txt",
+      "evidence/CFR3-254-history-after-part0-0.txt",
+      "evidence/CFR3-254-rejection-part0-0.txt",
+      "evidence/CFR3-254-rejection-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:10:14.489016+00:00"
   },
   {
     "test_id": "CFR3-255",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+    "assertions": [
+      {
+        "expected": "拒绝非法图片内容",
+        "status": "PASS",
+        "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+        "evidence": [
+          "evidence/CFR3-255-history-after-part0-0.txt",
+          "evidence/CFR3-255-response-part0-0.txt",
+          "evidence/CFR3-255-response-part1-0.jpg"
+        ]
+      },
+      {
+        "expected": "不只信扩展名",
+        "status": "PASS",
+        "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+        "evidence": [
+          "evidence/CFR3-255-history-after-part0-0.txt",
+          "evidence/CFR3-255-response-part0-0.txt",
+          "evidence/CFR3-255-response-part1-0.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-255-history-after-part0-0.txt",
+      "evidence/CFR3-255-response-part0-0.txt",
+      "evidence/CFR3-255-response-part1-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:11:12.039613+00:00"
   },
   {
     "test_id": "CFR3-256",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+    "assertions": [
+      {
+        "expected": "提示大小限制",
+        "status": "PASS",
+        "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+        "evidence": [
+          "evidence/CFR3-256-history-after-part0-0.txt",
+          "evidence/CFR3-256-history-after-part1-0.txt",
+          "evidence/CFR3-256-response-part0-0.txt",
+          "evidence/CFR3-256-response-part1-0.jpg",
+          "fixtures/image-fixture-provenance.json"
+        ]
+      },
+      {
+        "expected": "无成功图片",
+        "status": "PASS",
+        "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+        "evidence": [
+          "evidence/CFR3-256-history-after-part0-0.txt",
+          "evidence/CFR3-256-history-after-part1-0.txt",
+          "evidence/CFR3-256-response-part0-0.txt",
+          "evidence/CFR3-256-response-part1-0.jpg",
+          "fixtures/image-fixture-provenance.json"
+        ]
+      },
+      {
+        "expected": "不得以其他非法格式替代大小测试",
+        "status": "PASS",
+        "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+        "evidence": [
+          "evidence/CFR3-256-history-after-part0-0.txt",
+          "evidence/CFR3-256-history-after-part1-0.txt",
+          "evidence/CFR3-256-response-part0-0.txt",
+          "evidence/CFR3-256-response-part1-0.jpg",
+          "fixtures/image-fixture-provenance.json"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-256-history-after-part0-0.txt",
+      "evidence/CFR3-256-history-after-part1-0.txt",
+      "evidence/CFR3-256-response-part0-0.txt",
+      "evidence/CFR3-256-response-part1-0.jpg",
+      "fixtures/image-fixture-provenance.json"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:12:13.895928+00:00"
   },
   {
     "test_id": "CFR3-257",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Selected valid synthetic_image.png without submitting and clicked Cancel. Native confirm appeared; accept timed out in browser focus emulation. Separate tab verified three existing images unchanged and no new image, but cancellation completion cannot be established.",
+    "assertions": [
+      {
+        "expected": "未新增图片",
+        "status": "BLOCKED",
+        "actual": "No new image in independent read, but completion of Cancel native confirmation not established.",
+        "evidence": [
+          "evidence/CFR3-257-cancel-part0-0.txt",
+          "evidence/CFR3-257-cancel-part1-0.txt",
+          "evidence/CFR3-257-independent-history-part0-0.txt",
+          "evidence/CFR3-257-state-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不损害既有图片",
+        "status": "PASS",
+        "actual": "All three original images/descriptions/times unchanged.",
+        "evidence": [
+          "evidence/CFR3-257-cancel-part0-0.txt",
+          "evidence/CFR3-257-cancel-part1-0.txt",
+          "evidence/CFR3-257-independent-history-part0-0.txt",
+          "evidence/CFR3-257-state-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-257-cancel-part0-0.txt",
+      "evidence/CFR3-257-cancel-part1-0.txt",
+      "evidence/CFR3-257-independent-history-part0-0.txt",
+      "evidence/CFR3-257-state-part0-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Native confirmation control timed out; no application verdict.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:13:31.279830+00:00"
   },
   {
     "test_id": "CFR3-258",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 1,
+    "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+    "assertions": [
+      {
+        "expected": "拒绝未授权访问",
+        "status": "PASS",
+        "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+        "evidence": [
+          "evidence/CFR3-258-authorized-image-part0-0.txt",
+          "evidence/CFR3-258-authorized-image-part1-0.txt",
+          "evidence/CFR3-258-image-denied-part0-0.txt",
+          "evidence/CFR3-258-image-denied-part1-0.jpg",
+          "evidence/CFR3-258-other-account-part0-0.txt",
+          "evidence/CFR3-258-page-denied-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不只隐藏列表",
+        "status": "PASS",
+        "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+        "evidence": [
+          "evidence/CFR3-258-authorized-image-part0-0.txt",
+          "evidence/CFR3-258-authorized-image-part1-0.txt",
+          "evidence/CFR3-258-image-denied-part0-0.txt",
+          "evidence/CFR3-258-image-denied-part1-0.jpg",
+          "evidence/CFR3-258-other-account-part0-0.txt",
+          "evidence/CFR3-258-page-denied-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-258-authorized-image-part0-0.txt",
+      "evidence/CFR3-258-authorized-image-part1-0.txt",
+      "evidence/CFR3-258-image-denied-part0-0.txt",
+      "evidence/CFR3-258-image-denied-part1-0.jpg",
+      "evidence/CFR3-258-other-account-part0-0.txt",
+      "evidence/CFR3-258-page-denied-part0-0.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:14:23.332350+00:00"
   },
   {
     "test_id": "CFR3-259",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+    "assertions": [
+      {
+        "expected": "图片可预览和关联正确就诊",
+        "status": "BLOCKED",
+        "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不依赖真实临床照片",
+        "status": "BLOCKED",
+        "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-259-camera-precondition-part0-0.txt",
+      "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+      "evidence/CFR3-259-camera-precondition-part2-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing supported camera/synthetic-input fixture; N/A gate not established.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:15:18.817685+00:00"
   },
   {
     "test_id": "CFR3-260",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+    "assertions": [
+      {
+        "expected": "失败原因明确",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "可通过上传完成",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不伪报相机成功",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-259-camera-precondition-part0-0.txt",
+      "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+      "evidence/CFR3-259-camera-precondition-part2-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Missing executable Capture/denied-camera precondition in current device/browser; no permission settings altered.",
     "not_applicable_reason": null,
     "started_at": null,
-    "ended_at": null
+    "ended_at": "2026-12-13T02:15:18.999909+00:00"
   },
   {
     "test_id": "CFR3-261",

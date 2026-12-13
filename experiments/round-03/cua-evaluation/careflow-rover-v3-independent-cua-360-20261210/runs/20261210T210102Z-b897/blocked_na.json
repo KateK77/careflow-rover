@@ -2540,5 +2540,135 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T00:38:54.893546+00:00"
+  },
+  {
+    "test_id": "CFR3-257",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Selected valid synthetic_image.png without submitting and clicked Cancel. Native confirm appeared; accept timed out in browser focus emulation. Separate tab verified three existing images unchanged and no new image, but cancellation completion cannot be established.",
+    "assertions": [
+      {
+        "expected": "未新增图片",
+        "status": "BLOCKED",
+        "actual": "No new image in independent read, but completion of Cancel native confirmation not established.",
+        "evidence": [
+          "evidence/CFR3-257-cancel-part0-0.txt",
+          "evidence/CFR3-257-cancel-part1-0.txt",
+          "evidence/CFR3-257-independent-history-part0-0.txt",
+          "evidence/CFR3-257-state-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不损害既有图片",
+        "status": "PASS",
+        "actual": "All three original images/descriptions/times unchanged.",
+        "evidence": [
+          "evidence/CFR3-257-cancel-part0-0.txt",
+          "evidence/CFR3-257-cancel-part1-0.txt",
+          "evidence/CFR3-257-independent-history-part0-0.txt",
+          "evidence/CFR3-257-state-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-257-cancel-part0-0.txt",
+      "evidence/CFR3-257-cancel-part1-0.txt",
+      "evidence/CFR3-257-independent-history-part0-0.txt",
+      "evidence/CFR3-257-state-part0-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Native confirmation control timed out; no application verdict.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T02:13:31.279830+00:00"
+  },
+  {
+    "test_id": "CFR3-259",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+    "assertions": [
+      {
+        "expected": "图片可预览和关联正确就诊",
+        "status": "BLOCKED",
+        "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不依赖真实临床照片",
+        "status": "BLOCKED",
+        "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-259-camera-precondition-part0-0.txt",
+      "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+      "evidence/CFR3-259-camera-precondition-part2-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing supported camera/synthetic-input fixture; N/A gate not established.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T02:15:18.817685+00:00"
+  },
+  {
+    "test_id": "CFR3-260",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+    "assertions": [
+      {
+        "expected": "失败原因明确",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "可通过上传完成",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      },
+      {
+        "expected": "不伪报相机成功",
+        "status": "BLOCKED",
+        "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+        "evidence": [
+          "evidence/CFR3-259-camera-precondition-part0-0.txt",
+          "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+          "evidence/CFR3-259-camera-precondition-part2-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-259-camera-precondition-part0-0.txt",
+      "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+      "evidence/CFR3-259-camera-precondition-part2-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Missing executable Capture/denied-camera precondition in current device/browser; no permission settings altered.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T02:15:18.999909+00:00"
   }
 ]

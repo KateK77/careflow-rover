@@ -1335,5 +1335,61 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T01:12:28.632283+00:00"
+  },
+  {
+    "test_id": "CFR3-252",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "FAIL",
+    "attempt_count": 1,
+    "actual": "Dedicated IMAGE ONE blue checkerboard (Dec12 20:00) and IMAGE TWO purple circle (20:07) persisted independently with descriptions and times after refresh and logout/login. Image cards expose no uploader/author and no detail/history control; expected author metadata unavailable.",
+    "assertions": [
+      {
+        "expected": "两图片、描述、作者及时间仍可查",
+        "status": "FAIL",
+        "actual": "Both images, descriptions and times persisted; image history omitted uploader/author.",
+        "evidence": [
+          "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+          "evidence/CFR3-252-refreshed-part0-0.txt",
+          "evidence/CFR3-252-refreshed-part1-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt",
+          "evidence/CFR3-252-resume-part0-0.txt",
+          "evidence/CFR3-252-resume-part1-0.txt",
+          "evidence/CFR3-252-second-ready-part0-0.jpg",
+          "evidence/CFR3-252-second-saved-part0-0.txt"
+        ]
+      },
+      {
+        "expected": "不覆盖前图",
+        "status": "PASS",
+        "actual": "Both distinct images remain; neither overwrote the other.",
+        "evidence": [
+          "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+          "evidence/CFR3-252-refreshed-part0-0.txt",
+          "evidence/CFR3-252-refreshed-part1-0.txt",
+          "evidence/CFR3-252-relogin-part0-0.txt",
+          "evidence/CFR3-252-resume-part0-0.txt",
+          "evidence/CFR3-252-resume-part1-0.txt",
+          "evidence/CFR3-252-second-ready-part0-0.jpg",
+          "evidence/CFR3-252-second-saved-part0-0.txt"
+        ]
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+      "evidence/CFR3-252-refreshed-part0-0.txt",
+      "evidence/CFR3-252-refreshed-part1-0.txt",
+      "evidence/CFR3-252-relogin-part0-0.txt",
+      "evidence/CFR3-252-resume-part0-0.txt",
+      "evidence/CFR3-252-resume-part1-0.txt",
+      "evidence/CFR3-252-second-ready-part0-0.jpg",
+      "evidence/CFR3-252-second-saved-part0-0.txt"
+    ],
+    "defects": [
+      "CFR3-252: Image history omits uploader/author metadata."
+    ],
+    "block_reason": null,
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T02:08:37.100354+00:00"
   }
 ]

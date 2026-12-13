@@ -3858,6 +3858,157 @@
         "evidence/CFR3-251-upload-submit-part0-0.jpg",
         "evidence/CFR3-251-upload-submit-part1-0.txt"
       ]
+    },
+    "CFR3-252": {
+      "test_id": "CFR3-252",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Dedicated IMAGE ONE blue checkerboard (Dec12 20:00) and IMAGE TWO purple circle (20:07) persisted independently with descriptions and times after refresh and logout/login. Image cards expose no uploader/author and no detail/history control; expected author metadata unavailable.",
+      "evidence": [
+        "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+        "evidence/CFR3-252-refreshed-part0-0.txt",
+        "evidence/CFR3-252-refreshed-part1-0.txt",
+        "evidence/CFR3-252-relogin-part0-0.txt",
+        "evidence/CFR3-252-resume-part0-0.txt",
+        "evidence/CFR3-252-resume-part1-0.txt",
+        "evidence/CFR3-252-second-ready-part0-0.jpg",
+        "evidence/CFR3-252-second-saved-part0-0.txt"
+      ]
+    },
+    "CFR3-253": {
+      "test_id": "CFR3-253",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "other_patient_id": 3
+      },
+      "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+      "evidence": [
+        "evidence/CFR3-253-other-patient-part0-0.txt",
+        "evidence/CFR3-253-other-patient-part1-0.jpg",
+        "evidence/CFR3-253-returned-part0-0.txt",
+        "evidence/CFR3-252-relogin-part0-0.txt"
+      ]
+    },
+    "CFR3-254": {
+      "test_id": "CFR3-254",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Selected frozen not_an_image.txt through file chooser, entered unique description and synthetic declaration, submitted. UI rejected: Invalid image. Use a valid PNG or JPEG, up to16megapixels. Refresh retained only three existing images, no254 record or success.",
+      "evidence": [
+        "evidence/CFR3-254-final-response-part0-0.txt",
+        "evidence/CFR3-254-final-response-part1-0.txt",
+        "evidence/CFR3-254-history-after-part0-0.txt",
+        "evidence/CFR3-254-rejection-part0-0.txt",
+        "evidence/CFR3-254-rejection-part1-0.jpg"
+      ]
+    },
+    "CFR3-255": {
+      "test_id": "CFR3-255",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+      "evidence": [
+        "evidence/CFR3-255-history-after-part0-0.txt",
+        "evidence/CFR3-255-response-part0-0.txt",
+        "evidence/CFR3-255-response-part1-0.jpg"
+      ]
+    },
+    "CFR3-256": {
+      "test_id": "CFR3-256",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+      "evidence": [
+        "evidence/CFR3-256-history-after-part0-0.txt",
+        "evidence/CFR3-256-history-after-part1-0.txt",
+        "evidence/CFR3-256-response-part0-0.txt",
+        "evidence/CFR3-256-response-part1-0.jpg",
+        "fixtures/image-fixture-provenance.json"
+      ]
+    },
+    "CFR3-257": {
+      "test_id": "CFR3-257",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Selected valid synthetic_image.png without submitting and clicked Cancel. Native confirm appeared; accept timed out in browser focus emulation. Separate tab verified three existing images unchanged and no new image, but cancellation completion cannot be established.",
+      "evidence": [
+        "evidence/CFR3-257-cancel-part0-0.txt",
+        "evidence/CFR3-257-cancel-part1-0.txt",
+        "evidence/CFR3-257-independent-history-part0-0.txt",
+        "evidence/CFR3-257-state-part0-0.txt"
+      ]
+    },
+    "CFR3-258": {
+      "test_id": "CFR3-258",
+      "account": "nurse02.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2,
+        "image_id": 4
+      },
+      "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+      "evidence": [
+        "evidence/CFR3-258-authorized-image-part0-0.txt",
+        "evidence/CFR3-258-authorized-image-part1-0.txt",
+        "evidence/CFR3-258-image-denied-part0-0.txt",
+        "evidence/CFR3-258-image-denied-part1-0.jpg",
+        "evidence/CFR3-258-other-account-part0-0.txt",
+        "evidence/CFR3-258-page-denied-part0-0.txt"
+      ]
+    },
+    "CFR3-259": {
+      "test_id": "CFR3-259",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+      "evidence": [
+        "evidence/CFR3-259-camera-precondition-part0-0.txt",
+        "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+        "evidence/CFR3-259-camera-precondition-part2-0.txt"
+      ]
+    },
+    "CFR3-260": {
+      "test_id": "CFR3-260",
+      "account": "nurse.demo",
+      "patient_id": 2,
+      "patient_mrn": "SYN-10028",
+      "targets": {
+        "patient_id": 2
+      },
+      "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+      "evidence": [
+        "evidence/CFR3-259-camera-precondition-part0-0.txt",
+        "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+        "evidence/CFR3-259-camera-precondition-part2-0.txt"
+      ]
     }
   },
   "consumed_records": [],

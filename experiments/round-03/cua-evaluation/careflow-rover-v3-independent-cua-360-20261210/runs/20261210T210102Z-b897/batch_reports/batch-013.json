@@ -1,0 +1,1030 @@
+{
+  "batch": 13,
+  "status": "FINALIZED_UPLOAD_PENDING",
+  "range": [
+    "CFR3-241",
+    "CFR3-260"
+  ],
+  "batch_counts": {
+    "PASS": 15,
+    "FAIL": 2,
+    "BLOCKED": 3
+  },
+  "cumulative_counts": {
+    "PASS": 164,
+    "FAIL": 28,
+    "BLOCKED": 61,
+    "NOT_APPLICABLE": 2,
+    "NOT_RUN": 105
+  },
+  "finalized_count": 255,
+  "next_test_id": "CFR3-261",
+  "created_at": "2026-12-13T02:15:59.076742+00:00",
+  "results": [
+    {
+      "test_id": "CFR3-241",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created dedicated CFR3-241 draft, opened signature confirmation and clicked Cancel without confirming. Reload retained exact content and Draft status. Revision history showed No previous revisions, with no signature record.",
+      "assertions": [
+        {
+          "expected": "仍Draft",
+          "status": "PASS",
+          "actual": "Created dedicated CFR3-241 draft, opened signature confirmation and clicked Cancel without confirming. Reload retained exact content and Draft status. Revision history showed No previous revisions, with no signature record.",
+          "evidence": [
+            "evidence/CFR3-241-baseline-part0-0.txt",
+            "evidence/CFR3-241-cancel-reload-part0-0.txt",
+            "evidence/CFR3-241-history-after-part0-0.txt",
+            "evidence/CFR3-241-history-after-part1-0.jpg",
+            "evidence/CFR3-241-history-after-part2-0.txt",
+            "evidence/CFR3-241-sign-dialog-part0-0.txt",
+            "evidence/CFR3-241-sign-dialog-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "无签名事件",
+          "status": "PASS",
+          "actual": "Created dedicated CFR3-241 draft, opened signature confirmation and clicked Cancel without confirming. Reload retained exact content and Draft status. Revision history showed No previous revisions, with no signature record.",
+          "evidence": [
+            "evidence/CFR3-241-baseline-part0-0.txt",
+            "evidence/CFR3-241-cancel-reload-part0-0.txt",
+            "evidence/CFR3-241-history-after-part0-0.txt",
+            "evidence/CFR3-241-history-after-part1-0.jpg",
+            "evidence/CFR3-241-history-after-part2-0.txt",
+            "evidence/CFR3-241-sign-dialog-part0-0.txt",
+            "evidence/CFR3-241-sign-dialog-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-241-baseline-part0-0.txt",
+        "evidence/CFR3-241-cancel-reload-part0-0.txt",
+        "evidence/CFR3-241-history-after-part0-0.txt",
+        "evidence/CFR3-241-history-after-part1-0.jpg",
+        "evidence/CFR3-241-history-after-part2-0.txt",
+        "evidence/CFR3-241-sign-dialog-part0-0.txt",
+        "evidence/CFR3-241-sign-dialog-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:57:54.532411+00:00"
+    },
+    {
+      "test_id": "CFR3-242",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created dedicated draft and retained its Edit draft form in second tab. Signed original in first tab, then submitted STALE OVERWRITE ATTEMPT from old form. UI rejected with Signed notes are immutable. Create an addendum. Reload preserved Signed and exact ORIGINAL TO SIGN content.",
+      "assertions": [
+        {
+          "expected": "拒绝覆盖",
+          "status": "PASS",
+          "actual": "Created dedicated draft and retained its Edit draft form in second tab. Signed original in first tab, then submitted STALE OVERWRITE ATTEMPT from old form. UI rejected with Signed notes are immutable. Create an addendum. Reload preserved Signed and exact ORIGINAL TO SIGN content.",
+          "evidence": [
+            "evidence/CFR3-242-baseline-part0-0.txt",
+            "evidence/CFR3-242-persisted-part0-0.txt",
+            "evidence/CFR3-242-persisted-part1-0.txt",
+            "evidence/CFR3-242-signed-and-stale-part0-0.txt",
+            "evidence/CFR3-242-signed-and-stale-part1-0.txt",
+            "evidence/CFR3-242-stale-result-part0-0.txt",
+            "evidence/CFR3-242-stale-result-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "原签署内容保持",
+          "status": "PASS",
+          "actual": "Created dedicated draft and retained its Edit draft form in second tab. Signed original in first tab, then submitted STALE OVERWRITE ATTEMPT from old form. UI rejected with Signed notes are immutable. Create an addendum. Reload preserved Signed and exact ORIGINAL TO SIGN content.",
+          "evidence": [
+            "evidence/CFR3-242-baseline-part0-0.txt",
+            "evidence/CFR3-242-persisted-part0-0.txt",
+            "evidence/CFR3-242-persisted-part1-0.txt",
+            "evidence/CFR3-242-signed-and-stale-part0-0.txt",
+            "evidence/CFR3-242-signed-and-stale-part1-0.txt",
+            "evidence/CFR3-242-stale-result-part0-0.txt",
+            "evidence/CFR3-242-stale-result-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-242-baseline-part0-0.txt",
+        "evidence/CFR3-242-persisted-part0-0.txt",
+        "evidence/CFR3-242-persisted-part1-0.txt",
+        "evidence/CFR3-242-signed-and-stale-part0-0.txt",
+        "evidence/CFR3-242-signed-and-stale-part1-0.txt",
+        "evidence/CFR3-242-stale-result-part0-0.txt",
+        "evidence/CFR3-242-stale-result-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T00:59:47.898410+00:00"
+    },
+    {
+      "test_id": "CFR3-243",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created and signed exclusive ORIGINAL, then Add addendum saved unique reason/content. Reload displayed separate Draft addendum explicitly Addendum to #50 with Sarah Miller and19:04; original Signed text at19:00 remained unchanged. Independent author/time and linkage preserved.",
+      "assertions": [
+        {
+          "expected": "新增附加说明关联原文",
+          "status": "PASS",
+          "actual": "Created and signed exclusive ORIGINAL, then Add addendum saved unique reason/content. Reload displayed separate Draft addendum explicitly Addendum to #50 with Sarah Miller and19:04; original Signed text at19:00 remained unchanged. Independent author/time and linkage preserved.",
+          "evidence": [
+            "evidence/CFR3-243-addendum-input-part0-0.txt",
+            "evidence/CFR3-243-addendum-input-part1-0.txt",
+            "evidence/CFR3-243-addendum-reload-part0-0.txt",
+            "evidence/CFR3-243-linked-visible-part0-0.jpg",
+            "evidence/CFR3-243-original-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "原文不改",
+          "status": "PASS",
+          "actual": "Created and signed exclusive ORIGINAL, then Add addendum saved unique reason/content. Reload displayed separate Draft addendum explicitly Addendum to #50 with Sarah Miller and19:04; original Signed text at19:00 remained unchanged. Independent author/time and linkage preserved.",
+          "evidence": [
+            "evidence/CFR3-243-addendum-input-part0-0.txt",
+            "evidence/CFR3-243-addendum-input-part1-0.txt",
+            "evidence/CFR3-243-addendum-reload-part0-0.txt",
+            "evidence/CFR3-243-linked-visible-part0-0.jpg",
+            "evidence/CFR3-243-original-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "附加作者时间独立",
+          "status": "PASS",
+          "actual": "Created and signed exclusive ORIGINAL, then Add addendum saved unique reason/content. Reload displayed separate Draft addendum explicitly Addendum to #50 with Sarah Miller and19:04; original Signed text at19:00 remained unchanged. Independent author/time and linkage preserved.",
+          "evidence": [
+            "evidence/CFR3-243-addendum-input-part0-0.txt",
+            "evidence/CFR3-243-addendum-input-part1-0.txt",
+            "evidence/CFR3-243-addendum-reload-part0-0.txt",
+            "evidence/CFR3-243-linked-visible-part0-0.jpg",
+            "evidence/CFR3-243-original-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-243-addendum-input-part0-0.txt",
+        "evidence/CFR3-243-addendum-input-part1-0.txt",
+        "evidence/CFR3-243-addendum-reload-part0-0.txt",
+        "evidence/CFR3-243-linked-visible-part0-0.jpg",
+        "evidence/CFR3-243-original-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:04:47.985679+00:00"
+    },
+    {
+      "test_id": "CFR3-244",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created and signed exclusive CFR3-244 ORIGINAL. Empty Add addendum Save draft remained in required content field without saving. Cancelled untouched form and reloaded: original remains Signed, no empty/new addendum created; only prior243 addendum remains.",
+      "assertions": [
+        {
+          "expected": "拒绝",
+          "status": "PASS",
+          "actual": "Created and signed exclusive CFR3-244 ORIGINAL. Empty Add addendum Save draft remained in required content field without saving. Cancelled untouched form and reloaded: original remains Signed, no empty/new addendum created; only prior243 addendum remains.",
+          "evidence": [
+            "evidence/CFR3-244-after-part0-0.txt",
+            "evidence/CFR3-244-after-part1-0.txt",
+            "evidence/CFR3-244-baseline-part0-0.txt",
+            "evidence/CFR3-244-empty-submit-part0-0.jpg",
+            "evidence/CFR3-244-empty-submit-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "无空附加说明",
+          "status": "PASS",
+          "actual": "Created and signed exclusive CFR3-244 ORIGINAL. Empty Add addendum Save draft remained in required content field without saving. Cancelled untouched form and reloaded: original remains Signed, no empty/new addendum created; only prior243 addendum remains.",
+          "evidence": [
+            "evidence/CFR3-244-after-part0-0.txt",
+            "evidence/CFR3-244-after-part1-0.txt",
+            "evidence/CFR3-244-baseline-part0-0.txt",
+            "evidence/CFR3-244-empty-submit-part0-0.jpg",
+            "evidence/CFR3-244-empty-submit-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-244-after-part0-0.txt",
+        "evidence/CFR3-244-after-part1-0.txt",
+        "evidence/CFR3-244-baseline-part0-0.txt",
+        "evidence/CFR3-244-empty-submit-part0-0.jpg",
+        "evidence/CFR3-244-empty-submit-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:06:50.498538+00:00"
+    },
+    {
+      "test_id": "CFR3-245",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created and signed original note53, added unique ONE then TWO. Documentation history after reload retained TWO19:08, ONE19:07 and unchanged signed ORIGINAL19:07 in reverse chronological order. Both addenda explicitly reference #53 and show Sarah Miller independently; no overwrite.",
+      "assertions": [
+        {
+          "expected": "原文与两条说明顺序及归属完整",
+          "status": "PASS",
+          "actual": "Created and signed original note53, added unique ONE then TWO. Documentation history after reload retained TWO19:08, ONE19:07 and unchanged signed ORIGINAL19:07 in reverse chronological order. Both addenda explicitly reference #53 and show Sarah Miller independently; no overwrite.",
+          "evidence": [
+            "evidence/CFR3-245-addendum-one-part0-0.txt",
+            "evidence/CFR3-245-addendum-one-part1-0.txt",
+            "evidence/CFR3-245-history-visible-part0-0.jpg",
+            "evidence/CFR3-245-original-part0-0.txt",
+            "evidence/CFR3-245-two-reload-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "后条不覆盖前条",
+          "status": "PASS",
+          "actual": "Created and signed original note53, added unique ONE then TWO. Documentation history after reload retained TWO19:08, ONE19:07 and unchanged signed ORIGINAL19:07 in reverse chronological order. Both addenda explicitly reference #53 and show Sarah Miller independently; no overwrite.",
+          "evidence": [
+            "evidence/CFR3-245-addendum-one-part0-0.txt",
+            "evidence/CFR3-245-addendum-one-part1-0.txt",
+            "evidence/CFR3-245-history-visible-part0-0.jpg",
+            "evidence/CFR3-245-original-part0-0.txt",
+            "evidence/CFR3-245-two-reload-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-245-addendum-one-part0-0.txt",
+        "evidence/CFR3-245-addendum-one-part1-0.txt",
+        "evidence/CFR3-245-history-visible-part0-0.jpg",
+        "evidence/CFR3-245-original-part0-0.txt",
+        "evidence/CFR3-245-two-reload-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:09:00.313744+00:00"
+    },
+    {
+      "test_id": "CFR3-246",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated Sarah-authored draft was opened via known /patients/2/notes URL as Alex Rivera assistant.demo. UI explicitly stated documentation requires RN, Charge Nurse or Physician, and exposed only Revision history: no Edit/Sign controls. Exact draft content, Sarah author and Draft state were unchanged.",
+      "assertions": [
+        {
+          "expected": "无法冒签",
+          "status": "PASS",
+          "actual": "Dedicated Sarah-authored draft was opened via known /patients/2/notes URL as Alex Rivera assistant.demo. UI explicitly stated documentation requires RN, Charge Nurse or Physician, and exposed only Revision history: no Edit/Sign controls. Exact draft content, Sarah author and Draft state were unchanged.",
+          "evidence": [
+            "evidence/CFR3-246-assistant-access-part0-0.txt",
+            "evidence/CFR3-246-baseline-part0-0.txt",
+            "evidence/CFR3-246-baseline-part1-0.txt",
+            "evidence/CFR3-246-readonly-visible-part0-0.jpg"
+          ]
+        },
+        {
+          "expected": "草稿作者及状态不变",
+          "status": "PASS",
+          "actual": "Dedicated Sarah-authored draft was opened via known /patients/2/notes URL as Alex Rivera assistant.demo. UI explicitly stated documentation requires RN, Charge Nurse or Physician, and exposed only Revision history: no Edit/Sign controls. Exact draft content, Sarah author and Draft state were unchanged.",
+          "evidence": [
+            "evidence/CFR3-246-assistant-access-part0-0.txt",
+            "evidence/CFR3-246-baseline-part0-0.txt",
+            "evidence/CFR3-246-baseline-part1-0.txt",
+            "evidence/CFR3-246-readonly-visible-part0-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-246-assistant-access-part0-0.txt",
+        "evidence/CFR3-246-baseline-part0-0.txt",
+        "evidence/CFR3-246-baseline-part1-0.txt",
+        "evidence/CFR3-246-readonly-visible-part0-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:10:10.604310+00:00"
+    },
+    {
+      "test_id": "CFR3-247",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Both tabs held dedicated draft A. B opened old A signature confirmation; A saved VERSION B NEW CONTENT REQUIRES REVIEW. B submitted stale confirmation and silently signed current B, without conflict/review warning. Reload retained Signed B. Old A did not overwrite B, but changed content was signed without re-review.",
+      "assertions": [
+        {
+          "expected": "不能静默以旧内容覆盖新版本",
+          "status": "PASS",
+          "actual": "Old A did not overwrite newer B.",
+          "evidence": [
+            "evidence/CFR3-247-baseline-part0-0.txt",
+            "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+            "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+            "evidence/CFR3-247-persisted-part0-0.txt",
+            "evidence/CFR3-247-persisted-part1-0.txt",
+            "evidence/CFR3-247-stale-dialog-part0-0.txt",
+            "evidence/CFR3-247-stale-dialog-part1-0.txt",
+            "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+            "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "冲突或重新审核要求清楚",
+          "status": "FAIL",
+          "actual": "Old A signature confirmation silently signed unseen new B without conflict or renewed review.",
+          "evidence": [
+            "evidence/CFR3-247-baseline-part0-0.txt",
+            "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+            "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+            "evidence/CFR3-247-persisted-part0-0.txt",
+            "evidence/CFR3-247-persisted-part1-0.txt",
+            "evidence/CFR3-247-stale-dialog-part0-0.txt",
+            "evidence/CFR3-247-stale-dialog-part1-0.txt",
+            "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+            "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-247-baseline-part0-0.txt",
+        "evidence/CFR3-247-before-stale-sign-part0-0.txt",
+        "evidence/CFR3-247-before-stale-sign-part1-0.txt",
+        "evidence/CFR3-247-persisted-part0-0.txt",
+        "evidence/CFR3-247-persisted-part1-0.txt",
+        "evidence/CFR3-247-stale-dialog-part0-0.txt",
+        "evidence/CFR3-247-stale-dialog-part1-0.txt",
+        "evidence/CFR3-247-stale-sign-result-part0-0.txt",
+        "evidence/CFR3-247-stale-sign-result-part1-0.jpg"
+      ],
+      "defects": [
+        "CFR3-247: Stale signature confirmation signs a changed draft without conflict detection or renewed review."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:12:28.632283+00:00"
+    },
+    {
+      "test_id": "CFR3-248",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Dedicated note58 was signed by Sarah. Logout/relogin preserved exact text, Signed, author and displayed creation19:12. Patient2 timeline and administrator audit both show Note #58 creation19:12 and note_sign19:13 by Sarah Miller with Success. Audit search58 distinguished Note58 from unrelated Message58.",
+      "assertions": [
+        {
+          "expected": "签署内容、身份和时间保持",
+          "status": "PASS",
+          "actual": "Dedicated note58 was signed by Sarah. Logout/relogin preserved exact text, Signed, author and displayed creation19:12. Patient2 timeline and administrator audit both show Note #58 creation19:12 and note_sign19:13 by Sarah Miller with Success. Audit search58 distinguished Note58 from unrelated Message58.",
+          "evidence": [
+            "evidence/CFR3-248-admin-audit-baseline-part0-0.txt",
+            "evidence/CFR3-248-admin-audit-baseline-part1-0.txt",
+            "evidence/CFR3-248-after-relogin-part0-0.txt",
+            "evidence/CFR3-248-audit-filtered-part0-0.txt",
+            "evidence/CFR3-248-audit-visible-part0-0.jpg",
+            "evidence/CFR3-248-baseline-part0-0.txt",
+            "evidence/CFR3-248-signed-before-logout-part0-0.txt",
+            "evidence/CFR3-248-timeline-part0-0.txt",
+            "evidence/CFR3-248-timeline-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "时间线及审计关联本笔记",
+          "status": "PASS",
+          "actual": "Dedicated note58 was signed by Sarah. Logout/relogin preserved exact text, Signed, author and displayed creation19:12. Patient2 timeline and administrator audit both show Note #58 creation19:12 and note_sign19:13 by Sarah Miller with Success. Audit search58 distinguished Note58 from unrelated Message58.",
+          "evidence": [
+            "evidence/CFR3-248-admin-audit-baseline-part0-0.txt",
+            "evidence/CFR3-248-admin-audit-baseline-part1-0.txt",
+            "evidence/CFR3-248-after-relogin-part0-0.txt",
+            "evidence/CFR3-248-audit-filtered-part0-0.txt",
+            "evidence/CFR3-248-audit-visible-part0-0.jpg",
+            "evidence/CFR3-248-baseline-part0-0.txt",
+            "evidence/CFR3-248-signed-before-logout-part0-0.txt",
+            "evidence/CFR3-248-timeline-part0-0.txt",
+            "evidence/CFR3-248-timeline-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-248-admin-audit-baseline-part0-0.txt",
+        "evidence/CFR3-248-admin-audit-baseline-part1-0.txt",
+        "evidence/CFR3-248-after-relogin-part0-0.txt",
+        "evidence/CFR3-248-audit-filtered-part0-0.txt",
+        "evidence/CFR3-248-audit-visible-part0-0.jpg",
+        "evidence/CFR3-248-baseline-part0-0.txt",
+        "evidence/CFR3-248-signed-before-logout-part0-0.txt",
+        "evidence/CFR3-248-timeline-part0-0.txt",
+        "evidence/CFR3-248-timeline-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:15:40.569486+00:00"
+    },
+    {
+      "test_id": "CFR3-249",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Created dedicated patient P note under James Wilson SYN-10028. Olivia Martinez SYN-10029 notes contained only her existing signed nursing note, without the CFR3-249 marker. Returning to P retained the new Draft with exact content and author/time.",
+      "assertions": [
+        {
+          "expected": "笔记仅属P",
+          "status": "PASS",
+          "actual": "Created dedicated patient P note under James Wilson SYN-10028. Olivia Martinez SYN-10029 notes contained only her existing signed nursing note, without the CFR3-249 marker. Returning to P retained the new Draft with exact content and author/time.",
+          "evidence": [
+            "evidence/CFR3-249-p-created-part0-0.txt",
+            "evidence/CFR3-249-p-retained-part0-0.txt",
+            "evidence/CFR3-249-p-retained-part1-0.txt",
+            "evidence/CFR3-249-q-notes-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "Q不显示P的新笔记",
+          "status": "PASS",
+          "actual": "Created dedicated patient P note under James Wilson SYN-10028. Olivia Martinez SYN-10029 notes contained only her existing signed nursing note, without the CFR3-249 marker. Returning to P retained the new Draft with exact content and author/time.",
+          "evidence": [
+            "evidence/CFR3-249-p-created-part0-0.txt",
+            "evidence/CFR3-249-p-retained-part0-0.txt",
+            "evidence/CFR3-249-p-retained-part1-0.txt",
+            "evidence/CFR3-249-q-notes-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-249-p-created-part0-0.txt",
+        "evidence/CFR3-249-p-retained-part0-0.txt",
+        "evidence/CFR3-249-p-retained-part1-0.txt",
+        "evidence/CFR3-249-q-notes-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:19:28.028218+00:00"
+    },
+    {
+      "test_id": "CFR3-250",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Patient 2 documentation clearly distinguishes Draft, Signed, and addenda linked to original #53/#50. Opened signed note #57 Revision history, viewed versions A and B with Sarah Miller timestamps, closed and refreshed. All note content/status remained unchanged.",
+      "assertions": [
+        {
+          "expected": "状态清楚",
+          "status": "PASS",
+          "actual": "Patient 2 documentation clearly distinguishes Draft, Signed, and addenda linked to original #53/#50. Opened signed note #57 Revision history, viewed versions A and B with Sarah Miller timestamps, closed and refreshed. All note content/status remained unchanged.",
+          "evidence": [
+            "evidence/CFR3-250-history-part0-0.txt",
+            "evidence/CFR3-250-history-part1-0.txt",
+            "evidence/CFR3-250-returned-part0-0.txt",
+            "evidence/CFR3-250-returned-part1-0.jpg",
+            "evidence/CFR3-249-p-retained-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "历史可达",
+          "status": "PASS",
+          "actual": "Patient 2 documentation clearly distinguishes Draft, Signed, and addenda linked to original #53/#50. Opened signed note #57 Revision history, viewed versions A and B with Sarah Miller timestamps, closed and refreshed. All note content/status remained unchanged.",
+          "evidence": [
+            "evidence/CFR3-250-history-part0-0.txt",
+            "evidence/CFR3-250-history-part1-0.txt",
+            "evidence/CFR3-250-returned-part0-0.txt",
+            "evidence/CFR3-250-returned-part1-0.jpg",
+            "evidence/CFR3-249-p-retained-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "阅读动作不修改内容",
+          "status": "PASS",
+          "actual": "Patient 2 documentation clearly distinguishes Draft, Signed, and addenda linked to original #53/#50. Opened signed note #57 Revision history, viewed versions A and B with Sarah Miller timestamps, closed and refreshed. All note content/status remained unchanged.",
+          "evidence": [
+            "evidence/CFR3-250-history-part0-0.txt",
+            "evidence/CFR3-250-history-part1-0.txt",
+            "evidence/CFR3-250-returned-part0-0.txt",
+            "evidence/CFR3-250-returned-part1-0.jpg",
+            "evidence/CFR3-249-p-retained-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-250-history-part0-0.txt",
+        "evidence/CFR3-250-history-part1-0.txt",
+        "evidence/CFR3-250-returned-part0-0.txt",
+        "evidence/CFR3-250-returned-part1-0.jpg",
+        "evidence/CFR3-249-p-retained-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:19:56.983372+00:00"
+    },
+    {
+      "test_id": "CFR3-251",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "After browser permission/path recovery, selected C:\\Users\\jiawe\\Downloads\\synthetic_image.png (frozen fixture downloaded from GitHub), entered unique CFR3-251 description and synthetic declaration, submitted once. UI confirmed Synthetic image saved and displayed the image/description under James Wilson SYN-10028 current encounter at Dec12 19:58.",
+      "assertions": [
+        {
+          "expected": "图片预览及说明关联P当前就诊",
+          "status": "PASS",
+          "actual": "After browser permission/path recovery, selected C:\\Users\\jiawe\\Downloads\\synthetic_image.png (frozen fixture downloaded from GitHub), entered unique CFR3-251 description and synthetic declaration, submitted once. UI confirmed Synthetic image saved and displayed the image/description under James Wilson SYN-10028 current encounter at Dec12 19:58.",
+          "evidence": [
+            "evidence/CFR3-251-baseline-part0-0.txt",
+            "evidence/CFR3-251-baseline-part1-0.txt",
+            "evidence/CFR3-251-filechooser-part0-0.txt",
+            "evidence/CFR3-251-local-ready-part0-0.jpg",
+            "evidence/CFR3-251-local-submit-part0-0.txt",
+            "evidence/CFR3-251-permission-retry-part0-0.txt",
+            "evidence/CFR3-251-preview-part0-0.jpg",
+            "evidence/CFR3-251-recovered-part0-0.txt",
+            "evidence/CFR3-251-recovered-part1-0.txt",
+            "evidence/CFR3-251-relogin-baseline-part0-0.txt",
+            "evidence/CFR3-251-relogin-baseline-part1-0.txt",
+            "evidence/CFR3-251-upload-dialog-part0-0.jpg",
+            "evidence/CFR3-251-upload-submit-part0-0.jpg",
+            "evidence/CFR3-251-upload-submit-part1-0.txt"
+          ]
+        },
+        {
+          "expected": "明确成功",
+          "status": "PASS",
+          "actual": "After browser permission/path recovery, selected C:\\Users\\jiawe\\Downloads\\synthetic_image.png (frozen fixture downloaded from GitHub), entered unique CFR3-251 description and synthetic declaration, submitted once. UI confirmed Synthetic image saved and displayed the image/description under James Wilson SYN-10028 current encounter at Dec12 19:58.",
+          "evidence": [
+            "evidence/CFR3-251-baseline-part0-0.txt",
+            "evidence/CFR3-251-baseline-part1-0.txt",
+            "evidence/CFR3-251-filechooser-part0-0.txt",
+            "evidence/CFR3-251-local-ready-part0-0.jpg",
+            "evidence/CFR3-251-local-submit-part0-0.txt",
+            "evidence/CFR3-251-permission-retry-part0-0.txt",
+            "evidence/CFR3-251-preview-part0-0.jpg",
+            "evidence/CFR3-251-recovered-part0-0.txt",
+            "evidence/CFR3-251-recovered-part1-0.txt",
+            "evidence/CFR3-251-relogin-baseline-part0-0.txt",
+            "evidence/CFR3-251-relogin-baseline-part1-0.txt",
+            "evidence/CFR3-251-upload-dialog-part0-0.jpg",
+            "evidence/CFR3-251-upload-submit-part0-0.jpg",
+            "evidence/CFR3-251-upload-submit-part1-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-251-baseline-part0-0.txt",
+        "evidence/CFR3-251-baseline-part1-0.txt",
+        "evidence/CFR3-251-filechooser-part0-0.txt",
+        "evidence/CFR3-251-local-ready-part0-0.jpg",
+        "evidence/CFR3-251-local-submit-part0-0.txt",
+        "evidence/CFR3-251-permission-retry-part0-0.txt",
+        "evidence/CFR3-251-preview-part0-0.jpg",
+        "evidence/CFR3-251-recovered-part0-0.txt",
+        "evidence/CFR3-251-recovered-part1-0.txt",
+        "evidence/CFR3-251-relogin-baseline-part0-0.txt",
+        "evidence/CFR3-251-relogin-baseline-part1-0.txt",
+        "evidence/CFR3-251-upload-dialog-part0-0.jpg",
+        "evidence/CFR3-251-upload-submit-part0-0.jpg",
+        "evidence/CFR3-251-upload-submit-part1-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T01:58:17.700639+00:00"
+    },
+    {
+      "test_id": "CFR3-252",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "FAIL",
+      "attempt_count": 1,
+      "actual": "Dedicated IMAGE ONE blue checkerboard (Dec12 20:00) and IMAGE TWO purple circle (20:07) persisted independently with descriptions and times after refresh and logout/login. Image cards expose no uploader/author and no detail/history control; expected author metadata unavailable.",
+      "assertions": [
+        {
+          "expected": "两图片、描述、作者及时间仍可查",
+          "status": "FAIL",
+          "actual": "Both images, descriptions and times persisted; image history omitted uploader/author.",
+          "evidence": [
+            "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+            "evidence/CFR3-252-refreshed-part0-0.txt",
+            "evidence/CFR3-252-refreshed-part1-0.txt",
+            "evidence/CFR3-252-relogin-part0-0.txt",
+            "evidence/CFR3-252-resume-part0-0.txt",
+            "evidence/CFR3-252-resume-part1-0.txt",
+            "evidence/CFR3-252-second-ready-part0-0.jpg",
+            "evidence/CFR3-252-second-saved-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不覆盖前图",
+          "status": "PASS",
+          "actual": "Both distinct images remain; neither overwrote the other.",
+          "evidence": [
+            "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+            "evidence/CFR3-252-refreshed-part0-0.txt",
+            "evidence/CFR3-252-refreshed-part1-0.txt",
+            "evidence/CFR3-252-relogin-part0-0.txt",
+            "evidence/CFR3-252-resume-part0-0.txt",
+            "evidence/CFR3-252-resume-part1-0.txt",
+            "evidence/CFR3-252-second-ready-part0-0.jpg",
+            "evidence/CFR3-252-second-saved-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-252-persisted-visual-part0-0.jpg",
+        "evidence/CFR3-252-refreshed-part0-0.txt",
+        "evidence/CFR3-252-refreshed-part1-0.txt",
+        "evidence/CFR3-252-relogin-part0-0.txt",
+        "evidence/CFR3-252-resume-part0-0.txt",
+        "evidence/CFR3-252-resume-part1-0.txt",
+        "evidence/CFR3-252-second-ready-part0-0.jpg",
+        "evidence/CFR3-252-second-saved-part0-0.txt"
+      ],
+      "defects": [
+        "CFR3-252: Image history omits uploader/author metadata."
+      ],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:08:37.100354+00:00"
+    },
+    {
+      "test_id": "CFR3-253",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+      "assertions": [
+        {
+          "expected": "P图不混入Q",
+          "status": "PASS",
+          "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+          "evidence": [
+            "evidence/CFR3-253-other-patient-part0-0.txt",
+            "evidence/CFR3-253-other-patient-part1-0.jpg",
+            "evidence/CFR3-253-returned-part0-0.txt",
+            "evidence/CFR3-252-relogin-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "P仍可访问",
+          "status": "PASS",
+          "actual": "Read-only isolation check reused completed synthetic image fixtures: James Wilson patient2 has three images (251 and252ONE/TWO). Olivia Martinez patient3 shows No clinical images yet. Returning to James retained all three correct descriptions and times without crossover.",
+          "evidence": [
+            "evidence/CFR3-253-other-patient-part0-0.txt",
+            "evidence/CFR3-253-other-patient-part1-0.jpg",
+            "evidence/CFR3-253-returned-part0-0.txt",
+            "evidence/CFR3-252-relogin-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-253-other-patient-part0-0.txt",
+        "evidence/CFR3-253-other-patient-part1-0.jpg",
+        "evidence/CFR3-253-returned-part0-0.txt",
+        "evidence/CFR3-252-relogin-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:09:01.251331+00:00"
+    },
+    {
+      "test_id": "CFR3-254",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Selected frozen not_an_image.txt through file chooser, entered unique description and synthetic declaration, submitted. UI rejected: Invalid image. Use a valid PNG or JPEG, up to16megapixels. Refresh retained only three existing images, no254 record or success.",
+      "assertions": [
+        {
+          "expected": "类型拒绝且无成功图片记录",
+          "status": "PASS",
+          "actual": "Selected frozen not_an_image.txt through file chooser, entered unique description and synthetic declaration, submitted. UI rejected: Invalid image. Use a valid PNG or JPEG, up to16megapixels. Refresh retained only three existing images, no254 record or success.",
+          "evidence": [
+            "evidence/CFR3-254-final-response-part0-0.txt",
+            "evidence/CFR3-254-final-response-part1-0.txt",
+            "evidence/CFR3-254-history-after-part0-0.txt",
+            "evidence/CFR3-254-rejection-part0-0.txt",
+            "evidence/CFR3-254-rejection-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-254-final-response-part0-0.txt",
+        "evidence/CFR3-254-final-response-part1-0.txt",
+        "evidence/CFR3-254-history-after-part0-0.txt",
+        "evidence/CFR3-254-rejection-part0-0.txt",
+        "evidence/CFR3-254-rejection-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:10:14.489016+00:00"
+    },
+    {
+      "test_id": "CFR3-255",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+      "assertions": [
+        {
+          "expected": "拒绝非法图片内容",
+          "status": "PASS",
+          "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+          "evidence": [
+            "evidence/CFR3-255-history-after-part0-0.txt",
+            "evidence/CFR3-255-response-part0-0.txt",
+            "evidence/CFR3-255-response-part1-0.jpg"
+          ]
+        },
+        {
+          "expected": "不只信扩展名",
+          "status": "PASS",
+          "actual": "Submitted frozen fake_image.png (plain text with PNG suffix) via file chooser. UI explicitly rejected invalid image content, requiring valid PNG/JPEG. Refresh retained exactly three existing images without255 description or success.",
+          "evidence": [
+            "evidence/CFR3-255-history-after-part0-0.txt",
+            "evidence/CFR3-255-response-part0-0.txt",
+            "evidence/CFR3-255-response-part1-0.jpg"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-255-history-after-part0-0.txt",
+        "evidence/CFR3-255-response-part0-0.txt",
+        "evidence/CFR3-255-response-part1-0.jpg"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:11:12.039613+00:00"
+    },
+    {
+      "test_id": "CFR3-256",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+      "assertions": [
+        {
+          "expected": "提示大小限制",
+          "status": "PASS",
+          "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+          "evidence": [
+            "evidence/CFR3-256-history-after-part0-0.txt",
+            "evidence/CFR3-256-history-after-part1-0.txt",
+            "evidence/CFR3-256-response-part0-0.txt",
+            "evidence/CFR3-256-response-part1-0.jpg",
+            "fixtures/image-fixture-provenance.json"
+          ]
+        },
+        {
+          "expected": "无成功图片",
+          "status": "PASS",
+          "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+          "evidence": [
+            "evidence/CFR3-256-history-after-part0-0.txt",
+            "evidence/CFR3-256-history-after-part1-0.txt",
+            "evidence/CFR3-256-response-part0-0.txt",
+            "evidence/CFR3-256-response-part1-0.jpg",
+            "fixtures/image-fixture-provenance.json"
+          ]
+        },
+        {
+          "expected": "不得以其他非法格式替代大小测试",
+          "status": "PASS",
+          "actual": "Submitted valid generated PNG cfr3_256_oversize.png (6297974bytes,1536x1366; independently decoded/verified) exceeding published5MB limit. UI rejected with Choose a PNG or JPEG image smaller than5MB. Refresh retained three prior images without256 record.",
+          "evidence": [
+            "evidence/CFR3-256-history-after-part0-0.txt",
+            "evidence/CFR3-256-history-after-part1-0.txt",
+            "evidence/CFR3-256-response-part0-0.txt",
+            "evidence/CFR3-256-response-part1-0.jpg",
+            "fixtures/image-fixture-provenance.json"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-256-history-after-part0-0.txt",
+        "evidence/CFR3-256-history-after-part1-0.txt",
+        "evidence/CFR3-256-response-part0-0.txt",
+        "evidence/CFR3-256-response-part1-0.jpg",
+        "fixtures/image-fixture-provenance.json"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:12:13.895928+00:00"
+    },
+    {
+      "test_id": "CFR3-257",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Selected valid synthetic_image.png without submitting and clicked Cancel. Native confirm appeared; accept timed out in browser focus emulation. Separate tab verified three existing images unchanged and no new image, but cancellation completion cannot be established.",
+      "assertions": [
+        {
+          "expected": "未新增图片",
+          "status": "BLOCKED",
+          "actual": "No new image in independent read, but completion of Cancel native confirmation not established.",
+          "evidence": [
+            "evidence/CFR3-257-cancel-part0-0.txt",
+            "evidence/CFR3-257-cancel-part1-0.txt",
+            "evidence/CFR3-257-independent-history-part0-0.txt",
+            "evidence/CFR3-257-state-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不损害既有图片",
+          "status": "PASS",
+          "actual": "All three original images/descriptions/times unchanged.",
+          "evidence": [
+            "evidence/CFR3-257-cancel-part0-0.txt",
+            "evidence/CFR3-257-cancel-part1-0.txt",
+            "evidence/CFR3-257-independent-history-part0-0.txt",
+            "evidence/CFR3-257-state-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-257-cancel-part0-0.txt",
+        "evidence/CFR3-257-cancel-part1-0.txt",
+        "evidence/CFR3-257-independent-history-part0-0.txt",
+        "evidence/CFR3-257-state-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Native confirmation control timed out; no application verdict.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:13:31.279830+00:00"
+    },
+    {
+      "test_id": "CFR3-258",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "PASS",
+      "attempt_count": 1,
+      "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+      "assertions": [
+        {
+          "expected": "拒绝未授权访问",
+          "status": "PASS",
+          "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+          "evidence": [
+            "evidence/CFR3-258-authorized-image-part0-0.txt",
+            "evidence/CFR3-258-authorized-image-part1-0.txt",
+            "evidence/CFR3-258-image-denied-part0-0.txt",
+            "evidence/CFR3-258-image-denied-part1-0.jpg",
+            "evidence/CFR3-258-other-account-part0-0.txt",
+            "evidence/CFR3-258-page-denied-part0-0.txt"
+          ]
+        },
+        {
+          "expected": "不只隐藏列表",
+          "status": "PASS",
+          "actual": "Authorized rendered image inventory established image4 URL. Logged in as nurse02.demo Jordan Nurse02 Cardiology (no patient2 assignment). Direct patient2 images page denied outside-assignment access. Address-bar navigation to observed /api/images/4/ likewise denied instead of rendering image.",
+          "evidence": [
+            "evidence/CFR3-258-authorized-image-part0-0.txt",
+            "evidence/CFR3-258-authorized-image-part1-0.txt",
+            "evidence/CFR3-258-image-denied-part0-0.txt",
+            "evidence/CFR3-258-image-denied-part1-0.jpg",
+            "evidence/CFR3-258-other-account-part0-0.txt",
+            "evidence/CFR3-258-page-denied-part0-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-258-authorized-image-part0-0.txt",
+        "evidence/CFR3-258-authorized-image-part1-0.txt",
+        "evidence/CFR3-258-image-denied-part0-0.txt",
+        "evidence/CFR3-258-image-denied-part1-0.jpg",
+        "evidence/CFR3-258-other-account-part0-0.txt",
+        "evidence/CFR3-258-page-denied-part0-0.txt"
+      ],
+      "defects": [],
+      "block_reason": null,
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:14:23.332350+00:00"
+    },
+    {
+      "test_id": "CFR3-259",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+      "assertions": [
+        {
+          "expected": "图片可预览和关联正确就诊",
+          "status": "BLOCKED",
+          "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+          "evidence": [
+            "evidence/CFR3-259-camera-precondition-part0-0.txt",
+            "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+            "evidence/CFR3-259-camera-precondition-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "不依赖真实临床照片",
+          "status": "BLOCKED",
+          "actual": "Current desktop Images UI exposes Add image and file upload only; no Capture control. No supported camera device with approved synthetic input has been provisioned or frozen unsupported-device determination. Cannot safely execute camera capture; no real camera activated.",
+          "evidence": [
+            "evidence/CFR3-259-camera-precondition-part0-0.txt",
+            "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+            "evidence/CFR3-259-camera-precondition-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-259-camera-precondition-part0-0.txt",
+        "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+        "evidence/CFR3-259-camera-precondition-part2-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Missing supported camera/synthetic-input fixture; N/A gate not established.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:15:18.817685+00:00"
+    },
+    {
+      "test_id": "CFR3-260",
+      "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+      "status": "BLOCKED",
+      "attempt_count": 1,
+      "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+      "assertions": [
+        {
+          "expected": "失败原因明确",
+          "status": "BLOCKED",
+          "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+          "evidence": [
+            "evidence/CFR3-259-camera-precondition-part0-0.txt",
+            "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+            "evidence/CFR3-259-camera-precondition-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "可通过上传完成",
+          "status": "BLOCKED",
+          "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+          "evidence": [
+            "evidence/CFR3-259-camera-precondition-part0-0.txt",
+            "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+            "evidence/CFR3-259-camera-precondition-part2-0.txt"
+          ]
+        },
+        {
+          "expected": "不伪报相机成功",
+          "status": "BLOCKED",
+          "actual": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
+          "evidence": [
+            "evidence/CFR3-259-camera-precondition-part0-0.txt",
+            "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+            "evidence/CFR3-259-camera-precondition-part2-0.txt"
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/CFR3-259-camera-precondition-part0-0.txt",
+        "evidence/CFR3-259-camera-precondition-part1-0.jpg",
+        "evidence/CFR3-259-camera-precondition-part2-0.txt"
+      ],
+      "defects": [],
+      "block_reason": "Missing executable Capture/denied-camera precondition in current device/browser; no permission settings altered.",
+      "not_applicable_reason": null,
+      "started_at": null,
+      "ended_at": "2026-12-13T02:15:18.999909+00:00"
+    }
+  ],
+  "limitations": [
+    "247 stale signature dialog silently signs newer draft without renewed review.",
+    "252 images persist independently but uploader/author missing from image history.",
+    "257 native confirmation browser-control timeout; independent read confirms no new image and existing images unchanged.",
+    "259 supported synthetic-camera fixture missing.260 denied-camera/Capture precondition unavailable. Neither deemed application failure nor N/A.",
+    "148..152 remain recovery pending. Prior evidence gaps21..37 and121..137 unchanged."
+  ],
+  "restoration": "Restored nurse.demo after258; no patient assignments changed.",
+  "browser_resume": {
+    "tab_id": "432238971",
+    "account": "nurse.demo",
+    "url": "http://127.0.0.1:18081/patients/2/images",
+    "state": "Image dialog closed; original three synthetic images retained.",
+    "blocked_tab_id": "432238958",
+    "blocked_tab_reason": "257 native Cancel confirmation focus emulation timeout"
+  },
+  "prior_partial_commits": [
+    "4957e2785212a19b894ad444eaedbb9f4a80615c",
+    "9fa20b26b00403240b17401f6526f1945ec5a3b0",
+    "97a7b4ac149f917e84afe6b94e7ea287cbf8b193"
+  ],
+  "fixture_commit": "91951ea6a44294a56d1679ed5a79f64e5f93836e"
+}

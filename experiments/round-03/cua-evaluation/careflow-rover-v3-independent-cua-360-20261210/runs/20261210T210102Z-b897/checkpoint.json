@@ -3,22 +3,22 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-251",
-  "in_progress_test_id": "CFR3-252",
-  "next_test_id": "CFR3-252",
-  "last_action": "After browser permission/path recovery, selected C:\\Users\\jiawe\\Downloads\\synthetic_image.png (frozen fixture downloaded from GitHub), entered unique CFR3-251 description and synthetic declaration, submitted once. UI confirmed Synthetic image saved and displayed the image/description under James Wilson SYN-10028 current encounter at Dec12 19:58.",
+  "last_finalized_test_id": "CFR3-260",
+  "in_progress_test_id": null,
+  "next_test_id": "CFR3-261",
+  "last_action": "Desktop image UI exposes file upload but no Capture action or camera-permission prompt. Required browser-UI denied-camera state could not be established, so failure-to-upload recovery sequence not executed. Independent251 upload success does not satisfy260 recovery assertion.",
   "last_target_ids": {
     "patient_id": 2
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 159,
-    "FAIL": 27,
-    "BLOCKED": 58,
+    "PASS": 164,
+    "FAIL": 28,
+    "BLOCKED": 61,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 114
+    "NOT_RUN": 105
   },
-  "last_saved_at": "2026-12-13T02:01:59.636783+00:00",
+  "last_saved_at": "2026-12-13T02:15:59.076742+00:00",
   "last_verified_upload": {
     "batch": 12,
     "status": "VERIFIED",
@@ -33,9 +33,9 @@
   "pending_upload_batches": [
     13
   ],
-  "notes": "251 PASS after selecting real Windows file C:\\Users\\jiawe\\Downloads\\synthetic_image.png and saving once: Synthetic image saved; blue checkerboard preview visible.252 in progress: dedicated IMAGE ONE saved Dec12 20:00; second fixture cfr3_252_second.png downloaded from GitHub; second upload dialog OPEN but second file NOT selected and NOT submitted. Browser connector now requires originating browser context. Resume by reading live state and history, do not recreate IMAGE ONE.253..260 NOT_RUN.148..152 recovery pending unchanged.",
-  "run_status": "WAITING_ORIGINATING_CHROME_CONTEXT",
-  "last_archived_batch": 12,
+  "notes": "Batch013241..260 finalized15PASS2FAIL3BLOCKED. Upload pending. Resume261 after verification. Nurse.demo restored; patient2 image history contains images2(251),3(252ONE),4(252TWO). Native Cancel257 left old tab432238958 unresponsive; continuation432238971 is usable. Do not repeat completed uploads.148..152 recovery pending and prior evidence gaps unchanged.",
+  "run_status": "UPLOAD_PENDING",
+  "last_archived_batch": 13,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
   "recovery_pending_test_ids": [
@@ -59,11 +59,11 @@
   ],
   "pending_restoration": null,
   "browser_resume": {
-    "tab_id": "432238958",
+    "tab_id": "432238971",
     "account": "nurse.demo",
     "url": "http://127.0.0.1:18081/patients/2/images",
-    "state": "252 second upload dialog empty; original251 and252 IMAGE ONE saved. Second image downloaded to user confirmed Downloads folder.",
-    "fixture_directory": "C:\\Users\\jiawe\\Downloads",
-    "second_image_filename": "cfr3_252_second.png"
+    "state": "Image dialog closed; original three synthetic images retained.",
+    "blocked_tab_id": "432238958",
+    "blocked_tab_reason": "257 native Cancel confirmation focus emulation timeout"
   }
 }
