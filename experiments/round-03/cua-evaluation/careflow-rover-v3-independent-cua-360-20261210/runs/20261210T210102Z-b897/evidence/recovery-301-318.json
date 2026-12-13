@@ -1,0 +1,25 @@
+{
+  "recovered_at": "2026-12-13T22:22:27.892246+00:00",
+  "source": "Prior conversation retrieval and current user handoff",
+  "covered_ids": [
+    "CFR3-301",
+    "CFR3-302",
+    "CFR3-303",
+    "CFR3-304",
+    "CFR3-305",
+    "CFR3-306",
+    "CFR3-307",
+    "CFR3-308",
+    "CFR3-309",
+    "CFR3-310",
+    "CFR3-311",
+    "CFR3-312",
+    "CFR3-313",
+    "CFR3-314",
+    "CFR3-315",
+    "CFR3-316",
+    "CFR3-317"
+  ],
+  "limitation": "Original result files, screenshots and original event timestamps not recovered. Prior adjudications retained without rerunning. CFR3-311 final adjudication could not be recovered; remains NOT_RUN/recovery pending.",
+  "CFR3-318": "Dedicated request already Completed at resume. Old In Progress form no longer present. No duplicate action performed in this turn; original final adjudication unavailable."
+}

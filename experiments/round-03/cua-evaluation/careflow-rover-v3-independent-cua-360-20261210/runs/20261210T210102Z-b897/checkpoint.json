@@ -3,29 +3,24 @@
   "run_id": "20261210T210102Z-b897",
   "application_head": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
   "source_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
-  "last_finalized_test_id": "CFR3-300",
+  "last_finalized_test_id": "CFR3-320",
   "in_progress_test_id": null,
-  "next_test_id": "CFR3-301",
-  "last_action": "Read-only Emily MAR Open occurrences shows exactly one active pending Amoxicillin CFR3-088. All records/history retains Discontinued Albuterol with stored Scheduled/history and Expired medication occurrences plus prior administrations. New handoff preparation/current care context counts Pending medications 1, matching active pending occurrence. No confirmed Cancelled parent medication order exists in known fixture audit (CFR3-068/094); Cancelled task backed by Discontinued order is not a substitute. Current patient also lacks not-yet-valid fixture. No writes/resets or full four-state claim.",
+  "next_test_id": "CFR3-321",
+  "last_action": "CFR3-320 finalized FAIL: cleaning lifecycle persisted; completion timestamp missing.",
   "last_target_ids": {
+    "request_id": 9,
     "patient_id": 1,
-    "pending_medications": 1,
-    "readonly_fixtures": [
-      "CFR3-088 active Amoxicillin",
-      "seeded discontinued Albuterol",
-      "seeded expired medication history"
-    ],
-    "submitted": false
+    "status": "Completed"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 187,
-    "FAIL": 28,
-    "BLOCKED": 78,
+    "PASS": 199,
+    "FAIL": 34,
+    "BLOCKED": 79,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 65
+    "NOT_RUN": 46
   },
-  "last_saved_at": "2026-12-13T04:48:31.009469+00:00",
+  "last_saved_at": "2026-12-13T22:23:42.311719+00:00",
   "last_verified_upload": {
     "batch": 15,
     "commit": "acae1ed2ecf5795d4f4b999d2bff140c276bae1b",
@@ -36,9 +31,11 @@
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897"
   },
-  "pending_upload_batches": [],
-  "notes": "Batch015 281..300 finalized10PASS10BLOCKED and data commit verified. Next301;148..152 recovery pending. Patient1 assignment restored Jordan Nurse01.297 setup deviation documented; correct dedicated duplicate test passed.293 native-confirm blocked tab remains; continuation tab432238997 safe. Frozen suite/application unchanged.",
-  "run_status": "READY_TO_RESUME",
+  "pending_upload_batches": [
+    16
+  ],
+  "notes": "Recovered 301-317 except311 from prior conversation; original evidence unavailable.318 blocked after read-only completed-fixture check.319 PASS;320 FAIL. No previous finalized tests rerun. Next321.",
+  "run_status": "IN_PROGRESS",
   "last_archived_batch": 15,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
@@ -47,7 +44,8 @@
     "CFR3-149",
     "CFR3-150",
     "CFR3-151",
-    "CFR3-152"
+    "CFR3-152",
+    "CFR3-311"
   ],
   "last_contiguous_finalized_test_id": "CFR3-147",
   "batch_008_status": "PARTIAL_RECOVERY_PENDING",
@@ -59,18 +57,14 @@
     "finalized_through": "CFR3-250"
   },
   "incomplete_batches": [
-    8
+    8,
+    16
   ],
   "pending_restoration": null,
   "browser_resume": {
-    "tab_id": "432238997",
     "account": "charge.demo",
-    "url": "http://127.0.0.1:18081/patients/1/handoff",
-    "state": "No modal or unsaved inputs. Emily assigned Jordan Nurse01 restored. Next301. One additional tab432238995 remains blocked in native cancel confirmation; current tab is safe continuation.",
-    "interrupted_ui_tests": [
-      "CFR3-293"
-    ],
-    "interrupted_ui_note": "Tab432238995 active native confirm, getJsDialog gives no handle and close rejected. No submission; independent read verified. Other temporary tabs closed."
+    "url": "http://127.0.0.1:18081/patients/1/operations",
+    "state": "No modal. CFR3-319 Requested, CFR3-320 Completed. Old unrelated CFR3-293 tab remains untouched."
   },
   "cleanup_required": null,
   "cleanup_verified": {
