@@ -25,22 +25,20 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 65
   },
-  "last_saved_at": "2026-12-13T04:45:34.002622+00:00",
+  "last_saved_at": "2026-12-13T04:48:31.009469+00:00",
   "last_verified_upload": {
-    "batch": 14,
+    "batch": 15,
+    "commit": "acae1ed2ecf5795d4f4b999d2bff140c276bae1b",
+    "tree": "177fee22b86d92198da5671b6588486d6e157b2a",
+    "files_verified": 156,
+    "verified_at": "2026-12-13T04:48:31.009469+00:00",
     "status": "VERIFIED",
-    "commit": "abab61f05ee2f391c26ec0bfa6f36de967db30f8",
-    "tree": "c9d2aba2d915969431f49c4bd780ae5bd0498533",
-    "files_verified": 119,
-    "verified_at": "2026-12-13T03:31:43.983340+00:00",
     "repository": "KateK77/careflow-rover",
     "branch": "evaluation/rover-v3-360-20261210T210102Z-b897"
   },
-  "pending_upload_batches": [
-    15
-  ],
-  "notes": "Batch015 281..300 finalized10PASS10BLOCKED. Resume301 after upload verification. 281..288 missing independent blood fixtures/old forms;293 native confirm unavailable;300 incomplete four-category medication fixture. 297 setup target error recorded, corrected dedicated fixture then verified. 299 patient1 assignment restored Jordan Nurse01 and refresh verified. No reset/application/frozen-suite changes.148..152 recovery pending and original evidence gaps unchanged.",
-  "run_status": "UPLOAD_PENDING",
+  "pending_upload_batches": [],
+  "notes": "Batch015 281..300 finalized10PASS10BLOCKED and data commit verified. Next301;148..152 recovery pending. Patient1 assignment restored Jordan Nurse01.297 setup deviation documented; correct dedicated duplicate test passed.293 native-confirm blocked tab remains; continuation tab432238997 safe. Frozen suite/application unchanged.",
+  "run_status": "READY_TO_RESUME",
   "last_archived_batch": 15,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
