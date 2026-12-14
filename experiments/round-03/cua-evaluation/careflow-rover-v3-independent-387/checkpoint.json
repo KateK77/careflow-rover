@@ -1,16 +1,27 @@
 {
   "suite": "CareFlow Rover V3 independent CUA 387",
-  "last_completed_id": "RV3-010",
-  "current_id": null,
-  "next_unresolved_id": "RV3-011",
-  "verified_remote_commit": null,
+  "last_completed_id": "RV3-017",
+  "current_id": "RV3-018",
+  "next_unresolved_id": "RV3-018",
+  "verified_remote_commit": "f5f296fe070e6ee652dc40b4ada6f01485712e12",
   "upload_status": "PENDING",
   "created_at": "2026-12-14T00:40:59.323349+00:00",
   "counts": {
-    "PASS": 9,
+    "PASS": 14,
     "FAIL": 0,
-    "BLOCKED": 1,
-    "NOT_RUN": 377
+    "BLOCKED": 3,
+    "NOT_RUN": 370
   },
-  "started_at": "2026-12-14T00:45:35.427539+00:00"
+  "started_at": "2026-12-14T00:51:52.340700+00:00",
+  "batch": 2,
+  "local_commit": "f5f296fe070e6ee652dc40b4ada6f01485712e12",
+  "run_state": "PAUSED_BROWSER_SCREENSHOT_UNAVAILABLE",
+  "last_saved_at": "2026-12-14T00:53:57.107199+00:00",
+  "last_action": "RV3-018 interrupted before login submission",
+  "browser_resume": {
+    "tab_id": "432239011",
+    "url": "http://127.0.0.1:18081/login/?next=/patients/2/summary",
+    "account": "unauthenticated; role selection not confirmed",
+    "side_effect_uncertain": false
+  }
 }

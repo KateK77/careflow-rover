@@ -346,98 +346,232 @@
     "difficulty": "Medium",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "public",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "PASS",
+    "actual_result": "nurse.demo with intentionally wrong password was rejected with Invalid username or password, or account is inactive. A subsequent visit to observed /brain redirected to /login/?next=/brain. No clinical record write was attempted.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-011-baseline-0.jpg",
+      "reports/batch-002/evidence/RV3-011-denied-0.jpg",
+      "reports/batch-002/evidence/RV3-011-denied-1.txt",
+      "reports/batch-002/evidence/RV3-011-session-denied-0.jpg",
+      "reports/batch-002/evidence/RV3-011-session-denied-1.txt"
+    ],
+    "started_at": "2026-12-14T00:49:13.500791+00:00",
+    "ended_at": "2026-12-14T00:49:50.816810+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "nurse.demo with intentionally incorrect synthetic password",
+      "role": "public",
+      "url": "http://127.0.0.1:18081/login/",
+      "baseline": "admin.demo signed out; no clinical write"
+    },
+    "blocker_failure_category": null,
+    "assertions": [
+      {
+        "criterion": "Clear error; no authenticated session",
+        "status": "PASS"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-012",
     "difficulty": "Medium",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "public",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "PASS",
+    "actual_result": "Submitting both empty fields displayed the browser required-field message Please fill out this field on Username. Visiting /brain afterward still redirected to login. No clinical write was attempted.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-012-no-session-0.txt",
+      "reports/batch-002/evidence/RV3-012-no-session-1.jpg",
+      "reports/batch-002/evidence/RV3-012-required-0.jpg",
+      "reports/batch-002/evidence/RV3-012-required-1.txt"
+    ],
+    "started_at": "2026-12-14T00:49:50.834300+00:00",
+    "ended_at": "2026-12-14T00:50:07.303240+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "unauthenticated",
+      "baseline": "Both login fields empty after protected-route redirect",
+      "url": "http://127.0.0.1:18081/login/?next=/brain"
+    },
+    "blocker_failure_category": null,
+    "assertions": [
+      {
+        "criterion": "Required-field feedback; no session",
+        "status": "PASS"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-013",
     "difficulty": "Medium",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "RN",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "PASS",
+    "actual_result": "Sarah Miller / Registered Nurse / nurse.demo persisted after browser refresh and subsequent Brain navigation. My patients baseline was 7 assigned patients, 38 overdue tasks, 16 completed tasks. No clinical write action was performed.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-013-authenticated-0.jpg",
+      "reports/batch-002/evidence/RV3-013-brain-0.jpg",
+      "reports/batch-002/evidence/RV3-013-brain-1.txt",
+      "reports/batch-002/evidence/RV3-013-login-baseline-0.jpg",
+      "reports/batch-002/evidence/RV3-013-login-selected-0.jpg",
+      "reports/batch-002/evidence/RV3-013-refreshed-0.jpg"
+    ],
+    "started_at": "2026-12-14T00:50:07.310721+00:00",
+    "ended_at": "2026-12-14T00:50:49.601376+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "nurse.demo",
+      "role": "RN",
+      "baseline": "Logged out; will establish a fresh RN session before refresh/Brain navigation"
+    },
+    "blocker_failure_category": null,
+    "assertions": [
+      {
+        "criterion": "Session and identity persist",
+        "status": "PASS"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-014",
     "difficulty": "Medium",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "RN",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "PASS",
+    "actual_result": "Opened assigned James Wilson / SYN-10028 / patient 2 chart as nurse.demo. Sign out, browser Back and refresh each showed the login page, with final URL /login/?next=/patients/2/summary. Protected chart data was not displayed after sign-out; no clinical writes performed.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-014-chart-0.jpg",
+      "reports/batch-002/evidence/RV3-014-chart-1.txt",
+      "reports/batch-002/evidence/RV3-014-patient-baseline-0.jpg",
+      "reports/batch-002/evidence/RV3-014-refresh-0.jpg",
+      "reports/batch-002/evidence/RV3-014-refresh-1.txt",
+      "reports/batch-002/evidence/RV3-014-signout-back-0.jpg",
+      "reports/batch-002/evidence/RV3-014-signout-back-1.jpg",
+      "reports/batch-002/evidence/RV3-014-signout-back-2.txt"
+    ],
+    "started_at": "2026-12-14T00:50:49.608893+00:00",
+    "ended_at": "2026-12-14T00:51:25.530198+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "nurse.demo",
+      "role": "RN",
+      "target": "Assigned patient chart",
+      "baseline": "Authenticated nurse session; will open assigned James Wilson chart before signing out"
+    },
+    "blocker_failure_category": null,
+    "assertions": [
+      {
+        "criterion": "Protected data cannot be accessed after signout/back/refresh",
+        "status": "PASS"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-015",
     "difficulty": "Medium",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "public",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "PASS",
+    "actual_result": "Direct navigation to the previously observed patient 2 summary URL while signed out returned /login/?next=/patients/2/summary with no chart content. No clinical writes performed.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-015-deeplink-denied-0.jpg",
+      "reports/batch-002/evidence/RV3-015-deeplink-denied-1.txt"
+    ],
+    "started_at": "2026-12-14T00:51:25.538388+00:00",
+    "ended_at": "2026-12-14T00:51:36.677848+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "unauthenticated",
+      "patient_id": 2,
+      "observed_chart_url": "http://127.0.0.1:18081/patients/2/summary"
+    },
+    "blocker_failure_category": null,
+    "assertions": [
+      {
+        "criterion": "Login or safe denial without chart data",
+        "status": "PASS"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-016",
     "difficulty": "Hard",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "public",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "BLOCKED",
+    "actual_result": "No documented pre-existing inactive demo account and credentials were available. The inactive login assertion was not executed. Account status was not modified to fabricate this fixture.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-016-fixture-check.json"
+    ],
+    "started_at": "2026-12-14T00:51:52.312661+00:00",
+    "ended_at": "2026-12-14T00:51:52.319815+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "unauthenticated",
+      "required_fixture": "Documented pre-existing inactive dedicated demo account",
+      "availability": "No such account/credentials supplied in the authorized demo guide or session context."
+    },
+    "blocker_failure_category": "MISSING_INACTIVE_ACCOUNT_FIXTURE",
+    "assertions": [
+      {
+        "criterion": "Inactive account cannot establish session",
+        "status": "UNVERIFIED"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-017",
     "difficulty": "Hard",
     "module": "AUTHENTICATION & IDENTITY",
     "role": "RN",
-    "status": "NOT_RUN",
-    "actual_result": null,
-    "evidence": [],
-    "started_at": null,
-    "ended_at": null,
+    "status": "BLOCKED",
+    "actual_result": "No documented UI session-expiry mechanism or known short-session test fixture was available. Did not substitute sign-out for expiry or alter configuration/time. Reauthentication and duplicate-write behavior on actual expiry remain unverified.",
+    "evidence": [
+      "reports/batch-002/evidence/RV3-017-fixture-check.json"
+    ],
+    "started_at": "2026-12-14T00:51:52.332130+00:00",
+    "ended_at": "2026-12-14T00:51:52.334367+00:00",
     "application_commit": "fd57a4ee4d2afee56e2722deb23660f43d254c0c",
-    "fixture_identifiers": {},
-    "blocker_failure_category": null
+    "fixture_identifiers": {
+      "account": "nurse.demo planned",
+      "required_fixture": "Documented natural expiry mechanism or preconfigured short-session instance",
+      "availability": "No documented expiry trigger/timeout or isolated expiry fixture supplied."
+    },
+    "blocker_failure_category": "MISSING_EXPIRY_FIXTURE",
+    "assertions": [
+      {
+        "criterion": "Expiry requires reauthentication; no duplicate write",
+        "status": "UNVERIFIED"
+      },
+      {
+        "criterion": "No unintended clinical mutation",
+        "status": "PASS"
+      }
+    ]
   },
   {
     "test_id": "RV3-018",

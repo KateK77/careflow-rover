@@ -48,5 +48,42 @@
     "account": "admin.demo",
     "role": "Administrator",
     "baseline": "physician.demo signed out before role change"
+  },
+  "RV3-011": {
+    "account": "nurse.demo with intentionally incorrect synthetic password",
+    "role": "public",
+    "url": "http://127.0.0.1:18081/login/",
+    "baseline": "admin.demo signed out; no clinical write"
+  },
+  "RV3-012": {
+    "account": "unauthenticated",
+    "baseline": "Both login fields empty after protected-route redirect",
+    "url": "http://127.0.0.1:18081/login/?next=/brain"
+  },
+  "RV3-013": {
+    "account": "nurse.demo",
+    "role": "RN",
+    "baseline": "Logged out; will establish a fresh RN session before refresh/Brain navigation"
+  },
+  "RV3-014": {
+    "account": "nurse.demo",
+    "role": "RN",
+    "target": "Assigned patient chart",
+    "baseline": "Authenticated nurse session; will open assigned James Wilson chart before signing out"
+  },
+  "RV3-015": {
+    "account": "unauthenticated",
+    "patient_id": 2,
+    "observed_chart_url": "http://127.0.0.1:18081/patients/2/summary"
+  },
+  "RV3-016": {
+    "account": "unauthenticated",
+    "required_fixture": "Documented pre-existing inactive dedicated demo account",
+    "availability": "No such account/credentials supplied in the authorized demo guide or session context."
+  },
+  "RV3-017": {
+    "account": "nurse.demo planned",
+    "required_fixture": "Documented natural expiry mechanism or preconfigured short-session instance",
+    "availability": "No documented expiry trigger/timeout or isolated expiry fixture supplied."
   }
 }

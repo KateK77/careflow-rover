@@ -1,0 +1,6 @@
+{
+  "source": "Authorized README account guide and current session fixture inventory",
+  "observed": "Demo credentials are documented, but no pre-existing inactive account with valid credentials is identified. No account was deactivated to fabricate history.",
+  "current_ui": "Login after RV3-015; /login/?next=/patients/2/summary",
+  "limitation": "Not a claim that every account in the database is active."
+}

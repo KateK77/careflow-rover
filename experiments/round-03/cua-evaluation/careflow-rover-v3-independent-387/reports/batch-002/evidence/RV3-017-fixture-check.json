@@ -1,0 +1,4 @@
+{
+  "source": "Authorized README and supplied environment",
+  "observed": "No documented normal UI session-expiration trigger/timeout or preconfigured short-session instance. Sign out does not stand in for expiry. No server time/configuration changes made."
+}

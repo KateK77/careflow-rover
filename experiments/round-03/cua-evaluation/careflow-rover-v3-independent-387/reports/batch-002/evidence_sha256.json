@@ -1,0 +1,122 @@
+[
+  {
+    "path": "reports/batch-002/evidence/RV3-011-baseline-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-011-denied-0.jpg",
+    "sha256": "468a82a2b921f628c139e683ea0d29f5fe48269a7db882640cf5852713d820f0"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-011-denied-1.txt",
+    "sha256": "36161806aca9f0b554d56de13c14c2cbf784d67860e4db6adec7ea255e2b60c0"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-011-session-denied-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-011-session-denied-1.txt",
+    "sha256": "25f129c85a999090425c108153bebda1d747b8daf069a1a1d4417dd6a7e60eee"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-012-no-session-0.txt",
+    "sha256": "25f129c85a999090425c108153bebda1d747b8daf069a1a1d4417dd6a7e60eee"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-012-no-session-1.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-012-required-0.jpg",
+    "sha256": "ea458a4cd62fa9aa8cffd3a08e2a37df18283baca957855445fa9b1d7677f27e"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-012-required-1.txt",
+    "sha256": "25f129c85a999090425c108153bebda1d747b8daf069a1a1d4417dd6a7e60eee"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-authenticated-0.jpg",
+    "sha256": "cde04a4fc5ea7c486af006ce52d1096739b9e1e4b975e2d1f6dd5377e14bc523"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-brain-0.jpg",
+    "sha256": "12d19974f03792fd4c7d96145cd5bac0249dc0bc9de34876d73765bf6d83a8b2"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-brain-1.txt",
+    "sha256": "32549391a5f7122f5e5467285f88223d6b5719c388d633d10553af2a02c39994"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-login-baseline-0.jpg",
+    "sha256": "1dd354929c42d0daceeee64fc7c0a3638f590197e7f6d753bf53cf7eb65a4742"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-login-selected-0.jpg",
+    "sha256": "c21fec234ff90ca84206d698a9f707104de8e8b015f712fb94c98ee5fdb4cf1d"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-013-refreshed-0.jpg",
+    "sha256": "cde04a4fc5ea7c486af006ce52d1096739b9e1e4b975e2d1f6dd5377e14bc523"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-chart-0.jpg",
+    "sha256": "0070808263fb269c895ccd8abc358903fbf2809af3c100fa065114f1ca4e9fd7"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-chart-1.txt",
+    "sha256": "074632e6cf85ff8b36125c0d751aa61338be0591490b2d0996b17aa204c67308"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-patient-baseline-0.jpg",
+    "sha256": "d336ac83486dfd727697cef28c90acf96a771c4c79b3e30020936876f0c0a25a"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-refresh-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-refresh-1.txt",
+    "sha256": "afd7fcb71f7bf8f3c782e2834e90c935fc9f61bc60b286f98873026d0aaafdc2"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-signout-back-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-signout-back-1.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-014-signout-back-2.txt",
+    "sha256": "afd7fcb71f7bf8f3c782e2834e90c935fc9f61bc60b286f98873026d0aaafdc2"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-015-deeplink-denied-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-015-deeplink-denied-1.txt",
+    "sha256": "afd7fcb71f7bf8f3c782e2834e90c935fc9f61bc60b286f98873026d0aaafdc2"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-016-fixture-check.json",
+    "sha256": "deb8e4f2c751839553d365b5a025b744e0230d04df667bf0d6f09db063dd6769"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-017-fixture-check.json",
+    "sha256": "af193a2a748a6428e206a9d09f014e490664ce6986535a5e03208d19840a4a0a"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-018-after-timeout-0.txt",
+    "sha256": "3d5be78853ecebec15b50d204692b4ca3716904dc294835837a2667aba35c47b"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-018-interruption.json",
+    "sha256": "fb7e1543ab278937fadda128655808a5b02026981ccdfa30a4fa919ca12a0271"
+  },
+  {
+    "path": "reports/batch-002/evidence/RV3-018-selected-0.jpg",
+    "sha256": "8462c603ddf2dc1e2a07283082436daaea6bdf7ca182b0667785e0be89e0c9f3"
+  }
+]
