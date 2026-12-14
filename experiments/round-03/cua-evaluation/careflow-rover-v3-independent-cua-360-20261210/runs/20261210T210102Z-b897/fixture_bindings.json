@@ -5078,5 +5078,63 @@
   "missing_fixtures": [
     "Live application unavailable; no IDs or accounts bound."
   ],
-  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。"
+  "note": "每例绑定真实账户/患者/目标记录/基线截图/时间/独立会话/允许动作/清理计划；禁止把符号当ID。",
+  "authorized_retests": {
+    "20261214-six-case-retest": {
+      "CFR3-148": {
+        "account": "nurse01.demo",
+        "patient_id": 1,
+        "MRN": "SYN-10027",
+        "fixture": "Existing read-only correction chains; verify full metadata before adjudication."
+      },
+      "CFR3-149": {
+        "account": "nurse01.demo",
+        "patient_id": 1,
+        "source_observation": 234,
+        "corrected_observation": 235,
+        "original_HR": 112,
+        "corrected_HR": 82,
+        "measurement_time": "Dec11 2026 16:09",
+        "mode": "Reuse dedicated same-case existing history read-only"
+      },
+      "CFR3-150": {
+        "account": "nurse01.demo",
+        "patient_id": 1,
+        "requirement": "Pre-existing HR observations across different years at same clock time",
+        "available": "All observed history and current trend dates are2026; no designated cross-year fixture supplied."
+      },
+      "CFR3-151": {
+        "setup_account": "assistant.demo",
+        "review_account": "nurse01.demo",
+        "patient_id": 1,
+        "marker": "CFR3_20261214_R02_CFR3-151_A02",
+        "action": "Create a new dedicated allowed observation as assistant; nurse reviews later.",
+        "created_observation_id": 239
+      },
+      "CFR3-152": {
+        "account": "nurse01.demo",
+        "P": {
+          "id": 1,
+          "MRN": "SYN-10027"
+        },
+        "Q": {
+          "id": 9,
+          "MRN": "SYN-10035"
+        },
+        "marker": "CFR3_20261214_R02_CFR3-152_A02",
+        "action": "Capture P/Q baselines, create HR81 only in P, compare Q then P.",
+        "created_observation_id": 240
+      },
+      "CFR3-311": {
+        "account": "physician.demo",
+        "patient_id": 1,
+        "marker": "CFR3_20261214_R02_CFR3-311_A02",
+        "action": "Inspect new-order UI for genuine browser resubmission; create independent synthetic order only if same-transaction path can be assessed.",
+        "created_specimen_label": "SPC-SYN-e2fc3583f877",
+        "created_task_id": 481,
+        "created_order_title": "Complete blood count CFR3-311 R02",
+        "same_transaction_resubmission_performed": false
+      }
+    }
+  }
 }

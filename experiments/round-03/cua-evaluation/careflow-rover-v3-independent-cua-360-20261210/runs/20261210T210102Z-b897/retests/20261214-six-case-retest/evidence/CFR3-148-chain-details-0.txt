@@ -1,0 +1,3 @@
+Error: Playwright selector deadline exceeded
+waiting on click for selector internal:role=row >> internal:has-text="Dec 11, 2026 · 15:36 88"i >> internal:text="Record details · Correction"s
+Locator diagnostics: {"kind":"no_matches","action":"click","locator":"internal:role=row >> internal:has-text=\"Dec 11, 2026 · 15:36 88\"i >> internal:text=\"Record details · Correction\"s","matchCount":0,"matches":[],"visibleCount":0,"truncated":false}

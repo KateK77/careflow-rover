@@ -1,0 +1,38 @@
+{
+  "test_id": "CFR3-150",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:08:51.425061+00:00",
+  "fixture": {
+    "account": "nurse01.demo",
+    "patient_id": 1,
+    "requirement": "Pre-existing HR observations across different years at same clock time",
+    "available": "All observed history and current trend dates are2026; no designated cross-year fixture supplied."
+  },
+  "status": "BLOCKED",
+  "actual": "Fresh inspection found only2026 measurements in the bound patient history/trend. Point82 exposes full year2026 and measurement16:09 rather than documented16:10, but no pre-existing different-year/same-clock pair is available. Cross-year behavior remains unverified; existing historical records were not altered.",
+  "assertions": [
+    {
+      "assertion": "Point date/time and full year accessible for existing2026point",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt"
+    },
+    {
+      "assertion": "Different-year same-clock measurements distinguishable",
+      "status": "NOT_VERIFIED",
+      "reason": "Required pre-existing cross-year fixture unavailable"
+    },
+    {
+      "assertion": "Uses measurement rather than documentation date across years",
+      "status": "NOT_VERIFIED",
+      "reason": "No cross-year pair"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-3.jpg"
+  ],
+  "block_reason": "Required pre-existing cross-year HR fixture unavailable.",
+  "ended_at": "2026-12-14T00:09:12.477926+00:00"
+}

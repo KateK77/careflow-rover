@@ -1,0 +1,47 @@
+{
+  "test_id": "CFR3-152",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:11:33.236389+00:00",
+  "fixture": {
+    "account": "nurse01.demo",
+    "P": {
+      "id": 1,
+      "MRN": "SYN-10027"
+    },
+    "Q": {
+      "id": 9,
+      "MRN": "SYN-10035"
+    },
+    "marker": "CFR3_20261214_R02_CFR3-152_A02",
+    "action": "Capture P/Q baselines, create HR81 only in P, compare Q then P.",
+    "created_observation_id": 240
+  },
+  "status": "PASS",
+  "actual": "Nurse01 created only P/Emily observation240 with HR81. Q/Isabella9 main visible content before/after was byte-identical: summaryHR100 and five trend points96..100 unchanged. Returning P showed exactlyone added row240, all33previous observationrows unchanged, latestsummary81.",
+  "assertions": [
+    {
+      "assertion": "Q summary and trend unchanged",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-0.txt"
+    },
+    {
+      "assertion": "P adds only its own observation",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-0.txt"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-2.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-P-before-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-P-created-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-152-Q-trend-before-0.jpg"
+  ],
+  "block_reason": null,
+  "ended_at": "2026-12-14T00:13:24.146379+00:00"
+}

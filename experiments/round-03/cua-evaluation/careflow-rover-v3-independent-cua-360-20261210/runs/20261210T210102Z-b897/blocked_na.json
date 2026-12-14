@@ -1374,6 +1374,47 @@
     "evidence_status": "PRIOR_ADJUDICATION_RECOVERED_ORIGINAL_EVIDENCE_MISSING"
   },
   {
+    "test_id": "CFR3-150",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 2,
+    "actual": "Fresh inspection found only2026 measurements in the bound patient history/trend. Point82 exposes full year2026 and measurement16:09 rather than documented16:10, but no pre-existing different-year/same-clock pair is available. Cross-year behavior remains unverified; existing historical records were not altered.",
+    "assertions": [
+      {
+        "assertion": "Point date/time and full year accessible for existing2026point",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt"
+      },
+      {
+        "assertion": "Different-year same-clock measurements distinguishable",
+        "status": "NOT_VERIFIED",
+        "reason": "Required pre-existing cross-year fixture unavailable"
+      },
+      {
+        "assertion": "Uses measurement rather than documentation date across years",
+        "status": "NOT_VERIFIED",
+        "reason": "No cross-year pair"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-3.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Required pre-existing cross-year HR fixture unavailable.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-14T00:08:51.425061+00:00",
+    "ended_at": "2026-12-14T00:09:12.477926+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
+  },
+  {
     "test_id": "CFR3-163",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
     "status": "BLOCKED",
@@ -3680,5 +3721,452 @@
     "not_applicable_reason": null,
     "started_at": null,
     "ended_at": "2026-12-13T04:44:25.076017+00:00"
+  },
+  {
+    "test_id": "CFR3-311",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 2,
+    "actual": "Created one synthetic lab order Complete blood count CFR3-311 R02 for patient 1. Specimen SPC-SYN-e2fc3583f877 persisted once after ordinary refresh, and exactly one associated Specimen task (481) was visible. The success action closed the form, and refresh exposed no native resubmission prompt. Same-transaction resubmission was not executable through the available UI, so deduplication under replay remains unverified.",
+    "assertions": [
+      {
+        "assertion": "Initial order created once and persisted after ordinary refresh",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg"
+      },
+      {
+        "assertion": "Exactly one associated specimen task",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt"
+      },
+      {
+        "assertion": "Task identifier 481 is associated with the R02 order",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt"
+      },
+      {
+        "assertion": "Same transaction resubmission creates no duplicate order or task",
+        "status": "BLOCKED",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-created-0.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-created-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-new-form-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-2.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-matches-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "No browser-visible same-transaction resubmission mechanism was available after successful save. An ordinary reload without retransmission does not establish replay deduplication.",
+    "not_applicable_reason": null,
+    "started_at": "2026-12-14T00:13:24.274869+00:00",
+    "ended_at": "2026-12-14T00:17:32.013520+00:00",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json."
+  },
+  {
+    "test_id": "CFR3-318",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Resume-only check found dedicated CFR3-318 transport already Completed (creation display Dec13 01:13, Morgan Taylor). No Update/re-complete control exists. Original In Progress form and original duplicate-request attempt evidence are unavailable. No second completion or new fixture was submitted. Cannot verify stale-form rejection or unchanged terminal time/history.",
+    "assertions": [
+      {
+        "expected": "Reject repeated completion/stale form",
+        "status": "UNVERIFIED",
+        "actual": "Completed row has no Update; old form unavailable. Menu absence alone does not prove server rejection."
+      },
+      {
+        "expected": "Original terminal time/history unchanged",
+        "status": "UNVERIFIED",
+        "actual": "Original evidence unavailable and terminal timestamp not shown."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-320-refreshed-0.txt",
+      "evidence/CFR3-320-refreshed-1.jpg",
+      "evidence/CFR3-320-final-visible-0.jpg",
+      "evidence/recovery-301-318.json"
+    ],
+    "defects": [],
+    "block_reason": "Interrupted old form was lost; completed fixture cannot recreate duplicate submission through current visible controls.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:23:42.311719+00:00",
+    "recorded_at": "2026-12-13T22:23:42.311719+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-322",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Published README/guide/architecture describe general role capabilities and explicitly list administrator operational requests, but do not publish an operational write allowlist for other roles. Charge and technician operational updates have already been observed. Cannot unambiguously bind a role prohibited from operation writes without inventing policy. Opened then cancelled an empty request form; no new CFR3-322 record submitted.",
+    "assertions": [],
+    "evidence": [
+      "environment.json",
+      "evidence/CFR3-322-policy-README.txt",
+      "evidence/CFR3-322-policy-architecture.txt",
+      "evidence/CFR3-322-policy-workflows.txt"
+    ],
+    "defects": [],
+    "block_reason": "No sufficiently explicit published operations role restriction to identify the required disallowed-role fixture.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:26:09.577707+00:00",
+    "recorded_at": "2026-12-13T22:26:09.577707+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-330",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Unique synthetic failed login returns generic Invalid username or password, or account is inactive; no submitted password/token is echoed in error. Inspected visible admin clinical/rejection audit rows; no password/session/API key is displayed. However the failed login produced no visible audit event in latest rows, and no event-detail view exists, so the requested failed-login audit sample cannot be fully checked.",
+    "assertions": [
+      {
+        "expected": "No secrets in inspected error/clinical audit",
+        "status": "PASS",
+        "actual": "Generic error and limited table fields only."
+      },
+      {
+        "expected": "Failed-login audit details inspected",
+        "status": "UNVERIFIED",
+        "actual": "No matching failed-login event visible."
+      }
+    ],
+    "evidence": [
+      "evidence/CFR3-330-audit-0.txt",
+      "evidence/CFR3-330-audit-1.jpg",
+      "evidence/CFR3-330-failed-login-0.txt",
+      "evidence/CFR3-330-failed-login-1.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Required failed-login audit entry/detail not available for inspection; no secret exposure observed.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:32:23.315869+00:00",
+    "recorded_at": "2026-12-13T22:32:23.315869+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-333",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case requires an approved isolated instance and a legitimate nonexistent-record URL. Current known18081 site is a shared synthetic demonstration, not an isolated test clone. No arbitrary nonexistent-record probing was performed.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required isolated instance not available.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:33:28.139715+00:00",
+    "recorded_at": "2026-12-13T22:33:28.139715+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-335",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case requires isolated instance and dedicated account with a retained independent clinical session while an administrator disables it. Only shared18081 instance and one shared-cookie Chrome session are available. Did not deactivate a user or claim two ordinary tabs are separate sessions.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required isolated environment/independent session fixture unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:34:26.876280+00:00",
+    "recorded_at": "2026-12-13T22:34:26.876280+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-337",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 375 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-337-patients-0.txt",
+      "evidence/CFR3-337-patients-1.txt",
+      "evidence/CFR3-337-patients-2.jpg",
+      "evidence/CFR3-337-viewport-check-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:38:43.007286+00:00",
+    "recorded_at": "2026-12-13T22:38:43.007286+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-338",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 390 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:38:43.109153+00:00",
+    "recorded_at": "2026-12-13T22:38:43.109153+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-339",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 430 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:38:43.165633+00:00",
+    "recorded_at": "2026-12-13T22:38:43.165633+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-340",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Browser viewport capability was requested for 768 CSS px, but read-only visible-page measurement remained window.innerWidth=1280. Required real breakpoint could not be established; Mobile Preview is not substituted for real viewport. No clinical submission.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-338-340-viewport-check-0.txt",
+      "evidence/CFR3-338-340-viewport-check-1.txt",
+      "evidence/CFR3-338-340-viewport-check-2.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required CSS viewport override did not take effect in connected Chrome.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:38:43.227633+00:00",
+    "recorded_at": "2026-12-13T22:38:43.227633+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-343",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required375px real viewport unavailable: requested375 but measured1280 in CFR3-337. Local-table scrolling at required width cannot be adjudicated; no Mobile Preview substitution.",
+    "assertions": [],
+    "evidence": [
+      "environment.json",
+      "evidence/CFR3-337-viewport-check-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Actual375px viewport could not be established.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:40:41.549615+00:00",
+    "recorded_at": "2026-12-13T22:40:41.549615+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-348",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Patient1 blood orderBLD-SYN-001 is alreadyCompleted (firstSarah,secondMorgan). No active product with monitoring/Complete/Report reaction controls available. Optional blood workflow exists, so cannot omit it or recreate/reset consumed fixture. High-risk visual hierarchy not fully verified.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-348-blood-baseline-0.txt",
+      "evidence/CFR3-349-unsaved-confirm-0.jpg"
+    ],
+    "defects": [],
+    "block_reason": "Active blood workflow fixture unavailable; existingcompleted record not repeated.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:47:05.953578+00:00",
+    "recorded_at": "2026-12-13T22:47:05.953578+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-349",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Entered1272-character unique unsavedCFR3-349 note. Cancel triggered nativeconfirm. Attempt to dismiss and retain input then hit CDP focus-emulation timeouts; getJsDialog subsequently returnedundefined, but form/screenshot unreadable. NoSave clicked. Oldtab preserved; cannot attest successful recovery ordiscard.",
+    "assertions": [],
+    "evidence": [
+      "evidence/CFR3-349-current-screen-0.txt",
+      "evidence/CFR3-349-no-saved-record-0.txt",
+      "evidence/CFR3-349-retain-discard-0.txt",
+      "evidence/CFR3-349-retained-0.txt",
+      "evidence/CFR3-349-unsaved-confirm-0.jpg",
+      "evidence/CFR3-349-unsaved-confirm-1.txt",
+      "evidence/CFR3-349-unsaved-confirm-2.txt"
+    ],
+    "defects": [],
+    "block_reason": "Browser native-dialog/focus command failed; preserve unsaved page and do not repeat submission.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:48:26.420454+00:00",
+    "recorded_at": "2026-12-13T22:48:26.420454+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-350",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required isolated instance and browser-UI offline fixture not supplied. Shared demo not disconnected and no submission attempted.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Isolated offline test environment unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:48:26.528443+00:00",
+    "recorded_at": "2026-12-13T22:48:26.528443+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-351",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required controlled slow-response isolated instance not supplied. NoDOM modification or synthetic request delay used.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Controlled slow-response environment unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:48:26.613033+00:00",
+    "recorded_at": "2026-12-13T22:48:26.613033+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-352",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required real375px viewport unavailable; capability request produced actual1280px (337evidence). Cannot adjudicate narrow confirm-dialog focus/outside-click behavior using MobilePreview instead.",
+    "assertions": [],
+    "evidence": [
+      "environment.json",
+      "evidence/CFR3-337-viewport-check-0.txt"
+    ],
+    "defects": [],
+    "block_reason": "Required actual375px viewport unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:48:26.705081+00:00",
+    "recorded_at": "2026-12-13T22:48:26.705081+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-355",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Required isolated instance for creating dedicated demo user unavailable. Shared instance not modified and no new account/access granted.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Isolated account-creation instance unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:50:03.971311+00:00",
+    "recorded_at": "2026-12-13T22:50:03.971311+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-357",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case explicitly requires an isolated/disposable clone for reset checks. Onlyshared18081demo supplied; noreset button opened/submitted and no shared data reset.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required disposable isolated reset instance unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:50:30.477399+00:00",
+    "recorded_at": "2026-12-13T22:50:30.477399+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-358",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case explicitly requires an isolated/disposable clone for reset checks. Onlyshared18081demo supplied; noreset button opened/submitted and no shared data reset.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required disposable isolated reset instance unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:50:30.606206+00:00",
+    "recorded_at": "2026-12-13T22:50:30.606206+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
+  },
+  {
+    "test_id": "CFR3-359",
+    "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
+    "status": "BLOCKED",
+    "attempt_count": 1,
+    "actual": "Frozen case explicitly requires an isolated/disposable clone for reset checks. Onlyshared18081demo supplied; noreset button opened/submitted and no shared data reset.",
+    "assertions": [],
+    "evidence": [
+      "environment.json"
+    ],
+    "defects": [],
+    "block_reason": "Required disposable isolated reset instance unavailable.",
+    "not_applicable_reason": null,
+    "started_at": null,
+    "ended_at": "2026-12-13T22:50:30.693444+00:00",
+    "recorded_at": "2026-12-13T22:50:30.693444+00:00",
+    "timing_limitation": "Per-case start time was not captured. ended_at/recorded_at denotes adjudication time; no execution duration inferred."
   }
 ]

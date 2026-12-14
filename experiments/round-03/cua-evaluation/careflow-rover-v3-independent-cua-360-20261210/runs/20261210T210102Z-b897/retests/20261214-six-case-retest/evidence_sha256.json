@@ -1,0 +1,267 @@
+[
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-0.txt",
+    "bytes": 20413,
+    "sha256": "df7d38d2d844148fe1293f93d8d93387add293b046e3f78fabe1dec1a94a966e"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-1.jpg",
+    "bytes": 50483,
+    "sha256": "9a70fba56edb733c4dea10868bfeeb90b73422a49ffef3278b0f6f7b55696101"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-chain-details-0.txt",
+    "bytes": 446,
+    "sha256": "71bd524e9ab4f201d15654a3f1fe9b002d51f589b870c7cd3b5dfe256f4d91d4"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-0.txt",
+    "bytes": 629,
+    "sha256": "c5b0e17c897c38fcd0fe457b38aeeefde65a4ffbe9b288e3af49158c93804edc"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-1.jpg",
+    "bytes": 36434,
+    "sha256": "96921588360f494046aa2a43860077d31117da895496b6226c954c8a13e7d321"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-history-metadata-0.txt",
+    "bytes": 5440,
+    "sha256": "8b2e5e642607908e936113b482395f6f17579f80922a3db65f16ebffc0874fc0"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-0.txt",
+    "bytes": 283,
+    "sha256": "d6505c1c45354e69487a6067d613baa18013c4993a2897dfa6d630a6021e1505"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt",
+    "bytes": 290,
+    "sha256": "e020650feafa4fe300eeb99af2ca10f2d9f65f3e4b76169a9f1494337c9211fa"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-2.jpg",
+    "bytes": 54522,
+    "sha256": "a4bf9bfbd58dd3b8141c99abf52d8428caecbfa160bee5b50e97feb69ff6b780"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-history-0.txt",
+    "bytes": 396,
+    "sha256": "01760fd4e841aad72f69cce42b25b647f72a92831242640c70a3ab88fda5fc55"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-history-1.jpg",
+    "bytes": 50393,
+    "sha256": "d0704eaa8d70e17f4e38cc32cb1477d2df8a31afd1930989ece9b13d9863452a"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-history-2.txt",
+    "bytes": 451,
+    "sha256": "ca72c660b60dab5ec1d447e9c4050ce0610b697d98cec40ab970a14319e7f4de"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-0.txt",
+    "bytes": 10139,
+    "sha256": "3a934ed0165fb1aaaa0814db45a09f37ac760816bccdd2a9c32f39f4cc3f8e98"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-0.jpg",
+    "bytes": 33437,
+    "sha256": "de94bb0bf6f7cabdcb44fcddfee5d625fe834b606f31985f7918dca7886b74ef"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-1.txt",
+    "bytes": 2043,
+    "sha256": "dd71a8e17bade74c6fdb9e727e4e34ea94f1a30a1db850b8db8d7cd5daa0b7c5"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-0.txt",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-1.txt",
+    "bytes": 5440,
+    "sha256": "8b2e5e642607908e936113b482395f6f17579f80922a3db65f16ebffc0874fc0"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt",
+    "bytes": 115,
+    "sha256": "5c5c668bda04c0dea3a10ba0be640307a7d728a58e0af161b5e0c837772b68e5"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-3.jpg",
+    "bytes": 33437,
+    "sha256": "de94bb0bf6f7cabdcb44fcddfee5d625fe834b606f31985f7918dca7886b74ef"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-author-0.jpg",
+    "bytes": 51347,
+    "sha256": "9e98e387c47648ba6336ae89a908cf5ab76ce7a014cc410d007ec29790b91026"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-0.txt",
+    "bytes": 116,
+    "sha256": "9278647a3df362b6ff4d7e2a3f3d8a8d8f6dd7a90089a5d28551b27f24b3d9c5"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-1.txt",
+    "bytes": 4543,
+    "sha256": "52bb246f4e071aff8a3dc074291d643a3372c2e3a19a072c14b169266b535c21"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-2.jpg",
+    "bytes": 50367,
+    "sha256": "b5e7f54b6e58541caec4d20c5e8b318f7a47a5138e59299e76f2ed83bbb64a52"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-3.txt",
+    "bytes": 405,
+    "sha256": "5f0a3b455a65ebcb6b653d2070ef5caedeb87f62315e51fcfe20a0afa25e12f6"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-0.txt",
+    "bytes": 111,
+    "sha256": "5ea4e4ab48af6fbc752b2fcd4b31dfed3ad3697a12b7a47043910de4d33467ef"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-1.txt",
+    "bytes": 135,
+    "sha256": "356caa1babfd7f4c222866d0de4a8b75be0daf28463bd72a9552bcd90f3c8796"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-2.jpg",
+    "bytes": 49181,
+    "sha256": "e991413a8c078e69c797a61d1163eadf6c9fde84a82a4c7dd38f41d2b93bfd75"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-saved-0.txt",
+    "bytes": 63,
+    "sha256": "0b9ebcc90e620d9651678c8f5ef4ce93a48993dc325809a7c1ea278896912e90"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-151-saved-1.txt",
+    "bytes": 427,
+    "sha256": "7762369bd65e204a3c5f21ba9a8104f41f77269b48e9ec19ff6c15f2d02eddff"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-0.txt",
+    "bytes": 202,
+    "sha256": "85c9a2398a0a839e34b019eeae7e910ba8e7b86b3d3dcef2b6b30fdbc5ba6167"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-1.jpg",
+    "bytes": 49197,
+    "sha256": "7296f85add052af1e35a5c7d0d8981c6458aceafb6d7aef63896cc050266232c"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-2.txt",
+    "bytes": 6793,
+    "sha256": "65bbe349099c5fee619a8607272e5edf5275a087370d31499a632ffb2b937871"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-P-before-0.txt",
+    "bytes": 6128,
+    "sha256": "f5662506e07a10421c9371ab42bfac04888bd3edc9f1d54b56c0c30bb39f8f1a"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-P-created-0.txt",
+    "bytes": 524,
+    "sha256": "d41efc86f4765327d2d308fad11c8084361934725fe368b947cf2aa3ac62f773"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-0.txt",
+    "bytes": 1502,
+    "sha256": "4ed0bdf0bfd483ae315948ce97936c93f82f9fbfdc9fa15c637811bab4aef5d3"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-1.jpg",
+    "bytes": 31536,
+    "sha256": "abd326e72bd0e060b53dfc37d0ce0426ab05250e687b9d52a9b295f58d4c0ee3"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-0.txt",
+    "bytes": 1341,
+    "sha256": "5780d12472f0525779a78bfa7ded750689e7c9243e3fb05f664c8779089f60f2"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-1.jpg",
+    "bytes": 50121,
+    "sha256": "79a2252fc22df57b534745ab70d98d7e9031623795f2ba092412eebefeca621a"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-trend-before-0.jpg",
+    "bytes": 31536,
+    "sha256": "abd326e72bd0e060b53dfc37d0ce0426ab05250e687b9d52a9b295f58d4c0ee3"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-0.txt",
+    "bytes": 5574,
+    "sha256": "711fd5717dd49c07080a42fa197325b3ffe5314b57e0ba48152996456935ad2e"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-1.jpg",
+    "bytes": 51210,
+    "sha256": "d2a128de15bbbae0054ac26af4eaecbbc9a452287280d0791e9b6037eb6e06b2"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-created-0.jpg",
+    "bytes": 47985,
+    "sha256": "18948613c7d5192f088141a06375c9912a90a33a57b85ef69ad27488679de192"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-created-1.txt",
+    "bytes": 76,
+    "sha256": "26fe6f00110032b183d5ffaa6c4f31b1026e1003c524d52918dae1d73ca3bec2"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-new-form-0.txt",
+    "bytes": 6166,
+    "sha256": "c205382c0fc5fe9962961a1790e202adf194d40803d0a8b3819f19b08af913dc"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-0.txt",
+    "bytes": 307,
+    "sha256": "7929853270cc9351d5ba6390635c1d16592405d1655c5390a2cb6be868fa3edd"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg",
+    "bytes": 61449,
+    "sha256": "0b9afb621aa24d8709ace16ccf98791e22e7b16883d4e91931182285a27e1a33"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-2.txt",
+    "bytes": 9081,
+    "sha256": "2cebaf8415efd6bef50fb79fcde951c1714310e57d40795c61c056e4f0fd9f4d"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-0.txt",
+    "bytes": 199,
+    "sha256": "251ccf9e256e616561e02f4216c91b602a4e6dbc1a5ba7865d35976e8af3e583"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt",
+    "bytes": 3,
+    "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt",
+    "bytes": 16,
+    "sha256": "5903086551a4f946617e27adb463e13d4a7ad326f7f71b8a7fae686eb7b3c6cb"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt",
+    "bytes": 397,
+    "sha256": "372e99aab08c7207b11857d513fa8aa3e9b45c37a3212f00225b3e93577838f0"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-2.jpg",
+    "bytes": 56700,
+    "sha256": "5caa12074a1e37b7cfe2c87a09be028e159f1cf4e69d0129cf83b49b77478bfb"
+  },
+  {
+    "path": "retests/20261214-six-case-retest/evidence/CFR3-311-task-matches-0.txt",
+    "bytes": 1039,
+    "sha256": "2019f524ba0d9fd12e80abadd5c0fb89ee6d7feeeaa1420adaa5365a55218b2c"
+  }
+]

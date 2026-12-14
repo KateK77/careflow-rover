@@ -1,0 +1,39 @@
+{
+  "test_id": "CFR3-149",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:07:37.960604+00:00",
+  "fixture": {
+    "account": "nurse01.demo",
+    "patient_id": 1,
+    "source_observation": 234,
+    "corrected_observation": 235,
+    "original_HR": 112,
+    "corrected_HR": 82,
+    "measurement_time": "Dec11 2026 16:09",
+    "mode": "Reuse dedicated same-case existing history read-only"
+  },
+  "status": "PASS",
+  "actual": "Fresh RN review of dedicated previous149 records234(112,superseded)->235(82,valid) at Dec11 16:09. Current eight trend points are86,86,84,86,82,77,79,145; 112 is absent,82 appears once, and other recent valid measurements remain.",
+  "assertions": [
+    {
+      "assertion": "Superseded abnormal value not redrawn as valid",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-0.jpg"
+    },
+    {
+      "assertion": "Corrected and other valid measurements retained",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-1.txt"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-149-history-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-149-history-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-149-history-2.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-149-trend-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-0.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-1.txt"
+  ],
+  "block_reason": null,
+  "ended_at": "2026-12-14T00:08:51.340950+00:00"
+}

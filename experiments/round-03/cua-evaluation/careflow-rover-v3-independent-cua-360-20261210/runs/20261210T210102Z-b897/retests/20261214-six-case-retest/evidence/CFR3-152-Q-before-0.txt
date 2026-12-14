@@ -1,0 +1,90 @@
+← Patient list
+IN
+Isabella Nguyen
+
+60 years · Female · DOB 1966-09-13 · SYN-10035
+
+420B
+Medical-Surgical
+Admitted · Nov 13
+Full code
+RN Jordan Nurse01
+Allergy: Penicillin · Rash
+Fall risk
+Print wristband
+Summary
+MAR
+Flowsheets
+Orders & labs
+NotesHandoffLDAsImagesBloodTimelineOperations
+Flowsheets & observations
+
+Structured documentation, connected to the patient’s story.
+
++ Record vitals
+Heart rate
+100
+bpm
+Blood pressure
+126/72
+mmHg
+Temperature
+37.1
+°C
+Oxygen saturation
+96
+%
+Vital sign history
+Measured	HR	BP	RR	°C	SpO₂	Pain	Record
+Nov 16, 2026 · 19:12	100	126/72	16	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 15:12	99	126/72	16	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 11:12	98	126/72	16	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 07:12	97	126/72	16	37.1	96%	3/10	
+Record details
+Correct
+Nov 16, 2026 · 03:12	96	126/72	16	37.1	96%	3/10	
+Record details
+Correct
+Heart rate trend
+96
+Nov 16
+03:12
+97
+Nov 16
+07:12
+98
+Nov 16
+11:12
+99
+Nov 16
+15:12
+100
+Nov 16
+19:12
+Nursing assessments
++ Assessment
+No assessments documented
+Saved records will appear here.
+Intake & output
+12-hour rolling shift intake / output
+0 / 0 mL
+24-hour intake
+0 mL
+24-hour output
+0 mL
+24-hour net balance
+0 mL
++ Document I/O
+Urine · 250 mL
+
+Output · Nov 16 · 19:12
+
+Oral fluids · 300 mL
+
+Intake · Nov 16 · 19:12

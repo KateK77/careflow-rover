@@ -1,0 +1,43 @@
+{
+  "test_id": "CFR3-148",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:05:49.180163+00:00",
+  "fixture": {
+    "account": "nurse01.demo",
+    "patient_id": 1,
+    "MRN": "SYN-10027",
+    "fixture": "Existing read-only correction chains; verify full metadata before adjudication."
+  },
+  "status": "PASS",
+  "actual": "Fresh nurse review of patient 1: correction chain 224 -> 225 -> 226 and long reason on 233. Measurement date/time and six vital-sign columns remain clear and separate. Author, documented time, predecessor/replacement and wrapped explanation are accessible inside expandable Record details.",
+  "assertions": [
+    {
+      "assertion": "Numeric values and measurement time clear",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt"
+    },
+    {
+      "assertion": "Correction explanation not mixed into numeric cells",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt"
+    },
+    {
+      "assertion": "Metadata accessible in details",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-1.jpg"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-chain-details-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-history-metadata-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-2.jpg"
+  ],
+  "block_reason": null,
+  "ended_at": "2026-12-14T00:07:37.645113+00:00"
+}

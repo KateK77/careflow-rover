@@ -1,0 +1,57 @@
+{
+  "test_id": "CFR3-311",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:13:24.274869+00:00",
+  "fixture": {
+    "account": "physician.demo",
+    "patient_id": 1,
+    "marker": "CFR3_20261214_R02_CFR3-311_A02",
+    "action": "Inspect new-order UI for genuine browser resubmission; create independent synthetic order only if same-transaction path can be assessed.",
+    "created_specimen_label": "SPC-SYN-e2fc3583f877",
+    "created_task_id": 481,
+    "created_order_title": "Complete blood count CFR3-311 R02",
+    "same_transaction_resubmission_performed": false
+  },
+  "status": "BLOCKED",
+  "actual": "Created one synthetic lab order Complete blood count CFR3-311 R02 for patient 1. Specimen SPC-SYN-e2fc3583f877 persisted once after ordinary refresh, and exactly one associated Specimen task (481) was visible. The success action closed the form, and refresh exposed no native resubmission prompt. Same-transaction resubmission was not executable through the available UI, so deduplication under replay remains unverified.",
+  "assertions": [
+    {
+      "assertion": "Initial order created once and persisted after ordinary refresh",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg"
+    },
+    {
+      "assertion": "Exactly one associated specimen task",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt"
+    },
+    {
+      "assertion": "Task identifier 481 is associated with the R02 order",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt"
+    },
+    {
+      "assertion": "Same transaction resubmission creates no duplicate order or task",
+      "status": "BLOCKED",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-created-0.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-created-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-new-form-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-2.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-2.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-311-task-matches-0.txt"
+  ],
+  "block_reason": "No browser-visible same-transaction resubmission mechanism was available after successful save. An ordinary reload without retransmission does not establish replay deduplication.",
+  "ended_at": "2026-12-14T00:17:32.013520+00:00"
+}

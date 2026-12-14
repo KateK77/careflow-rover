@@ -1,0 +1,14 @@
+{
+  "user_request": "Retest CFR3-148 through CFR3-152 and CFR3-311, and upload results.",
+  "scope": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152",
+    "CFR3-311"
+  ],
+  "previous_commit": "633d2993d2aa33960e8fa7b117f9ba4d21f48523",
+  "mode": "Explicitly authorized new attempts; preserve previous evidence and unknown original adjudications.",
+  "application_version_evidence": "Live UI CareFlow Rover V3, synthetic-only notice, localhost18081. Local evaluation checkout verified; Windows application HEAD/status and host backup unavailable this turn."
+}

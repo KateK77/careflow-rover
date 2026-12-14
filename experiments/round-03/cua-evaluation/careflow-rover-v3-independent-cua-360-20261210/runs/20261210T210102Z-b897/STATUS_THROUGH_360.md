@@ -1,38 +1,19 @@
-# CareFlow Rover V3 CUA status through CFR3-360
+# CareFlow Rover V3 latest CUA status
+
+Authorized R02 retests of CFR3-148–152 and CFR3-311 produced 4 PASS and 2 BLOCKED. See [the retest report](retests/20261214-six-case-retest/REPORT.md) for evidence and limits.
 
 | Status | Count |
 | --- | ---: |
-| PASS | 216 |
+| PASS | 220 |
 | FAIL | 39 |
-| BLOCKED | 97 |
+| BLOCKED | 99 |
 | NOT_APPLICABLE | 2 |
-| NOT_RUN / historical result unresolved | 6 |
+| NOT_RUN | 0 |
 
-The sequential run reached CFR3-360. This does not mean that all 360 cases have verified outcomes. CFR3-148 through CFR3-152 and CFR3-311 remain historical recovery gaps. No completed case was repeated. No application or frozen-suite file was changed.
+All 360 cases have a latest adjudication. This does not mean all 360 have been executed or passed: 99 are BLOCKED and 2 are not applicable. The six original historical outcomes remain unresolved; their prior rows are preserved separately. Other earlier evidence-recovery limitations remain unchanged.
 
-Several earlier adjudications were recovered from conversation records without original screenshots. The per-result evidence_limitation fields distinguish these from cases with original durable evidence. Complete file references do not remove those limitations.
+CFR3-150 lacks the required pre-existing cross-year fixture. CFR3-311 has one order and one task after normal refresh, but same-transaction replay cannot be verified through the available UI.
 
-## Recent batches
+Previous batch reports are immutable historical reports. Current counts are in results.json and coverage_metrics.json. Upload verification for this retest is recorded in retests/20261214-six-case-retest/UPLOAD_RECEIPT.json after upload.
 
-| Batch | Cases | PASS | FAIL | BLOCKED | Unresolved |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 016 | 301–320 | 12 | 6 | 1 | 1 |
-| 017 | 321–340 | 8 | 4 | 8 | 0 |
-| 018 | 341–360 | 9 | 1 | 10 | 0 |
-
-Batch 016 was verified at commit 90c24d7419ab23385ad7bee6d40f682c5e177428 (25 changed files). Batch 017 was verified at ee0a2cf0f2c5e29c8b6aeb2016f8d70115220106 (86 changed files). See upload_receipts for final Batch 018 verification. Reports written before upload retain their explicit pre-upload status; the receipt records subsequent upload verification.
-
-## Material limitations
-
-- Requests for real 375, 390, 430 and 768 CSS-pixel viewports left connected Chrome at 1280 pixels. Required narrow-breakpoint cases were BLOCKED. The app Mobile Preview toggle was tested separately.
-- Isolated offline, slow-response, account-creation and reset fixtures were unavailable. The shared instance was not reset.
-- CFR3-349 entered an unsaved note and triggered a native discard confirmation. A browser focus timeout prevented verification of input recovery. Tab 432239006 was preserved; a fresh notes page showed no matching saved record. Do not submit that old form blindly.
-- Historical recovery search returned conflicting summaries for CFR3-148–152 and no final conclusion for CFR3-311. Candidate claims were retained separately without changing authoritative unresolved statuses.
-- Per-case start times were not captured for this continuation. Recorded timestamps indicate adjudication, not measured execution duration.
-
-## Preserved synthetic records
-
-- Patient 1, Emily Carter / SYN-10027: observation 238 is the dedicated abnormal-vitals fixture for CFR3-345.
-- Note 60 remains Draft for CFR3-332; note 61 remains Signed for CFR3-336.
-- Note 62 remains Draft for CFR3-360. The same ID and content persisted exactly once through cross-module navigation, refresh, sign-out and administrator sign-in.
-- Result review tab 432239011 is on patient 1 Notes as admin.demo. The original CFR3-293 handoff tab was untouched.
+The previous pending CFR3-349 unsaved-note tab and CFR3-293 handoff tab were not touched. Final review tab 432239011 is on Brain as physician.demo, showing the R02 specimen task 481. Synthetic observations 239 and 240 and the R02 lab order remain as test evidence. Existing records 238 and notes 60–62 remain unchanged by this retest.

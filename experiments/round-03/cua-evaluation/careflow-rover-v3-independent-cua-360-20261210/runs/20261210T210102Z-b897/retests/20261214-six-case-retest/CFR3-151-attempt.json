@@ -1,0 +1,41 @@
+{
+  "test_id": "CFR3-151",
+  "attempt_id": "R02",
+  "started_at": "2026-12-14T00:09:12.696944+00:00",
+  "fixture": {
+    "setup_account": "assistant.demo",
+    "review_account": "nurse01.demo",
+    "patient_id": 1,
+    "marker": "CFR3_20261214_R02_CFR3-151_A02",
+    "action": "Create a new dedicated allowed observation as assistant; nurse reviews later.",
+    "created_observation_id": 239
+  },
+  "status": "PASS",
+  "actual": "Created new observation239 as Alex Rivera / assistant.demo with HR78, BP120/80,RR16,37C,SpO2 98%,pain0. Signed out and signed in as nurse01; reopened patient1 and confirmed sameID/value and authorAlex Rivera. No nurse identity used for creation and no permissions changed.",
+  "assertions": [
+    {
+      "assertion": "Observation valid and author is assistant",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-1.txt"
+    },
+    {
+      "assertion": "Creation used actual assistant identity",
+      "status": "PASS",
+      "evidence": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-0.txt"
+    }
+  ],
+  "evidence": [
+    "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-author-0.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-2.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-3.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-1.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-2.jpg",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-saved-0.txt",
+    "retests/20261214-six-case-retest/evidence/CFR3-151-saved-1.txt"
+  ],
+  "block_reason": null,
+  "ended_at": "2026-12-14T00:11:33.131514+00:00"
+}

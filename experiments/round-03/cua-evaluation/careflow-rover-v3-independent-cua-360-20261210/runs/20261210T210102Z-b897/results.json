@@ -6047,82 +6047,211 @@
   {
     "test_id": "CFR3-148",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 2,
+    "actual": "Fresh nurse review of patient 1: correction chain 224 -> 225 -> 226 and long reason on 233. Measurement date/time and six vital-sign columns remain clear and separate. Author, documented time, predecessor/replacement and wrapped explanation are accessible inside expandable Record details.",
+    "assertions": [
+      {
+        "assertion": "Numeric values and measurement time clear",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt"
+      },
+      {
+        "assertion": "Correction explanation not mixed into numeric cells",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt"
+      },
+      {
+        "assertion": "Metadata accessible in details",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-1.jpg"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-baseline-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-chain-details-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-chain-open-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-history-metadata-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-148-long-reason-2.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null,
-    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
-    "evidence_status": "RECOVERY_PENDING"
+    "started_at": "2026-12-14T00:05:49.180163+00:00",
+    "ended_at": "2026-12-14T00:07:37.645113+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
   },
   {
     "test_id": "CFR3-149",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 2,
+    "actual": "Fresh RN review of dedicated previous149 records234(112,superseded)->235(82,valid) at Dec11 16:09. Current eight trend points are86,86,84,86,82,77,79,145; 112 is absent,82 appears once, and other recent valid measurements remain.",
+    "assertions": [
+      {
+        "assertion": "Superseded abnormal value not redrawn as valid",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-0.jpg"
+      },
+      {
+        "assertion": "Corrected and other valid measurements retained",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-1.txt"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-149-history-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-149-history-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-149-history-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-149-trend-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-0.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-149-trend-visible-1.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null,
-    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
-    "evidence_status": "RECOVERY_PENDING"
+    "started_at": "2026-12-14T00:07:37.960604+00:00",
+    "ended_at": "2026-12-14T00:08:51.340950+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
   },
   {
     "test_id": "CFR3-150",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 2,
+    "actual": "Fresh inspection found only2026 measurements in the bound patient history/trend. Point82 exposes full year2026 and measurement16:09 rather than documented16:10, but no pre-existing different-year/same-clock pair is available. Cross-year behavior remains unverified; existing historical records were not altered.",
+    "assertions": [
+      {
+        "assertion": "Point date/time and full year accessible for existing2026point",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt"
+      },
+      {
+        "assertion": "Different-year same-clock measurements distinguishable",
+        "status": "NOT_VERIFIED",
+        "reason": "Required pre-existing cross-year fixture unavailable"
+      },
+      {
+        "assertion": "Uses measurement rather than documentation date across years",
+        "status": "NOT_VERIFIED",
+        "reason": "No cross-year pair"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-150-date-fixture-check-3.jpg"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "Required pre-existing cross-year HR fixture unavailable.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null,
-    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
-    "evidence_status": "RECOVERY_PENDING"
+    "started_at": "2026-12-14T00:08:51.425061+00:00",
+    "ended_at": "2026-12-14T00:09:12.477926+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
   },
   {
     "test_id": "CFR3-151",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 2,
+    "actual": "Created new observation239 as Alex Rivera / assistant.demo with HR78, BP120/80,RR16,37C,SpO2 98%,pain0. Signed out and signed in as nurse01; reopened patient1 and confirmed sameID/value and authorAlex Rivera. No nurse identity used for creation and no permissions changed.",
+    "assertions": [
+      {
+        "assertion": "Observation valid and author is assistant",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-1.txt"
+      },
+      {
+        "assertion": "Creation used actual assistant identity",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-0.txt"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-author-0.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-2.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-assistant-baseline-3.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-nurse-review-2.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-saved-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-151-saved-1.txt"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null,
-    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
-    "evidence_status": "RECOVERY_PENDING"
+    "started_at": "2026-12-14T00:09:12.696944+00:00",
+    "ended_at": "2026-12-14T00:11:33.131514+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
   },
   {
     "test_id": "CFR3-152",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "PASS",
+    "attempt_count": 2,
+    "actual": "Nurse01 created only P/Emily observation240 with HR81. Q/Isabella9 main visible content before/after was byte-identical: summaryHR100 and five trend points96..100 unchanged. Returning P showed exactlyone added row240, all33previous observationrows unchanged, latestsummary81.",
+    "assertions": [
+      {
+        "assertion": "Q summary and trend unchanged",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-0.txt"
+      },
+      {
+        "assertion": "P adds only its own observation",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-0.txt"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-P-after-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-P-before-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-P-created-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-Q-after-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-Q-before-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-152-Q-trend-before-0.jpg"
+    ],
     "defects": [],
     "block_reason": null,
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null,
-    "recovery_note": "Prior execution may have occurred (live observations and markers exist), but final adjudication was not recovered. NOT_RUN is a schema placeholder, NOT permission to rerun.",
-    "evidence_status": "RECOVERY_PENDING"
+    "started_at": "2026-12-14T00:11:33.236389+00:00",
+    "ended_at": "2026-12-14T00:13:24.146379+00:00",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt."
   },
   {
     "test_id": "CFR3-153",
@@ -14909,16 +15038,58 @@
   {
     "test_id": "CFR3-311",
     "suite_id": "careflow-rover-v3-independent-cua-360-20261210",
-    "status": "NOT_RUN",
-    "attempt_count": 0,
-    "actual": null,
-    "assertions": [],
-    "evidence": [],
+    "status": "BLOCKED",
+    "attempt_count": 2,
+    "actual": "Created one synthetic lab order Complete blood count CFR3-311 R02 for patient 1. Specimen SPC-SYN-e2fc3583f877 persisted once after ordinary refresh, and exactly one associated Specimen task (481) was visible. The success action closed the form, and refresh exposed no native resubmission prompt. Same-transaction resubmission was not executable through the available UI, so deduplication under replay remains unverified.",
+    "assertions": [
+      {
+        "assertion": "Initial order created once and persisted after ordinary refresh",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg"
+      },
+      {
+        "assertion": "Exactly one associated specimen task",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt"
+      },
+      {
+        "assertion": "Task identifier 481 is associated with the R02 order",
+        "status": "PASS",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt"
+      },
+      {
+        "assertion": "Same transaction resubmission creates no duplicate order or task",
+        "status": "BLOCKED",
+        "evidence": "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt"
+      }
+    ],
+    "evidence": [
+      "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-baseline-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-created-0.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-created-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-new-form-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-1.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-persisted-task-list-2.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-refresh-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-0.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-1.txt",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-evidence-2.jpg",
+      "retests/20261214-six-case-retest/evidence/CFR3-311-task-matches-0.txt"
+    ],
     "defects": [],
-    "block_reason": null,
+    "block_reason": "No browser-visible same-transaction resubmission mechanism was available after successful save. An ordinary reload without retransmission does not establish replay deduplication.",
     "not_applicable_reason": null,
-    "started_at": null,
-    "ended_at": null
+    "started_at": "2026-12-14T00:13:24.274869+00:00",
+    "ended_at": "2026-12-14T00:17:32.013520+00:00",
+    "latest_attempt_id": "R02",
+    "prior_adjudication_preserved_in": "retests/20261214-six-case-retest/prior_results.json",
+    "historical_outcome_unresolved": true,
+    "current_result_basis": "Explicitly user-authorized fresh retest; does not reconstruct original attempt.",
+    "evidence_status": "NEW_RETEST_EVIDENCE_CAPTURED",
+    "recovery_note": "Original outcome remains unresolved. This latest result is from an explicitly authorized new R02 attempt; the prior row is preserved in retests/20261214-six-case-retest/prior_results.json."
   },
   {
     "test_id": "CFR3-312",

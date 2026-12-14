@@ -1,0 +1,23 @@
+CAREFLOW WORKFLOW
+Record vital signs
+×
+Emily Carter · SYN-10027 · 412B
+Allergy: Penicillin
+Heart rate · bpm
+Systolic · mmHg
+Diastolic · mmHg
+Respiratory rate · /min
+Temperature · °C
+Oxygen saturation · %
+Pain score · 0–10
+Oxygen flow · L/min
+Weight · kg
+Height · cm
+Oxygen delivery
+Room air
+Nasal cannula
+Mask
+Measured at (optional; local time)
+Observation notes
+Cancel
+Save documentation

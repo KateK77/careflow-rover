@@ -1,19 +1,21 @@
 {
   "total": 360,
   "counts": {
-    "PASS": 187,
-    "FAIL": 28,
-    "BLOCKED": 78,
+    "PASS": 220,
+    "FAIL": 39,
+    "BLOCKED": 99,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 65
+    "NOT_RUN": 0
   },
-  "recovery_pending": 5,
-  "genuinely_unstarted": 60,
+  "recovery_pending": 0,
+  "historical_unresolved_prior_attempts": 6,
+  "genuinely_unstarted": 0,
   "applicable": 358,
-  "execution_coverage": 0.6005586592178771,
-  "observed_pass_rate": 0.8697674418604651,
-  "applicable_success_fraction": 0.5223463687150838,
-  "evidence_limitations": "Recovered adjudications have original evidence gaps;148..152 excluded as pending, not inferred.",
-  "finalized": 295,
-  "in_progress": 0
+  "execution_coverage": 0.723463687150838,
+  "observed_pass_rate": 0.8494208494208494,
+  "applicable_success_fraction": 0.6145251396648045,
+  "evidence_limitations": "Six missing historical outcomes replaced only as latest results by authorized fresh R02 attempts. Prior evidence limitations elsewhere remain; BLOCKED is not executed verification.",
+  "finalized": 360,
+  "in_progress": 0,
+  "updated_at": "2026-12-14T00:18:56.395309+00:00"
 }

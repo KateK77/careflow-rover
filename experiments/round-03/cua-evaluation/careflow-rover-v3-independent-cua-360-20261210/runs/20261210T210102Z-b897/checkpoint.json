@@ -6,22 +6,22 @@
   "last_finalized_test_id": "CFR3-360",
   "in_progress_test_id": null,
   "next_test_id": null,
-  "last_action": "Prepared dedicatedsyntheticdraft62 as authorizednurse01 (adminhasnoclinicaldocumentationpermission). Asadmin verified draft62, navigatedSummary->Brain->Chat->Notes, refreshed, signedoutandreloggedinadmin. Same uniqueCFR3-360marker,ID62,Draftcontent persisted exactlyonce. Noautomaticreset observed.",
+  "last_action": "Created one synthetic lab order Complete blood count CFR3-311 R02 for patient 1. Specimen SPC-SYN-e2fc3583f877 persisted once after ordinary refresh, and exactly one associated Specimen task (481) was visible. The success action closed the form, and refresh exposed no native resubmission prompt. Same-transaction resubmission was not executable through the available UI, so deduplication under replay remains unverified.",
   "last_target_ids": {
     "patient_id": 1,
-    "note_id": 62,
-    "marker": "CFR3-360_A01",
-    "status": "Draft"
+    "specimen": "SPC-SYN-e2fc3583f877",
+    "task_id": 481,
+    "marker": "CFR3_20261214_R02_CFR3-311_A02"
   },
   "side_effect_uncertain": false,
   "counts": {
-    "PASS": 216,
+    "PASS": 220,
     "FAIL": 39,
-    "BLOCKED": 97,
+    "BLOCKED": 99,
     "NOT_APPLICABLE": 2,
-    "NOT_RUN": 6
+    "NOT_RUN": 0
   },
-  "last_saved_at": "2026-12-13T22:52:01.760729+00:00",
+  "last_saved_at": "2026-12-14T00:18:56.395309+00:00",
   "last_verified_upload": {
     "batch": 18,
     "commit": "ab9af870836198e3402c45400799cbd9176ed368",
@@ -32,21 +32,14 @@
     "verification": "All changed Git blob SHAs matched the recursively fetched remote tree."
   },
   "pending_upload_batches": [],
-  "notes": "All remaining sequential cases318..360 adjudicated. Historical148..152 and311 remain unknown, no rerun. Personal-context search returned conflicting recovery summaries for148..152 and no311final; candidates retained separately, not promoted toverifiedresults.",
-  "run_status": "SEQUENCE_FINISHED_WITH_RECOVERY_GAPS",
+  "notes": "User authorized six fresh retests. Latest statuses now cover all 360 cases; original missing adjudications remain historically unresolved and prior rows are preserved. 99 cases remain BLOCKED; no claim of complete execution.",
+  "run_status": "SEQUENCE_FINISHED_WITH_BLOCKED_CASES",
   "last_archived_batch": 18,
   "evidence_recovery_limitation": "Recovered from retained conversation observations after transient workspace loss. Original screenshots, DOM files and original event timestamps for CFR3-021..037 were not recovered. Prior adjudications preserved; no test rerun and no replacement screenshots claimed. These cases have incomplete durable evidence and must be distinguished from fully evidenced results.",
   "batch_007_evidence_limitation": "Original files for 121..137 unavailable. Prior adjudications recovered from conversation only.",
-  "recovery_pending_test_ids": [
-    "CFR3-148",
-    "CFR3-149",
-    "CFR3-150",
-    "CFR3-151",
-    "CFR3-152",
-    "CFR3-311"
-  ],
-  "last_contiguous_finalized_test_id": "CFR3-147",
-  "batch_008_status": "PARTIAL_RECOVERY_PENDING",
+  "recovery_pending_test_ids": [],
+  "last_contiguous_finalized_test_id": "CFR3-360",
+  "batch_008_status": "LATEST_RESULTS_COMPLETE_AFTER_AUTHORIZED_RETEST",
   "last_verified_partial_upload": {
     "batch": 13,
     "commit": "4957e2785212a19b894ad444eaedbb9f4a80615c",
@@ -54,19 +47,17 @@
     "verified_at": "2026-12-13T01:56:40.472302+00:00",
     "finalized_through": "CFR3-250"
   },
-  "incomplete_batches": [
-    8,
-    16
-  ],
+  "incomplete_batches": [],
   "pending_restoration": {
     "case": "CFR3-349",
     "tab_id": "432239006",
     "state": "Unsavedform state unreadable after nativeconfirmdismiss;preserved. Do not submit blindly."
   },
   "browser_resume": {
-    "account": "admin.demo",
-    "url": "http://127.0.0.1:18081/patients/1/notes",
-    "state": "Dedicateddraft62 persists once. Tab432239011 review result. Tab432239006 preserved for349unsavedtext after nativeconfirm/focus timeout; noSave attempted and freshpagefound0matchingnotes. Originaltab432238995CFR3-293untouched."
+    "account": "physician.demo",
+    "url": "http://127.0.0.1:18081/brain",
+    "tab_id": "432239011",
+    "state": "Specimen filter, All statuses; unique R02 lab task 481 visible. Old CFR3-349 and CFR3-293 tabs untouched."
   },
   "cleanup_required": null,
   "cleanup_verified": {
@@ -74,5 +65,19 @@
     "patient_id": 1,
     "assigned_nurse": "Jordan Nurse01",
     "fresh_reload_verified": true
-  }
+  },
+  "retest_last_finalized": "CFR3-311",
+  "pending_retest_upload": true,
+  "historical_incomplete_batches": [
+    8,
+    16
+  ],
+  "historical_outcome_unresolved_test_ids": [
+    "CFR3-148",
+    "CFR3-149",
+    "CFR3-150",
+    "CFR3-151",
+    "CFR3-152",
+    "CFR3-311"
+  ]
 }
