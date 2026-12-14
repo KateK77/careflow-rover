@@ -1,0 +1,16 @@
+{
+  "suite": "CareFlow Rover V3 independent CUA 387",
+  "last_completed_id": "RV3-010",
+  "current_id": null,
+  "next_unresolved_id": "RV3-011",
+  "verified_remote_commit": null,
+  "upload_status": "PENDING",
+  "created_at": "2026-12-14T00:40:59.323349+00:00",
+  "counts": {
+    "PASS": 9,
+    "FAIL": 0,
+    "BLOCKED": 1,
+    "NOT_RUN": 377
+  },
+  "started_at": "2026-12-14T00:45:35.427539+00:00"
+}

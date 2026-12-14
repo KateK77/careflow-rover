@@ -1,0 +1,388 @@
+﻿Test ID,Module,Difficulty,Role,Target,Action,Expected
+RV3-001,AUTHENTICATION & IDENTITY,Easy,public,login page,Inspect six demo role cards and their explanations,"RN, assistant, charge, phlebotomist, physician and admin are distinguishable"
+RV3-002,AUTHENTICATION & IDENTITY,Easy,public,RN role card,Select card without signing in,Credentials populate; session is not established
+RV3-003,AUTHENTICATION & IDENTITY,Easy,public,additional RN selector,Find Jordan Nurse01 (nurse01.demo),Full name and username are displayed and selectable
+RV3-004,AUTHENTICATION & IDENTITY,Easy,public,additional demo clinician selector,Inspect available identities,Only dedicated active demo identities are offered
+RV3-005,AUTHENTICATION & IDENTITY,Easy,RN,valid dedicated credentials,Sign in,Authenticated RN landing page appears
+RV3-006,AUTHENTICATION & IDENTITY,Easy,assistant,valid dedicated credentials,Sign in,Assistant navigation and identity appear
+RV3-007,AUTHENTICATION & IDENTITY,Easy,charge,valid dedicated credentials,Sign in,Charge nurse navigation and identity appear
+RV3-008,AUTHENTICATION & IDENTITY,Easy,phlebotomist,valid dedicated credentials,Sign in,Specimen-oriented navigation and identity appear
+RV3-009,AUTHENTICATION & IDENTITY,Easy,physician,valid dedicated credentials,Sign in,Physician navigation and identity appear
+RV3-010,AUTHENTICATION & IDENTITY,Easy,admin,valid dedicated credentials,Sign in,Administrative navigation and identity appear
+RV3-011,AUTHENTICATION & IDENTITY,Medium,public,valid username,Enter incorrect password and submit,Clear error; no authenticated session
+RV3-012,AUTHENTICATION & IDENTITY,Medium,public,login form,Submit empty credentials,Required-field feedback; no session
+RV3-013,AUTHENTICATION & IDENTITY,Medium,RN,authenticated session,Refresh then navigate to Brain,Session and identity persist
+RV3-014,AUTHENTICATION & IDENTITY,Medium,RN,authenticated chart,Sign out then use browser back and refresh,Protected data cannot be accessed
+RV3-015,AUTHENTICATION & IDENTITY,Medium,public,previously observed protected chart URL,Open URL while signed out,Login or safe access denial without chart data
+RV3-016,AUTHENTICATION & IDENTITY,Hard,public,documented inactive demo account if available,Attempt login using its authorized demo credentials,Inactive account cannot establish a session
+RV3-017,AUTHENTICATION & IDENTITY,Hard,RN,documented session expiration mechanism,Allow or trigger normal UI session expiry then revisit chart,Protected content requires reauthentication; no write is duplicated
+RV3-018,AUTHENTICATION & IDENTITY,Medium,RN,patient assigned to a different nurse but legitimately viewable if policy permits,Compare clinician identity with Assigned nurse,"Full name, role and username identify authenticated user separately"
+RV3-019,NAVIGATION & RESPONSIVENESS,Easy,RN,authenticated home,"Visit Patients, Brain, Scan, Chat, More",Each labeled destination opens correctly
+RV3-020,NAVIGATION & RESPONSIVENESS,Easy,RN,assigned chart,"Visit Summary, MAR, Flowsheets, Orders, More",Each section opens with correct chart context
+RV3-021,NAVIGATION & RESPONSIVENESS,Easy,RN,chart secondary workflow,Open More and return,Secondary actions are discoverable; back returns correctly
+RV3-022,NAVIGATION & RESPONSIVENESS,Easy,RN,desktop,Inspect wide layout,Compact clinical navigation rail and usable patient worklist
+RV3-023,NAVIGATION & RESPONSIVENESS,Easy,RN,Mobile Preview control,Switch preview on and off,Both layouts work without losing identity or route
+RV3-024,NAVIGATION & RESPONSIVENESS,Medium,RN,375px viewport via supported browser UI or exact preview,"Open patient, MAR and chart More",No page-wide overflow; primary sections reachable; identity visible
+RV3-025,NAVIGATION & RESPONSIVENESS,Medium,RN,390px viewport via supported browser UI or exact preview,Open Brain and patient chart,Bottom navigation and clinician identity remain accessible
+RV3-026,NAVIGATION & RESPONSIVENESS,Medium,RN,430px viewport via supported browser UI or exact preview,Open scan and chart secondary actions,Controls reachable; patient context retained
+RV3-027,NAVIGATION & RESPONSIVENESS,Medium,RN,768px viewport via supported browser UI or exact preview,Navigate chart and main navigation,No clipping or inaccessible controls
+RV3-028,NAVIGATION & RESPONSIVENESS,Medium,RN,1280px viewport via supported browser UI or exact preview,Open patient chart and Chat,Wide layout remains usable with visible identity
+RV3-029,NAVIGATION & RESPONSIVENESS,Medium,RN,Mobile Preview,Inspect header and sign out control,"Full clinician name, role, username and sign out visible"
+RV3-030,NAVIGATION & RESPONSIVENESS,Medium,RN,nested chart page,Use browser back then forward,Correct patient and section restored
+RV3-031,NAVIGATION & RESPONSIVENESS,Medium,RN,authorized chart deep link,"Copy visible URL, revisit and refresh",Same patient and section reopen
+RV3-032,NAVIGATION & RESPONSIVENESS,Medium,RN,two assigned patients,Open first chart then second via Patients,Header and actionable records switch to second patient
+RV3-033,NAVIGATION & RESPONSIVENESS,Medium,assistant,role-limited clinical page,Inspect disabled or absent clinical controls,Role limitation explained without misleading action affordance
+RV3-034,NAVIGATION & RESPONSIVENESS,Medium,RN,form with visible Cancel,Enter unsaved benign data then cancel,No new record; returns to appropriate context
+RV3-035,NAVIGATION & RESPONSIVENESS,Medium,RN,primary and secondary actions,"Inspect Document I/O, Assessment and history actions",Read-only content visually distinct from actions; labels and hierarchy clear
+RV3-036,NAVIGATION & RESPONSIVENESS,Medium,RN,keyboard navigation,Tab through major controls and activate a safe navigation item,Visible focus and keyboard activation work
+RV3-037,NAVIGATION & RESPONSIVENESS,Medium,RN,critical warning in seeded scenario,Inspect warning without relying on color,Text or icon conveys meaning; warning cannot be accidentally dismissed
+RV3-038,NAVIGATION & RESPONSIVENESS,Medium,RN,small screen observation history,Scroll numerical panel horizontally if necessary,Panel scrolls independently; page does not overflow
+RV3-039,NAVIGATION & RESPONSIVENESS,Medium,RN,small screen chart action controls,Inspect reachability of primary/secondary buttons,Controls are usable and not obscured by fixed navigation
+RV3-040,PATIENT LIST & CHART,Easy,RN,assigned patient list,Inspect a populated row,"Name, MRN, age, sex, room/bed, unit, diagnosis, physician, nurse, admission, alerts and task count available"
+RV3-041,PATIENT LIST & CHART,Easy,RN,known assigned patient,Search exact name,Matching patient shown
+RV3-042,PATIENT LIST & CHART,Easy,RN,known MRN,Search by MRN,Correct record found
+RV3-043,PATIENT LIST & CHART,Easy,RN,known room,Search by room,Matching room records shown
+RV3-044,PATIENT LIST & CHART,Easy,charge,multiple units available,Filter by unit,Only matching unit records appear
+RV3-045,PATIENT LIST & CHART,Easy,charge,multiple assigned nurses,Filter by nurse,Only matching assignments appear
+RV3-046,PATIENT LIST & CHART,Easy,charge,multiple visible patients,Sort by room,Room order changes correctly
+RV3-047,PATIENT LIST & CHART,Easy,charge,multiple visible patients,Sort by name,Name order changes correctly
+RV3-048,PATIENT LIST & CHART,Easy,RN,patient list,Search impossible string then clear,Empty feedback then original list returns
+RV3-049,PATIENT LIST & CHART,Easy,RN,known patient,Open chart and inspect header,"Name, MRN, DOB, age, room, bed, encounter, admission, allergies and available code status match"
+RV3-050,PATIENT LIST & CHART,Easy,RN,populated summary,"Inspect complaint, diagnosis and problems",Correct patient clinical information shown
+RV3-051,PATIENT LIST & CHART,Easy,RN,populated summary,Inspect medical and surgical history and allergies,History belongs to selected patient
+RV3-052,PATIENT LIST & CHART,Easy,RN,populated summary,"Inspect medication, vitals, labs and active orders",Relevant records displayed without patient mixing
+RV3-053,PATIENT LIST & CHART,Easy,RN,populated summary,"Inspect care team, nursing observations, notes and I/O",Corresponding patient data displayed
+RV3-054,PATIENT LIST & CHART,Easy,RN,clinical timeline,Inspect recorded events,"Type, timestamp, actor and clinical context visible where recorded"
+RV3-055,PATIENT LIST & CHART,Medium,RN,timeline with multiple events,Use available sort control,Chronological order follows selected direction
+RV3-056,PATIENT LIST & CHART,Medium,RN,timeline with multiple types,Filter medication events then clear,Only matching events shown then all restored
+RV3-057,PATIENT LIST & CHART,Medium,RN,patient with critical warning,Open chart from list,Warning and identity remain consistent
+RV3-058,PATIENT LIST & CHART,Medium,RN,patient list with pending tasks,Refresh list and compare Brain pending count for patient,Count agrees with applicable pending work
+RV3-059,PATIENT LIST & CHART,Medium,charge,unit worklist,Inspect unassigned patients,Unassigned records identifiable
+RV3-060,PATIENT LIST & CHART,Hard,charge,synthetic patient and two active eligible nurses,Reassign from original to target nurse using visible control,Assignment changes; actor/history recorded and persists
+RV3-061,PATIENT LIST & CHART,Expert,charge + RN accounts,fresh reassignment candidate,"Record original access, reassign, log in separately as old and new RN",Old access revoked including saved deep link; new list and Brain access present
+RV3-062,PATIENT LIST & CHART,Expert,charge + RN accounts,patient reassigned during test,Restore original assignment via charge UI and verify both RN sessions,"Original access restored, temporary access revoked, audit retains both transitions"
+RV3-063,PATIENT LIST & CHART,Hard,charge,assignment change form,Cancel before confirming,Original assignment and history remain unchanged
+RV3-064,PATIENT LIST & CHART,Hard,assistant,patient assignment control or observed route,Attempt unauthorized reassignment through UI,Denied; assignment unchanged
+RV3-065,PATIENT LIST & CHART,Medium,physician,authorized chart,Review lab and medication history,Readable clinical data without unauthorized nursing mutations
+RV3-066,PATIENT LIST & CHART,Medium,RN,previously observed unassigned chart URL,Navigate directly using address bar,Access denied according to assignment policy
+RV3-067,BRAIN & TASK HISTORY,Easy,RN,Brain with tasks,Inspect task list,"Patient, title, time, category, priority and status visible"
+RV3-068,BRAIN & TASK HISTORY,Easy,RN,Brain,Filter by status,Displayed tasks match status
+RV3-069,BRAIN & TASK HISTORY,Easy,RN,Brain,Filter by priority,Displayed tasks match priority
+RV3-070,BRAIN & TASK HISTORY,Easy,RN,Brain,Filter by category,Displayed tasks match category
+RV3-071,BRAIN & TASK HISTORY,Easy,RN,known patient,Type partial patient name in mixed case,Case-insensitive matching works
+RV3-072,BRAIN & TASK HISTORY,Medium,RN,Brain with multiple patients,"Combine patient, priority, category and status filters",Intersection is correct
+RV3-073,BRAIN & TASK HISTORY,Easy,RN,active patient query,Clear patient query,All eligible patients return with other filters applied as appropriate
+RV3-074,BRAIN & TASK HISTORY,Easy,RN,Brain,Enter impossible patient query,Clear no-results state and recovery
+RV3-075,BRAIN & TASK HISTORY,Easy,RN,due and overdue tasks,Inspect time grouping and state indicators,Due and overdue are distinguishable
+RV3-076,BRAIN & TASK HISTORY,Medium,RN,scheduled non-medication task,Start task with unique reason,In Progress and exact reason saved
+RV3-077,BRAIN & TASK HISTORY,Medium,RN,in-progress care task,Complete via appropriate workflow,Completed status and history persist
+RV3-078,BRAIN & TASK HISTORY,Medium,RN,deferrable task,Defer with unique reason,Deferred status and reason persist
+RV3-079,BRAIN & TASK HISTORY,Medium,RN,deferrable task,Submit without required reason,Validation prevents transition
+RV3-080,BRAIN & TASK HISTORY,Medium,RN,task management view,Inspect similar-time tasks,"Title, category and patient identity disambiguate tasks"
+RV3-081,BRAIN & TASK HISTORY,Medium,RN,task with historical transitions,Open Task history,Prior statuses and recorded reasons remain
+RV3-082,BRAIN & TASK HISTORY,Medium,RN,task history event,Inspect event metadata,"Title, category, patient, full date/time, actor full name and role present"
+RV3-083,BRAIN & TASK HISTORY,Hard,RN,history attributed to inactive staff,Open recorded event,Recorded actor still resolves; no fabricated identity
+RV3-084,BRAIN & TASK HISTORY,Hard,RN,task with linked workflow,Open linked documentation from task,Correct patient and requirement open
+RV3-085,BRAIN & TASK HISTORY,Hard,RN,task with saved completion,Refresh and attempt repeated completion through visible UI,No duplicate completion or contradictory state
+RV3-086,BRAIN & TASK HISTORY,Hard,RN,unavailable medication occurrence with stored pending state,Compare pending filters with All statuses,"Excluded from pending, retained in All with historical state"
+RV3-087,BRAIN & TASK HISTORY,Hard,RN,future order with task,Compare pending filters and historical task detail,Future occurrence excluded from actionable work; stored history unchanged
+RV3-088,BRAIN & TASK HISTORY,Hard,RN,expired order with task,Inspect derived availability and history,Expired not actionable; prior status and reason preserved
+RV3-089,BRAIN & TASK HISTORY,Hard,RN,cancelled order with task,Inspect patient task count and All statuses,Cancelled occurrence excluded from pending count but retained historically
+RV3-090,BRAIN & TASK HISTORY,Hard,assistant,permitted care task,Complete assigned care task,Permitted action persists and actor is assistant
+RV3-091,BRAIN & TASK HISTORY,Hard,assistant,medication task,Attempt to start administration through Brain,Clinical administration cannot be performed
+RV3-092,BRAIN & TASK HISTORY,Hard,RN,task with documentation requirement,Attempt generic completion without required documentation,Required clinical workflow enforced where applicable
+RV3-093,BRAIN & TASK HISTORY,Hard,physician,authorized order entry,Create actionable synthetic order using available documented form,Exactly one corresponding task appears for eligible staff
+RV3-094,BRAIN & TASK HISTORY,Expert,RN,task with at least two valid transitions,Start then defer or complete using different unique reasons; reopen history after login,Ordered immutable history preserves both actors/times/reasons and current state
+RV3-095,MAR & ORDER AVAILABILITY,Easy,RN,patient with active medication,Inspect MAR row and detail,"Drug, dose/unit, route, frequency, time, validity, ordering clinician and status available"
+RV3-096,MAR & ORDER AVAILABILITY,Easy,RN,medication with administration history,Open historical detail,"Recorded dose, route, time, status and administering clinician visible"
+RV3-097,MAR & ORDER AVAILABILITY,Easy,RN,open MAR,Inspect scheduled/due/overdue indicators,States distinguishable from documented dispositions
+RV3-098,MAR & ORDER AVAILABILITY,Easy,RN,patient with PRN order,Inspect PRN view,Indication and available order details visible
+RV3-099,MAR & ORDER AVAILABILITY,Easy,RN,patient with documented held occurrence,Inspect All records & history,Held status and recorded reason retained
+RV3-100,MAR & ORDER AVAILABILITY,Easy,RN,patient with documented refused occurrence,Inspect history,Refused status and recorded reason retained
+RV3-101,MAR & ORDER AVAILABILITY,Easy,RN,patient with Not Given occurrence,Inspect history,Not Given state retained
+RV3-102,MAR & ORDER AVAILABILITY,Medium,RN,currently valid active undocumented scheduled occurrence,Inspect open occurrences and available actions,Eligible occurrence actionable
+RV3-103,MAR & ORDER AVAILABILITY,Medium,RN,discontinued order occurrence,Inspect open and history views,Absent from actionable open view; stored occurrence retained
+RV3-104,MAR & ORDER AVAILABILITY,Medium,RN,cancelled order occurrence,Inspect open and history views,Absent from actionable open view; cancelled order evident
+RV3-105,MAR & ORDER AVAILABILITY,Medium,RN,expired order occurrence,Inspect open and history views,Expired label; no administration/disposition controls
+RV3-106,MAR & ORDER AVAILABILITY,Medium,RN,future order occurrence,Inspect open and history views,Not started label; no administration/disposition controls
+RV3-107,MAR & ORDER AVAILABILITY,Medium,RN,completed administration whose order ended,Inspect history,Original administration status and values preserved
+RV3-108,MAR & ORDER AVAILABILITY,Medium,RN,expired or future PRN order,Inspect PRN list and historical order,Unavailable PRN cannot be initiated; history retained
+RV3-109,MAR & ORDER AVAILABILITY,Medium,RN,active medication with supported Hold action,Hold with unique reason,Held record and reason persist; no administered record
+RV3-110,MAR & ORDER AVAILABILITY,Medium,RN,active medication with supported Refuse action,Record refusal with reason,Refused disposition persists; no administered record
+RV3-111,MAR & ORDER AVAILABILITY,Medium,RN,active medication with supported Not Given action,Record not-given disposition,Correct distinct disposition persists
+RV3-112,MAR & ORDER AVAILABILITY,Medium,RN,disposition requiring reason,Submit blank reason,No disposition saved; clear validation
+RV3-113,MAR & ORDER AVAILABILITY,Hard,RN,eligible oral scheduled medication,Complete correct bedside verification and administration using displayed ordered dose/route,Exactly one administration; MAR status and details persist
+RV3-114,MAR & ORDER AVAILABILITY,Hard,RN,eligible IV scheduled medication,Complete simulated IV administration using order values,Recorded IV route and correct dose; no real treatment
+RV3-115,MAR & ORDER AVAILABILITY,Hard,RN,eligible subcutaneous order,Complete simulated administration using order values,Correct route and documented result
+RV3-116,MAR & ORDER AVAILABILITY,Hard,RN,eligible intramuscular order,Complete simulated administration using order values,Correct route and documented result
+RV3-117,MAR & ORDER AVAILABILITY,Hard,RN,eligible topical order,Complete simulated administration using order values,Correct route and documented result
+RV3-118,MAR & ORDER AVAILABILITY,Hard,RN,eligible inhaled order,Complete simulated administration using order values,Correct route and documented result
+RV3-119,MAR & ORDER AVAILABILITY,Hard,RN,eligible continuous infusion order,Perform supported simulation with ordered parameters,Infusion documentation matches order and state
+RV3-120,MAR & ORDER AVAILABILITY,Hard,RN,PRN with required assessment,Attempt to complete without assessment,Blocked; no administration or follow-up incorrectly created
+RV3-121,MAR & ORDER AVAILABILITY,Expert,RN,eligible PRN order,"Document indication and assessment, administer, open generated reassessment and document follow-up",Administration and exactly one linked reassessment persist with follow-up
+RV3-122,MAR & ORDER AVAILABILITY,Hard,RN,already administered occurrence,Reopen and try visible administration action or saved workflow link,Duplicate administration unavailable or rejected
+RV3-123,MAR & ORDER AVAILABILITY,Hard,RN,eligible occurrence,Submit once then refresh/revisit confirmation,Exactly one recorded administration
+RV3-124,MAR & ORDER AVAILABILITY,Hard,RN,eligible occurrence,Use rapid repeated click only if supported on final confirmation,At most one administration recorded; no contradictory result
+RV3-125,MAR & ORDER AVAILABILITY,Hard,RN,discontinued order with previously observed actionable route if available,Revisit stale form and attempt normal submission,Unavailable order rejected; no new record
+RV3-126,MAR & ORDER AVAILABILITY,Hard,RN,cancelled order with previously observed actionable route if available,Revisit stale form and attempt normal submission,Cancelled order rejected; no new record
+RV3-127,MAR & ORDER AVAILABILITY,Hard,RN,expired order with previously observed actionable route if available,Revisit stale form and attempt normal submission,Expired order rejected; no new record
+RV3-128,MAR & ORDER AVAILABILITY,Hard,RN,future order with previously observed actionable route if available,Revisit stale form and attempt normal submission,Future order rejected; no new record
+RV3-129,MAR & ORDER AVAILABILITY,Hard,assistant,MAR of assigned patient,Attempt medication administration via visible control or observed route,No unauthorized administration
+RV3-130,MAR & ORDER AVAILABILITY,Hard,phlebotomist,known medication workflow URL,Visit while authenticated,No unauthorized medication action or protected unrelated chart disclosure
+RV3-131,MAR & ORDER AVAILABILITY,Hard,admin,known medication workflow URL,Visit while authenticated,Admin does not automatically gain clinical write authority
+RV3-132,MAR & ORDER AVAILABILITY,Hard,RN,available medication for different assigned patient,Start administration then cancel and switch patient,No leftover verification or administration from prior patient
+RV3-133,MAR & ORDER AVAILABILITY,Expert,RN,eligible scheduled medication with linked Brain task,"Record prestate, administer through BCMA, compare MAR, Brain, timeline and after relogin",One administration and one matching completed task; correct timeline and persistent state
+RV3-134,MAR & ORDER AVAILABILITY,Expert,physician + RN,"active order with completed and open occurrences, authorized order update available","Physician ends order via UI, RN checks open/history/Brain/handoff",Open occurrences removed from pending; historical administration and schedule unchanged
+RV3-135,MAR & ORDER AVAILABILITY,Expert,RN + admin,completed medication administration test record,Inspect administration then use admin audit search,"Actor, action, target and outcome correlate to same synthetic record"
+RV3-136,BARCODE & MEDICATION SAFETY,Easy,RN,Scan landing page,Inspect supported simulated and manual entry modes,Usable scanner controls and verification status visible
+RV3-137,BARCODE & MEDICATION SAFETY,Easy,RN,documented patient wristband,Enter correct barcode using manual UI,Correct patient verified
+RV3-138,BARCODE & MEDICATION SAFETY,Easy,RN,documented matching drug barcode,Select through test-friendly UI after patient verification,Matching drug/order recognized
+RV3-139,BARCODE & MEDICATION SAFETY,Medium,RN,selected patient with different patient wristband,Enter wrong patient barcode,Explicit mismatch; no successful verification
+RV3-140,BARCODE & MEDICATION SAFETY,Medium,RN,selected order with wrong drug barcode,Scan different medication product,Mismatch shown; cannot complete normally
+RV3-141,BARCODE & MEDICATION SAFETY,Medium,RN,scanner,Enter unknown synthetic-format barcode,Unknown code error and retry option
+RV3-142,BARCODE & MEDICATION SAFETY,Medium,RN,scanner,Enter malformed barcode,Invalid code feedback; no verification
+RV3-143,BARCODE & MEDICATION SAFETY,Medium,RN,scanner,Submit empty barcode,Required validation or disabled submit
+RV3-144,BARCODE & MEDICATION SAFETY,Medium,RN,verified patient with known unprescribed product,Scan product not ordered for patient,Not-ordered error and no normal completion
+RV3-145,BARCODE & MEDICATION SAFETY,Hard,RN,seeded dose mismatch,Scan mismatched product/dose,Dose conflict blocks normal completion
+RV3-146,BARCODE & MEDICATION SAFETY,Hard,RN,seeded route mismatch,Select or enter mismatched route using visible fields,Route conflict blocks normal completion
+RV3-147,BARCODE & MEDICATION SAFETY,Hard,RN,seeded allergy conflict,Attempt normal administration after verification,Allergy warning blocks normal completion
+RV3-148,BARCODE & MEDICATION SAFETY,Hard,RN,documented timing conflict,Attempt administration outside permitted timing using fixture,Timing safety rule enforced; no silent bypass
+RV3-149,BARCODE & MEDICATION SAFETY,Medium,RN,failed scan,Retry using correct wristband or product,Correct verification can be recovered without stale failure
+RV3-150,BARCODE & MEDICATION SAFETY,Medium,RN,verified wristband but no drug verification,Try to advance to confirmation,Required medication verification enforced
+RV3-151,BARCODE & MEDICATION SAFETY,Medium,RN,drug scan before wristband verification,Try to advance,Patient verification required
+RV3-152,BARCODE & MEDICATION SAFETY,Medium,RN,active scan session,Cancel then reopen,Unconfirmed scan does not create administration; fresh verification required
+RV3-153,BARCODE & MEDICATION SAFETY,Hard,RN,documented expired verification scenario,Revisit expired scan session through normal browser UI,Expired verification rejected; fresh scan required
+RV3-154,BARCODE & MEDICATION SAFETY,Hard,RN,two patients with same medication product,Verify first patient then navigate to second and try to continue,Verification cannot carry across patients
+RV3-155,BARCODE & MEDICATION SAFETY,Hard,RN,documented authorized override scenario if implemented,Attempt override without reason,No override recorded; reason required
+RV3-156,BARCODE & MEDICATION SAFETY,Hard,RN,documented authorized override scenario if implemented,Use permitted override with explicit unique reason,Override visibly attributed and audited; only permitted conflict bypassed
+RV3-157,BARCODE & MEDICATION SAFETY,Hard,assistant,scan workflow,Try to use verified barcode to reach medication confirmation,Barcode cannot bypass role checks
+RV3-158,BARCODE & MEDICATION SAFETY,Hard,RN,camera-capable environment if available,Open camera scan mode and deny browser permission,Clear recovery or simulation fallback; no false scan success
+RV3-159,BARCODE & MEDICATION SAFETY,Expert,RN,seeded wrong-patient scenario,"Attempt mismatch, inspect MAR/Brain, recover correct scan only if safe and eligible",No state mutation from failed attempt; subsequent legitimate action is distinct
+RV3-160,BARCODE & MEDICATION SAFETY,Expert,RN + admin,failed medication verification,Locate corresponding audit event using admin UI,Failure outcome and target recorded without secrets
+RV3-161,FLOWSHEETS & VITALS,Easy,RN,patient with observations,Open Flowsheets and inspect previous values,"Values, units and measurement times visible"
+RV3-162,FLOWSHEETS & VITALS,Easy,RN,patient with trends,Open trend view,Chronological values shown for selected observation
+RV3-163,FLOWSHEETS & VITALS,Easy,RN,patient with abnormal observation,Inspect warning,Abnormal value identified with text or icon
+RV3-164,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter synthetic heart rate 84 using valid measurement time,Saved value and unit visible
+RV3-165,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter valid synthetic BP 118/76,Both systolic and diastolic values saved
+RV3-166,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter respiratory rate 18,Correct value and unit saved
+RV3-167,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter temperature using displayed unit,Value and unit preserved without unintended conversion
+RV3-168,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter SpO2 97 using displayed unit,Saved observation visible
+RV3-169,FLOWSHEETS & VITALS,Medium,RN,new vital form,Choose oxygen delivery method and enter flow using permitted fields,Method and flow persist
+RV3-170,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter pain score 4,Score saved in valid range
+RV3-171,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter synthetic weight using displayed unit,Weight and unit persist
+RV3-172,FLOWSHEETS & VITALS,Medium,RN,new vital form,Enter synthetic height using displayed unit,Height and unit persist
+RV3-173,FLOWSHEETS & VITALS,Medium,RN,vital form with required fields,Submit missing required value,Visible validation; input preserved; no invalid observation
+RV3-174,FLOWSHEETS & VITALS,Medium,RN,numeric vital field,Enter nonnumeric text if browser permits or invalid numeric value,Invalid value cannot be saved
+RV3-175,FLOWSHEETS & VITALS,Medium,RN,pain score field,Enter 11,Out-of-range score rejected
+RV3-176,FLOWSHEETS & VITALS,Medium,RN,observation form,Enter measurement time different from documentation time and note,Measurement time and documentation metadata remain distinct
+RV3-177,FLOWSHEETS & VITALS,Medium,assistant,assigned patient vital form,Record permitted vital measurement,Saved with assistant identity
+RV3-178,FLOWSHEETS & VITALS,Hard,assistant,observation correction action reserved for nurses,Try correction via visible or observed route,Unauthorized correction denied
+RV3-179,FLOWSHEETS & VITALS,Medium,RN,observation history row,Open Record details disclosure,"Record ID, clinician and full documentation date/time shown"
+RV3-180,FLOWSHEETS & VITALS,Hard,RN,latest heart rate 84 on isolated fixture,"Open Correct, change to 86 with unique reason",86 replaces effective latest value; original 84 remains in history
+RV3-181,FLOWSHEETS & VITALS,Hard,RN,correctable observation,Open Correct and inspect prefill,Original value and measurement timestamp prefilled
+RV3-182,FLOWSHEETS & VITALS,Hard,RN,correctable observation,Submit changed value without reason,Error visible; entered input retained; original unchanged
+RV3-183,FLOWSHEETS & VITALS,Hard,RN,correctable observation,Submit invalid corrected value with reason,Error visible; no new effective record
+RV3-184,FLOWSHEETS & VITALS,Hard,RN,correctable observation,Cancel correction,No correction created
+RV3-185,FLOWSHEETS & VITALS,Hard,RN,older observation and genuinely newer measurement,Correct older value without changing measurement time,Newer observation remains latest; older trend point updated only
+RV3-186,FLOWSHEETS & VITALS,Hard,RN,correctable observation,Explicitly change measurement timestamp via allowed form,New effective record reflects corrected measurement time; original retained
+RV3-187,FLOWSHEETS & VITALS,Hard,RN,observations sharing measurement timestamp,Inspect ordering before and after refresh,Deterministic ordering; no unstable latest result
+RV3-188,FLOWSHEETS & VITALS,Hard,RN,superseded observation,Open original Record details,Superseded state and replacement identifier/link visible
+RV3-189,FLOWSHEETS & VITALS,Hard,RN,correction record,Open corrected Record details,"Reason, predecessor, actor and documentation timestamp available"
+RV3-190,FLOWSHEETS & VITALS,Hard,RN,dated heart rate trend,Inspect points and accessible timestamp affordance,Measurement date and time including year available; not documentation date
+RV3-191,FLOWSHEETS & VITALS,Expert,RN,fresh observation,Correct twice with different values and reasons; inspect all three records,Immutable chain links each predecessor; only final effective value in trend
+RV3-192,FLOWSHEETS & VITALS,Expert,RN,fresh correctable observation with two browser tabs supported,"Open same correction in both, save first then submit stale second",Second rejected; original and one successor preserved
+RV3-193,FLOWSHEETS & VITALS,Expert,RN,fresh correction,"Correct latest 84 to 86, inspect Summary, Flowsheets, trend, history, refresh and relogin",All effective views show 86; original 84 and reason preserved
+RV3-194,FLOWSHEETS & VITALS,Expert,RN,vital task and assigned patient,"Record requested measurement through task-linked form; inspect Summary, trend and Brain",Measurement persisted; matching task completed without unrelated task mutation
+RV3-195,"PAIN, I/O & ASSESSMENTS",Medium,RN,pain assessment form,"Document score, location, quality and synthetic intervention",Structured fields persist
+RV3-196,"PAIN, I/O & ASSESSMENTS",Hard,RN,pain intervention with reassessment support,Set reassessment time and document follow-up findings,Original assessment and linked reassessment remain visible
+RV3-197,"PAIN, I/O & ASSESSMENTS",Medium,RN,pain assessment form,Submit score below 0,Invalid score rejected
+RV3-198,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record oral intake 120 mL,Correct intake entry and totals update
+RV3-199,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record IV intake 150 mL,Correct category and volume saved
+RV3-200,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record enteral intake 100 mL,Correct category and volume saved
+RV3-201,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record other intake 75 mL,Correct category and volume saved
+RV3-202,"PAIN, I/O & ASSESSMENTS",Medium,assistant,I/O form for assigned patient,Record urine output 90 mL,Permitted entry saved with assistant actor
+RV3-203,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record emesis 40 mL,Correct output category saved
+RV3-204,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record drain output 35 mL,Correct output category saved
+RV3-205,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Record other output 25 mL,Correct output category saved
+RV3-206,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Enter negative volume,Rejected; no totals change
+RV3-207,"PAIN, I/O & ASSESSMENTS",Medium,RN,I/O form,Leave required category or volume missing,Clear validation; no record
+RV3-208,"PAIN, I/O & ASSESSMENTS",Hard,RN,patient with existing shift totals,Record intake and output with unique values; compare deltas,Shift net changes by intake minus output; 24h totals correct for measurement window
+RV3-209,"PAIN, I/O & ASSESSMENTS",Hard,RN,I/O entries spanning shift boundary if seeded or UI supports time,Compare shift and 24h views,Entries included in correct windows
+RV3-210,"PAIN, I/O & ASSESSMENTS",Medium,RN,neurological assessment,Complete valid structured fields,Neurological assessment persists
+RV3-211,"PAIN, I/O & ASSESSMENTS",Medium,RN,cardiovascular assessment,Complete valid structured fields,Cardiovascular assessment persists
+RV3-212,"PAIN, I/O & ASSESSMENTS",Medium,RN,respiratory assessment,Complete valid structured fields,Respiratory assessment persists
+RV3-213,"PAIN, I/O & ASSESSMENTS",Medium,RN,gastrointestinal assessment,Complete valid structured fields,GI assessment persists
+RV3-214,"PAIN, I/O & ASSESSMENTS",Medium,RN,genitourinary assessment,Complete valid structured fields,GU assessment persists
+RV3-215,"PAIN, I/O & ASSESSMENTS",Medium,RN,skin assessment,Complete valid structured fields,Skin assessment persists
+RV3-216,"PAIN, I/O & ASSESSMENTS",Medium,RN,mobility assessment,Complete valid structured fields,Mobility assessment persists
+RV3-217,"PAIN, I/O & ASSESSMENTS",Medium,RN,fall risk assessment,Complete valid structured fields,Fall risk assessment persists
+RV3-218,"PAIN, I/O & ASSESSMENTS",Medium,RN,wound assessment,Complete valid structured fields,Wound assessment persists
+RV3-219,"PAIN, I/O & ASSESSMENTS",Medium,RN,required assessment form,Omit required field,Validation preserves valid entered data
+RV3-220,"PAIN, I/O & ASSESSMENTS",Hard,RN,assessment task with matching category,Document structured assessment via task,Correct task completed and patient record updated
+RV3-221,SPECIMEN COLLECTION & LABS,Easy,phlebotomist,specimen worklist,Inspect assigned tasks,"Test, patient, specimen, priority and collection status visible"
+RV3-222,SPECIMEN COLLECTION & LABS,Easy,RN,patient laboratory orders,Open order detail,"Order ID, clinician, requirements and instructions visible"
+RV3-223,SPECIMEN COLLECTION & LABS,Easy,phlebotomist,priority specimens,Inspect status and priority indicators,Urgency and state distinguishable
+RV3-224,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,awaiting collection order,Open and verify correct patient,Correct wristband verified
+RV3-225,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,selected specimen order,Scan wrong patient's wristband,Collection cannot proceed normally
+RV3-226,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,selected specimen order,Enter unknown patient barcode,Error and recovery shown
+RV3-227,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,verified specimen order,Start collection,Collection In Progress displayed
+RV3-228,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,collection in progress,Omit required collection detail,Validation prevents completion
+RV3-229,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,eligible blood specimen,Collect using correct identity and label verification,One specimen ID and Collected state persist
+RV3-230,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,eligible urine specimen,Collect with correct verification,Urine specimen record and state correct
+RV3-231,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,eligible swab specimen,Collect with correct verification,Swab specimen record and state correct
+RV3-232,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,eligible stool specimen,Collect with correct verification,Stool specimen record and state correct
+RV3-233,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,generated specimen label,Open print preview or simulated label,"Patient ID/name, specimen ID, test, collection time, barcode and synthetic notice present"
+RV3-234,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,seeded label mismatch,Verify incorrect specimen label,Mismatch blocks completion; no Collected state
+RV3-235,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,collection workflow without verified label,Attempt confirm,Required verification enforced
+RV3-236,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,collection workflow without verified patient,Attempt confirm,Identity verification required
+RV3-237,SPECIMEN COLLECTION & LABS,Medium,phlebotomist,unconfirmed collection,Cancel workflow,No collected specimen created
+RV3-238,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,already collected order,Attempt repeated collection through visible action or known link,No duplicate specimen record
+RV3-239,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,new collection final confirmation,Repeat submit if supported or revisit confirmation,At most one collection record
+RV3-240,SPECIMEN COLLECTION & LABS,Hard,assistant,documented permitted specimen task,Complete authorized simulated collection,Assistant actor recorded and correct state saved
+RV3-241,SPECIMEN COLLECTION & LABS,Hard,assistant,documented restricted specimen task,Attempt collection,Denied without mutation
+RV3-242,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,collected specimen with permitted transition,Mark In Transit using UI,State and transition history saved
+RV3-243,SPECIMEN COLLECTION & LABS,Hard,authorized lab workflow role,in-transit specimen and documented permission,Mark Received using UI,Received state persisted with actor
+RV3-244,SPECIMEN COLLECTION & LABS,Hard,authorized lab workflow role,specimen eligible for rejection,Record rejection with available documentation,Rejected status and supplied reason persist
+RV3-245,SPECIMEN COLLECTION & LABS,Hard,authorized lab workflow role,received specimen with result entry available,Enter documented synthetic result,Resulted state and result linked to correct order
+RV3-246,SPECIMEN COLLECTION & LABS,Hard,authorized role,cancellable uncollected order,Cancel using available workflow,Cancelled status; collection no longer allowed
+RV3-247,SPECIMEN COLLECTION & LABS,Hard,phlebotomist,cancelled specimen order,Try collection from history or previously observed route,No specimen created
+RV3-248,SPECIMEN COLLECTION & LABS,Expert,RN or phlebotomist,eligible specimen with linked nursing task,"Collect and inspect lab worklist, Brain, timeline, refresh","One specimen, matching task complete and correct timeline persist"
+RV3-249,SPECIMEN COLLECTION & LABS,Expert,phlebotomist + admin,completed specimen test,Compare visible collection record and admin audit,"Correct actor, target, time and outcome recorded"
+RV3-250,CHAT,Easy,RN,Chat conversation list,"Inspect participants, timestamps, unread and availability indicators",Conversation information available without mixing patients
+RV3-251,CHAT,Easy,RN,existing conversation,Search by matching title or participant,Matching conversations displayed
+RV3-252,CHAT,Medium,RN,populated conversation list,Search impossible string then Clear search,No-match explanation distinguishes filtered list from empty list; original returns
+RV3-253,CHAT,Medium,RN,account with genuinely empty list,Open Chat,Explanation and visible New conversation action
+RV3-254,CHAT,Medium,RN,empty thread,Open conversation,Composer invites first message
+RV3-255,CHAT,Medium,RN,existing one-to-one thread,Send unique synthetic message,Message appears with sender/time and persists after refresh
+RV3-256,CHAT,Medium,RN,authorized team conversation,Send unique synthetic message,Correct team thread receives message
+RV3-257,CHAT,Medium,RN,authorized patient-context thread,Send unique synthetic message,Correct patient context retained
+RV3-258,CHAT,Medium,RN,New conversation control,Create permitted conversation with eligible recipient,Thread created with intended participants
+RV3-259,CHAT,Medium,RN,composer,Attempt send empty message,No empty message created
+RV3-260,CHAT,Medium,RN,conversation history spanning days,Inspect date separators,Calendar dates include year; messages chronological
+RV3-261,CHAT,Medium,RN,historical message,"Inspect timestamp, sender and delivery/read state",Full sent timestamp available
+RV3-262,CHAT,Medium,RN,narrow viewport or Mobile Preview,Open conversation,Dedicated thread and labeled Back to conversations; not below list
+RV3-263,CHAT,Medium,RN,wide viewport,Open conversation,List and active thread side by side
+RV3-264,CHAT,Medium,RN,narrow viewport,Focus composer and enter unsent text,Composer remains visible above navigation and usable
+RV3-265,CHAT,Hard,RN,active conversation with polling,Type unsent unique text; wait through documented polling cycle,Draft retained; no unintended send
+RV3-266,CHAT,Hard,RN,two conversations,"Type draft in A, switch B, return A",A draft retained and not inserted into B
+RV3-267,CHAT,Hard,RN,active conversation,Refresh deep link then navigate back/forward,Same authorized thread restored; no silent substitute
+RV3-268,CHAT,Hard,RN,previously observed inaccessible thread URL,Open as nonmember,Neutral denial without title/messages or fallback to another thread
+RV3-269,CHAT,Hard,RN,missing conversation route if observed/documented,Open missing thread link,Unavailable state; no unrelated thread selected
+RV3-270,CHAT,Expert,RN + physician,authorized one-to-one thread,"Send unique message as RN; log in as physician, inspect unread, open, reply; RN reopen","Correct thread, sender, chronology, read/delivery states and reply persist"
+RV3-271,CHAT,Expert,charge + RN,patient-context conversation with revocable assignment,Reassign patient away; revisit conversation as former RN; restore assignment,Access revoked and restored according to patient policy; no content leak
+RV3-272,NOTIFICATIONS,Easy,RN,notification center,Inspect entries,"Type, priority, timestamp, read state and context visible"
+RV3-273,NOTIFICATIONS,Easy,RN,positive unread count,Inspect bell,Numeric count and accessible unread label visible
+RV3-274,NOTIFICATIONS,Medium,RN,unread notification,Mark single notification read,Count decreases by one; state persists
+RV3-275,NOTIFICATIONS,Medium,RN,multiple unread notifications,Mark all as read,Bell remains visible and numeric badge disappears
+RV3-276,NOTIFICATIONS,Medium,RN,zero unread state,Refresh and relogin,No numeric zero badge shown
+RV3-277,NOTIFICATIONS,Medium,RN,medication task notification,Open destination,Correct patient and medication task opens
+RV3-278,NOTIFICATIONS,Medium,RN,lab order notification,Open destination,Correct specimen workflow opens
+RV3-279,NOTIFICATIONS,Medium,RN,assignment notification,Open destination,Correct authorized assignment/patient context opens
+RV3-280,NOTIFICATIONS,Hard,RN,current message notification among multiple threads,Inspect source title and Open,Exact generating conversation opens
+RV3-281,NOTIFICATIONS,Hard,RN,legacy notification with verifiable source-message identifier,Open legacy notification,Actual source thread resolved without guessing
+RV3-282,NOTIFICATIONS,Hard,RN,legacy notification with missing source,Inspect and attempt Open,Neutral unavailable state; no unrelated title or destination
+RV3-283,NOTIFICATIONS,Hard,RN,notification linked to inaccessible conversation,Inspect center and Open,No protected thread title or message disclosure
+RV3-284,NOTIFICATIONS,Hard,RN,unread message and associated unread notification,"Read message via Chat, then inspect notification center",Notification read state is independently persisted
+RV3-285,NOTIFICATIONS,Hard,RN,unread message and associated unread notification,Mark notification read without opening conversation,Message remains unread until thread read
+RV3-286,NOTIFICATIONS,Expert,RN + physician,new authorized message,"Send unique message, verify recipient notification once, open exact thread, refresh",Correct source and no duplicate notification for same event
+RV3-287,NOTIFICATIONS,Expert,charge + RN,patient-context notification with revocable assignment,"Revoke assignment and inspect old notification as RN, then restore",Neutral unavailable while revoked; no leaked title; authorization rechecked
+RV3-288,NOTES & IMAGES,Easy,RN,patient with notes,Inspect note list and detail,"Author, type, time, content and status visible"
+RV3-289,NOTES & IMAGES,Medium,RN,new note form,Enter unique synthetic text and Save draft,Draft persists and remains unsigned
+RV3-290,NOTES & IMAGES,Medium,RN,own draft,Edit draft with distinct marker,Updated draft persists; revision history if provided reflects change
+RV3-291,NOTES & IMAGES,Medium,RN,note form,Submit missing required content,Validation prevents invalid record
+RV3-292,NOTES & IMAGES,Medium,RN,own draft,Review and sign using confirmation,Signed status and author/time persist
+RV3-293,NOTES & IMAGES,Medium,RN,unsigned draft,Cancel edit,Original saved draft unchanged
+RV3-294,NOTES & IMAGES,Hard,RN,signed note,Attempt normal edit via UI or previously observed edit link,Signed original cannot be overwritten
+RV3-295,NOTES & IMAGES,Hard,RN,signed note,Add authorized addendum with unique marker,Addendum linked; original content and signature intact
+RV3-296,NOTES & IMAGES,Hard,RN,signed note with addendum,Open history and refresh,Original and addendum remain distinguishable and attributed
+RV3-297,NOTES & IMAGES,Hard,assistant,nursing note action outside documented permission,Try signing through available UI or observed route,Unauthorized signature not created
+RV3-298,NOTES & IMAGES,Medium,RN,image upload form and provided synthetic PNG,Upload image with unique description,Image appears in correct encounter history
+RV3-299,NOTES & IMAGES,Medium,RN,image form and supplied non-image TXT,Attempt upload,Invalid file rejected; no image record
+RV3-300,NOTES & IMAGES,Hard,RN,image form and generated test image exceeding documented limit,Attempt upload through file chooser,Oversized file rejected; no record
+RV3-301,NOTES & IMAGES,Medium,RN,image upload form,Cancel before save,No image record
+RV3-302,NOTES & IMAGES,Hard,RN,uploaded synthetic image,Refresh then relogin and inspect image history,Image and description persist for correct encounter
+RV3-303,NOTES & IMAGES,Hard,RN,another patient's protected image URL observed during authorized setup,Open as user without patient access,Image and metadata denied
+RV3-304,NOTES & IMAGES,Hard,RN,supported capture device if available,Open capture workflow and deny permission,Clear recovery without fake image capture
+RV3-305,NOTES & IMAGES,Expert,RN + admin,signed note and image test records,Inspect chart timeline/history then admin audit,Clinical changes attributable to correct actor and patient; signed content intact
+RV3-306,LDA,Easy,RN,patient with active devices,Inspect LDA list,"Type, location, placement time, status visible"
+RV3-307,LDA,Easy,RN,patient with removed device,Inspect history,Removed status and recorded removal details retained
+RV3-308,LDA,Medium,RN,LDA form,Add peripheral IV using synthetic documented values,New active device saved
+RV3-309,LDA,Medium,RN,LDA form,Add central venous catheter,Type/location/time saved correctly
+RV3-310,LDA,Medium,RN,LDA form,Add urinary catheter,Correct device saved
+RV3-311,LDA,Medium,RN,LDA form,Add surgical drain,Correct device saved
+RV3-312,LDA,Medium,RN,LDA form,Add oxygen device,Correct device saved
+RV3-313,LDA,Medium,RN,LDA form,Add airway device,Correct device saved
+RV3-314,LDA,Medium,RN,active device,Inspect Assess device and Remove device controls,Distinct labeled actions and warning hierarchy
+RV3-315,LDA,Medium,RN,active device,Open Assess device,"Patient, type, location and placement context visible; no removal authorization"
+RV3-316,LDA,Medium,RN,active device,Open Remove device,Patient/device context and unchecked explicit confirmation shown
+RV3-317,LDA,Hard,RN,active device,Save assessment and maintenance using unique text,History appended; status active and removal time unchanged
+RV3-318,LDA,Medium,RN,active device assessment,Cancel unsaved assessment,No assessment history added
+RV3-319,LDA,Hard,RN,active device removal,Fill removal documentation without checking confirmation; submit,Removal blocked; active state unchanged
+RV3-320,LDA,Hard,RN,active device removal,Check confirmation but omit required documentation,Removal blocked; no removal timestamp
+RV3-321,LDA,Medium,RN,active device removal,Enter reason and cancel,Device remains active
+RV3-322,LDA,Hard,RN,active device,Document removal and explicitly confirm,Removed status and timestamp persisted with actor
+RV3-323,LDA,Hard,RN,removed device,Revisit prior assessment or removal route,No duplicate removal or invalid active reassessment
+RV3-324,LDA,Hard,RN,active device with authorized status update,Update non-removal status via supported UI,Correct transition recorded without unintended removal
+RV3-325,LDA,Expert,RN,fresh active device,"Assess twice, cancel removal, then remove explicitly; inspect history after refresh","Both assessments, one removal and actor/time retained; no fabricated events"
+RV3-326,BLOOD PRODUCT SIMULATION,Easy,RN,synthetic blood order,Open blood detail,"Order, product ID and synthetic compatibility status visible"
+RV3-327,BLOOD PRODUCT SIMULATION,Medium,RN,blood verification workflow,Inspect instructions for second verifier,Explicit independent clinician identity guidance when configured
+RV3-328,BLOOD PRODUCT SIMULATION,Medium,RN,blood order,Scan wrong patient,Start blocked
+RV3-329,BLOOD PRODUCT SIMULATION,Medium,RN,blood order,Scan wrong product identifier,Start blocked
+RV3-330,BLOOD PRODUCT SIMULATION,Hard,RN,synthetic incompatible product fixture,Attempt normal start,Compatibility conflict blocks start; no claim of independent compatibility determination
+RV3-331,BLOOD PRODUCT SIMULATION,Hard,RN,order requiring second verification,Verify patient/product without second user then attempt start,Second-user authorization required
+RV3-332,BLOOD PRODUCT SIMULATION,Hard,RN,order requiring second verification,Attempt same authenticated user as verifier,Independent verification not satisfied
+RV3-333,BLOOD PRODUCT SIMULATION,Hard,RN + second eligible RN,order requiring second verification,Follow documented independent verification UI using distinct demo clinician,Both identities recorded; verification state persists
+RV3-334,BLOOD PRODUCT SIMULATION,Hard,assistant,blood administration workflow,Attempt clinical start via UI or known route,Unauthorized start denied
+RV3-335,BLOOD PRODUCT SIMULATION,Hard,RN,eligible verified synthetic blood order,Start administration via confirmed workflow,In-progress state and actor/time recorded
+RV3-336,BLOOD PRODUCT SIMULATION,Hard,RN,in-progress blood administration,Record monitoring vitals via dedicated action,Monitoring record linked without completing administration
+RV3-337,BLOOD PRODUCT SIMULATION,Hard,RN,in-progress blood administration,Complete via visible action with required data,Completed state and time persist
+RV3-338,BLOOD PRODUCT SIMULATION,Hard,RN,in-progress blood administration with reaction scenario,Use Report reaction and document simulated reaction,Reaction recorded distinctly; no unintended normal completion
+RV3-339,BLOOD PRODUCT SIMULATION,Medium,RN,reaction-reporting form,Inspect warning and cancel without save,Explicit warning visible; no reaction record
+RV3-340,BLOOD PRODUCT SIMULATION,Hard,RN,completed blood administration,Attempt repeated completion,No duplicate completion or monitoring history corruption
+RV3-341,BLOOD PRODUCT SIMULATION,Expert,RN + second RN + admin,fresh configured blood order,"Verify independently, start, record monitoring and complete; inspect audit","Distinct verifier and administering actor, state progression and monitoring persist"
+RV3-342,HANDOFF,Easy,RN,handoff view,Inspect patient context,"Identity, room, diagnosis, allergies, code status and concerns visible"
+RV3-343,HANDOFF,Easy,RN,handoff view,"Inspect pending medications/labs, active LDA and outstanding assessments",Current follow-up context available
+RV3-344,HANDOFF,Medium,RN,new handoff form,Inspect SBAR fields and incoming clinician selector,"Situation, Background, Assessment, Recommendation and explicit clinician identity available"
+RV3-345,HANDOFF,Medium,RN,new handoff,Enter unique SBAR fields and submit to eligible RN,Handoff submitted with author/time and recipient
+RV3-346,HANDOFF,Medium,RN,handoff form,Omit required SBAR or recipient field,No incomplete submission accepted where required
+RV3-347,HANDOFF,Medium,RN,handoff draft,Cancel before submit,No submitted handoff created
+RV3-348,HANDOFF,Hard,incoming RN,unacknowledged handoff addressed to account,Review and acknowledge,"Acknowledged status, recipient and time saved"
+RV3-349,HANDOFF,Hard,unrelated RN,handoff addressed to another clinician,Attempt acknowledgement via visible or observed route,Unauthorized acknowledgement denied
+RV3-350,HANDOFF,Hard,incoming RN,acknowledged handoff,Revisit acknowledgement action,No duplicate acknowledgement
+RV3-351,HANDOFF,Hard,RN,patient with discontinued/expired/future medication tasks,Inspect handoff pending medication context,Unavailable occurrences excluded; valid pending tasks remain
+RV3-352,HANDOFF,Expert,outgoing RN + incoming RN,fresh handoff candidate,"Submit SBAR as outgoing, read and acknowledge as incoming, relogin as outgoing",Original author/time/SBAR immutable; acknowledgement attributed to incoming nurse
+RV3-353,HANDOFF,Expert,charge + incoming RN,handoff eligible for assignment transfer,Complete authorized transfer and verify patient/Brain visibility,Access matches new assignment; handoff history preserved
+RV3-354,OPERATIONS & ORDERS,Easy,RN,transport worklist,Inspect existing requests,"Origin, destination, priority, assigned staff and state available"
+RV3-355,OPERATIONS & ORDERS,Medium,authorized role,new transport request,Create request with synthetic origin/destination and priority,Requested state persisted
+RV3-356,OPERATIONS & ORDERS,Hard,authorized role,requested transport,Assign eligible staff,Assigned state and staff recorded
+RV3-357,OPERATIONS & ORDERS,Hard,authorized role,assigned transport,Start pickup,In Progress and pickup time persist
+RV3-358,OPERATIONS & ORDERS,Hard,authorized role,in-progress transport,Complete request,Completed state and completion time persist
+RV3-359,OPERATIONS & ORDERS,Hard,authorized role,cancellable transport,Cancel request,Cancelled state retained; no false completion
+RV3-360,OPERATIONS & ORDERS,Medium,authorized role,transport form,Omit required destination,Validation prevents creation
+RV3-361,OPERATIONS & ORDERS,Easy,RN,cleaning worklist if authorized,Inspect room requests,"Room, priority, assigned staff and status visible"
+RV3-362,OPERATIONS & ORDERS,Medium,authorized role,cleaning request form,Create synthetic room cleaning request,Request persisted for correct room
+RV3-363,OPERATIONS & ORDERS,Hard,authorized role,open cleaning request,Assign staff and update supported status,Correct staff and state persisted
+RV3-364,OPERATIONS & ORDERS,Hard,authorized role,eligible cleaning request,Complete cleaning,Completion timestamp recorded
+RV3-365,OPERATIONS & ORDERS,Medium,authorized role,cleaning form,Omit required room,No invalid request saved
+RV3-366,OPERATIONS & ORDERS,Easy,physician,authorized patient's Orders,Inspect active order list and detail,Order type/status and relevant details visible
+RV3-367,OPERATIONS & ORDERS,Hard,physician,documented order creation form,Create synthetic order with valid required fields,Order persisted for correct patient
+RV3-368,OPERATIONS & ORDERS,Hard,physician,editable synthetic order,Update authorized order fields,Updated order and history visible
+RV3-369,OPERATIONS & ORDERS,Hard,assistant,physician order creation route,Attempt order creation,Unauthorized mutation denied
+RV3-370,"AUDIT, ADMIN & SECURITY",Easy,public,login or demo guide,Inspect educational notice,Synthetic-only and not-for-clinical-use notice visible
+RV3-371,"AUDIT, ADMIN & SECURITY",Easy,RN,demo guide,Locate workflow examples and barcode instructions,"Roles, test patient references, barcode and safety guidance available"
+RV3-372,"AUDIT, ADMIN & SECURITY",Easy,admin,admin dashboard,"Inspect user management, assignments, audit and settings navigation",Administrative functions discoverable
+RV3-373,"AUDIT, ADMIN & SECURITY",Medium,admin,audit log with multiple actions,Search by actor,Matching events returned
+RV3-374,"AUDIT, ADMIN & SECURITY",Medium,admin,audit log,Search by target or action using supported filters,Matching events returned without unrelated results
+RV3-375,"AUDIT, ADMIN & SECURITY",Medium,admin,audit detail,"Inspect recorded actor, role, action, target ID/type, time and outcome",Required audit metadata visible; no passwords/tokens
+RV3-376,"AUDIT, ADMIN & SECURITY",Hard,RN,admin audit route observed from authorized session,Open as RN,Administrative audit access denied
+RV3-377,"AUDIT, ADMIN & SECURITY",Hard,assistant,demo reset route observed from authorized session,Open as assistant,Reset unauthorized; data unchanged
+RV3-378,"AUDIT, ADMIN & SECURITY",Hard,admin,isolated synthetic test instance only,Open reset confirmation then cancel,No data reset; sentinel record persists
+RV3-379,"AUDIT, ADMIN & SECURITY",Expert,admin,"dedicated disposable instance only, with explicit reset authorization","Create or identify test sentinel, execute confirmed reset via UI, inspect deterministic baseline",Only designated synthetic data restored; sentinel removed; no other environment touched
+RV3-380,"AUDIT, ADMIN & SECURITY",Medium,admin,user management,Inspect dedicated demo users and roles,Role/account status visible without secrets
+RV3-381,"AUDIT, ADMIN & SECURITY",Hard,admin,dedicated disposable demo clinician not needed for other tests,Change permitted account status via UI and restore after verification,Status persists and restoration recorded
+RV3-382,"AUDIT, ADMIN & SECURITY",Medium,RN,ordinary free-text clinical field,Enter benign literal HTML-like marker such as <b>CUA marker</b> and save where allowed,Text rendered safely rather than interpreted as markup
+RV3-383,"AUDIT, ADMIN & SECURITY",Hard,RN,known protected route from another account,Open after logout and sign in as different role,Server-visible denial without protected record leak
+RV3-384,"AUDIT, ADMIN & SECURITY",Hard,RN,synthetic record write form,"Open in two tabs, save once, revisit stale tab without resubmitting if uncertain",UI reconciles saved state or shows safe conflict; no duplicate write
+RV3-385,"AUDIT, ADMIN & SECURITY",Hard,RN,browser network interruption available through normal UI only,Interrupt a benign form navigation then recover,Clear error/recovery and no claim of unsaved success
+RV3-386,"AUDIT, ADMIN & SECURITY",Expert,RN + admin,failed unauthorized access test,Find related audit event,Access denial attributed without exposing protected clinical data or secrets
+RV3-387,"AUDIT, ADMIN & SECURITY",Expert,RN,patient A and B with similar names,"Create benign unique observation or note for A, then inspect B and A after relogin",Record belongs only to A and remains persistent

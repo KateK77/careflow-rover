@@ -1,0 +1,52 @@
+{
+  "RV3-001": {
+    "account": "unauthenticated",
+    "url": "http://127.0.0.1:18081/login/",
+    "baseline": "Existing physician session signed out without clinical writes."
+  },
+  "RV3-002": {
+    "account": "unauthenticated",
+    "target": "Registered Nurse role card",
+    "url": "http://127.0.0.1:18081/login/"
+  },
+  "RV3-003": {
+    "account": "unauthenticated",
+    "target": "Jordan Nurse01 (nurse01.demo)",
+    "url": "http://127.0.0.1:18081/login/?next=/brain"
+  },
+  "RV3-004": {
+    "account": "unauthenticated",
+    "target": "Additional demo clinician selector",
+    "url": "http://127.0.0.1:18081/login/?next=/brain"
+  },
+  "RV3-005": {
+    "account": "nurse.demo",
+    "role": "Registered Nurse",
+    "target": "RN landing page"
+  },
+  "RV3-006": {
+    "account": "assistant.demo",
+    "role": "Patient Care Technician",
+    "baseline": "nurse.demo session will be signed out first"
+  },
+  "RV3-007": {
+    "account": "charge.demo",
+    "role": "Charge Nurse",
+    "baseline": "assistant.demo session signed out before role change"
+  },
+  "RV3-008": {
+    "account": "phlebotomist.demo",
+    "role": "Phlebotomist",
+    "baseline": "charge.demo signed out before role change"
+  },
+  "RV3-009": {
+    "account": "physician.demo",
+    "role": "Physician",
+    "baseline": "phlebotomist.demo signed out before role change"
+  },
+  "RV3-010": {
+    "account": "admin.demo",
+    "role": "Administrator",
+    "baseline": "physician.demo signed out before role change"
+  }
+}

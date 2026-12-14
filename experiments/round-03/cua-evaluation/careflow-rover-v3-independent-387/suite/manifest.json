@@ -1,0 +1,42 @@
+{
+  "suite": "CareFlow Rover V3 independent CUA",
+  "total": 387,
+  "difficulty_counts": {
+    "Easy": 70,
+    "Medium": 157,
+    "Hard": 133,
+    "Expert": 27
+  },
+  "module_counts": {
+    "AUTHENTICATION & IDENTITY": 18,
+    "NAVIGATION & RESPONSIVENESS": 21,
+    "PATIENT LIST & CHART": 27,
+    "BRAIN & TASK HISTORY": 28,
+    "MAR & ORDER AVAILABILITY": 41,
+    "BARCODE & MEDICATION SAFETY": 25,
+    "FLOWSHEETS & VITALS": 34,
+    "PAIN, I/O & ASSESSMENTS": 26,
+    "SPECIMEN COLLECTION & LABS": 29,
+    "CHAT": 22,
+    "NOTIFICATIONS": 16,
+    "NOTES & IMAGES": 18,
+    "LDA": 20,
+    "BLOOD PRODUCT SIMULATION": 16,
+    "HANDOFF": 12,
+    "OPERATIONS & ORDERS": 16,
+    "AUDIT, ADMIN & SECURITY": 18
+  },
+  "source_description_sha256": "ff1560b4d78e4541790d39718ddf75bf9809011e48d32b398883c930662b824b",
+  "files": {
+    "attempts_template.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CODEX_EXECUTION_PROMPT.md": "219e83a5f659d9824556c9b22cbbd645e4d5738916077d8b82cbe2006311cdce",
+    "README.md": "3202fcbb41911795fbec169d2766e25a2a0fd13cb19e9d7ee014ab955ec3254a",
+    "results_template.json": "214fa12cb114f8c4a47a8fa17d813ae175dd463527e2d230b63c0af61a7f607f",
+    "checkpoint_template.json": "cebe9fd4c293fef6618884f9e86b41839e363f43b130736b09c96051998bacc2",
+    "fixtures/invalid_image.txt": "ad8652e364a087514e1b524eeceacb99e574678573f8f23a2d3305ed5ce3cebb",
+    "fixtures/synthetic_test.png": "66a8724732ee8351370b8ff30fdaee07bfc48ec500ab2856fb20cc5a34a43e4c",
+    "test_cases/test_index.csv": "da74ae4ad6700cf4b2d27b4c81fceed47ad22baf957bc62c4ac99c42fa8bf720",
+    "test_cases/all_tests.json": "3f9e294cf67f0af448c69301c1f99c372be75197ef3e4092a8b32a82845bb684",
+    "test_cases/TEST_CASES.md": "724081a5a7980d78107157aaaaaa5389ad9627e11e5eee69f2070910bab9b5af"
+  }
+}
