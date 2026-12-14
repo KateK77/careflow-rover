@@ -21,7 +21,7 @@
     "NOT_APPLICABLE": 2,
     "NOT_RUN": 0
   },
-  "last_saved_at": "2026-12-14T00:18:56.395309+00:00",
+  "last_saved_at": "2026-12-14T00:21:50.008Z",
   "last_verified_upload": {
     "batch": 18,
     "commit": "ab9af870836198e3402c45400799cbd9176ed368",
@@ -67,7 +67,7 @@
     "fresh_reload_verified": true
   },
   "retest_last_finalized": "CFR3-311",
-  "pending_retest_upload": true,
+  "pending_retest_upload": false,
   "historical_incomplete_batches": [
     8,
     16
@@ -79,5 +79,12 @@
     "CFR3-151",
     "CFR3-152",
     "CFR3-311"
-  ]
+  ],
+  "last_verified_retest_upload": {
+    "status": "VERIFIED",
+    "data_commit": "f8de54addab1e674537a0b16ada7c78a145c4111",
+    "files_verified": 71,
+    "verified_at": "2026-12-14T00:21:50.008Z",
+    "verification": "Every changed path and Git blob SHA matched the recursively fetched remote Git tree; no truncation."
+  }
 }
