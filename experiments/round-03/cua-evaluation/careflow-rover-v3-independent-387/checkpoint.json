@@ -3,8 +3,8 @@
   "last_completed_id": "RV3-017",
   "current_id": "RV3-018",
   "next_unresolved_id": "RV3-018",
-  "verified_remote_commit": "f5f296fe070e6ee652dc40b4ada6f01485712e12",
-  "upload_status": "PENDING",
+  "verified_remote_commit": "baccda9f313b3dbdac8c04fe89356e9258ba0c4a",
+  "upload_status": "VERIFIED",
   "created_at": "2026-12-14T00:40:59.323349+00:00",
   "counts": {
     "PASS": 14,
@@ -23,5 +23,13 @@
     "url": "http://127.0.0.1:18081/login/?next=/patients/2/summary",
     "account": "unauthenticated; role selection not confirmed",
     "side_effect_uncertain": false
+  },
+  "last_verified_upload": {
+    "batch": 2,
+    "partial": true,
+    "through": "RV3-017",
+    "commit": "baccda9f313b3dbdac8c04fe89356e9258ba0c4a",
+    "files_verified": 39,
+    "verified_at": "2026-12-14T00:54:56.708Z"
   }
 }
