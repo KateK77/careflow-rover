@@ -10,3 +10,5 @@ Completed local checks using isolated in-memory SQLite:
 - Database upload storage test passed: a fresh storage instance reads the original bytes; duplicate filenames remain separate; deletion is isolated; public direct URLs are rejected.
 
 The first verification harness attempted to override database settings too late; it could not connect to a dummy localhost PostgreSQL URL. The harness was corrected to select the isolated test database before Django setup, and the checks above then passed. No online database was used by these checks. PostgreSQL deployment and online login verification are separate follow-up checks. Historical CUA benchmarks were not rerun or changed.
+
+Online verification: Render reported live; PostgreSQL migrations and synthetic initialization completed; browser login with a public demonstration account opened its authenticated workspace.
