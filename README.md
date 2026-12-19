@@ -1,5 +1,10 @@
 # CareFlow Rover — V3
 
+## English evaluation records
+
+[Read the English test definitions, detailed results, historical attempts and evidence references](docs/evaluation/english/README.md). This version preserves the original test IDs, verdicts and screenshot evidence. Historical source artifacts remain archived for provenance.
+
+
 An independently implemented, mobile-first clinical EHR simulation built with Django 5.2. CareFlow connects patient review, nursing tasks, barcode verification, bedside documentation, and care-team communication through one relational database.
 
 **Educational demonstration — synthetic patient data only. Not for clinical use.** This project is not affiliated with, certified by, or supplied by Epic. No proprietary code, artwork, or clinical-system access is included.

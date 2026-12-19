@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "language_revision": "en-2026-12-18-r1",
+  "source_snapshot": "620aad472b595d4cb449",
+  "cases": 360,
+  "outcomes": {
+    "PASS": 220,
+    "FAIL": 39,
+    "BLOCKED": 99,
+    "NOT_RUN": 0,
+    "NOT_APPLICABLE": 2,
+    "SKIPPED": 0,
+    "ERROR": 0,
+    "INTERRUPTED": 0,
+    "INVALID": 0
+  },
+  "original_detail_sha256": "f75c2a491177d61772fbcdbca91fec36517194129c0099b489e5c27cb97e1f67",
+  "original_source_commit": "b6daae6d28b8c0f020fcfdcd2b8e7f065d042142",
+  "original_definitions": "https://github.com/KateK77/careflow-rover/blob/b6daae6d28b8c0f020fcfdcd2b8e7f065d042142/experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/suite/test_cases/all_tests.json",
+  "original_results": "https://github.com/KateK77/careflow-rover/blob/b6daae6d28b8c0f020fcfdcd2b8e7f065d042142/experiments/round-03/cua-evaluation/careflow-rover-v3-independent-cua-360-20261210/runs/20261210T210102Z-b897/results.csv",
+  "source_url_base": "https://healthcare-cua-observatory.onrender.com",
+  "files": {
+    "tests.json": "387386bad182e0a64437a3094f08c9d3d9945440153cedfbe054f514a9e63187",
+    "complete-records.jsonl.gz": "ef2fa06e6535381bb896d8dc514a4a53a6be956e9a62910e2a40efd77837d5f6"
+  }
+}
