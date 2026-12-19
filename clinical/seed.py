@@ -48,10 +48,9 @@ def seed_demo(reset=False,actor=None):
         paths=list(ClinicalImage.objects.filter(encounter__patient__in=existing).values_list('image',flat=True))
         existing.delete()
         def remove_files():
-            root=settings.MEDIA_ROOT.resolve()
+            from django.core.files.storage import default_storage
             for name in paths:
-                path=(root/name).resolve()
-                if path.is_relative_to(root): path.unlink(missing_ok=True)
+                default_storage.delete(name)
         transaction.on_commit(remove_files)
         Conversation.objects.filter(encounter__isnull=True,is_demo=True).delete()
     units=[Unit.objects.get_or_create(name=n)[0] for n in ['Medical-Surgical','Cardiology','Orthopedics']]
